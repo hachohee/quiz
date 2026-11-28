@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T06:00:30+09:00",
- "updatedLabel": "11/28 06:00",
+ "updated": "2026-11-29T06:01:10+09:00",
+ "updatedLabel": "11/29 06:01",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "Five Heroes, Five Remarkable Stories",
+     "guid": "088768b2-af72-11f0-8a77-57210bb9f654",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3481229416.mp3",
+     "dateISO": "2026-11-28T18:30:00+09:00",
+     "dateLabel": "11/28(토) 18:30",
+     "dateShort": "11/28(토)",
+     "durationSec": 1109,
+     "durationLabel": "18분 29초"
+    },
     {
      "title": "Black Friday Deals as Holiday Retail Sales Climb",
      "guid": "01017cc2-b04e-11f0-adaa-9fc7c237369a",
@@ -83,16 +93,6 @@
      "dateShort": "11/24(화)",
      "durationSec": 534,
      "durationLabel": "8분 54초"
-    },
-    {
-     "title": "US Set to Host 2031 Women’s World Cup",
-     "guid": "5c494eb2-b04d-11f0-a7a7-b7e2ce291092",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9208190698.mp3",
-     "dateISO": "2026-11-24T07:29:00+09:00",
-     "dateLabel": "11/24(화) 07:29",
-     "dateShort": "11/24(화)",
-     "durationSec": 467,
-     "durationLabel": "7분 47초"
     }
    ],
    "ok": true,
@@ -109,6 +109,26 @@
    "desc": "하루 두 번, 세계 뉴스를 깊이 있게 (보통 25~30분)",
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
+    {
+     "title": "The Happy Pod: Why birdwatching is good for the brain",
+     "guid": "urn:bbc:podcast:p0pq8mwm",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pq8lhl.mp3",
+     "dateISO": "2026-11-28T21:00:00+09:00",
+     "dateLabel": "11/28(토) 21:00",
+     "dateShort": "11/28(토)",
+     "durationSec": 1589,
+     "durationLabel": "26분 29초"
+    },
+    {
+     "title": "US asks Mexicans to contact cartel tip line",
+     "guid": "urn:bbc:podcast:p0pqbs0c",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pqbrz8.mp3",
+     "dateISO": "2026-11-28T13:16:00+09:00",
+     "dateLabel": "11/28(토) 13:16",
+     "dateShort": "11/28(토)",
+     "durationSec": 1498,
+     "durationLabel": "24분 58초"
+    },
     {
      "title": "Can Pedro Sanchez hold on to Spain?",
      "guid": "urn:bbc:podcast:p0pq8vbc",
@@ -168,26 +188,6 @@
      "dateShort": "11/25(수)",
      "durationSec": 1799,
      "durationLabel": "29분 59초"
-    },
-    {
-     "title": "Is Jensen Huang's reinstatement good news for China?",
-     "guid": "urn:bbc:podcast:p0ppp111",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0ppnzlx.mp3",
-     "dateISO": "2026-11-25T01:47:00+09:00",
-     "dateLabel": "11/25(수) 01:47",
-     "dateShort": "11/25(수)",
-     "durationSec": 1718,
-     "durationLabel": "28분 38초"
-    },
-    {
-     "title": "Stock markets jump after Nvidia boss reinstated",
-     "guid": "urn:bbc:podcast:p0ppkqn5",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0ppkq65.mp3",
-     "dateISO": "2026-11-24T14:48:00+09:00",
-     "dateLabel": "11/24(화) 14:48",
-     "dateShort": "11/24(화)",
-     "durationSec": 1721,
-     "durationLabel": "28분 41초"
     }
    ],
    "ok": true,
@@ -395,6 +395,16 @@
    "rss": "https://minicast.imbc.com/PodCast/pod.aspx?code=1000674100000100000",
    "episodes": [
     {
+     "title": "11/28(토) 김종배의 시선집중",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261128.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261128.mp3",
+     "dateISO": "2026-11-28T07:05:00+09:00",
+     "dateLabel": "11/28(토) 07:05",
+     "dateShort": "11/28(토)",
+     "durationSec": 2576,
+     "durationLabel": "42분 56초"
+    },
+    {
      "title": "11/27(금) [언론어때] SNS 타고 확산된 강금실 중국간첩 프레임 (구교형 경향TV 기자, 노지민 미디어오늘 기자)",
      "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261127_11.mp3",
      "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261127_11.mp3",
@@ -463,16 +473,6 @@
      "dateShort": "11/26(목)",
      "durationSec": 1325,
      "durationLabel": "22분 05초"
-    },
-    {
-     "title": "11/26(목) 1부 [JB TIMES] 장동혁 \"윤리위는 입장 내지 마시죠\"… '조작징계' 내홍 심화 | 창원지법, 전국 첫 단체 입장문…\"법관 탄핵은 헌법 가치 훼손\" | 尹 \"계엄 다음 날 오전 9시 美전달 추가 지시? 나는 잤다\" | 홈플러스, 67개 점포 27일 영업 중단 | 혐오에 쫓기는 외국인 라이더들 (더 막내작가)",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261126_1.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261126_1.mp3",
-     "dateISO": "2026-11-26T07:05:00+09:00",
-     "dateLabel": "11/26(목) 07:05",
-     "dateShort": "11/26(목)",
-     "durationSec": 1217,
-     "durationLabel": "20분 17초"
     }
    ],
    "ok": true,
