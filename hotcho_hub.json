@@ -1,17 +1,17 @@
 {
- "updated": "2026-11-29 06:01",
+ "updated": "2026-11-29 06:29",
  "cartelwatch": {
-  "updated": "2026-11-28 06:42",
-  "collected": 11962,
-  "total_amount": 947014316488,
+  "updated": "2026-11-29 06:27",
+  "collected": 12006,
+  "total_amount": 947543025958,
   "period": {
    "from": "2026-08-10",
    "to": "2026-12-03"
   },
-  "anomaly_count": 307,
+  "anomaly_count": 309,
   "by_type": {
    "CONCENTRATION": 3,
-   "SPLIT": 279,
+   "SPLIT": 281,
    "NEWCOMER": 25
   },
   "recent": [
@@ -28,8 +28,8 @@
     "type_label": "일감 몰아주기",
     "severity": "상",
     "agency": "춘천시",
-    "title": "농업정책과 농정기획 · 춘천시산림조합 점유율 73.3%",
-    "summary": "농업정책과 농정기획 계약 53.5억 원 중 춘천시산림조합이 39.2억 원 (73.3%, 17건 / 모집단 80건)",
+    "title": "농업정책과 농정기획 · 춘천시산림조합 점유율 71.8%",
+    "summary": "농업정책과 농정기획 계약 54.6억 원 중 춘천시산림조합이 39.2억 원 (71.8%, 17건 / 모집단 90건)",
     "amount": 3918924340,
     "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01791418&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y"
    },
