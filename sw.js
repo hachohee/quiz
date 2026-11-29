@@ -97,8 +97,11 @@
         (index.html ?v=52 · APP_VER v52 · hotcho_modes.js·css?v=52)
    v53: 📚 Day 17(2026-11-28) 토익 단어 8개(analyze·assess·demonstrate·enhance·indicate·extensive·
         considerable·dramatically)·3초 문법 2문제·상식 '확증편향(Confirmation Bias)' 반영.
-        (index.html ?v=53 · APP_VER v53 · hotcho_modes.js·css?v=53) */
-const CACHE = 'toeic-bts-v53';
+        (index.html ?v=53 · APP_VER v53 · hotcho_modes.js·css?v=53)
+   v54: 📚 Day 18(2026-11-29) 토익 단어 8개(accomplish·comply·confidential·coordinate·crucial·
+        merchandise·allocate·gradually)·3초 문법 2문제·상식 '죄수의 딜레마(Prisoner's Dilemma)' 반영.
+        (index.html ?v=54 · APP_VER v54 · hotcho_modes.js·css?v=54) */
+const CACHE = 'toeic-bts-v54';
 const SHELL = [
   './',
   './index.html',

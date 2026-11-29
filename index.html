@@ -960,7 +960,7 @@ body{padding-top:calc(54px + env(safe-area-inset-top))}
 .hc-tab:active{transform:scale(.98)}
 @media(min-width:640px){#hcBar .hc-bar-in{max-width:600px}}
 </style>
-<link rel="stylesheet" href="hotcho_modes.css?v=53">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
+<link rel="stylesheet" href="hotcho_modes.css?v=54">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
 </head>
 <body>
 <nav id="hcBar" aria-label="핫초 모드 전환">
@@ -1772,7 +1772,16 @@ var WORDS = [
 {d:18,w:"timely",p:"타임리",pos:"형용사",m:"시기적절한",s:"타임(time)에 맞춘 '시기적절한'.",c:"timely delivery (적시 배송)"},
 {d:18,w:"routine",p:"루틴",pos:"명사",m:"일과, 정해진 절차",s:"루틴(routine)은 매일 반복되는 '일과'.",c:"a daily routine (매일의 일과)"},
 {d:18,w:"procedure",p:"프로시저",pos:"명사",m:"절차",s:"프로(앞으로) 시저(가야 할 순서) = '절차'.",c:"follow the procedure (절차를 따르다)"},
-{d:18,w:"protocol",p:"프로토콜",pos:"명사",m:"규약, 절차",s:"프로토(정해진) 콜(부르는 방법) = '규약'.",c:"safety protocol (안전 규약)"}
+{d:18,w:"protocol",p:"프로토콜",pos:"명사",m:"규약, 절차",s:"프로토(정해진) 콜(부르는 방법) = '규약'.",c:"safety protocol (안전 규약)"},
+/* --- 매일 18:00 발송분 (Day 18 · 2026-11-29) — 오늘 회차에 나간 8단어를 3초 썰·짝꿍 그대로 이어 붙임 (Day 18 = 40단어) · coordinate는 Day 16 테마와 겹치지만 오늘 썰 그대로 둠 --- */
+{d:18,w:"accomplish",p:"어컴플리쉬",pos:"동사",m:"성취하다, 완수하다",s:"일 다 끝내고 '어, 컴(컴퓨터) 풀리쉬~' 하고 기지개 켜며 목표를 '완수하다'!",c:"accomplish a goal (목표를 달성하다)"},
+{d:18,w:"comply",p:"컴플라이",pos:"동사",m:"따르다, 준수하다",s:"컴퓨터(com)가 시키는 대로 '플라이(날아가듯)' 움직여서 규칙을 '준수하다'!",c:"comply with regulations (규정을 준수하다)"},
+{d:18,w:"confidential",p:"컨피덴셜",pos:"형용사",m:"기밀의, 비밀의",s:"믿고(confident) 맡긴 서류라 아무한테나 못 보여 주는 '기밀의'!",c:"confidential information (기밀 정보)"},
+{d:18,w:"coordinate",p:"코오디네이트",pos:"동사",m:"조율하다, 조정하다",s:"옷 코디(coordi)하듯 여러 사람 일정과 색깔을 딱 맞게 '조율하다'!",c:"coordinate schedules (일정을 조율하다)"},
+{d:18,w:"crucial",p:"크루셜",pos:"형용사",m:"매우 중요한, 결정적인",s:"배 탄 선원(crew)들이 똘똘 뭉쳐야 하는 '결정적인' 순간!",c:"a crucial decision (결정적인 결정)"},
+{d:18,w:"merchandise",p:"머천다이즈",pos:"명사",m:"상품, 물품",s:"아이돌 굿즈 '머치(merch)' 살 때 돈이 '다 이즈(is)' 나가는 '상품'!",c:"defective merchandise (불량 상품)"},
+{d:18,w:"allocate",p:"앨로케이트",pos:"동사",m:"배정하다, 할당하다",s:"알로(hello)~ 케이트(Kate) 자리 여기야! 하고 예산과 자리를 '배정하다'!",c:"allocate funds (자금을 배정하다)"},
+{d:18,w:"gradually",p:"그래주얼리",pos:"부사",m:"점진적으로, 서서히",s:"'그래, 주얼리(보석)'도 하루아침에 안 만들어지고 '서서히' 깎여 빛나는 거야!",c:"increase gradually (서서히 증가하다)"}
 ];
 </script>
 <script>
@@ -1969,7 +1978,11 @@ var GRAMMAR = [
 {tag:"will + [ ] + 동사원형 = -ly",q:"The new training program will ___ enhance employee productivity.",opts:["dramatic","drama","dramatically","dramatize"],a:2,
  tip:"will(조동사) + [빈칸] + enhance(동사원형) 자리라 동작을 꾸며 주는 <b>-ly</b> 부사 자리! dramatic은 형용사, drama·dramatize는 명사·동사라 자리가 안 맞아요. 정답은 <b>dramatically</b>!"},
 {tag:"an + [ ] + 명사",q:"The audit team conducted an ___ review of the regional budget.",opts:["extend","extensive","extensively","extension"],a:1,
- tip:"an(관사)과 review(명사) 사이 빈칸이라 명사를 꾸며 주는 형용사 자리! extend는 동사, extensively는 부사, extension은 명사라 안 돼요. -ive로 끝나는 <b>extensive</b>(광범위한)가 정답!"}
+ tip:"an(관사)과 review(명사) 사이 빈칸이라 명사를 꾸며 주는 형용사 자리! extend는 동사, extensively는 부사, extension은 명사라 안 돼요. -ive로 끝나는 <b>extensive</b>(광범위한)가 정답!"},
+{tag:"[ ] + 명사 = 형용사",q:"The sales team achieved ___ growth throughout the fourth quarter.",opts:["consist","consistent","consistently","consistency"],a:1,
+ tip:"achieved(동사) 뒤, growth(명사) 앞 = 명사를 꾸며 주는 형용사 자리! consist는 동사, consistently는 부사, consistency는 명사라 자리가 안 맞아요. 정답은 <b>consistent</b>. Day 15에 외운 consistent가 3일 만에 다시 나온 복습 문제!"},
+{tag:"has + [ ] + p.p.",q:"The company has ___ expanded its online services over the past year.",opts:["gradual","gradually","gradualness","graduate"],a:1,
+ tip:"has(조동사) + [빈칸] + expanded(과거분사) 샌드위치 안은 동작을 꾸며 주는 <b>-ly</b> 부사 자리! gradual은 형용사, gradualness·graduate는 명사라 안 돼요. 정답은 <b>gradually</b>!"}
 ];
 
 /* ============================================================
@@ -2928,7 +2941,10 @@ var SENSE = [
  tip:"영어로는 moral(도덕) + hazard(위험). 보험이 있으면 병원을 더 쉽게 찾거나, '어차피 세금으로 메워 주겠지' 하고 예산을 방만하게 쓰는 것도 여기에 해당해요. \"뒤에서 누가 받아 주겠지~\" 하고 안전띠 풀고 과속하는 마음! (11/26 상식 한 조각)"},
 {st:3,term:"확증편향",k:"d2t",line:"내 생각이나 믿음에 맞는 정보만 골라 보고, 반대되는 근거는 모른 척하는 마음의 습관.",
  q:"내 생각이나 믿음에 맞는 정보만 골라 보고 반대되는 근거는 모른 척하는 마음의 습관을 무엇이라고 할까요?",opts:["확증편향(Confirmation Bias)","피그말리온 효과","도덕적 해이","매몰비용"],a:0,
- tip:"영어로는 confirmation(확인) + bias(편향). 취재할 때나 뉴스 볼 때 '내 가설이 맞다'고 밀어붙이는 함정을 피하게 해 주는 기본기예요. 취재 현장에서는 안 맞는 자료도 일부러 찾아 읽어야 균형이 잡혀요. \"역시 내 말이 맞지?\" 하며 보고 싶은 댓글만 좋아요 누르는 내 모습! (11/28 상식 한 조각)"}
+ tip:"영어로는 confirmation(확인) + bias(편향). 취재할 때나 뉴스 볼 때 '내 가설이 맞다'고 밀어붙이는 함정을 피하게 해 주는 기본기예요. 취재 현장에서는 안 맞는 자료도 일부러 찾아 읽어야 균형이 잡혀요. \"역시 내 말이 맞지?\" 하며 보고 싶은 댓글만 좋아요 누르는 내 모습! (11/28 상식 한 조각)"},
+{st:3,term:"죄수의 딜레마",k:"d2t",line:"서로 믿고 양보하면 둘 다 가장 좋은 결과를 얻는데, 각자 배신당할까 봐 자기 이익만 챙기다 결국 둘 다 손해를 보는 상황.",
+ q:"서로 협력하면 둘 다 이득인데도 각자 자기 이익만 챙기다 결국 둘 다 손해를 보게 되는 상황을 무엇이라고 할까요?",opts:["죄수의 딜레마(Prisoner's Dilemma)","피그말리온 효과","확증편향","매몰비용"],a:0,
+ tip:"영어로는 prisoner(죄수) + dilemma(딜레마). 동네 가게들의 무리한 할인 경쟁(치킨게임)부터 지자체 중복 사업, 교통체증까지 뉴스 속 갈등의 절반이 이 구조예요. 두 도둑이 '나만 입 열면 풀려나고, 같이 버티면 조금만 사는데...' 하다가 결국 둘 다 자백해 같이 감옥 가는 썰! (11/29 상식 한 조각)"}
 ];
 
 /* ============================================================
@@ -5305,7 +5321,7 @@ var rsRafId=0, rsLineEls=[], rsBarIdx=-2;
     직접 움직이면 '내가 옮긴 위치'를 정확히 알 수 있어 오판이 없습니다.) */
 var rsScrollRAF=0, rsScrollFrom=0, rsScrollTo=-1, rsScrollT0=0, rsScrollDur=0, rsScrollCheck=0;
 var rsTouchY=0, rsTouchTop=0;
-var APP_VER="v53";
+var APP_VER="v54";
 
 function rsBodyEl(){ return $("rsBody"); }
 function rsOpenState(){ return document.body.classList.contains("script-on"); }
@@ -5943,7 +5959,7 @@ show("home");
 })();
 </script>
 <script src="fridge_engine.js"></script>
-<script src="hotcho_modes.js?v=53"></script>
+<script src="hotcho_modes.js?v=54"></script>
 <script>
 /* ================= 📅 주간 공부 스케줄 (2026-11-25 시작) =================
    초희 지시(11/24): "똑똑핫초에는 낼부터 공부 시작으로 잡고 상단에 스케쥴 주간으로 넣어줘 공부하면 체크할게."

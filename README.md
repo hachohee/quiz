@@ -193,7 +193,7 @@
   재생 위치·배속은 `tmq_radio_pos_v1` / `tmq_radio_spd_v1`, 마지막으로 본 방송은 `tmq_radio_last_v1`에 이 폰에만 저장됩니다.
 - **HTTPS 음원**: BBC RSS는 `http://` enclosure만 주므로 `ppg:enclosureSecure`(또는 https 치환)를 써서
   Mixed Content로 재생이 막히지 않게 했습니다.
-- **서비스 워커**: `toeic-bts-v53` · `radio_episodes.json`·`radio_transcripts.json`·`index.html`은 Network-First 에
+- **서비스 워커**: `toeic-bts-v54` · `radio_episodes.json`·`radio_transcripts.json`·`index.html`은 Network-First 에
   `cache: no-store` 까지 써서, 고친 코드·데이터가 GitHub Pages 의 10분 HTTP 캐시에 가로막히지 않고 바로 내려옵니다.
   앱 화면(라디오 하단 문구·대본 시트 헤더)에 `v23` 처럼 버전이 찍혀서 폰이 새 코드를 받았는지 눈으로 확인할 수 있습니다.
 
@@ -304,6 +304,21 @@
 - **다시 재는 법**: `python3 scripts/scan_ads.py --audio ep.mp3 --key "cnn5things::<guid>" [--write]`
   (오디오를 받아 적어 문장별 오차의 '계단'을 찾아 `adBreaks` 를 냅니다). `align_transcripts.py --write` 도 정합이 끝나면 같은 값을 자동으로 다시 계산해 넣습니다.
   `check_data.py` 는 `adBreaks` 의 형식·순서·범위(`at` ≤ `audioDur`, `add` −2~180초)까지 검사합니다.
+
+## 📚 매일 18:00 자동 반영 — Day 18 (2026-11-29)
+
+18:00 '저녁 토익 10분' 회차에서 낸 내용을 앱 데이터에 그대로 넣었습니다.
+
+- **📜 도파민 단어 → Day 18(🗂️ 사무·일상)**: **accomplish · comply · confidential · coordinate · crucial ·
+  merchandise · allocate · gradually** 8개를 이어 붙였습니다. 오늘 회차에 나간 3초 썰·짝꿍 그대로입니다(Day 18 = 40단어).
+  comply·confidential·allocate는 다른 날 테마(12일 계약·법무, 11일 재무·회계)에 이미 있어 오늘 썰 그대로 둘 다 살렸습니다.
+- **⚡ 3초 문법**: 2문제 추가 (85개). ① "The sales team achieved ___ growth throughout the fourth quarter."
+  → achieved 뒤·growth(명사) 앞 형용사 자리, 정답 consistent (Day 15 복습). ② "The company has ___
+  expanded its online services over the past year." → has + [ ] + expanded(p.p.) 샌드위치 안 -ly 부사 자리, 정답 gradually.
+- **🌍 상식**: **죄수의 딜레마(Prisoner's Dilemma)** — 3단계에 새 문항 1개를 넣었습니다. 서로 협력하면 둘 다 이득인데
+  각자 자기 이익만 챙기다 둘 다 손해를 보는 구조, 할인 경쟁·중복 사업·교통체증까지 뉴스 속 갈등을 읽는 틀 (상식 124개).
+- 현재 규모: 단어 **428**(456항목) · 문법 **85** · 해석 47 · LC 76 · 상식 **124**
+- `scripts/check_data.py` 가 Day 13·14·15·16·17·18 발송분 단어가 실제로 들어갔는지도 검사합니다.
 
 ## 📚 매일 18:00 자동 반영 — Day 17 (2026-11-28)
 
