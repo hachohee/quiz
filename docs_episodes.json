@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T06:01:19+09:00",
+ "updated_at": "2026-11-30T06:01:01+09:00",
  "source": "YouTube channel RSS (official channels)",
  "per_program": 8,
  "failed": [],
@@ -163,125 +163,257 @@
  ],
  "episodes": [
   {
-   "v": "7H1RYxL1vZ8",
+   "v": "JuCcfrrOIZg",
    "pid": "kbs-docu",
    "b": "kbs",
    "cat": "edu",
    "program": "KBS 다큐",
-   "title": "불안한 미래 속에서 희망의 정치를 찾는 청년들 [다큐ON-Docu ON] | KBS 261128 방송",
+   "title": "일 년에 제사만 18번, 400년 역사를 내 대에서 끊지 않으려 지켜온 종갓집의 시간 | KBS 자연의 타임캡슐 20170330 방송",
    "date": "2026-11-29",
-   "dt": "2026-11-29T02:13:07+09:00",
-   "thumb": "https://i4.ytimg.com/vi/7H1RYxL1vZ8/hqdefault.jpg"
+   "dt": "2026-11-29T23:00:05+09:00",
+   "thumb": "https://i3.ytimg.com/vi/JuCcfrrOIZg/hqdefault.jpg"
   },
   {
-   "v": "sp10sOEZAME",
-   "pid": "kbs-docu",
+   "v": "FBtePdhSQCU",
+   "pid": "kbs-chu60",
    "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "다른 장소, 하나의 목소리, 민주주의를 외친 청년들 [다큐ON-Docu ON] | KBS 261128 방송",
+   "cat": "news",
+   "program": "추적 60분",
+   "title": "\"시그니엘 살고 사이버트럭 모는 법 알려드립니다\" 아직도 현역인 성공팔이 1세대 강사의 전설적인 수법 I 씬종범죄사전 I ep8. 고액강의 비지니스",
    "date": "2026-11-29",
-   "dt": "2026-11-29T02:04:22+09:00",
-   "thumb": "https://i4.ytimg.com/vi/sp10sOEZAME/hqdefault.jpg"
+   "dt": "2026-11-29T22:42:06+09:00",
+   "thumb": "https://i3.ytimg.com/vi/FBtePdhSQCU/hqdefault.jpg"
   },
   {
-   "v": "QWe2XGjoyx8",
+   "v": "nsun8qagxoE",
    "pid": "kbs-docu",
    "b": "kbs",
    "cat": "edu",
    "program": "KBS 다큐",
-   "title": "12·3 비상계엄의 밤, 그날을 기억하는 청년들 [다큐ON-Docu ON] | KBS 261128 방송",
+   "title": "기업들은 신입사원 뽑아 키우지 않고 경력직 선호만 심화... 졸업을 미루고 알바 경력 쌓는 청춘들 | KBS 9층 시사국 20230201 방송",
    "date": "2026-11-29",
-   "dt": "2026-11-29T01:24:05+09:00",
-   "thumb": "https://i2.ytimg.com/vi/QWe2XGjoyx8/hqdefault.jpg"
+   "dt": "2026-11-29T21:15:01+09:00",
+   "thumb": "https://i3.ytimg.com/vi/nsun8qagxoE/hqdefault.jpg"
   },
   {
-   "v": "10SyjqwaMZo",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "그물에 걸린 거대 바다거북에게 막걸리를 대접하고 돌려보내는 사람들, 바다와 맺은 특별한 약속 | KBS 자연의 타임캡슐 20170323 방송",
-   "date": "2026-11-28",
-   "dt": "2026-11-28T23:00:39+09:00",
-   "thumb": "https://i2.ytimg.com/vi/10SyjqwaMZo/hqdefault.jpg"
+   "v": "gPjQL5Korco",
+   "pid": "mbc-straight",
+   "b": "mbc",
+   "cat": "news",
+   "program": "스트레이트",
+   "title": "[풀버전] \"대가리 깨서라도 막아라\" 내란의 역습 | 스트레이트 363회 (26.11.29)",
+   "date": "2026-11-29",
+   "dt": "2026-11-29T21:09:02+09:00",
+   "thumb": "https://i4.ytimg.com/vi/gPjQL5Korco/hqdefault.jpg"
   },
   {
-   "v": "fYSd8_ahbA8",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "아직은 낯선 유럽 속 한국 문화, 다양성으로 인식을 넓히다 [특집 다큐 - K 아트 세계에 서다] | KBS 261128 방송",
-   "date": "2026-11-28",
-   "dt": "2026-11-28T21:23:28+09:00",
-   "thumb": "https://i3.ytimg.com/vi/fYSd8_ahbA8/hqdefault.jpg"
-  },
-  {
-   "v": "Za4G1_Dko1Q",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "수백 년의 시간을 넘어 세계 무대에 선 한국화의 정수 [특집 다큐 - K 아트 세계에 서다] | KBS 261128 방송",
-   "date": "2026-11-28",
-   "dt": "2026-11-28T21:20:10+09:00",
-   "thumb": "https://i3.ytimg.com/vi/Za4G1_Dko1Q/hqdefault.jpg"
-  },
-  {
-   "v": "JdzXk4TqtZg",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "보행자 천국이 순식간에 지옥으로, 화물차 돌진과 흉기 난동이 덮친 그날 | KBS 9층 시사국 20230820 방송",
-   "date": "2026-11-28",
-   "dt": "2026-11-28T21:15:00+09:00",
-   "thumb": "https://i3.ytimg.com/vi/JdzXk4TqtZg/hqdefault.jpg"
-  },
-  {
-   "v": "BRiFLQ8JdQg",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "한 점씩 조심스럽게, 우리 문화유산의 해외 출장기 [특집 다큐 - K 아트 세계에 서다] | KBS 261128 방송",
-   "date": "2026-11-28",
-   "dt": "2026-11-28T21:09:10+09:00",
-   "thumb": "https://i3.ytimg.com/vi/BRiFLQ8JdQg/hqdefault.jpg"
-  },
-  {
-   "v": "YqjOsRmjQgc",
+   "v": "y8h5-8jAN6c",
    "pid": "ebs-docu",
    "b": "ebs",
    "cat": "edu",
    "program": "EBS 다큐",
-   "title": "요양원 두 달 만에 \"꺼내달라\" 울던 엄마. 같은 요양원인데 왜 이렇게 다를까. 요양원이 내 '마지막 집' 이라는 일본｜미국 · 일본 1인실 요양원｜다큐프라임｜#골라듄다큐",
-   "date": "2026-11-28",
-   "dt": "2026-11-28T20:00:27+09:00",
-   "thumb": "https://i2.ytimg.com/vi/YqjOsRmjQgc/hqdefault.jpg"
+   "title": "한국이 맞나 싶을정도로 아름다운 설경. 새하얀 눈꽃 세상이 펼쳐지는 설산 기행｜겨울 산의 매력｜한국기행｜#골라듄다큐",
+   "date": "2026-11-29",
+   "dt": "2026-11-29T21:00:15+09:00",
+   "thumb": "https://i2.ytimg.com/vi/y8h5-8jAN6c/hqdefault.jpg"
   },
   {
-   "v": "DZNVzTqCI2I",
+   "v": "mEr5Cq5Bz8c",
    "pid": "ebs-docu",
    "b": "ebs",
    "cat": "edu",
    "program": "EBS 다큐",
-   "title": "알박기땅 아닙니다. 서울 한복판 초미니 땅에 6층 집을 지어봤더니｜센스 좋은 건축가 남편이 완성한 협소주택｜건축탐구 집｜#골라듄다큐",
-   "date": "2026-11-28",
-   "dt": "2026-11-28T19:00:13+09:00",
-   "thumb": "https://i1.ytimg.com/vi/DZNVzTqCI2I/hqdefault.jpg"
+   "title": "뜨끈한 아궁이 하나만 있으면 행복한 귀촌 생활. 집 앞 밭에서 매일 자급자족 건강 밥상차려 먹는 보기좋은 노부부｜한국기행｜#골라듄다큐",
+   "date": "2026-11-29",
+   "dt": "2026-11-29T20:30:29+09:00",
+   "thumb": "https://i2.ytimg.com/vi/mEr5Cq5Bz8c/hqdefault.jpg"
   },
   {
-   "v": "mZ38RcPKc_M",
+   "v": "Oh_rXFCVtNE",
+   "pid": "kbs-docu",
+   "b": "kbs",
+   "cat": "edu",
+   "program": "KBS 다큐",
+   "title": "1968년 대법원 승소 판결이 있었는데 왜 1992년 소송에서는 패소하게 됐을까? | KBS 취재파일 4321 20101003 방송",
+   "date": "2026-11-29",
+   "dt": "2026-11-29T20:15:39+09:00",
+   "thumb": "https://i4.ytimg.com/vi/Oh_rXFCVtNE/hqdefault.jpg"
+  },
+  {
+   "v": "nuekEeFJtG8",
    "pid": "ebs-docu",
    "b": "ebs",
    "cat": "edu",
    "program": "EBS 다큐",
-   "title": "시골에 숨은 작은 식당인데 어떻게 매일 재료 소진 마감, 가성비 있는 가격과 맛있는 손맛으로 긴 시간 이어가고 있는 할머니 노포 맛집 ｜극한직업｜#골라듄다큐",
-   "date": "2026-11-28",
-   "dt": "2026-11-28T18:15:23+09:00",
-   "thumb": "https://i2.ytimg.com/vi/mZ38RcPKc_M/hqdefault.jpg"
+   "title": "몇 년 전만 해도 무인도였던 청정섬에서 여자 혼자 노지 캠핑｜낚싯대 던지자마자 대박｜한국기행｜#골라듄다큐",
+   "date": "2026-11-29",
+   "dt": "2026-11-29T20:00:10+09:00",
+   "thumb": "https://i3.ytimg.com/vi/nuekEeFJtG8/hqdefault.jpg"
+  },
+  {
+   "v": "yFJDHfPMPGk",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "추위, 더위 때문에 주택살이 고민하는데 이 집은 그런 걱정 해본 적이 없다고, 한겨울에도 실내 온도 26도 패시브하우스｜건축탐구 집｜#골라듄다큐",
+   "date": "2026-11-29",
+   "dt": "2026-11-29T19:45:11+09:00",
+   "thumb": "https://i2.ytimg.com/vi/yFJDHfPMPGk/hqdefault.jpg"
+  },
+  {
+   "v": "X6fQDErwOnE",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "연 매출 146억원. 1년에 팔리는 김밥만 1,200만줄. 해외 SNS에서 대란 일으키고 대박 터뜨린 한국식 김밥 공장 갔더니｜극한직업｜#골라듄다큐",
+   "date": "2026-11-29",
+   "dt": "2026-11-29T19:30:08+09:00",
+   "thumb": "https://i1.ytimg.com/vi/X6fQDErwOnE/hqdefault.jpg"
+  },
+  {
+   "v": "lkHFZ_GQqeQ",
+   "pid": "kbs-docu",
+   "b": "kbs",
+   "cat": "edu",
+   "program": "KBS 다큐",
+   "title": "\"노예로 삼아 오시더니 이젠 가라고 하십니까?\" 10여 년 헌신이 허송세월이 된 순간 | KBS 취재파일 4321 20100613 방송",
+   "date": "2026-11-29",
+   "dt": "2026-11-29T19:15:38+09:00",
+   "thumb": "https://i1.ytimg.com/vi/lkHFZ_GQqeQ/hqdefault.jpg"
+  },
+  {
+   "v": "Qn8FAPX3Btw",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "물 마실 시간도 없이 15시간 동안 대방어 130마리 낚았다. 만선 기념으로 배 위에서 특대 방어 썰었더니｜마라도 겨울 대방어잡이 만선｜선상 어부 먹방｜극한직업｜#골라듄다큐",
+   "date": "2026-11-29",
+   "dt": "2026-11-29T19:00:23+09:00",
+   "thumb": "https://i2.ytimg.com/vi/Qn8FAPX3Btw/hqdefault.jpg"
+  },
+  {
+   "v": "KVEoOP7e2Ug",
+   "pid": "kbs-sisa",
+   "b": "kbs",
+   "cat": "news",
+   "program": "KBS 시사",
+   "title": "[창 플러스] 도박빚에 군 내부 정보가 샌다 (26.11.24.)",
+   "date": "2026-11-29",
+   "dt": "2026-11-29T18:00:33+09:00",
+   "thumb": "https://i4.ytimg.com/vi/KVEoOP7e2Ug/hqdefault.jpg"
+  },
+  {
+   "v": "r8HSa36vmuo",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "따라가면 큰일 납니다. 멧돼지 발자국 사람으로 착각하면 생기는 일｜무릎까지 빠지는 설산에 길 내고 55m 수직 빙벽까지 오르는 특수산악구조대｜설악산 대피소｜한국기행｜#골라듄다큐",
+   "date": "2026-11-29",
+   "dt": "2026-11-29T18:00:31+09:00",
+   "thumb": "https://i3.ytimg.com/vi/r8HSa36vmuo/hqdefault.jpg"
+  },
+  {
+   "v": "WMppwkctYbI",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "60년간 한 번도 털린 적 없다. 무게만 수 톤에 달하는 초대형 철벽 금고 어떻게 만드나 봤더니｜대한민국 최고 보안 금고를 책임져온 베테랑들｜극한직업｜#골라듄다큐",
+   "date": "2026-11-29",
+   "dt": "2026-11-29T17:45:35+09:00",
+   "thumb": "https://i4.ytimg.com/vi/WMppwkctYbI/hqdefault.jpg"
+  },
+  {
+   "v": "pzEeTJyJc04",
+   "pid": "kbs-docu",
+   "b": "kbs",
+   "cat": "edu",
+   "program": "KBS 다큐",
+   "title": "말 그대로 다 잘하는 AI.. 지금 우리에게 필요한 능력은? | KBS 이슈픽 20261011 방송",
+   "date": "2026-11-29",
+   "dt": "2026-11-29T16:00:17+09:00",
+   "thumb": "https://i1.ytimg.com/vi/pzEeTJyJc04/hqdefault.jpg"
+  },
+  {
+   "v": "6sLF4laJMLw",
+   "pid": "kbs-docu",
+   "b": "kbs",
+   "cat": "edu",
+   "program": "KBS 다큐",
+   "title": "\"하나라도 더 먹는 게 나을 것 같아요\" 굴 앞에서 죽마고우 우정도 금가는 이유 | KBS VJ 특공대 20111104 방송",
+   "date": "2026-11-29",
+   "dt": "2026-11-29T15:15:19+09:00",
+   "thumb": "https://i3.ytimg.com/vi/6sLF4laJMLw/hqdefault.jpg"
+  },
+  {
+   "v": "gFMB7orIo1s",
+   "pid": "kbs-docu",
+   "b": "kbs",
+   "cat": "edu",
+   "program": "KBS 다큐",
+   "title": "길어지는 중동에서의 전쟁, 미국은 패했나? | KBS 이슈픽 20261122 방송",
+   "date": "2026-11-29",
+   "dt": "2026-11-29T14:00:23+09:00",
+   "thumb": "https://i4.ytimg.com/vi/gFMB7orIo1s/hqdefault.jpg"
+  },
+  {
+   "v": "ZV2hnljNA-k",
+   "pid": "mbc-pd",
+   "b": "mbc",
+   "cat": "news",
+   "program": "PD수첩",
+   "title": "[스피디(sPeeD)수첩] \"이런 건 처음 봐요\", 공익신고자가 보고 놀란 서울시 내부 문건",
+   "date": "2026-11-29",
+   "dt": "2026-11-29T12:00:07+09:00",
+   "thumb": "https://i3.ytimg.com/vi/ZV2hnljNA-k/hqdefault.jpg"
+  },
+  {
+   "v": "my5uDewBL8E",
+   "pid": "kbs-sisa",
+   "b": "kbs",
+   "cat": "news",
+   "program": "KBS 시사",
+   "title": "“정치권, 기득권층 사색당파 양상 국민들께 송구스럽다”",
+   "date": "2026-11-29",
+   "dt": "2026-11-29T11:57:02+09:00",
+   "thumb": "https://i2.ytimg.com/vi/my5uDewBL8E/hqdefault.jpg"
+  },
+  {
+   "v": "2CEgsBGuYnI",
+   "pid": "kbs-sisa",
+   "b": "kbs",
+   "cat": "news",
+   "program": "KBS 시사",
+   "title": "“제조업,자영업 구조 혁신해서 모두 성장하는 민생경제 회복 이뤄야”",
+   "date": "2026-11-29",
+   "dt": "2026-11-29T11:57:01+09:00",
+   "thumb": "https://i3.ytimg.com/vi/2CEgsBGuYnI/hqdefault.jpg"
+  },
+  {
+   "v": "0ll0_DOX3IY",
+   "pid": "kbs-sisa",
+   "b": "kbs",
+   "cat": "news",
+   "program": "KBS 시사",
+   "title": "“대법원장 탄핵은 진영 결집 효과, 삼권분립 문제로 여론 문턱 넘지 못할 것”",
+   "date": "2026-11-29",
+   "dt": "2026-11-29T11:56:59+09:00",
+   "thumb": "https://i1.ytimg.com/vi/0ll0_DOX3IY/hqdefault.jpg"
+  },
+  {
+   "v": "FMy66XFpd3Q",
+   "pid": "kbs-docu",
+   "b": "kbs",
+   "cat": "edu",
+   "program": "KBS 다큐",
+   "title": "천개의 창문을 가진 도시, 오스만 제국의 아름다운 유산의 정체 | KBS 걸어서 세계 속으로 20260325 방송",
+   "date": "2026-11-29",
+   "dt": "2026-11-29T11:16:23+09:00",
+   "thumb": "https://i3.ytimg.com/vi/FMy66XFpd3Q/hqdefault.jpg"
   },
   {
    "v": "c1pyXLY7yEM",
@@ -306,50 +438,6 @@
    "thumb": "https://i2.ytimg.com/vi/y4MOgIUoHXk/hqdefault.jpg"
   },
   {
-   "v": "VmLpqgnu8B8",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "김치찌개 VS 된장찌개 당신의 최애 찌개는?｜땀흘리며 일하다 먹는 팔팔 끓인 찌개의 맛｜극한직업｜#골라듄다큐",
-   "date": "2026-11-28",
-   "dt": "2026-11-28T18:00:17+09:00",
-   "thumb": "https://i3.ytimg.com/vi/VmLpqgnu8B8/hqdefault.jpg"
-  },
-  {
-   "v": "bGeeHP3Mb_8",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "정년퇴직한 아들이 직접 짓기 시작한 집, 98세 어머니를 위한 선물┃사별 후 홀로 자식을 키운 어머니께 드리는 인생 마지막 집┃건축탐구 집┃#골라듄다큐",
-   "date": "2026-11-28",
-   "dt": "2026-11-28T18:00:15+09:00",
-   "thumb": "https://i3.ytimg.com/vi/bGeeHP3Mb_8/hqdefault.jpg"
-  },
-  {
-   "v": "NtAvRKgl30Y",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "일본, 중국으로 원정까지 가서 사 온다는 마운자로, 당뇨병 약이었던 GLP-1 살이 어떻게 빠지는 걸까｜비만치료 해외원정 스시자로｜취미는 과학｜#골라듄다큐",
-   "date": "2026-11-28",
-   "dt": "2026-11-28T17:45:31+09:00",
-   "thumb": "https://i3.ytimg.com/vi/NtAvRKgl30Y/hqdefault.jpg"
-  },
-  {
-   "v": "4rbcRG9EvMQ",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "작은 노점으로 시작해 지금은 지역의 명물이 됐다｜800원만 내면 99가지 채소가 무한리필. 태국 로컬 쌀국수 맛집｜100년 전통 황금 두부｜가성비 투어｜세계테마기행｜#골라듄다큐",
-   "date": "2026-11-28",
-   "dt": "2026-11-28T17:30:15+09:00",
-   "thumb": "https://i1.ytimg.com/vi/4rbcRG9EvMQ/hqdefault.jpg"
-  },
-  {
    "v": "Ak0MFjU3XoQ",
    "pid": "sbs-geal",
    "b": "sbs",
@@ -370,17 +458,6 @@
    "date": "2026-11-28",
    "dt": "2026-11-28T17:00:23+09:00",
    "thumb": "https://i2.ytimg.com/vi/inRuhzVg9P8/hqdefault.jpg"
-  },
-  {
-   "v": "-fEhHY77e-w",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "\"차라리 늙어서 아프니 다행이지\" 자식 손 안 벌리고 남편 직접 돌보는 70대 아내｜노부부의 유일한 생계 수단 고사리｜다큐it｜#골라듄다큐",
-   "date": "2026-11-28",
-   "dt": "2026-11-28T17:00:19+09:00",
-   "thumb": "https://i2.ytimg.com/vi/-fEhHY77e-w/hqdefault.jpg"
   },
   {
    "v": "xouRPl845Mw",
@@ -845,17 +922,6 @@
    "thumb": "https://i1.ytimg.com/vi/Pz9Es8eJRRU/hqdefault.jpg"
   },
   {
-   "v": "4GMsJN7tZ_k",
-   "pid": "ebs-jisik",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "지식채널e",
-   "title": "AI의 수학 난제 해결, 이대로 괜찮을까? | 정답보다 중요한 '답을 찾아가는 과정'에 관하여 | #지식채널e",
-   "date": "2026-11-21",
-   "dt": "2026-11-21T18:00:24+09:00",
-   "thumb": "https://i1.ytimg.com/vi/4GMsJN7tZ_k/hqdefault.jpg"
-  },
-  {
    "v": "hVhilO_XtxA",
    "pid": "sbs-geal",
    "b": "sbs",
@@ -953,28 +1019,6 @@
    "date": "2026-11-15",
    "dt": "2026-11-15T21:39:43+09:00",
    "thumb": "https://i3.ytimg.com/vi/nl-2WMaArxY/hqdefault.jpg"
-  },
-  {
-   "v": "A8DhpsJx1Wg",
-   "pid": "mbc-pd",
-   "b": "mbc",
-   "cat": "news",
-   "program": "PD수첩",
-   "title": "[스피디(sPeeD)수첩] 환자는 복도로, 청년은 거리로…프랑스 정치는 뭘 하고 있나",
-   "date": "2026-11-15",
-   "dt": "2026-11-15T12:00:28+09:00",
-   "thumb": "https://i2.ytimg.com/vi/A8DhpsJx1Wg/hqdefault.jpg"
-  },
-  {
-   "v": "9OEQbe2fuCc",
-   "pid": "kbs-chu60",
-   "b": "kbs",
-   "cat": "news",
-   "program": "추적 60분",
-   "title": "[full] 환자 장사 2부작 – 1부 의사와 브로커, 임플란트 천국의 비밀 | 추적60분 KBS 261113 방송",
-   "date": "2026-11-13",
-   "dt": "2026-11-13T22:00:10+09:00",
-   "thumb": "https://i2.ytimg.com/vi/9OEQbe2fuCc/hqdefault.jpg"
   },
   {
    "v": "Sam0QrBsQdg",
