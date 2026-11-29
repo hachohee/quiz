@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T06:01:10+09:00",
- "updatedLabel": "11/29 06:01",
+ "updated": "2026-11-30T06:00:51+09:00",
+ "updatedLabel": "11/30 06:00",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "A Trans Teen Fought Her State’s Policies. Her Parents Are Left to Continue It.",
+     "guid": "29a990d8-af7c-11f0-9be7-f32c09de4668",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY6363857630.mp3",
+     "dateISO": "2026-11-29T18:30:00+09:00",
+     "dateLabel": "11/29(일) 18:30",
+     "dateShort": "11/29(일)",
+     "durationSec": 2108,
+     "durationLabel": "35분 08초"
+    },
     {
      "title": "Five Heroes, Five Remarkable Stories",
      "guid": "088768b2-af72-11f0-8a77-57210bb9f654",
@@ -83,16 +93,6 @@
      "dateShort": "11/25(수)",
      "durationSec": 495,
      "durationLabel": "8분 15초"
-    },
-    {
-     "title": "The Pope's Diaries Revealed",
-     "guid": "01876490-b04e-11f0-adaa-431e651f6559",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY5293483630.mp3",
-     "dateISO": "2026-11-24T20:47:00+09:00",
-     "dateLabel": "11/24(화) 20:47",
-     "dateShort": "11/24(화)",
-     "durationSec": 534,
-     "durationLabel": "8분 54초"
     }
    ],
    "ok": true,
@@ -109,6 +109,26 @@
    "desc": "하루 두 번, 세계 뉴스를 깊이 있게 (보통 25~30분)",
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
+    {
+     "title": "The Global Story: How to prove a genocide",
+     "guid": "urn:bbc:podcast:p0pq7pk0",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pq7nsz.mp3",
+     "dateISO": "2026-11-30T05:00:00+09:00",
+     "dateLabel": "11/30(월) 05:00",
+     "dateShort": "11/30(월)",
+     "durationSec": 1722,
+     "durationLabel": "28분 42초"
+    },
+    {
+     "title": "Dozens killed in government airstrikes in Myanmar",
+     "guid": "urn:bbc:podcast:p0pqgb4r",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pqgb3b.mp3",
+     "dateISO": "2026-11-29T13:30:00+09:00",
+     "dateLabel": "11/29(일) 13:30",
+     "dateShort": "11/29(일)",
+     "durationSec": 1518,
+     "durationLabel": "25분 18초"
+    },
     {
      "title": "The Happy Pod: Why birdwatching is good for the brain",
      "guid": "urn:bbc:podcast:p0pq8mwm",
@@ -168,26 +188,6 @@
      "dateShort": "11/26(목)",
      "durationSec": 1816,
      "durationLabel": "30분 16초"
-    },
-    {
-     "title": "US announces new tariffs on China and other countries",
-     "guid": "urn:bbc:podcast:p0ppwqrn",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0ppwplz.mp3",
-     "dateISO": "2026-11-26T01:47:00+09:00",
-     "dateLabel": "11/26(목) 01:47",
-     "dateShort": "11/26(목)",
-     "durationSec": 1781,
-     "durationLabel": "29분 41초"
-    },
-    {
-     "title": "Huawei has been found guilty of bank fraud in the US",
-     "guid": "urn:bbc:podcast:p0pprc4x",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0ppr6k6.mp3",
-     "dateISO": "2026-11-25T15:05:00+09:00",
-     "dateLabel": "11/25(수) 15:05",
-     "dateShort": "11/25(수)",
-     "durationSec": 1799,
-     "durationLabel": "29분 59초"
     }
    ],
    "ok": true,
@@ -395,6 +395,16 @@
    "rss": "https://minicast.imbc.com/PodCast/pod.aspx?code=1000674100000100000",
    "episodes": [
     {
+     "title": "11/29(일) 김종배의 시선집중",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261129.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261129.mp3",
+     "dateISO": "2026-11-29T07:05:00+09:00",
+     "dateLabel": "11/29(일) 07:05",
+     "dateShort": "11/29(일)",
+     "durationSec": 2565,
+     "durationLabel": "42분 45초"
+    },
+    {
      "title": "11/28(토) 김종배의 시선집중",
      "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261128.mp3",
      "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261128.mp3",
@@ -463,16 +473,6 @@
      "dateShort": "11/26(목)",
      "durationSec": 1464,
      "durationLabel": "24분 24초"
-    },
-    {
-     "title": "11/26(목) 2부 [블루캠프] '믿을맨' 지적 나오는 개각, 평가는? (윤건영 더불어민주당 의원) | [6분집중] 전두환 현수막에 행안부는 왜? (유승민 작가)",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_2/LOOK_20261126_2.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_2/LOOK_20261126_2.mp3",
-     "dateISO": "2026-11-26T07:30:00+09:00",
-     "dateLabel": "11/26(목) 07:30",
-     "dateShort": "11/26(목)",
-     "durationSec": 1325,
-     "durationLabel": "22분 05초"
     }
    ],
    "ok": true,
