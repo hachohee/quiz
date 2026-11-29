@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T06:00:51+09:00",
- "updatedLabel": "11/30 06:00",
+ "updated": "2026-11-30T07:33:44+09:00",
+ "updatedLabel": "11/30 07:33",
  "perProgram": 8,
  "programs": [
   {
@@ -300,6 +300,16 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/I0000-2014-goodmorningpops",
    "episodes": [
     {
+     "title": "11/30(월) Be My Baby - Bea Miller",
+     "guid": "gid://kbs-podcast/6b0ca14808062234165af9cc",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0ca14808062234165af9cc.mp3",
+     "dateISO": "2026-11-30T07:03:30+09:00",
+     "dateLabel": "11/30(월) 07:03",
+     "dateShort": "11/30(월)",
+     "durationSec": 609,
+     "durationLabel": "10분 09초"
+    },
+    {
      "title": "11/27(금) Crazy - Gnarls Barkley",
      "guid": "gid://kbs-podcast/6b08b7af08062234165ac6f5",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b08b7af08062234165ac6f5.mp3",
@@ -368,16 +378,6 @@
      "dateShort": "11/19(목)",
      "durationSec": 591,
      "durationLabel": "9분 51초"
-    },
-    {
-     "title": "11/18(수) Maybe One Day - Mina Okabe",
-     "guid": "gid://kbs-podcast/6afcd084c5da797751b1dc2e",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6afcd084c5da797751b1dc2e.mp3",
-     "dateISO": "2026-11-18T07:09:30+09:00",
-     "dateLabel": "11/18(수) 07:09",
-     "dateShort": "11/18(수)",
-     "durationSec": 679,
-     "durationLabel": "11분 19초"
     }
    ],
    "ok": true,
@@ -395,7 +395,7 @@
    "rss": "https://minicast.imbc.com/PodCast/pod.aspx?code=1000674100000100000",
    "episodes": [
     {
-     "title": "11/29(일) 김종배의 시선집중",
+     "title": "11/29(일) 인문학으로 읽는 세계 인.문.계. | 역사 속 선동가들 - 찰스 코글린 (MC장원)",
      "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261129.mp3",
      "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261129.mp3",
      "dateISO": "2026-11-29T07:05:00+09:00",
@@ -405,7 +405,7 @@
      "durationLabel": "42분 45초"
     },
     {
-     "title": "11/28(토) 김종배의 시선집중",
+     "title": "11/28(토) [GB TIMES] ICJ 판결, 로힝야 집단학살 인정했다 | 후퇴하는 기후논의, 우리가 해야 할 일은?",
      "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261128.mp3",
      "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261128.mp3",
      "dateISO": "2026-11-28T07:05:00+09:00",
