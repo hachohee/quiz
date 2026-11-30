@@ -193,7 +193,7 @@
   재생 위치·배속은 `tmq_radio_pos_v1` / `tmq_radio_spd_v1`, 마지막으로 본 방송은 `tmq_radio_last_v1`에 이 폰에만 저장됩니다.
 - **HTTPS 음원**: BBC RSS는 `http://` enclosure만 주므로 `ppg:enclosureSecure`(또는 https 치환)를 써서
   Mixed Content로 재생이 막히지 않게 했습니다.
-- **서비스 워커**: `toeic-bts-v54` · `radio_episodes.json`·`radio_transcripts.json`·`index.html`은 Network-First 에
+- **서비스 워커**: `toeic-bts-v55` · `radio_episodes.json`·`radio_transcripts.json`·`index.html`은 Network-First 에
   `cache: no-store` 까지 써서, 고친 코드·데이터가 GitHub Pages 의 10분 HTTP 캐시에 가로막히지 않고 바로 내려옵니다.
   앱 화면(라디오 하단 문구·대본 시트 헤더)에 `v23` 처럼 버전이 찍혀서 폰이 새 코드를 받았는지 눈으로 확인할 수 있습니다.
 
@@ -304,6 +304,23 @@
 - **다시 재는 법**: `python3 scripts/scan_ads.py --audio ep.mp3 --key "cnn5things::<guid>" [--write]`
   (오디오를 받아 적어 문장별 오차의 '계단'을 찾아 `adBreaks` 를 냅니다). `align_transcripts.py --write` 도 정합이 끝나면 같은 값을 자동으로 다시 계산해 넣습니다.
   `check_data.py` 는 `adBreaks` 의 형식·순서·범위(`at` ≤ `audioDur`, `add` −2~180초)까지 검사합니다.
+
+## 📚 매일 18:00 자동 반영 — Day 19 (2026-11-30)
+
+18:00 '저녁 토익 10분' 회차에서 낸 내용을 앱 데이터에 그대로 넣었습니다.
+
+- **📜 도파민 단어 → Day 19(🛎️ 고객·거래)**: **inquire · assemble · establish · excessive · promptly ·
+  transaction · warranty · relocate** 8개를 이어 붙였습니다. 오늘 회차에 나간 3초 썰·짝꿍 그대로입니다(Day 19 = 8단어).
+  assemble(14일 물류·생산)·transaction(11일 재무·회계)·warranty(12일 계약·법무)·relocate(10일 인사·채용)는
+  다른 날 테마에 이미 있어 오늘 썰 그대로 둘 다 살렸습니다. inquire·establish·excessive·promptly는 처음 들어온 단어입니다.
+- **A to Z 묶음 13번째 '🛎️ 고객·거래'** 를 새로 만들어 Day 19를 따로 묶었습니다(단어 화면 단계 카드 · Day 이름표 둘 다).
+- **⚡ 3초 문법**: 2문제 추가 (87개). ① "Customer inquiries should be answered ___ by the support team."
+  → be + answered(p.p.) 뒤 동사를 꾸미는 -ly 부사 자리, 정답 promptly. ② "The manager warned that ___
+  spending could hurt the quarterly budget." → [ ] + spending(명사) 구조라 형용사(-ive) 자리, 정답 excessive.
+- **🌍 상식**: **앵커링 효과(Anchoring Effect)** — 3단계에 새 문항 1개를 넣었습니다. 처음 본 숫자나 기준(닻)에
+  생각이 묶여 이후 판단까지 끌려가는 심리 현상, '정가 10만원 → 반값 세일'·협상에서 먼저 불린 값이 기준이 되는 구조 (상식 125개).
+- 현재 규모: 단어 **432**(464항목) · 문법 **87** · 해석 47 · LC 76 · 상식 **125**
+- `scripts/check_data.py` 가 Day 13·14·15·16·17·18·19 발송분 단어가 실제로 들어갔는지도 검사합니다.
 
 ## 📚 매일 18:00 자동 반영 — Day 18 (2026-11-29)
 

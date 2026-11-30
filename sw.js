@@ -100,8 +100,12 @@
         (index.html ?v=53 · APP_VER v53 · hotcho_modes.js·css?v=53)
    v54: 📚 Day 18(2026-11-29) 토익 단어 8개(accomplish·comply·confidential·coordinate·crucial·
         merchandise·allocate·gradually)·3초 문법 2문제·상식 '죄수의 딜레마(Prisoner's Dilemma)' 반영.
-        (index.html ?v=54 · APP_VER v54 · hotcho_modes.js·css?v=54) */
-const CACHE = 'toeic-bts-v54';
+        (index.html ?v=54 · APP_VER v54 · hotcho_modes.js·css?v=54)
+   v55: 📚 Day 19(2026-11-30) 토익 단어 8개(inquire·assemble·establish·excessive·promptly·
+        transaction·warranty·relocate)·3초 문법 2문제·상식 '앵커링 효과(Anchoring Effect)' 반영 ·
+        A to Z 13묶음 '🛎️ 고객·거래' 추가.
+        (index.html ?v=55 · APP_VER v55 · hotcho_modes.js·css?v=55) */
+const CACHE = 'toeic-bts-v55';
 const SHELL = [
   './',
   './index.html',

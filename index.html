@@ -960,7 +960,7 @@ body{padding-top:calc(54px + env(safe-area-inset-top))}
 .hc-tab:active{transform:scale(.98)}
 @media(min-width:640px){#hcBar .hc-bar-in{max-width:600px}}
 </style>
-<link rel="stylesheet" href="hotcho_modes.css?v=54">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
+<link rel="stylesheet" href="hotcho_modes.css?v=55">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
 </head>
 <body>
 <nav id="hcBar" aria-label="핫초 모드 전환">
@@ -1781,7 +1781,16 @@ var WORDS = [
 {d:18,w:"crucial",p:"크루셜",pos:"형용사",m:"매우 중요한, 결정적인",s:"배 탄 선원(crew)들이 똘똘 뭉쳐야 하는 '결정적인' 순간!",c:"a crucial decision (결정적인 결정)"},
 {d:18,w:"merchandise",p:"머천다이즈",pos:"명사",m:"상품, 물품",s:"아이돌 굿즈 '머치(merch)' 살 때 돈이 '다 이즈(is)' 나가는 '상품'!",c:"defective merchandise (불량 상품)"},
 {d:18,w:"allocate",p:"앨로케이트",pos:"동사",m:"배정하다, 할당하다",s:"알로(hello)~ 케이트(Kate) 자리 여기야! 하고 예산과 자리를 '배정하다'!",c:"allocate funds (자금을 배정하다)"},
-{d:18,w:"gradually",p:"그래주얼리",pos:"부사",m:"점진적으로, 서서히",s:"'그래, 주얼리(보석)'도 하루아침에 안 만들어지고 '서서히' 깎여 빛나는 거야!",c:"increase gradually (서서히 증가하다)"}
+{d:18,w:"gradually",p:"그래주얼리",pos:"부사",m:"점진적으로, 서서히",s:"'그래, 주얼리(보석)'도 하루아침에 안 만들어지고 '서서히' 깎여 빛나는 거야!",c:"increase gradually (서서히 증가하다)"},
+/* --- 매일 18:00 발송분 (Day 19 · 2026-11-30) — 오늘 회차에 나간 8단어를 3초 썰·짝꿍 그대로 이어 붙임 (Day 19 = 8단어) · assemble(14일 물류)·transaction(11일 재무)·warranty(12일 계약)·relocate(10일 인사)는 다른 날 테마에 이미 있어 오늘 썰 그대로 둠 --- */
+{d:19,w:"inquire",p:"인콰이어",pos:"동사",m:"문의하다, 묻다",s:"안내 데스크에 '인(in)터넷으로 콰이어(조용히) 문의하다'~ 속닥속닥 물어보는 장면!",c:"inquire about (∼에 대해 문의하다)"},
+{d:19,w:"assemble",p:"어셈블",pos:"동사",m:"조립하다, 모이다",s:"어벤져스 '어셈블!' 외치면 영웅들이 한자리에 쫙 모이고, 찬우 레고도 뚝딱 조립하다!",c:"assemble the parts (부품을 조립하다)"},
+{d:19,w:"establish",p:"이스태블리시",pos:"동사",m:"설립하다, 확립하다",s:"이(e) 회사는 태블릿(tab) 하나로 시장을 딱 잡아 설립하고 규칙을 확립하다!",c:"establish a policy (정책을 확립하다)"},
+{d:19,w:"excessive",p:"익세시브",pos:"형용사",m:"지나친, 과도한",s:"엑스(ex) 사이즈 옷이 쎄시브(세게) 넘쳐흐를 만큼 지나친, 과도한 분량!",c:"excessive cost (과도한 비용)"},
+{d:19,w:"promptly",p:"프롬프트리",pos:"부사",m:"즉시, 신속하게",s:"챗GPT 프롬프트(prompt)에 엔터 치면 -ly 달고 0.1초 만에 즉시, 신속하게 답이 튀어나온다!",c:"respond promptly (신속하게 응답하다)"},
+{d:19,w:"transaction",p:"트랜잭션",pos:"명사",m:"거래, 매매",s:"트럭(tran)에 잭(jack)이 물건 싣고 돈 주고받는 모든 거래 한 건!",c:"financial transaction (금융 거래)"},
+{d:19,w:"warranty",p:"워런티",pos:"명사",m:"품질 보증(서)",s:"고장 나면 '워런(우린) 티 안 나게 공짜로 고쳐 줄게!' 약속해 주는 품질 보증서!",c:"under warranty (보증 기간 내에)"},
+{d:19,w:"relocate",p:"릴로케이트",pos:"동사",m:"이전하다, 옮기다",s:"리(re: 다시) + 로케이션(location: 위치) → 사무실 위치를 다시 잡아 이전하다!",c:"relocate to Seoul (서울로 이전하다)"}
 ];
 </script>
 <script>
@@ -1982,7 +1991,11 @@ var GRAMMAR = [
 {tag:"[ ] + 명사 = 형용사",q:"The sales team achieved ___ growth throughout the fourth quarter.",opts:["consist","consistent","consistently","consistency"],a:1,
  tip:"achieved(동사) 뒤, growth(명사) 앞 = 명사를 꾸며 주는 형용사 자리! consist는 동사, consistently는 부사, consistency는 명사라 자리가 안 맞아요. 정답은 <b>consistent</b>. Day 15에 외운 consistent가 3일 만에 다시 나온 복습 문제!"},
 {tag:"has + [ ] + p.p.",q:"The company has ___ expanded its online services over the past year.",opts:["gradual","gradually","gradualness","graduate"],a:1,
- tip:"has(조동사) + [빈칸] + expanded(과거분사) 샌드위치 안은 동작을 꾸며 주는 <b>-ly</b> 부사 자리! gradual은 형용사, gradualness·graduate는 명사라 안 돼요. 정답은 <b>gradually</b>!"}
+ tip:"has(조동사) + [빈칸] + expanded(과거분사) 샌드위치 안은 동작을 꾸며 주는 <b>-ly</b> 부사 자리! gradual은 형용사, gradualness·graduate는 명사라 안 돼요. 정답은 <b>gradually</b>!"},
+{tag:"be + p.p. + [ ] = 부사",q:"Customer inquiries should be answered ___ by the support team.",opts:["prompt","promptly","promptness","prompted"],a:1,
+ tip:"should be answered(be + p.p.) 뒤에서 동작을 꾸며 주는 <b>-ly</b> 부사 자리! prompt는 형용사, promptness는 명사, prompted는 p.p.라 자리가 안 맞아요. 정답은 <b>promptly</b>!"},
+{tag:"[ ] + 명사 = 형용사",q:"The manager warned that ___ spending could hurt the quarterly budget.",opts:["excess","excessively","excessive","exceed"],a:2,
+ tip:"[빈칸] + spending(명사) 구조라 명사 앞을 꾸며 주는 형용사(-ive) 자리! excess는 명사, excessively는 부사, exceed는 동사라 자리가 안 맞아요. 정답은 <b>excessive</b>!"}
 ];
 
 /* ============================================================
@@ -2944,7 +2957,10 @@ var SENSE = [
  tip:"영어로는 confirmation(확인) + bias(편향). 취재할 때나 뉴스 볼 때 '내 가설이 맞다'고 밀어붙이는 함정을 피하게 해 주는 기본기예요. 취재 현장에서는 안 맞는 자료도 일부러 찾아 읽어야 균형이 잡혀요. \"역시 내 말이 맞지?\" 하며 보고 싶은 댓글만 좋아요 누르는 내 모습! (11/28 상식 한 조각)"},
 {st:3,term:"죄수의 딜레마",k:"d2t",line:"서로 믿고 양보하면 둘 다 가장 좋은 결과를 얻는데, 각자 배신당할까 봐 자기 이익만 챙기다 결국 둘 다 손해를 보는 상황.",
  q:"서로 협력하면 둘 다 이득인데도 각자 자기 이익만 챙기다 결국 둘 다 손해를 보게 되는 상황을 무엇이라고 할까요?",opts:["죄수의 딜레마(Prisoner's Dilemma)","피그말리온 효과","확증편향","매몰비용"],a:0,
- tip:"영어로는 prisoner(죄수) + dilemma(딜레마). 동네 가게들의 무리한 할인 경쟁(치킨게임)부터 지자체 중복 사업, 교통체증까지 뉴스 속 갈등의 절반이 이 구조예요. 두 도둑이 '나만 입 열면 풀려나고, 같이 버티면 조금만 사는데...' 하다가 결국 둘 다 자백해 같이 감옥 가는 썰! (11/29 상식 한 조각)"}
+ tip:"영어로는 prisoner(죄수) + dilemma(딜레마). 동네 가게들의 무리한 할인 경쟁(치킨게임)부터 지자체 중복 사업, 교통체증까지 뉴스 속 갈등의 절반이 이 구조예요. 두 도둑이 '나만 입 열면 풀려나고, 같이 버티면 조금만 사는데...' 하다가 결국 둘 다 자백해 같이 감옥 가는 썰! (11/29 상식 한 조각)"},
+{st:3,term:"앵커링 효과",k:"d2t",line:"처음 본 숫자나 기준(닻·Anchor)에 생각이 묶여, 이후 판단까지 그 숫자에 끌려가는 심리 현상.",
+ q:"처음 본 숫자나 기준에 생각이 닻처럼 묶여 이후 판단까지 끌려가는 심리 현상을 무엇이라고 할까요?",opts:["앵커링 효과(Anchoring Effect)","피그말리온 효과","확증편향","죄수의 딜레마"],a:0,
+ tip:"영어로는 anchor(닻) + ing. 정가 10만원에 5만원 '반값 세일'이 싸 보이거나, 협상에서 상대가 먼저 부른 높은 값에 내 제안이 끌려가요. 예산·계약 기사에서 '처음 제시된 숫자가 기준이 된다'는 대목을 읽는 눈! (11/30 상식 한 조각)"}
 ];
 
 /* ============================================================
@@ -2997,10 +3013,11 @@ var CATS = [
  {id:"sense",emoji:"🌍",name:"한국사·세계사·상식",desc:"한국사 9강 · 세계사 12강 연계 퀴즈",c1:"#fb7185",c2:"#f43f5e",showStages:true}
 ];
 
-/* A to Z 단어 묶음 이름 (Day 10~18) */
+/* A to Z 단어 묶음 이름 (Day 10~19) */
 var THEME_BY_DAY = {
   10:"👥 인사·채용", 11:"💰 재무·회계", 12:"📑 계약·법무", 13:"📣 마케팅·영업",
-  14:"📦 물류·생산", 15:"💻 IT·기술", 16:"🗓️ 회의·일정", 17:"🏢 시설·안전", 18:"🗂️ 사무·일상"
+  14:"📦 물류·생산", 15:"💻 IT·기술", 16:"🗓️ 회의·일정", 17:"🏢 시설·안전", 18:"🗂️ 사무·일상",
+  19:"🛎️ 고객·거래"
 };
 
 var STAGE_DEFS = {
@@ -3016,7 +3033,8 @@ var STAGE_DEFS = {
     {n:9,name:"💻 IT·기술",sub:"A to Z · 시스템·네트워크",days:[15]},
     {n:10,name:"🗓️ 회의·일정",sub:"A to Z · 안건·일정·조율",days:[16]},
     {n:11,name:"🏢 시설·안전",sub:"A to Z · 보수·위험·대피",days:[17]},
-    {n:12,name:"🗂️ 사무·일상",sub:"A to Z · 문서·요약·절차",days:[18]}
+    {n:12,name:"🗂️ 사무·일상",sub:"A to Z · 문서·요약·절차",days:[18]},
+    {n:13,name:"🛎️ 고객·거래",sub:"A to Z · 문의·보증·이전",days:[19]}
   ],
   listening:[
     {n:1,name:"Part 1 사진 묘사",sub:"문장 듣고 상황 고르기",p:1},
@@ -5321,7 +5339,7 @@ var rsRafId=0, rsLineEls=[], rsBarIdx=-2;
     직접 움직이면 '내가 옮긴 위치'를 정확히 알 수 있어 오판이 없습니다.) */
 var rsScrollRAF=0, rsScrollFrom=0, rsScrollTo=-1, rsScrollT0=0, rsScrollDur=0, rsScrollCheck=0;
 var rsTouchY=0, rsTouchTop=0;
-var APP_VER="v54";
+var APP_VER="v55";
 
 function rsBodyEl(){ return $("rsBody"); }
 function rsOpenState(){ return document.body.classList.contains("script-on"); }
@@ -5959,7 +5977,7 @@ show("home");
 })();
 </script>
 <script src="fridge_engine.js"></script>
-<script src="hotcho_modes.js?v=54"></script>
+<script src="hotcho_modes.js?v=55"></script>
 <script>
 /* ================= 📅 주간 공부 스케줄 (2026-11-25 시작) =================
    초희 지시(11/24): "똑똑핫초에는 낼부터 공부 시작으로 잡고 상단에 스케쥴 주간으로 넣어줘 공부하면 체크할게."
