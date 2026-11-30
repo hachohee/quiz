@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-01 06:01",
+ "updated": "2026-12-01 06:29",
  "cartelwatch": {
-  "updated": "2026-11-30 06:30",
-  "collected": 12105,
-  "total_amount": 957260638948,
+  "updated": "2026-12-01 06:28",
+  "collected": 12725,
+  "total_amount": 1011852946398,
   "period": {
    "from": "2026-08-10",
    "to": "2026-12-03"
   },
-  "anomaly_count": 309,
+  "anomaly_count": 319,
   "by_type": {
-   "CONCENTRATION": 3,
-   "SPLIT": 281,
+   "CONCENTRATION": 4,
+   "SPLIT": 290,
    "NEWCOMER": 25
   },
   "recent": [
@@ -19,8 +19,8 @@
     "type_label": "일감 몰아주기",
     "severity": "상",
     "agency": "고성군",
-    "title": "상하수도사업소 · 주식회사 넥스트워터 점유율 67.2%",
-    "summary": "상하수도사업소 계약 136.4억 원 중 주식회사 넥스트워터가 91.7억 원 (67.2%, 3건 / 모집단 50건)",
+    "title": "상하수도사업소 · 주식회사 넥스트워터 점유율 66.2%",
+    "summary": "상하수도사업소 계약 138.4억 원 중 주식회사 넥스트워터가 91.7억 원 (66.2%, 3건 / 모집단 60건)",
     "amount": 9167888960,
     "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R25TA01302178&ctrtChgOrd=02&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y"
    },
@@ -28,8 +28,8 @@
     "type_label": "일감 몰아주기",
     "severity": "상",
     "agency": "춘천시",
-    "title": "농업정책과 농정기획 · 춘천시산림조합 점유율 73.3%",
-    "summary": "농업정책과 농정기획 계약 53.5억 원 중 춘천시산림조합이 39.2억 원 (73.3%, 17건 / 모집단 80건)",
+    "title": "농업정책과 농정기획 · 춘천시산림조합 점유율 71.0%",
+    "summary": "농업정책과 농정기획 계약 55.2억 원 중 춘천시산림조합이 39.2억 원 (71.0%, 17건 / 모집단 85건)",
     "amount": 3918924340,
     "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01791418&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y"
    },
