@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30 06:01",
+ "updated": "2026-12-01 06:01",
  "range": {
-  "from": "2026-11-30",
-  "to": "2026-12-14"
+  "from": "2026-12-01",
+  "to": "2026-12-15"
  },
  "events": [
   {
@@ -44,23 +44,23 @@
   }
  ],
  "kids": {
-  "day": 10,
+  "day": 11,
   "topics": [
    {
     "subject": "🏯 한국사",
-    "topic": "세종과 조선의 달력"
+    "topic": "태종과 조선의 기틀"
    },
    {
     "subject": "🌟 위인",
-    "topic": "허준과 동의보감"
+    "topic": "신채호와 우리 역사"
    },
    {
     "subject": "🌍 시사상식",
-    "topic": "은행은 어떻게 시작했을까"
+    "topic": "반려동물 펫티켓"
    },
    {
     "subject": "🔤 영어",
-    "topic": "Step 13 · 길과 장소",
+    "topic": "Step 12 · 집에서 쓰는 말",
     "sub": "문장 3개"
    }
   ],
@@ -68,5 +68,5 @@
   "app": "https://hachohee.github.io/studywithfriends/"
  },
  "note": "민감한 일정(건강·진료 등)은 여기에 올리지 않아요. 달력에서 직접 확인해요.",
- "hidden": 0
+ "hidden": 1
 }
