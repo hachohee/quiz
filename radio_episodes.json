@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T13:03:38+09:00",
- "updatedLabel": "11/30 13:03",
+ "updated": "2026-12-01T06:00:41+09:00",
+ "updatedLabel": "12/1 06:00",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,26 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "What’s Up With All These Earthquakes?",
+     "guid": "a778fe96-b04d-11f0-b754-9b18f3a32855",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4956918806.mp3",
+     "dateISO": "2026-12-01T01:45:00+09:00",
+     "dateLabel": "12/1(화) 01:45",
+     "dateShort": "12/1(화)",
+     "durationSec": 414,
+     "durationLabel": "6분 54초"
+    },
+    {
+     "title": "7.4 Magnitude Quake Off Alaska's Coast",
+     "guid": "024cf570-b04e-11f0-adaa-4341dd74535f",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY1445536152.mp3",
+     "dateISO": "2026-11-30T21:00:00+09:00",
+     "dateLabel": "11/30(월) 21:00",
+     "dateShort": "11/30(월)",
+     "durationSec": 538,
+     "durationLabel": "8분 58초"
+    },
     {
      "title": "A Trans Teen Fought Her State’s Policies. Her Parents Are Left to Continue It.",
      "guid": "29a990d8-af7c-11f0-9be7-f32c09de4668",
@@ -73,26 +93,6 @@
      "dateShort": "11/25(수)",
      "durationSec": 555,
      "durationLabel": "9분 15초"
-    },
-    {
-     "title": "Jensen Huang Apologizes to Staff",
-     "guid": "5bf7d3a2-b04d-11f0-a7a7-0fe045c2407f",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9325509805.mp3",
-     "dateISO": "2026-11-25T06:54:00+09:00",
-     "dateLabel": "11/25(수) 06:54",
-     "dateShort": "11/25(수)",
-     "durationSec": 466,
-     "durationLabel": "7분 46초"
-    },
-    {
-     "title": "Thanksgiving Sticker Shock",
-     "guid": "a6f3610a-b04d-11f0-b754-b779c90b8c34",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY8443885550.mp3",
-     "dateISO": "2026-11-25T01:51:00+09:00",
-     "dateLabel": "11/25(수) 01:51",
-     "dateShort": "11/25(수)",
-     "durationSec": 495,
-     "durationLabel": "8분 15초"
     }
    ],
    "ok": true,
@@ -109,6 +109,26 @@
    "desc": "하루 두 번, 세계 뉴스를 깊이 있게 (보통 25~30분)",
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
+    {
+     "title": "Ex-Philippine President Duterte pleads not guilty at ICC",
+     "guid": "urn:bbc:podcast:p0pqnv8k",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pqnsmg.mp3",
+     "dateISO": "2026-12-01T01:37:00+09:00",
+     "dateLabel": "12/1(화) 01:37",
+     "dateShort": "12/1(화)",
+     "durationSec": 1596,
+     "durationLabel": "26분 36초"
+    },
+    {
+     "title": "Spain's right-wing parties claim election victory",
+     "guid": "urn:bbc:podcast:p0pqks2q",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pqks0q.mp3",
+     "dateISO": "2026-11-30T14:26:00+09:00",
+     "dateLabel": "11/30(월) 14:26",
+     "dateShort": "11/30(월)",
+     "durationSec": 1628,
+     "durationLabel": "27분 08초"
+    },
     {
      "title": "The Global Story: How to prove a genocide",
      "guid": "urn:bbc:podcast:p0pq7pk0",
@@ -168,26 +188,6 @@
      "dateShort": "11/27(금)",
      "durationSec": 1573,
      "durationLabel": "26분 13초"
-    },
-    {
-     "title": "Net migration to UK at lowest level since 1997",
-     "guid": "urn:bbc:podcast:p0pq2ymt",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pq2tz0.mp3",
-     "dateISO": "2026-11-27T01:09:00+09:00",
-     "dateLabel": "11/27(금) 01:09",
-     "dateShort": "11/27(금)",
-     "durationSec": 1665,
-     "durationLabel": "27분 45초"
-    },
-    {
-     "title": "Trump approves Elon Musk's plan for data centres in space",
-     "guid": "urn:bbc:podcast:p0ppz1kd",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0ppz1cj.mp3",
-     "dateISO": "2026-11-26T14:34:00+09:00",
-     "dateLabel": "11/26(목) 14:34",
-     "dateShort": "11/26(목)",
-     "durationSec": 1816,
-     "durationLabel": "30분 16초"
     }
    ],
    "ok": true,
@@ -585,6 +585,36 @@
    "rss": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/rss/R2018-0169-mightysuccess",
    "episodes": [
     {
+     "title": "개미스쿨 - 코스피 반토막 시점, 자산 배분의 황금률은?",
+     "guid": "gid://kbs-podcast/6b0cfbb913134bfa93ada400",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0cfbb913134bfa93ada400.mp3",
+     "dateISO": "2026-11-30T13:29:30+09:00",
+     "dateLabel": "11/30(월) 13:29",
+     "dateShort": "11/30(월)",
+     "durationSec": 2790,
+     "durationLabel": "46분 30초"
+    },
+    {
+     "title": "오늘의 경제 뉴스 - 10억 이상 이익 등 상장폐지 조건 완화된다",
+     "guid": "gid://kbs-podcast/6b0cfbb4045adfc305c6013d",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0cfbb4045adfc305c6013d.mp3",
+     "dateISO": "2026-11-30T13:29:29+09:00",
+     "dateLabel": "11/30(월) 13:29",
+     "dateShort": "11/30(월)",
+     "durationSec": 1126,
+     "durationLabel": "18분 46초"
+    },
+    {
+     "title": "11/30(월) - [개미스쿨] 코스피 반토막 시점, 자산 배분의 황금률은?",
+     "guid": "gid://kbs-podcast/6b0cfbadfaec22a0145344aa",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0cfbadfaec22a0145344aa.mp3",
+     "dateISO": "2026-11-30T13:29:28+09:00",
+     "dateLabel": "11/30(월) 13:29",
+     "dateShort": "11/30(월)",
+     "durationSec": 5976,
+     "durationLabel": "1시간 39분"
+    },
+    {
      "title": "원탁의 기자들 - ‘말짱 황'된 젠슨 황 효과… 첩첩산중 반도체",
      "guid": "gid://kbs-podcast/6b09062c045adfc305c5ce7f",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b09062c045adfc305c5ce7f.mp3",
@@ -633,36 +663,6 @@
      "dateShort": "11/25(수)",
      "durationSec": 1206,
      "durationLabel": "20분 06초"
-    },
-    {
-     "title": "11/25(수) - [미래생활사전] 드론 상용화, 미중 패권경쟁... 드론 산업 현주소",
-     "guid": "gid://kbs-podcast/6b0662dcfaec22a01452dee8",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0662dcfaec22a01452dee8.mp3",
-     "dateISO": "2026-11-25T13:23:30+09:00",
-     "dateLabel": "11/25(수) 13:23",
-     "dateShort": "11/25(수)",
-     "durationSec": 5984,
-     "durationLabel": "1시간 39분"
-    },
-    {
-     "title": "원탁의 기자들K - '젠슨 황 복귀' 주가 폭등... 코스피 다시 오르나",
-     "guid": "gid://kbs-podcast/6b0510eefaec22a01452c980",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0510eefaec22a01452c980.mp3",
-     "dateISO": "2026-11-24T13:22:30+09:00",
-     "dateLabel": "11/24(화) 13:22",
-     "dateShort": "11/24(화)",
-     "durationSec": 2101,
-     "durationLabel": "35분 01초"
-    },
-    {
-     "title": "11/24(화) - [창업 트렌드] 편의점 매출 증대, 실전 노하우",
-     "guid": "gid://kbs-podcast/6b0510d313134bfa93ad2854",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0510d313134bfa93ad2854.mp3",
-     "dateISO": "2026-11-24T13:21:30+09:00",
-     "dateLabel": "11/24(화) 13:21",
-     "dateShort": "11/24(화)",
-     "durationSec": 5982,
-     "durationLabel": "1시간 39분"
     }
    ],
    "ok": true,
@@ -679,6 +679,16 @@
    "desc": "국제 정세를 기자들이 풀어 주는 45분",
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/todayworld",
    "episodes": [
+    {
+     "title": "11/30(월) - [글로벌 이슈] 8년 만의 정권 교체, 스페인은 왜 오른쪽으로 갔나?",
+     "guid": "gid://kbs-podcast/6b0cf80808062234165afee1",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0cf80808062234165afee1.mp3",
+     "dateISO": "2026-11-30T13:14:30+09:00",
+     "dateLabel": "11/30(월) 13:14",
+     "dateShort": "11/30(월)",
+     "durationSec": 2848,
+     "durationLabel": "47분 28초"
+    },
     {
      "title": "11/27(금) - [수상한 GPS] 폴란드 '녹색 방패'… 숲으로 러시아를 막는다?",
      "guid": "gid://kbs-podcast/6b09028008062234165acc10",
@@ -748,16 +758,6 @@
      "dateShort": "11/19(목)",
      "durationSec": 2879,
      "durationLabel": "47분 59초"
-    },
-    {
-     "title": "11/18(수) - [글로벌 이슈 - 에너지] 내년엔 원유 남아돈다! 호르무즈는 아직 막혀 있는데 왜?",
-     "guid": "gid://kbs-podcast/6afd27ac990ef67d4af0da34",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6afd27ac990ef67d4af0da34.mp3",
-     "dateISO": "2026-11-18T13:21:30+09:00",
-     "dateLabel": "11/18(수) 13:21",
-     "dateShort": "11/18(수)",
-     "durationSec": 2758,
-     "durationLabel": "45분 58초"
     }
    ],
    "ok": true,
