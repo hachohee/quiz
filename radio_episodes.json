@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T06:00:41+09:00",
- "updatedLabel": "12/1 06:00",
+ "updated": "2026-12-01T07:31:55+09:00",
+ "updatedLabel": "12/1 07:31",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "Iran Threatens to Inflict ‘Greatest Economic Crisis of the Century’",
+     "guid": "0146f32e-b04e-11f0-adaa-fbacefd4a2af",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY8964573134.mp3",
+     "dateISO": "2026-12-01T07:03:00+09:00",
+     "dateLabel": "12/1(화) 07:03",
+     "dateShort": "12/1(화)",
+     "durationSec": 481,
+     "durationLabel": "8분 01초"
+    },
     {
      "title": "What’s Up With All These Earthquakes?",
      "guid": "a778fe96-b04d-11f0-b754-9b18f3a32855",
@@ -83,16 +93,6 @@
      "dateShort": "11/26(목)",
      "durationSec": 452,
      "durationLabel": "7분 32초"
-    },
-    {
-     "title": "Kilmar Abrego Garcia Self-deports to Spain",
-     "guid": "0208d8d6-b04e-11f0-adaa-8fc08a7c5d08",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY5059001713.mp3",
-     "dateISO": "2026-11-25T21:03:00+09:00",
-     "dateLabel": "11/25(수) 21:03",
-     "dateShort": "11/25(수)",
-     "durationSec": 555,
-     "durationLabel": "9분 15초"
     }
    ],
    "ok": true,
@@ -300,6 +300,16 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/I0000-2014-goodmorningpops",
    "episodes": [
     {
+     "title": "12/1(화) That Man - Caro Emerald",
+     "guid": "gid://kbs-podcast/6b0df23e045adfc305c6148b",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0df23e045adfc305c6148b.mp3",
+     "dateISO": "2026-12-01T07:01:30+09:00",
+     "dateLabel": "12/1(화) 07:01",
+     "dateShort": "12/1(화)",
+     "durationSec": 617,
+     "durationLabel": "10분 17초"
+    },
+    {
      "title": "11/30(월) Be My Baby - Bea Miller",
      "guid": "gid://kbs-podcast/6b0ca14808062234165af9cc",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0ca14808062234165af9cc.mp3",
@@ -368,16 +378,6 @@
      "dateShort": "11/20(금)",
      "durationSec": 558,
      "durationLabel": "9분 18초"
-    },
-    {
-     "title": "11/19(목) Wish You The Best - Lewis Capaldi",
-     "guid": "gid://kbs-podcast/6afe22b2990ef67d4af0ebd4",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6afe22b2990ef67d4af0ebd4.mp3",
-     "dateISO": "2026-11-19T07:12:30+09:00",
-     "dateLabel": "11/19(목) 07:12",
-     "dateShort": "11/19(목)",
-     "durationSec": 591,
-     "durationLabel": "9분 51초"
     }
    ],
    "ok": true,
