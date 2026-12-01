@@ -143,8 +143,15 @@
         - 파일 이름은 문장 해시({m|f}_{djb2}.mp3) — 문제 순서가 바뀌어도 같은 파일.
           다시 만들려면 python3 scripts/gen_lc_audio.py (--force 전부 재생성).
         (index.html ?v=60 · APP_VER v60 · hotcho_modes.js·css?v=60)
+   v61: 🙏 감사일기 — 🏠 행복핫초 메뉴에 '감사일기' 추가. 하루 세 줄을 적고 [오늘 감사 저장].
+        - 이 폰(localStorage hotcho_gratitude_v1)에 먼저 100% 저장하고, Supabase
+          hotcho_gratitude(entry_date·items·updated_at)에 upsert. 서버·인터넷이 없어도 저장은 그대로.
+        - 상단 배지: ☁️ 노션 연동 완료 / ☁️ 노션 연동 대기 / 📱 기기 저장.
+        - 밤 11:50 노션 1분 일지가 scripts/fetch_gratitude.py 로 오늘 감사일기를 함께 적음.
+        - supabase_gratitude.sql 한 번 실행하면 서버 연동 시작.
+        (index.html ?v=61 · APP_VER v61 · hotcho_modes.js·css?v=61)
  */
-const CACHE = 'toeic-bts-v60';
+const CACHE = 'toeic-bts-v61';
 const SHELL = [
   './',
   './index.html',

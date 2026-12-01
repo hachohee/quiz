@@ -18,6 +18,12 @@
   /* 📒 노션 '월별 가계부 · 내 돈 흐름' — 초희 로그인에서만 열리는 페이지라 주소만 둔다 */
   var NOTION_LEDGER_URL = 'https://app.notion.com/p/41ac701f951a81078ee1d60ab9b4c28f';
 
+  /* ☁️ 감사일기 서버(선택) — 찬우 공부방과 같은 Supabase 프로젝트의 공개(anon) 키.
+     테이블(hotcho_gratitude)이 없거나 인터넷이 끊겨도 이 폰 저장은 100% 그대로 동작합니다. */
+  var SB_URL = 'https://dolhmwtbafytvxwfqiny.supabase.co';
+  var SB_KEY = 'sb_publishable_2xisH1KOUuhbscdn4t0tFQ_3LU98jkA';
+  var SB_READY = true;   /* 테이블이 아직 없다는 404 를 만나면 false — 두드리지 않고 조용히 기다린다 */
+
   var K = {
     items: 'hotcho_items_v1',
     drafts: 'hotcho_drafts_v1',
@@ -31,7 +37,8 @@
     frKey: 'hotcho_gemini_key_v1',
     myart: 'hotcho_my_articles_v1',
     fin: 'hotcho_finance_v1',     /* 💰 재정 — 예산·지출·마감일(이 폰에만) */
-    finCharts: 'hotcho_fin_charts_v1'  /* 📊 가계부 그래프 — 복호화된 숫자만(비밀번호는 저장 안 함) */
+    finCharts: 'hotcho_fin_charts_v1',  /* 📊 가계부 그래프 — 복호화된 숫자만(비밀번호는 저장 안 함) */
+    gratitude: 'hotcho_gratitude_v1'    /* 🙏 감사일기 — 날짜별 세 줄(이 폰 + 서버) */
   };
 
   /* 언론·정책 모니터 — 갈래 표시용(JSON에 kinds가 없을 때 대신 씀) */
@@ -207,6 +214,19 @@
     return f;
   })();
   function finSave() { save(K.fin, S.fin); }
+
+  /* 🙏 감사일기 — 이 폰(localStorage)에 먼저 100% 저장하고, 서버(Supabase hotcho_gratitude)에도
+     upsert 해서 밤 11:50 노션 1분 일지가 scripts/fetch_gratitude.py 로 받아 갈 수 있게 한다.
+     hotcho_ 로 시작하는 키라 ⚙️ 백업·기기 옮기기 코드에도 자동으로 담긴다. */
+  S.gratitude = (function () {
+    var g = load(K.gratitude, null) || {};
+    if (!g.entries || typeof g.entries !== 'object') g.entries = {};
+    if (!Array.isArray(g.queue)) g.queue = [];    /* 서버에 아직 못 올린 날짜 */
+    if (!g.syncedAt) g.syncedAt = '';
+    if (g.draft && typeof g.draft !== 'object') g.draft = null;
+    return g;
+  })();
+  function grSave() { save(K.gratitude, S.gratitude); }
 
   /* ------------------------------------------------------------ helpers */
   function $(id) { return document.getElementById(id); }
@@ -593,7 +613,7 @@
 
   /* ============================================================ 메뉴 버튼 전환 */
   var WORK_SECS = ['news', 'policy', 'cartel', 'items', 'article', 'myart'];
-  var HOME_SECS = ['events', 'kids', 'money', 'fridge'];
+  var HOME_SECS = ['events', 'kids', 'money', 'fridge', 'gratitude'];
   /* ⚙️ 백업/이동은 11/24부터 세 모드 공통 맨 아래 바(#hcShared)로 나갔습니다.
      예전에 저장된 homeSec 이 'backup' 이어도 그 바를 열어 주기만 하게 처리. */
 
@@ -636,6 +656,7 @@
     if (sec === 'kids') renderKids();
     if (sec === 'money') renderMoney();
     if (sec === 'fridge') renderShop();
+    if (sec === 'gratitude') { grFill(); grRender(); grOpen(); }
     if (jumpSync) { openSyncPanel(true); return; }
     try { window.scrollTo(0, 0); } catch (e) {}
   }
@@ -2845,6 +2866,240 @@
     return h;
   }
 
+  /* ============================================================ 🙏 감사일기 (v61) */
+  /* 초희 요청(12/2): 🏠 행복핫초 안에 매일 감사일기 3줄.
+     저장은 두 갈래로 한다.
+      ① 이 폰(localStorage hotcho_gratitude_v1) — 인터넷·서버가 없어도 반드시 남는다.
+      ② Supabase hotcho_gratitude(entry_date · items · updated_at) — 밤 23:50 노션 1분 일지가
+         scripts/fetch_gratitude.py 로 받아 '2장 오늘'에 함께 적는다.
+     서버가 늦거나 없어도 ①은 먼저 끝나므로 저장 버튼은 언제나 즉시 반응한다. */
+  var GR_MAX_SHOW = 30;      /* 최근 기록 리스트에 펼쳐 보일 최대 날짜 수 */
+  var GR_WD = ['일', '월', '화', '수', '목', '금', '토'];
+  var grPulled = false;      /* 이번에 화면을 열 때 서버에서 한 번만 당겨 오기 */
+
+  function grNormalize(items) {
+    var a = (items && items.length != null) ? items : [], out = [];
+    for (var i = 0; i < 3; i++) out.push(String(a[i] == null ? '' : a[i]).trim());
+    return out;
+  }
+  function grFilled(items) {
+    var a = grNormalize(items), n = 0;
+    for (var i = 0; i < 3; i++) if (a[i]) n++;
+    return n;
+  }
+  function grEntry(date) {
+    var e = S.gratitude.entries[date];
+    return (e && Array.isArray(e.items)) ? e : null;
+  }
+  function grHas(date) { var e = grEntry(date); return !!(e && grFilled(e.items)); }
+  function grTodayItems() {
+    var e = grEntry(kstToday());
+    return e ? grNormalize(e.items) : ['', '', ''];
+  }
+  function grDates() {
+    var ks = Object.keys(S.gratitude.entries || {}), out = [];
+    for (var i = 0; i < ks.length; i++) if (grHas(ks[i])) out.push(ks[i]);
+    return out.sort().reverse();
+  }
+  /* 🔥 연속 기록 — 오늘 아직 안 썼으면 어제까지 이어진 날을 센다(오늘이 아직 안 끝났으니까) */
+  function grStreak() {
+    var d = kstToday();
+    if (!grHas(d)) d = dayAdd(d, -1);
+    var n = 0;
+    while (grHas(d)) { n++; d = dayAdd(d, -1); }
+    return n;
+  }
+  function grWd(iso) {
+    var p = String(iso || '').split('-');
+    if (p.length !== 3) return '';
+    return GR_WD[new Date(Date.UTC(+p[0], (+p[1]) - 1, +p[2])).getUTCDay()] || '';
+  }
+  function grWeekName(iso) { return grWd(iso) ? grWd(iso) + '요일' : ''; }
+  function grDayLabel(iso) {
+    var p = String(iso).split('-');
+    if (p.length !== 3) return String(iso);
+    var y = kstToday().slice(0, 4);
+    return (p[0] === y ? (+p[1]) + '/' + (+p[2]) : p[0] + '.' + (+p[1]) + '.' + (+p[2])) + ' (' + grWd(iso) + ')';
+  }
+
+  /* 연동 상태 배지 — ☁️ 노션 연동 완료 / 대기 / 📱 기기 저장 */
+  function grSyncState() {
+    var pending = (S.gratitude.queue || []).length;
+    if (!SB_READY) return {
+      cls: 'off', txt: '📱 기기 저장',
+      tip: '서버 테이블(hotcho_gratitude)이 아직 없어 이 폰에만 저장하고 있어요. supabase_gratitude.sql 을 한 번 실행하면 자동으로 올라가요.'
+    };
+    if (pending) return {
+      cls: 'wait', txt: '☁️ 노션 연동 대기',
+      tip: pending + '일치가 서버에 아직 안 올라갔어요. 인터넷이 되면 자동으로 다시 올려요.'
+    };
+    if (S.gratitude.syncedAt) return {
+      cls: 'ok', txt: '☁️ 노션 연동 완료',
+      tip: '서버에 올라가 있어요 — 밤 11:50 노션 1분 일지가 이 감사일기를 함께 적어요.'
+    };
+    return { cls: 'off', txt: '📱 기기 저장', tip: '이 폰에만 저장돼 있어요. 한 번 저장하면 서버로도 올려요.' };
+  }
+  function grBadge() {
+    var el = $('hcGrSync');
+    if (!el) return;
+    var st = grSyncState();
+    el.textContent = st.txt;
+    el.className = 'hc-tiny hc-gr-sync ' + st.cls;
+    try { el.title = st.tip; } catch (e) {}
+  }
+
+  function sbReq(path, opts) {
+    opts = opts || {};
+    var headers = { apikey: SB_KEY, Authorization: 'Bearer ' + SB_KEY };
+    if (opts.body) headers['Content-Type'] = 'application/json';
+    if (opts.prefer) headers.Prefer = opts.prefer;
+    return fetch(SB_URL + path, {
+      method: opts.method || 'GET',
+      headers: headers,
+      body: opts.body ? JSON.stringify(opts.body) : undefined,
+      cache: 'no-store'
+    });
+  }
+
+  /* 오늘(또는 고른 날) 한 줄을 서버에 올린다. 성공하면 대기 줄에서 뺀다. */
+  function grPush(date) {
+    var e = grEntry(date);
+    if (!e) return Promise.resolve(false);
+    if (!SB_READY || typeof fetch !== 'function') { grBadge(); return Promise.resolve(false); }
+    try {
+      return sbReq('/rest/v1/hotcho_gratitude?on_conflict=entry_date', {
+        method: 'POST',
+        prefer: 'resolution=merge-duplicates,return=minimal',
+        body: [{ entry_date: date, items: grNormalize(e.items), updated_at: new Date().toISOString() }]
+      }).then(function (res) {
+        if (!res || !res.ok) {
+          if (res && res.status === 404) SB_READY = false;   /* 테이블 없음 — 조용히 기다린다 */
+          throw new Error('HTTP ' + (res ? res.status : '?'));
+        }
+        var i = (S.gratitude.queue || []).indexOf(date);
+        if (i >= 0) S.gratitude.queue.splice(i, 1);
+        S.gratitude.syncedAt = new Date().toISOString();
+        grSave();
+        return true;
+      }).then(function (ok) { grBadge(); return ok; }, function () { grBadge(); return false; });
+    } catch (e2) {
+      grBadge();
+      return Promise.resolve(false);
+    }
+  }
+  /* 아직 못 올린 날짜들을 차례로 다시 올린다(인터넷이 돌아왔을 때) */
+  function grFlush() {
+    if (!SB_READY) { grBadge(); return; }
+    var q = (S.gratitude.queue || []).slice();
+    if (!q.length) { grBadge(); return; }
+    grBadge();
+    (function next(k) {
+      if (k >= q.length) { grBadge(); return; }
+      grPush(q[k]).then(function (ok) { if (ok) next(k + 1); else grBadge(); });
+    })(0);
+  }
+  /* 서버에만 있는 날을 이 폰으로 가져온다 — 이 폰에 이미 있는 날은 건드리지 않는다(내가 고친 오늘을 서버가 덮지 않게) */
+  function grPull() {
+    if (!SB_READY || typeof fetch !== 'function') return;
+    var since = dayAdd(kstToday(), -60);
+    try {
+      sbReq('/rest/v1/hotcho_gratitude?select=entry_date,items,updated_at&entry_date=gte.' + since + '&order=entry_date.desc', {})
+        .then(function (res) {
+          if (!res || !res.ok) {
+            if (res && res.status === 404) SB_READY = false;
+            throw new Error('HTTP ' + (res ? res.status : '?'));
+          }
+          return res.json();
+        })
+        .then(function (rows) {
+          if (!Array.isArray(rows)) return;
+          var changed = false;
+          for (var i = 0; i < rows.length; i++) {
+            var d = String(rows[i].entry_date || '').slice(0, 10);
+            if (!d || grEntry(d)) continue;
+            if (!grFilled(rows[i].items)) continue;
+            S.gratitude.entries[d] = { items: grNormalize(rows[i].items), updated_at: String(rows[i].updated_at || '') };
+            changed = true;
+          }
+          if (changed) { grSave(); grFill(); grRender(); }
+        })
+        .then(function () { grBadge(); }, function () { grBadge(); });
+    } catch (e) { grBadge(); }
+  }
+  function grOpen() {
+    if (grPulled) return;
+    grPulled = true;
+    grPull();
+    grFlush();
+  }
+
+  /* 입력칸 채우기 — 아직 저장 안 한 글(draft)이 있으면 그걸 살려 둔다 */
+  function grFill() {
+    var items = grTodayItems(), dr = S.gratitude.draft;
+    if (dr && dr.date === kstToday() && dr.items && dr.items.length != null) items = grNormalize(dr.items);
+    for (var i = 1; i <= 3; i++) {
+      var el = $('hcGr' + i);
+      if (el && document.activeElement !== el) el.value = items[i - 1] || '';
+    }
+  }
+
+  function grRender() {
+    var day = $('hcGrDate'), wd = $('hcGrWeek'), badges = $('hcGrBadges'), list = $('hcGrList'), cnt = $('hcGrCnt');
+    var today = kstToday();
+    if (day) day.textContent = today;
+    if (wd) wd.textContent = grWeekName(today);
+    if (badges) {
+      var st = grStreak(), total = grDates().length, n = grFilled(grTodayItems());
+      badges.innerHTML =
+        '<span class="hc-gr-badge fire' + (st > 1 ? ' hot' : '') + '">🔥 연속 ' + st + '일</span>' +
+        '<span class="hc-gr-badge">📚 누적 ' + total + '일</span>' +
+        '<span class="hc-gr-badge' + (n ? ' done' : '') + '">' + (n ? '✓ 오늘 ' + n + '/3' : '오늘 0/3') + '</span>';
+    }
+    grBadge();
+    var ds = grDates();
+    if (cnt) cnt.textContent = ds.length ? ds.length + '일' : '';
+    if (!list) return;
+    if (!ds.length) {
+      list.innerHTML = '<div class="hc-empty">아직 감사일기가 없어요.<br>오늘 고마웠던 일 세 가지를 적어 보세요 🙏</div>';
+      return;
+    }
+    var h = '', shown = Math.min(ds.length, GR_MAX_SHOW);
+    for (var i = 0; i < shown; i++) {
+      var d = ds[i], a = grNormalize(grEntry(d).items), isToday = (d === today);
+      h += '<div class="hc-gr-row' + (isToday ? ' today' : '') + '">' +
+        '<div class="hc-gr-rowhead"><span class="d">' + esc(grDayLabel(d)) + '</span>' +
+        (isToday ? '<span class="t">오늘</span>' : '') + '</div><ol class="hc-gr-items">';
+      for (var j = 0; j < 3; j++) {
+        if (!a[j]) continue;
+        h += '<li><span class="n">' + (j + 1) + '</span><span class="t">' + esc(a[j]) + '</span></li>';
+      }
+      h += '</ol></div>';
+    }
+    if (ds.length > shown) h += '<p class="hc-note">' + (ds.length - shown) + '일 더 있어요 — ⚙️ 백업·기기 옮기기 기록에는 전부 담겨요.</p>';
+    list.innerHTML = h;
+  }
+
+  function grSaveToday() {
+    var items = [], i, el;
+    for (i = 1; i <= 3; i++) { el = $('hcGr' + i); items.push(el ? String(el.value || '') : ''); }
+    items = grNormalize(items);
+    var n = grFilled(items);
+    if (!n) {
+      toast('한 줄이라도 적어 주세요 — 오늘 고마웠던 일');
+      var f = $('hcGr1');
+      if (f) { try { f.focus(); } catch (e) {} }
+      return;
+    }
+    var d = kstToday();
+    S.gratitude.entries[d] = { items: items, updated_at: new Date().toISOString() };
+    S.gratitude.draft = null;
+    if (S.gratitude.queue.indexOf(d) < 0) S.gratitude.queue.push(d);
+    grSave();            /* ① 이 폰에는 무조건 먼저 — 서버를 기다리지 않는다 */
+    grRender();          /* ② 화면도 먼저 */
+    toast(n === 3 ? '오늘 감사 3개 저장 🙏' : n + '줄 저장했어 — 한 줄 더 채우면 더 좋아 🙏');
+    grPush(d);           /* ③ 서버는 따라온다(실패해도 ①은 그대로) */
+  }
+
   /* ------------------------------------------------------------ 뼈대 그리기 */
   /* 상단 서브메뉴는 '버튼'으로만 두고, 고른 메뉴 한 칸만 화면에 남긴다.
      (길게 나열하면 폰에서 스크롤 지옥이 된다 — 초희 요청) */
@@ -2962,6 +3217,7 @@
       menuBtn('home', 'kids', '🎒', '찬우학업') +
       menuBtn('home', 'money', '💰', '재정') +
       menuBtn('home', 'fridge', '🍳', '냉파') +
+      menuBtn('home', 'gratitude', '🙏', '감사일기') +
       '<button type="button" class="wide" data-act="sync-jump" aria-label="내 기록 백업 · 기기 옮기기 (전체) — 화면 맨 아래로"><span class="e">⚙️</span>백업/이동 ↓</button>' +
       '</nav>' +
 
@@ -3006,6 +3262,26 @@
       '<button type="button" class="hc-btn primary" data-act="shop-add">추가</button></div>' +
       '<button type="button" class="hc-btn ghost sm" data-act="shop-clear" style="margin-top:8px">산 것 지우기</button>' +
       '</details></div>' +
+
+      /* 🙏 감사일기 — 초희 요청(12/2): 하루 세 줄. 이 폰 저장 + 서버(노션 연동 대기/완료) */
+      '<div class="hc-sec" id="hcHSec-gratitude" hidden>' +
+      '<section class="hc-card hc-gr-card">' +
+      '<div class="hc-card-head"><h3>🙏 오늘의 감사일기</h3><span class="hc-tiny hc-gr-sync off" id="hcGrSync">📱 기기 저장</span></div>' +
+      '<div class="hc-gr-hero">' +
+      '<div class="hc-gr-today"><b id="hcGrDate"></b><span id="hcGrWeek"></span></div>' +
+      '<div class="hc-gr-badges" id="hcGrBadges"></div></div>' +
+      '<div class="hc-gr-line"><span class="n">1</span><textarea class="hc-ta hc-gr-ta" id="hcGr1" rows="2" placeholder="오늘 고마웠던 일 — 예: 찬우가 먼저 안아 줬다" autocomplete="off"></textarea></div>' +
+      '<div class="hc-gr-line"><span class="n">2</span><textarea class="hc-ta hc-gr-ta" id="hcGr2" rows="2" placeholder="예: 점심에 먹은 따뜻한 국" autocomplete="off"></textarea></div>' +
+      '<div class="hc-gr-line"><span class="n">3</span><textarea class="hc-ta hc-gr-ta" id="hcGr3" rows="2" placeholder="예: 창가에 든 오후 햇살 — 1개만 적어도 저장돼요" autocomplete="off"></textarea></div>' +
+      '<div class="hc-row" style="margin-top:10px">' +
+      '<button type="button" class="hc-btn primary" data-act="gr-save">🙏 오늘 감사 저장</button>' +
+      '<button type="button" class="hc-btn ghost" data-act="gr-sync">☁️ 연동 다시 시도</button></div>' +
+      '<p class="hc-note">1개만 적어도 저장돼요(3개 권장) · 이 폰에 먼저 저장되고, 서버에 올라가면 밤 11:50 노션 1분 일지가 오늘 감사일기를 함께 적어요</p>' +
+      '</section>' +
+      '<section class="hc-card">' +
+      '<div class="hc-card-head"><h3>📖 최근 감사일기</h3><span class="hc-tiny" id="hcGrCnt"></span></div>' +
+      '<div id="hcGrList"></div>' +
+      '</section></div>' +
 
       '<div class="hc-sec" id="hcHSec-money" hidden>' +
 
@@ -3362,6 +3638,13 @@
       if (act === 'fin-dday-add') { finAddDDay(); return; }
       if (act === 'fin-dday-del') { finDelDDay(t.getAttribute('data-fin-dday-del')); return; }
       if (act === 'fin-calc') { S.fin.calc = t.getAttribute('data-fin-calc') || 'saving'; finSave(); finCalc(); return; }
+      if (act === 'gr-save') { grSaveToday(); return; }
+      if (act === 'gr-sync') {
+        SB_READY = true; grPulled = true;
+        grBadge(); grFlush(); grPull();
+        toast('서버에 다시 연결해 볼게요 ☁️');
+        return;
+      }
       if (act === 'import') { var f = $('hcImportFile'); if (f) f.click(); return; }
       if (act === 'code-copy') { copySyncCode(); return; }
       if (act === 'code-open') { openSyncBox(''); return; }
@@ -3473,6 +3756,16 @@
       S.home.fridge.memo = e.target.value;
       clearTimeout(onHomeInput._t);
       onHomeInput._t = setTimeout(function () { save(K.home, S.home); }, 400);
+      return;
+    }
+
+    /* 🙏 감사일기 — 저장 버튼을 누르기 전에 탭을 옮겨도 글이 사라지지 않게 초안을 잡아 둔다 */
+    if (fid === 'hcGr1' || fid === 'hcGr2' || fid === 'hcGr3') {
+      var gArr = [];
+      for (var gi = 1; gi <= 3; gi++) { var gEl = $('hcGr' + gi); gArr.push(gEl ? gEl.value : ''); }
+      S.gratitude.draft = { date: kstToday(), items: gArr };
+      clearTimeout(onHomeInput._gr);
+      onHomeInput._gr = setTimeout(grSave, 400);
     }
   }
 
