@@ -249,9 +249,10 @@
 }
 .hc-menu.home button.pin .e { font-size: 18px; }
 .hc-menu.home button.pin::after {
-  content: '오늘 세 줄 적기 ›'; margin-left: auto; font-size: 11.5px; font-weight: 700;
+  content: '오늘 세 줄 적기 ›'; margin-left: auto; font-size: 12px; font-weight: 700;
   color: #fbcfe8; opacity: .92; white-space: nowrap;
 }
+.hc-menu.home button.pin.on::after { color: #fff; opacity: .96; }
 .hc-menu.home button.pin.on {
   background: linear-gradient(135deg, #8b5cf6, #f472b6); border-color: transparent;
   box-shadow: 0 8px 20px rgba(139, 92, 246, .28);
