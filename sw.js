@@ -109,8 +109,14 @@
         '오늘의 단어 (Day N)' + 발송일·단어 수로 보여 주고, 📖 훑어보기/💜 잡으러 가기가 그 회차만 봄.
         Day 10~19 카드 부제에 'Day 10'…'Day 19' 표기, 하단 안내는 'Day 1~N 전체 어휘'로 자동 계산.
         (index.html ?v=56 · APP_VER v56 · hotcho_modes.js·css?v=56)
+   v57: 🚀 12/1 '새 출발' — Day 20(2026-12-01) 토익 단어 **15개**(adjust·assume·appoint·retain·proceed·
+        agenda·allowance·appliance·shipment·accessible·ambiguous·durable·vacant·approximately·occasionally)·
+        Part 5 1문제(must + 동사원형)·상식 '넛지(Nudge)' 반영. '오늘의 단어' 카드가 `12/1 새 출발 · 15개`로 보이고,
+        💜 잡으러 가기는 오늘 15개에 **틀린 이력 단어 3~5개를 중간중간 섞어** 한 라운드(15~20문제)로 냅니다.
+        단어별 틀린 횟수는 `tmq_miss_v1` 에 따로 쌓아 정답을 맞혀도 이력이 남습니다.
+        (index.html ?v=57 · APP_VER v57 · hotcho_modes.js·css?v=57)
  */
-const CACHE = 'toeic-bts-v56';
+const CACHE = 'toeic-bts-v57';
 const SHELL = [
   './',
   './index.html',

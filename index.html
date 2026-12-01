@@ -976,7 +976,7 @@ body{padding-top:calc(54px + env(safe-area-inset-top))}
 .hc-tab:active{transform:scale(.98)}
 @media(min-width:640px){#hcBar .hc-bar-in{max-width:600px}}
 </style>
-<link rel="stylesheet" href="hotcho_modes.css?v=56">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
+<link rel="stylesheet" href="hotcho_modes.css?v=57">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
 </head>
 <body>
 <nav id="hcBar" aria-label="핫초 모드 전환">
@@ -1806,7 +1806,24 @@ var WORDS = [
 {d:19,w:"promptly",p:"프롬프트리",pos:"부사",m:"즉시, 신속하게",s:"챗GPT 프롬프트(prompt)에 엔터 치면 -ly 달고 0.1초 만에 즉시, 신속하게 답이 튀어나온다!",c:"respond promptly (신속하게 응답하다)"},
 {d:19,w:"transaction",p:"트랜잭션",pos:"명사",m:"거래, 매매",s:"트럭(tran)에 잭(jack)이 물건 싣고 돈 주고받는 모든 거래 한 건!",c:"financial transaction (금융 거래)"},
 {d:19,w:"warranty",p:"워런티",pos:"명사",m:"품질 보증(서)",s:"고장 나면 '워런(우린) 티 안 나게 공짜로 고쳐 줄게!' 약속해 주는 품질 보증서!",c:"under warranty (보증 기간 내에)"},
-{d:19,w:"relocate",p:"릴로케이트",pos:"동사",m:"이전하다, 옮기다",s:"리(re: 다시) + 로케이션(location: 위치) → 사무실 위치를 다시 잡아 이전하다!",c:"relocate to Seoul (서울로 이전하다)"}
+{d:19,w:"relocate",p:"릴로케이트",pos:"동사",m:"이전하다, 옮기다",s:"리(re: 다시) + 로케이션(location: 위치) → 사무실 위치를 다시 잡아 이전하다!",c:"relocate to Seoul (서울로 이전하다)"},
+
+/* --- 매일 18:00 발송분 (Day 20 · 2026-12-01) — 초희가 12/1부터 '매일 새 단어 15개'로 새로 시작한 시즌2 Day 1 --- */
+{d:20,w:"adjust",p:"어저스트",pos:"동사",m:"조정하다, 맞추다",s:"옷이 조금 클 때 \"어, 저스트(딱) 맞네!\" 하고 허리끈을 당겨 '조정'해요.",c:"adjust the schedule (일정을 조정하다)"},
+{d:20,w:"assume",p:"어슘",pos:"동사",m:"가정하다, (책임을) 맡다",s:"회의에서 \"어~ 숨만 쉬어도 다 안다\"며 결과를 미리 '가정'해 버리는 상사. assume!",c:"assume responsibility (책임을 맡다)"},
+{d:20,w:"appoint",p:"어포인트",pos:"동사",m:"임명하다, 지명하다",s:"손가락으로(point) 딱 짚어 \"너!\" 하고 '임명'하는 순간 — appoint.",c:"appoint a new manager (새 관리자를 임명하다)"},
+{d:20,w:"retain",p:"리테인",pos:"동사",m:"유지하다, 보유하다",s:"리(re: 계속) + 테인(tain: 잡다) → 손에 계속 잡고 놓지 않아 '유지'해요. 단골 고객 붙잡기 '리텐션'!",c:"retain customers (고객을 계속 붙잡아 두다)"},
+{d:20,w:"proceed",p:"프로시드",pos:"동사",m:"진행하다, 나아가다",s:"프로(pro)는 앞으로! 씨드(seed)를 심고 쭉 앞으로 '진행' — 회의에서 \"프로시드(진행해 주세요)\".",c:"proceed with the plan (계획을 진행하다)"},
+{d:20,w:"agenda",p:"어젠다",pos:"명사",m:"안건, 의제",s:"회의 전에 \"어, 젠다(다음엔 다) 뭐 하지?\" 하고 종이에 적어 둔 목록이 '안건'.",c:"on the agenda (안건에 올라 있는)"},
+{d:20,w:"allowance",p:"얼라언스",pos:"명사",m:"수당, 용돈",s:"얼라(아이)에게 달마다 쥐여 주는 용돈처럼, 회사가 월급에 얹어 주는 '수당'.",c:"a travel allowance (여비 수당)"},
+{d:20,w:"appliance",p:"어플라이언스",pos:"명사",m:"가전제품",s:"어플(app)처럼 똑똑해진 냉장고·세탁기 — 집안 '가전제품'은 이제 다 스마트!",c:"household appliances (가전제품)"},
+{d:20,w:"shipment",p:"쉬프먼트",pos:"명사",m:"배송(품), 선적",s:"배(ship)에 실어 '쉽~' 하고 내보내는 순간 — 도착만 기다리는 '배송품'.",c:"a shipment delay (배송 지연)"},
+{d:20,w:"accessible",p:"액세서블",pos:"형용사",m:"접근 가능한, 이용하기 쉬운",s:"액세스(access: 접근) + able(가능) → 문턱 없이 누구나 들어갈 수 있는 '접근 가능한'.",c:"accessible to the public (일반인이 이용할 수 있는)"},
+{d:20,w:"ambiguous",p:"앰비규어스",pos:"형용사",m:"모호한, 애매한",s:"\"앰(암)\" 하고 \"비규(비슷)\"한 말만 늘어놓으면 뜻이 '모호한' 답변이 돼요.",c:"an ambiguous answer (모호한 대답)"},
+{d:20,w:"durable",p:"듀러블",pos:"형용사",m:"내구성 있는, 오래가는",s:"듀(두) 번 + 러블(사랑)해도 안 닳는 물건 — '오래가는, 튼튼한' 내구재!",c:"durable goods (내구재)"},
+{d:20,w:"vacant",p:"베이컨트",pos:"형용사",m:"비어 있는, 공석의",s:"베이컨이 다 떨어져 텅 빈 냉장고처럼, 아무도 없는 '빈자리·공석'.",c:"a vacant position (공석, 빈자리)"},
+{d:20,w:"approximately",p:"어프록시멋리",pos:"부사",m:"대략, 약",s:"어프로(가까이) + 크시멋리 → 딱 맞지는 않지만 '가까이쯤' = 대략. 약속 시간에 자주 쓰는 말!",c:"approximately 30 minutes (약 30분)"},
+{d:20,w:"occasionally",p:"어케이저널리",pos:"부사",m:"때때로, 가끔",s:"\"오케이, 저녁에(저널리)\" 한 번씩 들르는 단골집 — '가끔, 때때로'.",c:"occasionally visit (가끔 방문하다)"}
 ];
 </script>
 <script>
@@ -2011,7 +2028,10 @@ var GRAMMAR = [
 {tag:"be + p.p. + [ ] = 부사",q:"Customer inquiries should be answered ___ by the support team.",opts:["prompt","promptly","promptness","prompted"],a:1,
  tip:"should be answered(be + p.p.) 뒤에서 동작을 꾸며 주는 <b>-ly</b> 부사 자리! prompt는 형용사, promptness는 명사, prompted는 p.p.라 자리가 안 맞아요. 정답은 <b>promptly</b>!"},
 {tag:"[ ] + 명사 = 형용사",q:"The manager warned that ___ spending could hurt the quarterly budget.",opts:["excess","excessively","excessive","exceed"],a:2,
- tip:"[빈칸] + spending(명사) 구조라 명사 앞을 꾸며 주는 형용사(-ive) 자리! excess는 명사, excessively는 부사, exceed는 동사라 자리가 안 맞아요. 정답은 <b>excessive</b>!"}
+ tip:"[빈칸] + spending(명사) 구조라 명사 앞을 꾸며 주는 형용사(-ive) 자리! excess는 명사, excessively는 부사, exceed는 동사라 자리가 안 맞아요. 정답은 <b>excessive</b>!"},
+/* --- 12/1(화) 오늘의 Part 5 (짧은 버전) --- */
+{tag:"must + [ ] = 동사원형",q:"All employees must ___ their schedules by Friday.",opts:["adjust","adjusted","adjustment","adjustably"],a:0,
+ tip:"must 다음은 동사원형 자리! adjusted는 과거형·p.p., adjustment는 명사, adjustably는 부사라 자리가 안 맞아요. 정답은 <b>adjust</b>. 오늘 외운 adjust 그대로! (12/1 Part 5)"}
 ];
 
 /* ============================================================
@@ -2976,7 +2996,10 @@ var SENSE = [
  tip:"영어로는 prisoner(죄수) + dilemma(딜레마). 동네 가게들의 무리한 할인 경쟁(치킨게임)부터 지자체 중복 사업, 교통체증까지 뉴스 속 갈등의 절반이 이 구조예요. 두 도둑이 '나만 입 열면 풀려나고, 같이 버티면 조금만 사는데...' 하다가 결국 둘 다 자백해 같이 감옥 가는 썰! (11/29 상식 한 조각)"},
 {st:3,term:"앵커링 효과",k:"d2t",line:"처음 본 숫자나 기준(닻·Anchor)에 생각이 묶여, 이후 판단까지 그 숫자에 끌려가는 심리 현상.",
  q:"처음 본 숫자나 기준에 생각이 닻처럼 묶여 이후 판단까지 끌려가는 심리 현상을 무엇이라고 할까요?",opts:["앵커링 효과(Anchoring Effect)","피그말리온 효과","확증편향","죄수의 딜레마"],a:0,
- tip:"영어로는 anchor(닻) + ing. 정가 10만원에 5만원 '반값 세일'이 싸 보이거나, 협상에서 상대가 먼저 부른 높은 값에 내 제안이 끌려가요. 예산·계약 기사에서 '처음 제시된 숫자가 기준이 된다'는 대목을 읽는 눈! (11/30 상식 한 조각)"}
+ tip:"영어로는 anchor(닻) + ing. 정가 10만원에 5만원 '반값 세일'이 싸 보이거나, 협상에서 상대가 먼저 부른 높은 값에 내 제안이 끌려가요. 예산·계약 기사에서 '처음 제시된 숫자가 기준이 된다'는 대목을 읽는 눈! (11/30 상식 한 조각)"},
+{st:3,term:"넛지",k:"d2t",line:"강요하지 않고 선택지의 구조만 살짝 바꿔 더 나은 쪽으로 움직이게 하는 부드러운 개입. 구내식당 과일을 눈높이에 두는 것처럼 '기본값' 설계가 핵심.",
+ q:"강요하지 않고 선택의 틀만 살짝 바꿔 더 나은 선택을 하도록 이끄는 부드러운 개입을 무엇이라고 할까요?",opts:["넛지(Nudge)","프레이밍 효과","앵커링 효과","도덕적 해이"],a:0,
+ tip:"영어 nudge는 '팔꿈치로 살짝 치다'. 구내식당에서 과일을 눈높이에 두면 다들 과일을 집게 돼요 — 강요 없이 '기본값'을 바꾸는 것! 기사에 '정책 넛지'가 나오면 선택 구조를 어떻게 설계했는지 보라는 신호예요. (12/1 상식 한 조각)"}
 ];
 
 /* ============================================================
@@ -3033,7 +3056,7 @@ var CATS = [
 var THEME_BY_DAY = {
   10:"👥 인사·채용", 11:"💰 재무·회계", 12:"📑 계약·법무", 13:"📣 마케팅·영업",
   14:"📦 물류·생산", 15:"💻 IT·기술", 16:"🗓️ 회의·일정", 17:"🏢 시설·안전", 18:"🗂️ 사무·일상",
-  19:"🛎️ 고객·거래"
+  19:"🛎️ 고객·거래", 20:"🚀 새 출발"
 };
 
 var STAGE_DEFS = {
@@ -3050,7 +3073,8 @@ var STAGE_DEFS = {
     {n:10,name:"🗓️ 회의·일정",sub:"Day 16 · A to Z 안건·일정·조율",days:[16]},
     {n:11,name:"🏢 시설·안전",sub:"Day 17 · A to Z 보수·위험·대피",days:[17]},
     {n:12,name:"🗂️ 사무·일상",sub:"Day 18 · A to Z 문서·요약·절차",days:[18]},
-    {n:13,name:"🛎️ 고객·거래",sub:"Day 19 · A to Z 문의·보증·이전",days:[19]}
+    {n:13,name:"🛎️ 고객·거래",sub:"Day 19 · A to Z 문의·보증·이전",days:[19]},
+    {n:14,name:"🚀 새 출발",sub:"Day 20 · 12/1 시즌2 첫 회차 15단어",days:[20]}
   ],
   listening:[
     {n:1,name:"Part 1 사진 묘사",sub:"문장 듣고 상황 고르기",p:1},
@@ -3091,10 +3115,11 @@ var TODAY_WORD_DEF = (function(){
   var now = new Date();
   var isToday = (dt.getFullYear()===now.getFullYear() && dt.getMonth()===now.getMonth() && dt.getDate()===now.getDate());
   var md = (dt.getMonth()+1) + "/" + dt.getDate();
+  var isSeason2 = (maxD >= 20);          /* Day 20(2026-12-01)부터 '매일 새 단어 15개' 시즌2 */
   return {
     n:0,
     name:"오늘의 단어 (Day " + maxD + ")",
-    sub:(isToday ? "오늘 발송" : md + " 발송") + " · 3초 썰 + 짝꿍",
+    sub:(isSeason2 ? (md + " 새 출발") : (md + " 발송 · 3초 썰 + 짝꿍")),
     days:[maxD],
     today:true,
     day:maxD,
@@ -3327,6 +3352,8 @@ var SENSE_YT = {
 /* ---------------- 저장소 ---------------- */
 var LS_STATS="tmq_stats_v1", LS_WRONG="tmq_wrong_v1", LS_SOUND="tmq_sound_v1", LS_DECK="tmq_btsdeck_v1";
 var LS_SUBJ="tmq_subj_stats_v1";
+/* 단어별 '틀린 횟수' 장부 — 오답 노트(wrong)는 정답을 맞히면 지워지므로, 오답 섞기용 이력은 따로 쌓아 둡니다 */
+var LS_MISS="tmq_miss_v1";
 function load(k,d){ try{ var v=localStorage.getItem(k); return v?JSON.parse(v):d; }catch(e){ return d; } }
 function save(k,v){ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} }
 var stats = load(LS_STATS,{}) || {};
@@ -3334,6 +3361,24 @@ var wrong = load(LS_WRONG,{}) || {};
 var soundOn = load(LS_SOUND,true)!==false;
 var deck = load(LS_DECK,{}) || {};
 var subjStats = load(LS_SUBJ,null);
+var missMap = load(LS_MISS,{}) || {};
+if(typeof missMap!=="object") missMap={};
+function bumpMiss(word){
+  if(!word) return;
+  missMap[word]=(missMap[word]||0)+1;
+  if(missMap[word]>99) missMap[word]=99;
+  save(LS_MISS,missMap);
+}
+/* 이 기능이 생기기 전에 쌓인 오답 노트(wrong)의 단어도 '틀린 이력'으로 한 번 옮겨 둡니다 */
+(function seedMissFromWrong(){
+  var ch=false, k, wd;
+  for(k in wrong){
+    if(!wrong[k] || k.indexOf("w:")!==0) continue;
+    wd=k.slice(2);
+    if(!missMap[wd]){ missMap[wd]=1; ch=true; }
+  }
+  if(ch) save(LS_MISS,missMap);
+})();
 var LS_SEEN="tmq_seen_v1";
 var seenMap = load(LS_SEEN,{}) || {};
 var ROUND_SIZE = 10;                          /* 한 라운드 = 10문제 */
@@ -3895,6 +3940,66 @@ function takeRound(catId, pool){
   return shuffle(picked.map(function(o){ return o.it; }));
 }
 
+/* ---------- ✨ 오늘의 단어 : 틀린 단어 섞기 (2026-12-01) ---------- */
+/* 최신 Day(오늘 회차) 단어와, 틀린 이력이 있는 기존 단어 후보를 나눕니다.
+   '틀린 이력' = ① missMap(단어별 틀린 횟수, 정답을 맞혀도 남는 기록) ② 지금 오답 노트에 있는 단어 */
+function todaySplit(){
+  var maxD = TODAY_WORD_DEF ? TODAY_WORD_DEF.day : 0;
+  var base=[], inBase={}, i, w;
+  for(i=0;i<WORDS.length;i++){
+    w=WORDS[i];
+    if(!w || w.d!==maxD || inBase[w.w]) continue;
+    inBase[w.w]=1; base.push(w);
+  }
+  var cand=[], seen={};
+  for(i=0;i<WORDS.length;i++){
+    w=WORDS[i];
+    if(!w || inBase[w.w] || seen[w.w]) continue;
+    var miss=missMap[w.w]||0, bad=(wrong["w:"+w.w]?1:0);
+    if(!miss && !bad) continue;
+    seen[w.w]=1;
+    /* 많이 틀린 단어일수록 잘 뽑히되, 가중치에 난수를 줘서 매일 같은 단어만 나오지 않게 */
+    cand.push({it:w, wgt:(1+miss*2+bad*4)*(0.35+Math.random())});
+  }
+  return {base:base, cand:cand};
+}
+/* 카드에 '오답 N개 섞기'로 보여 줄 문구 (후보가 5개 이하면 그만큼, 더 많으면 3~5개) */
+function reviewMixCount(){
+  var s=todaySplit();
+  return Math.min(5, s.cand.length);
+}
+function reviewMixLabel(){
+  var n=todaySplit().cand.length;
+  if(!n) return "";
+  return "오답 " + (n<=5 ? n+"개" : "3~5개") + " 섞기";
+}
+/* 틀린 이력 후보에서 3~5개를 가중치 추첨(중복 없이) */
+function pickReviewWords(cand){
+  var want = (cand.length<=5) ? cand.length : (3+Math.floor(Math.random()*3));
+  var pool=cand.slice(), out=[], n, i;
+  for(n=0;n<want && pool.length;n++){
+    var total=0, r, acc=0, idx=0;
+    for(i=0;i<pool.length;i++) total+=pool[i].wgt;
+    r=Math.random()*total;
+    for(i=0;i<pool.length;i++){ acc+=pool[i].wgt; if(r<=acc){ idx=i; break; } }
+    out.push(pool[idx].it); pool.splice(idx,1);
+  }
+  return out;
+}
+/* 오늘 단어 사이사이에 복습 단어를 고르게 끼워 넣기 (맨 앞은 오늘 단어) */
+function mixTodayWithReview(){
+  var s=todaySplit(), base=shuffle(s.base.slice()), rev=pickReviewWords(s.cand);
+  if(!rev.length || !base.length) return base;
+  var out=[], chunks=rev.length+1, ci=0, i;
+  for(i=0;i<base.length;i++){
+    out.push(base[i]);
+    var due=Math.floor((ci+1)*base.length/chunks);
+    if(ci<rev.length && (i+1)>=due && (i+1)<base.length){ out.push(rev[ci++]); }
+  }
+  while(ci<rev.length) out.push(rev[ci++]);
+  return out;
+}
+
 function renderStages(){
   var c=state.cat, defs=STAGE_DEFS[state.catId]||[];
   $("stageTitle").textContent=c.emoji+" "+c.name;
@@ -3908,7 +4013,9 @@ function renderStages(){
       +'<div class="s-row">'
         +'<div class="s-num">'+(d.today?'✨':d.n)+'</div>'
         +'<div class="s-t"><b>'+esc(d.name)+'</b><span>'+(d.today?'<i class="s-tdg">NEW</i> ':'')+esc(d.sub)+' · '+n+'개'
-          +(nn!==n ? (' · <i style="color:#fde68a;font-style:normal">새 '+nn+'</i>') : '')+'</span></div>'
+          +(nn!==n ? (' · <i style="color:#fde68a;font-style:normal">새 '+nn+'</i>') : '')
+          +((d.today && state.catId==="words") ? (reviewMixLabel() ? (' · <i style="color:#fde68a;font-style:normal">'+reviewMixLabel()+'</i>') : '') : '')
+          +'</span></div>'
         +'<div class="s-arrow">›</div>'
       +'</div>'
       +'<div class="s-btns">'
@@ -4162,10 +4269,14 @@ function startRoundBattle(catId, stageN){
   }
   if(!pool.length){ toast("이 단계 문제는 준비 중이에요"); return; }
   var full = st ? pool.length : pool.length;
-  var round = takeRound(catId, pool);
+  var isTodayStage = !!(st && (st.today || st.n===0));
+  /* ✨ 오늘의 단어(잡으러 가기) — 오늘 15개에 틀린 이력 단어 3~5개를 사이사이 섞어 한 라운드에 다 돌립니다 */
+  var round = (catId==="words" && isTodayStage) ? mixTodayWithReview() : takeRound(catId, pool);
+  if(!round.length){ toast("이 단계 문제는 준비 중이에요"); return; }
   var label = st ? (cat.emoji+" "+st.name) : (cat.emoji+" "+cat.name+" · 전체");
-  startBattleForPool(catId, catId, cat, round, label, 3);
+  startBattleForPool(catId, catId, cat, round, label, isTodayStage ? 4 : 3, isTodayStage);
   var b=state.battle; if(!b) return;
+  /* 오늘의 단어는 ordered=true 로 넘겨 섞은 순서 그대로 출제합니다 */
   b.round = {catId:catId, stageN:(st?st.n:null), size:round.length, total:full, newLeft:newCountOf(catId, pool)};
   $("battleMode").textContent = label + " · 라운드";
   paintHp();
@@ -4417,6 +4528,8 @@ function onWrong(q, idx){
   var b=state.battle;
   recordSubject(q,false);
   b.combo=0;
+  /* 단어를 틀렸으면 '틀린 이력'에 횟수를 쌓는다 — 오늘의 단어 라운드에서 다시 만나게 */
+  if(q.key && q.key.indexOf("w:")===0) bumpMiss(q.key.slice(2));
   if(!wrong[q.key]){
     wrong[q.key]={key:q.key, mode:q.mode, label:q.label, kw:(q.kw||""), at:Date.now(), tries:1};
   } else {
@@ -4531,7 +4644,7 @@ function finishBattle(ranOut){
     : (reviewClear ? "오답 청산 완료! 💜" : (b.round ? (total+"문제 라운드 완료!") : (ranOut?"오늘은 여기까지":"조금만 더!")));
   var note="";
   if(perfect) note="완벽해요. 이 정도면 초희 토익 800 보인다!";
-  else if(b.round) note="이번 라운드 정답률 "+acc+"%. 다음 10문제로 이어서 가면 아직 안 본 문제부터 나와요.";
+  else if(b.round) note="이번 라운드 정답률 "+acc+"%. "+(b.round.size===10?"다음 10문제":"다음 라운드")+"로 이어서 가면 아직 안 본 문제부터 나와요.";
   else if(b.caught>=b.target) note="BTS "+b.caught+"명이 내 편이 됐어요. 도감도 확인해 봐 💜";
   else if(reviewClear) note="틀린 문제를 다 지웠어요. 오답 노트가 비었어요!";
   else if(b.asked>=40) note="오늘은 여기까지. 조금씩 쌓이면 돼요.";
@@ -4542,7 +4655,7 @@ function finishBattle(ranOut){
   if(b.round){
     var rr=b.round, rnb="";
     var key=rr.catId+":"+rr.stageN;
-    rnb+='<button class="cta next" type="button" data-roundnext="'+key+'">➡️ 다음 10문제 이어서</button>';
+    rnb+='<button class="cta next" type="button" data-roundnext="'+key+'">➡️ 다음 '+(rr.size||10)+'문제 이어서</button>';
     if(rr.stageN!==null && rr.stageN!==undefined && (rr.catId==="words" || rr.catId==="listening")){
       var nds=STAGE_DEFS[rr.catId]||[], nxt=null;
       if(rr.stageN>0){ for(var di=0;di<nds.length;di++){ if(nds[di].n===rr.stageN+1) nxt=nds[di]; } }
@@ -4550,7 +4663,7 @@ function finishBattle(ranOut){
       rnb+='<button class="cta ghost mini2" type="button" data-go="stages">📚 단계 목록으로</button>';
     }
     $("resNextBox").innerHTML='<div class="res-next">'+rnb+'</div>';
-    $("resAgain").textContent="🔁 다음 10문제";
+    $("resAgain").textContent="🔁 다음 "+(rr.size||10)+"문제";
   }
 
   /* 📝 강의별 퀴즈 · 단계 완주 → '다음 강/다음 단계로 넘어가기' */
@@ -5404,7 +5517,7 @@ var rsRafId=0, rsLineEls=[], rsBarIdx=-2;
     직접 움직이면 '내가 옮긴 위치'를 정확히 알 수 있어 오판이 없습니다.) */
 var rsScrollRAF=0, rsScrollFrom=0, rsScrollTo=-1, rsScrollT0=0, rsScrollDur=0, rsScrollCheck=0;
 var rsTouchY=0, rsTouchTop=0;
-var APP_VER="v56";
+var APP_VER="v57";
 
 function rsBodyEl(){ return $("rsBody"); }
 function rsOpenState(){ return document.body.classList.contains("script-on"); }
@@ -6042,7 +6155,7 @@ show("home");
 })();
 </script>
 <script src="fridge_engine.js"></script>
-<script src="hotcho_modes.js?v=56"></script>
+<script src="hotcho_modes.js?v=57"></script>
 <script>
 /* ================= 📅 주간 공부 스케줄 (2026-11-25 시작) =================
    초희 지시(11/24): "똑똑핫초에는 낼부터 공부 시작으로 잡고 상단에 스케쥴 주간으로 넣어줘 공부하면 체크할게."
