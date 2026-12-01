@@ -8,6 +8,20 @@
 - 구조: `index.html` (앱 전체), `members/` (BTS 7인 대표 사진), `manifest.webmanifest`, `sw.js`, 아이콘
 - 원본: `work/toeic_monster_quiz.html` (이 저장소의 `index.html`과 동일하게 유지 — **배포되지 않는 사본**이라 앱 수정은 `index.html`만 합니다)
 
+## 🎙 LC를 실제 남녀 원어민 목소리로 — 미리 만든 MP3 91개 (v60, 2026-12-01)
+
+v59에서 성별 판별을 고쳐도, 안드로이드 폰의 `speechSynthesis`는 기기에 깔린 음성 목록에 따라 **모든 문제가 한 여성 목소리로만** 나오는 일이 남습니다. 그래서 기기 음성에 기대지 않고, **미리 만든 실제 미국 남·여 원어민 MP3**를 앱에 넣고 그 파일을 재생하도록 바꿨습니다.
+
+- **음성**: 남자 `en-US-GuyNeural` · 여자 `en-US-JennyNeural` (edge_tts). 남자 음성으로 브리핑되던 `en-US-AndrewNeural`은 이 edge_tts(7.3.1)에서 매번 `NoAudioReceived` 로 실패해 브리핑 그대로 `GuyNeural`을 썼습니다.
+- **분량**: LC 76문제 → 문장 89개 → **MP3 91개 · 1.99MB**(`audio/lc/`). 문장 하나가 11~60KB라 저장소·Pages에 부담이 없습니다.
+- **이름 규칙**: `{m|f}_{djb2 해시}.mp3` — 문장과 화자로 파일 이름을 정해서 **문제 순서를 바꿔도 같은 문장은 같은 파일**을 그대로 씁니다. `index.html`의 `lcHash()`/`lcUrl()`과 생성기가 같은 식을 씁니다.
+- **다시 만들기**: `python3 scripts/gen_lc_audio.py` (없는 것만) · `--force`(전부). 스크립트가 `index.html`의 `LISTEN` 배열을 esprima로 읽어 화자별 문장을 뽑고, 실패는 3번까지 다시 시도한 뒤 크기·MP3 헤더까지 검사해 `audio/lc/manifest.json`에 남깁니다.
+- **재생**: `new Audio(url)` — Part 1·2·4는 한 파일, **Part 3 대화는 대사별 MP3를 `onended` + 250ms 간격**으로 이어 재생합니다. 다시 듣기·다음 문제·화면 이동·앱 전환(visibilitychange) 때 `stopLcAudio()`가 재생 중인 `Audio`를 즉시 `pause()`하고 대기 타이머를 지워 소리가 겹치지 않습니다.
+- **속도 버튼**(0.85/1.0/1.15x)은 `audio.playbackRate`로 그대로 적용되고, **🎙 남/녀 버튼**은 `test_male.mp3` → `test_female.mp3`를 순서대로 들려줍니다.
+- **폴백**: MP3가 없거나 네트워크가 막혀 `error`/`play()` 거부가 나면 **그때만** 기존 `speechSynthesis`로 남은 대사를 읽습니다(v59의 성별·피치 로직 그대로).
+- `sw.js` 캐시 `toeic-bts-v60`(skipWaiting·clients.claim 그대로), `APP_VER="v60"`, `hotcho_modes.js·css?v=60`.
+- **검증**: esprima 문법 검사 · `scripts/check_data.py` · `test_today_mix.py` · `test_week_schedule.py` 통과. 라이브 페이지에서 앱이 계산한 MP3 URL 91개가 생성 파일 목록과 **SHA-256까지 일치**, Part 1·3·5 재생과 대화 이어 재생·다시 듣기·속도·🎙 남/녀 모두 확인, 콘솔 에러 0건.
+
 ## 🎙 영어 듣기 '남자 목소리가 여자 같다' 수리 — 남자 음성 판별 + 남/녀 미리 듣기 (v59, 2026-12-01)
 
 초희 피드백: *"듣기 문제에서 남자 목소리가 여자 같다."* — 원인은 음성 고르는 함수가 Android Chrome(Google TTS)의 음성 이름을 하나도 못 알아본 것이었습니다. 그래서 늘 기본 영어 음성(여성인 `Google US English`)으로 떨어졌고, 그 위에 pitch 0.82만 살짝 걸려 여자 목소리 그대로 들렸습니다.
