@@ -121,7 +121,7 @@ ctx = quickjs.Context()
 ctx.eval(STUB)
 ctx.eval(block)
 
-for eid in ["hcGrSync", "hcGrDate", "hcGrWeek", "hcGrBadges", "hcGrList", "hcGrCnt", "hcGr1", "hcGr2", "hcGr3"]:
+for eid in ["hcGrSync", "hcGrHint", "hcGrDate", "hcGrWeek", "hcGrBadges", "hcGrList", "hcGrCnt", "hcGr1", "hcGr2", "hcGr3"]:
     ctx.eval("mk('%s')" % eid)
 
 
@@ -169,6 +169,7 @@ check(js("grStreak()") == 4, "오늘 저장하면 연속 4일")
 check(js("TOASTS[TOASTS.length-1]") == "2줄 저장했어 — 한 줄 더 채우면 더 좋아 🙏", "2줄 저장 안내 문구")
 check(js("EL.hcGrSync.textContent") == "📱 기기 저장", "서버 404 → 배지 '📱 기기 저장'")
 check(js("SB_READY") == False, "404 를 만나면 다시 두드리지 않음(SB_READY=false)")
+check(js("EL.hcGrHint.hidden") == False and "supabase_gratitude.sql" in js("EL.hcGrHint.textContent"), "표가 없으면 버튼 밑에 SQL 한 번 실행 안내")
 check(js("FETCH_CALLS.length") >= 1, "서버로 한 번은 올려 봄")
 
 # ---------------------------------------------------------------- 4) 빈 저장 막기
@@ -213,6 +214,7 @@ body = json.loads(json.loads(js("JSON.stringify(FETCH_CALLS[FETCH_CALLS.length-1
 check(body[0]["entry_date"] == "2026-12-02", "서버로 보내는 열쇠(entry_date) = 오늘")
 check(body[0]["items"] == ["찬우가 먼저 안아 줬다", "", "창가의 오후 햇살"], "서버로 보내는 items = 세 줄 그대로")
 check("on_conflict=entry_date" in js("FETCH_CALLS[FETCH_CALLS.length-1].url"), "같은 날 다시 저장하면 덮어쓰는 upsert 주소")
+check(js("EL.hcGrHint.hidden") == True, "연동이 끝나면 안내 줄은 사라짐")
 
 print()
 if errors:

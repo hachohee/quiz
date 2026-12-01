@@ -2946,6 +2946,20 @@
     el.textContent = st.txt;
     el.className = 'hc-tiny hc-gr-sync ' + st.cls;
     try { el.title = st.tip; } catch (e) {}
+    /* 툴팁은 폰에서 안 보이니, 손이 필요한 경우만 버튼 밑에 한 줄로 안내한다 */
+    var hint = $('hcGrHint');
+    if (hint) {
+      if (!SB_READY) {
+        hint.textContent = '☁️ 서버 표가 아직 없어요 — Supabase SQL Editor 에서 supabase_gratitude.sql 을 한 번 실행하면 노션 연동이 시작돼요.';
+        hint.hidden = false;
+      } else if ((S.gratitude.queue || []).length) {
+        hint.textContent = '☁️ 아직 서버에 못 올렸어요. 인터넷이 되면 자동으로 다시 올려요.';
+        hint.hidden = false;
+      } else {
+        hint.textContent = '';
+        hint.hidden = true;
+      }
+    }
   }
 
   function sbReq(path, opts) {
@@ -3276,6 +3290,7 @@
       '<div class="hc-row" style="margin-top:10px">' +
       '<button type="button" class="hc-btn primary" data-act="gr-save">🙏 오늘 감사 저장</button>' +
       '<button type="button" class="hc-btn ghost" data-act="gr-sync">☁️ 연동 다시 시도</button></div>' +
+      '<p class="hc-gr-hint" id="hcGrHint" hidden></p>' +
       '<p class="hc-note">1개만 적어도 저장돼요(3개 권장) · 이 폰에 먼저 저장되고, 서버에 올라가면 밤 11:50 노션 1분 일지가 오늘 감사일기를 함께 적어요</p>' +
       '</section>' +
       '<section class="hc-card">' +
