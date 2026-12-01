@@ -8,6 +8,18 @@
 - 구조: `index.html` (앱 전체), `members/` (BTS 7인 대표 사진), `manifest.webmanifest`, `sw.js`, 아이콘
 - 원본: `work/toeic_monster_quiz.html` (이 저장소의 `index.html`과 동일하게 유지 — **배포되지 않는 사본**이라 앱 수정은 `index.html`만 합니다)
 
+## 🎙 영어 듣기 '남자 목소리가 여자 같다' 수리 — 남자 음성 판별 + 남/녀 미리 듣기 (v59, 2026-12-01)
+
+초희 피드백: *"듣기 문제에서 남자 목소리가 여자 같다."* — 원인은 음성 고르는 함수가 Android Chrome(Google TTS)의 음성 이름을 하나도 못 알아본 것이었습니다. 그래서 늘 기본 영어 음성(여성인 `Google US English`)으로 떨어졌고, 그 위에 pitch 0.82만 살짝 걸려 여자 목소리 그대로 들렸습니다.
+
+- **성별 판별 확장**: `name` 뿐 아니라 `voiceURI` 까지 보고 판단합니다. Android Google TTS 보이스 코드 `tpd·iom·iol·rjs·gbd` = 남성, `sfg·tpf·iog·fis` = 여성, Windows/macOS/Edge/iOS 남성 이름(`david·mark·guy·daniel·alex·fred·aaron·arthur·oliver·george·ryan·andrew·brian·christopher·eric·roger·steffan·liam·james·thomas` 등)도 함께 잡습니다. `female` 속 `male`, `woman` 속 `man` 은 앞뒤 글자 경계를 따져 걸러 냅니다.
+- **음성 목록 갱신**: `onvoiceschanged`(및 `addEventListener`)에서 `VOICES` 를 실제로 다시 받고, 첫 터치 뒤 늦게 도착하는 목록을 위해 0.3초·1.2초에 한 번 더 수집합니다.
+- **Part 3 대화**: `Man`/`M` 은 남자, `Woman`/`W` 는 여자로 확실히 갈립니다(이전엔 `Man` 이 `who==="MAN"` 이 되어 남자 분기를 그냥 지나쳤습니다).
+- **pitch**: 남자 전용 음성이 잡히면 **0.85**(자연스럽게), 다른 음성 폴백이면 **0.68**, 여성 음성밖에 없으면 **0.62**(확실히 굵게) · 여자는 1.18. 남성 전용 음성이 없을 때는 여성과 **다른 인덱스의 영어 음성**을 골라 음색도 갈라 둡니다.
+- **Part 1 상황 묘사**는 남자 내레이터 고정, **Part 2 질문-응답·Part 4 안내 방송**은 남/여 교대(문제 번호 홀짝)로 읽어 실제 시험처럼 섞입니다.
+- **🎙 남/녀 버튼** 추가 — 같은 문장을 `Man:`(낮게) → `Woman:`(높게) 이어 들려줘, 이 폰에 남자 음성이 있는지·얼마나 갈리는지 바로 확인할 수 있습니다.
+- `sw.js` 캐시 `toeic-bts-v59`, `APP_VER="v59"`, `hotcho_modes.js·css?v=59`.
+
 ## 🔥 12/1 2차 추가 세트 — '오늘의 단어 (Day 21)' 15개 (v58, 2026-12-01)
 
 초희 지시(12/1 15:50): *"또줘 또할게"* — Day 20 열다섯 개를 다 끝내고 한 세트 더 요청해 바로 올린 두 번째 회차입니다.

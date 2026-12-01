@@ -121,8 +121,18 @@
         '오늘의 단어 (Day 21)' 카드가 `12/1 추가 세트 · 15개`로 보이고, 같은 날 두 회차(Day 20·21)는
         날짜가 겹치도록 보정(EXTRA 표) — Day 1=11/12 계산으로 생기는 하루 밀림을 막습니다.
         (index.html ?v=58 · APP_VER v58 · hotcho_modes.js·css?v=58)
+   v59: 🎙 영어 듣기 '남자 목소리' 수리 — Android Google TTS 음성 이름(en-us-x-tpd-local·iom·iol·
+        en-gb-x-rjs·gbd = 남성, sfg·tpf·iog·fis = 여성)까지 알아보고 name뿐 아니라 voiceURI 로도
+        성별을 판별합니다(이전엔 남성 정규식이 Android 음성을 못 잡아 기본 여성 음성으로 떨어졌음).
+        - onvoiceschanged 에서 VOICES 를 실제로 갱신, 첫 터치 뒤 늦게 오는 음성 목록도 0.3·1.2초에 재수집.
+        - Part 3 대화 Man/M 은 남자, Woman/W 는 여자로 확실히 구분(pitch: 전용 남성 음성 0.85 ·
+          다른 음성 폴백 0.68 · 여성 음성뿐이면 0.62, 여자는 1.18).
+        - 남성 전용 음성이 없으면 여성과 '다른' 영어 음성을 골라 음색도 갈라 둠.
+        - Part 1 상황 묘사는 남자 내레이터, Part 2 질문-응답·Part 4 안내 방송은 남/여 교대로.
+        - 🎙 남/녀 버튼 — 같은 문장을 Man(낮게)·Woman(높게) 나란히 들려줘 이 기기 목소리를 바로 확인.
+        (index.html ?v=59 · APP_VER v59 · hotcho_modes.js·css?v=59)
  */
-const CACHE = 'toeic-bts-v58';
+const CACHE = 'toeic-bts-v59';
 const SHELL = [
   './',
   './index.html',
