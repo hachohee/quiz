@@ -3093,8 +3093,8 @@ var TODAY_WORD_DEF = (function(){
   var md = (dt.getMonth()+1) + "/" + dt.getDate();
   return {
     n:0,
-    name:"✨ 오늘의 단어 (Day " + maxD + ")",
-    sub:(isToday ? "오늘 발송" : md + " 발송") + " · " + cnt + "개 · 3초 썰 + 짝꿍",
+    name:"오늘의 단어 (Day " + maxD + ")",
+    sub:(isToday ? "오늘 발송" : md + " 발송") + " · 3초 썰 + 짝꿍",
     days:[maxD],
     today:true,
     day:maxD,
@@ -3102,7 +3102,7 @@ var TODAY_WORD_DEF = (function(){
     count:cnt
   };
 })();
-STAGE_DEFS.words.unshift(TODAY_WORD_DEF || {n:0,name:"✨ 오늘의 단어",sub:"최신 회차",days:[],today:true,day:0,count:0});
+STAGE_DEFS.words.unshift(TODAY_WORD_DEF || {n:0,name:"오늘의 단어",sub:"최신 회차",days:[],today:true,day:0,count:0});
 
 /* 전체 단어(중복 제외) 개수 — 홈 카드 설명·단계 목록 하단 안내에 같이 씁니다 */
 function wordUniqueCount(){
