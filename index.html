@@ -3582,21 +3582,28 @@ function speak(text, role){
     var u=new SpeechSynthesisUtterance(text);
     var r=(role==="male"||role==="female")?role:"";
     var info=pickVoiceInfo(r);
-    u.lang=(info.v&&info.v.lang)?info.v.lang:"en-US";
     u.rate=speechRate; u.volume=1;
     u.pitch=(typeof role==="number")?role:pitchFor(r,info);
-    if(info.v) u.voice=info.v;
+    applyVoice(u,info);
     if(window.speechSynthesis.speaking || window.speechSynthesis.pending) window.speechSynthesis.cancel();
     window.speechSynthesis.speak(u);
     return true;
   }catch(e){ return false; }
 }
+/* 음성 지정이 기기에서 거부되는 경우가 있어(일부 엔진) 실패해도 피치만으로라도 읽게 함 */
+function applyVoice(u, info){
+  try{ u.lang="en-US"; }catch(e){}
+  if(!info || !info.v) return;
+  try{ u.voice=info.v; }catch(e){}
+  try{ if(info.v.lang) u.lang=info.v.lang; }catch(e){}
+}
 /* Part 3 대화: Man/M는 남자 음성, Woman/W는 여자 음성으로 이어 읽기 */
 function speakLines(lines){
   if(!speechOK || !lines || !lines.length) return false;
-  try{
-    if(window.speechSynthesis.speaking || window.speechSynthesis.pending) window.speechSynthesis.cancel();
-    for(var i=0;i<lines.length;i++){
+  try{ if(window.speechSynthesis.speaking || window.speechSynthesis.pending) window.speechSynthesis.cancel(); }catch(e){}
+  var queued=0;
+  for(var i=0;i<lines.length;i++){
+    try{
       var raw=String(lines[i]), role="", txt=raw;
       var m=raw.match(/^\s*(M|W|Man|Woman|Male|Female)\s*[:\-]\s*/i);
       if(m){
@@ -3606,14 +3613,13 @@ function speakLines(lines){
       }
       var info=pickVoiceInfo(role);
       var u=new SpeechSynthesisUtterance(txt);
-      u.lang=(info.v&&info.v.lang)?info.v.lang:"en-US";
-      u.rate=speechRate; u.volume=1;
-      u.pitch=pitchFor(role,info);
-      if(info.v) u.voice=info.v;
+      u.rate=speechRate; u.volume=1; u.pitch=pitchFor(role,info);
+      applyVoice(u,info);
       window.speechSynthesis.speak(u);
-    }
-    return true;
-  }catch(e){ return false; }
+      queued++;
+    }catch(e){}
+  }
+  return queued>0;
 }
 try{
   if(speechOK){
@@ -5252,9 +5258,8 @@ if(bvt) bvt.addEventListener("click", function(){
     for(var i=0;i<2;i++){
       var info=pickVoiceInfo(roles[i]);
       var u=new SpeechSynthesisUtterance(tags[i]+text);
-      u.lang=(info.v&&info.v.lang)?info.v.lang:"en-US";
       u.rate=speechRate; u.volume=1; u.pitch=pitchFor(roles[i],info);
-      if(info.v) u.voice=info.v;
+      applyVoice(u,info);
       window.speechSynthesis.speak(u);
     }
     toast("남자 → 여자 순서로 들려줘요 🎙");
