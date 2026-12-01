@@ -976,7 +976,7 @@ body{padding-top:calc(54px + env(safe-area-inset-top))}
 .hc-tab:active{transform:scale(.98)}
 @media(min-width:640px){#hcBar .hc-bar-in{max-width:600px}}
 </style>
-<link rel="stylesheet" href="hotcho_modes.css?v=59">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
+<link rel="stylesheet" href="hotcho_modes.css?v=60">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
 </head>
 <body>
 <nav id="hcBar" aria-label="핫초 모드 전환">
@@ -3621,6 +3621,93 @@ function speakLines(lines){
   }
   return queued>0;
 }
+/* ============================================================
+   🎧 LC 실제 원어민 MP3 (v60)
+   Part 1~4는 speechSynthesis 대신 audio/lc/*.mp3 를 재생.
+   파일 이름 = {m|f}_{djb2 해시}.mp3 — scripts/gen_lc_audio.py 와 같은 규칙.
+   MP3 가 없거나 네트워크가 막혔을 때만 기기 음성(speechSynthesis)으로 폴백.
+   ============================================================ */
+var LC_AUDIO_BASE="audio/lc/";
+var lcSeq=0, lcAudio=null, lcTimer=null;
+function lcHash(s){
+  var h=5381,i,c;
+  for(i=0;i<s.length;i++){ c=s.charCodeAt(i); h=(((h*33)^c)>>>0); }
+  return h.toString(36);
+}
+function lcUrl(text, role){
+  return LC_AUDIO_BASE+(role==="female"?"f_":"m_")+lcHash(String(text||""))+".mp3";
+}
+function stopLcAudio(){
+  lcSeq++;
+  if(lcTimer){ clearTimeout(lcTimer); lcTimer=null; }
+  if(lcAudio){
+    try{ lcAudio.onended=null; lcAudio.onerror=null; lcAudio.pause(); lcAudio.currentTime=0; }catch(e){}
+    lcAudio=null;
+  }
+  try{ if(speechOK && (window.speechSynthesis.speaking || window.speechSynthesis.pending)) window.speechSynthesis.cancel(); }catch(e){}
+}
+/* MP3 를 못 틀 때만: 남은 대사를 기기 음성으로 (M:/W: 접두사를 붙여 성별 유지) */
+function lcFallback(rest, token){
+  if(token!==lcSeq || !rest || !rest.length) return;
+  var arr=[], k, r;
+  for(k=0;k<rest.length;k++){
+    r=rest[k];
+    if(!r || !r.text) continue;
+    arr.push((r.role==="female"?"W: ":"M: ")+r.text);
+  }
+  if(arr.length) speakLines(arr);
+}
+/* list = [{text, role}] 또는 [{url, text, role}] — 한 항목이 끝나면 250ms 쉬고 다음 */
+function playLcQueue(list){
+  stopLcAudio();
+  if(!list || !list.length) return false;
+  var token=lcSeq, i=0;
+  function step(){
+    if(token!==lcSeq) return;
+    if(i>=list.length){ lcAudio=null; return; }
+    var it=list[i++], a, failed=false;
+    var url=it.url || lcUrl(it.text, it.role);
+    function fail(){
+      if(token!==lcSeq || failed) return;
+      failed=true;
+      lcAudio=null;
+      lcFallback(list.slice(i-1), token);
+    }
+    try{ a=new Audio(url); }catch(e){ fail(); return; }
+    lcAudio=a;
+    try{ a.preload="auto"; a.playbackRate=speechRate||1; }catch(e){}
+    a.onended=function(){ if(token!==lcSeq) return; lcTimer=setTimeout(step,250); };
+    a.onerror=function(){ fail(); };
+    var pr=null;
+    try{ pr=a.play(); }catch(e){ fail(); return; }
+    if(pr && pr.catch) pr.catch(function(){ fail(); });
+  }
+  step();
+  return true;
+}
+/* 문제 하나를 재생 — Part 3 는 대사별 MP3 를 순서대로, 나머지는 한 파일 */
+function playLcQuestion(q){
+  if(!q) return false;
+  var list=[], i, raw, m, role, txt;
+  if(q.lines && q.lines.length){
+    for(i=0;i<q.lines.length;i++){
+      raw=String(q.lines[i]); role="male"; txt=raw;
+      m=raw.match(/^\s*(M|W|Man|Woman|Male|Female)\s*[:\-]\s*/i);
+      if(m){
+        var who=m[1].toUpperCase();
+        role=(who==="M"||who==="MAN"||who==="MALE")?"male":"female";
+        txt=raw.slice(m[0].length);
+      }
+      list.push({text:txt, role:role});
+    }
+    return playLcQueue(list);
+  }
+  if(q.speak){
+    role=(q.role==="male"||q.role==="female")?q.role:"female";
+    return playLcQueue([{text:String(q.speak), role:role}]);
+  }
+  return false;
+}
 try{
   if(speechOK){
     refreshVoices();
@@ -3635,6 +3722,7 @@ try{
 /* ---------------- 화면 ---------------- */
 var SCREENS=["home","stages","study","battle","result","studyroom","docs","radio"];
 function show(name){
+  stopLcAudio();
   for(var i=0;i<SCREENS.length;i++){
     var el=$("screen-"+SCREENS[i]);
     if(!el) continue;
@@ -4524,11 +4612,9 @@ function renderQuestion(q){
       +'<span class="key">'+LETTERS[i]+'</span><span class="otxt">'+esc(q.opts[i].t)+'</span></button>';
   }
   list.innerHTML=html;
+  stopLcAudio();
   if(audio){
-    var ok;
-    if(q.lines && q.lines.length) ok=speakLines(q.lines);
-    else ok=speak(q.speak, q.role);
-    if(!ok) revealText(true);
+    if(!playLcQuestion(q)) revealText(true);
   }
   try{ list.scrollIntoView({block:"nearest"}); }catch(e){}
 }
@@ -5144,10 +5230,7 @@ document.addEventListener("click", function(ev){
     var spb=document.querySelectorAll("#spdRow .spd");
     for(var si=0;si<spb.length;si++){ if(spb[si]===t) spb[si].classList.add("on"); else spb[si].classList.remove("on"); }
     var bb=state.battle;
-    if(bb&&bb.current){
-      if(bb.current.lines&&bb.current.lines.length) speakLines(bb.current.lines);
-      else if(bb.current.speak) speak(bb.current.speak, bb.current.role);
-    }
+    if(bb&&bb.current) playLcQuestion(bb.current);
     toast("속도 "+speechRate+"x");
     return;
   }
@@ -5237,33 +5320,21 @@ $("btnContinue").addEventListener("click", function(){ nextStep(); });
 $("btnReplay").addEventListener("click", function(){
   var b=state.battle;
   if(b&&b.current){
-    var ok;
-    if(b.current.lines&&b.current.lines.length) ok=speakLines(b.current.lines);
-    else ok=speak(b.current.speak, b.current.role);
-    if(!ok) revealText(true); else toast("다시 들려줄게요 🔊");
+    if(!playLcQuestion(b.current)) revealText(true); else toast("다시 들려줄게요 🔊");
   }
 });
 $("btnShowText").addEventListener("click", function(){ revealText(false); });
 /* 🎙 이 기기의 남자/여자 목소리를 나란히 들어 보기 — 같은 문장을 Man(낮게)·Woman(높게) */
 var bvt=$("btnVoiceTest");
 if(bvt) bvt.addEventListener("click", function(){
-  var b=state.battle; if(!b||!b.current||!speechOK) return;
-  var q=b.current;
-  var text=q.speak? String(q.speak) : String((q.lines||[]).join(" ")).replace(/(^|\s)(M|W|Man|Woman|Male|Female)\s*[:\-]\s*/gi,"$1");
-  text=text.replace(/\s+/g," ").trim();
-  if(!text){ toast("이 문제는 음성이 없어요"); return; }
-  try{
-    if(window.speechSynthesis.speaking || window.speechSynthesis.pending) window.speechSynthesis.cancel();
-    var roles=["male","female"], tags=["Man: ","Woman: "];
-    for(var i=0;i<2;i++){
-      var info=pickVoiceInfo(roles[i]);
-      var u=new SpeechSynthesisUtterance(tags[i]+text);
-      u.rate=speechRate; u.volume=1; u.pitch=pitchFor(roles[i],info);
-      applyVoice(u,info);
-      window.speechSynthesis.speak(u);
-    }
-    toast("남자 → 여자 순서로 들려줘요 🎙");
-  }catch(e){}
+  var b=state.battle; if(!b||!b.current) return;
+  /* 같은 문장을 실제 남성·여성 원어민 MP3 로 나란히 */
+  var text="Attention passengers. Flight 208 to Busan has been delayed due to heavy fog.";
+  playLcQueue([
+    {url:LC_AUDIO_BASE+"test_male.mp3", text:text, role:"male"},
+    {url:LC_AUDIO_BASE+"test_female.mp3", text:text, role:"female"}
+  ]);
+  toast("남자 → 여자 순서로 들려줘요 🎙");
 });
 $("battleQuit").addEventListener("click", function(){
   var b=state.battle;
@@ -5273,9 +5344,10 @@ $("battleQuit").addEventListener("click", function(){
     save(LS_STATS,stats); b.ended=true;
     if(b.lecQuiz){ markLecQuiz(b); }   /* 강의 퀴즈는 푼 만큼 진도로 남김 */
   }
+  stopLcAudio();
   renderHome(); show("home");
 });
-$("resAgain").addEventListener("click", function(){ restartBattle(); });
+$("resAgain").addEventListener("click", function(){ stopLcAudio(); restartBattle(); });
 $("resHome").addEventListener("click", function(){ renderHome(); show("home"); });
 
 document.addEventListener("keydown", function(ev){
@@ -5284,7 +5356,7 @@ document.addEventListener("keydown", function(ev){
   if($("screen-battle").classList.contains("on")){
     if(!b.locked && ev.key>="1" && ev.key<="4"){ chooseAnswer(parseInt(ev.key,10)-1); }
     else if(ev.key==="Enter" && !$("btnContinue").classList.contains("hidden")){ nextStep(); }
-    else if(ev.key===" " && b.current && b.current.speak){ ev.preventDefault(); speak(b.current.speak, b.current.role); }
+    else if(ev.key===" " && b.current && (b.current.speak || (b.current.lines&&b.current.lines.length))){ ev.preventDefault(); playLcQuestion(b.current); }
   }
 });
 
@@ -5293,7 +5365,7 @@ save(LS_STATS,stats); save(LS_WRONG,wrong); ensureSubj(); migrateSenseWrong(); b
 
 /* 날짜가 바뀐 채로 앱을 다시 열면 '오늘' 카운터·날짜 배지를 새로 고침 */
 document.addEventListener("visibilitychange", function(){
-  if(document.visibilityState!=="visible") return;
+  if(document.visibilityState!=="visible"){ stopLcAudio(); return; }
   var home=$("screen-home");
   if(home && home.classList.contains("on")) renderSubjReport();
 });
@@ -5635,7 +5707,7 @@ var rsRafId=0, rsLineEls=[], rsBarIdx=-2;
     직접 움직이면 '내가 옮긴 위치'를 정확히 알 수 있어 오판이 없습니다.) */
 var rsScrollRAF=0, rsScrollFrom=0, rsScrollTo=-1, rsScrollT0=0, rsScrollDur=0, rsScrollCheck=0;
 var rsTouchY=0, rsTouchTop=0;
-var APP_VER="v59";
+var APP_VER="v60";
 
 function rsBodyEl(){ return $("rsBody"); }
 function rsOpenState(){ return document.body.classList.contains("script-on"); }
@@ -6273,7 +6345,7 @@ show("home");
 })();
 </script>
 <script src="fridge_engine.js"></script>
-<script src="hotcho_modes.js?v=59"></script>
+<script src="hotcho_modes.js?v=60"></script>
 <script>
 /* ================= 📅 주간 공부 스케줄 (2026-11-25 시작) =================
    초희 지시(11/24): "똑똑핫초에는 낼부터 공부 시작으로 잡고 상단에 스케쥴 주간으로 넣어줘 공부하면 체크할게."

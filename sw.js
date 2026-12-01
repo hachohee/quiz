@@ -132,8 +132,19 @@
         - u.voice 지정을 거부하는 엔진에서도 피치만으로 읽게 applyVoice() 로 감쌈(한 줄 실패해도 다음 줄은 재생).
         - 🎙 남/녀 버튼 — 같은 문장을 Man(낮게)·Woman(높게) 나란히 들려줘 이 기기 목소리를 바로 확인.
         (index.html ?v=59 · APP_VER v59 · hotcho_modes.js·css?v=59)
+   v60: 🎙 LC 실제 남녀 원어민 MP3 — 안드로이드 Web Speech 가 모든 음성을 한 여성 목소리로만
+        내던 문제를 근본 해결. edge_tts 로 미리 만든 audio/lc/*.mp3 (남 en-US-GuyNeural ·
+        여 en-US-JennyNeural, 91개 2.0MB)를 new Audio() 로 재생.
+        - Part 3 대화는 대사별 MP3 를 onended + 250ms 간격으로 이어 재생, 다시 듣기·다음 문제·
+          화면 이동·앱 전환 시 stopLcAudio() 로 즉시 멈춤.
+        - 속도 버튼(0.85/1/1.15x)은 audio.playbackRate 로 적용, 🎙 남/녀 버튼은
+          test_male.mp3 → test_female.mp3 를 순서대로.
+        - MP3 가 없거나 네트워크가 막힌 경우에만 speechSynthesis 로 폴백.
+        - 파일 이름은 문장 해시({m|f}_{djb2}.mp3) — 문제 순서가 바뀌어도 같은 파일.
+          다시 만들려면 python3 scripts/gen_lc_audio.py (--force 전부 재생성).
+        (index.html ?v=60 · APP_VER v60 · hotcho_modes.js·css?v=60)
  */
-const CACHE = 'toeic-bts-v59';
+const CACHE = 'toeic-bts-v60';
 const SHELL = [
   './',
   './index.html',

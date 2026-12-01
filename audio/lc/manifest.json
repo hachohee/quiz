@@ -1,0 +1,647 @@
+{
+ "voice": {
+  "male": "en-US-GuyNeural",
+  "female": "en-US-JennyNeural"
+ },
+ "count": 91,
+ "total_bytes": 2089008,
+ "items": [
+  {
+   "file": "f_131a9i4.mp3",
+   "role": "female",
+   "bytes": 11232,
+   "text": "efficient",
+   "ok": true
+  },
+  {
+   "file": "f_19y6ctq.mp3",
+   "role": "female",
+   "bytes": 11232,
+   "text": "purchase",
+   "ok": true
+  },
+  {
+   "file": "f_1if4zu4.mp3",
+   "role": "female",
+   "bytes": 60480,
+   "text": "Attention passengers. Flight 208 to Busan has been delayed due to heavy fog. Boarding will begin at 4:30 at Gate 12.",
+   "ok": true
+  },
+  {
+   "file": "f_1j4if5.mp3",
+   "role": "female",
+   "bytes": 19152,
+   "text": "Sure, if you take my Sunday shift.",
+   "ok": true
+  },
+  {
+   "file": "f_1jwzm25.mp3",
+   "role": "female",
+   "bytes": 12240,
+   "text": "Do you have the receipt?",
+   "ok": true
+  },
+  {
+   "file": "f_1kslvjg.mp3",
+   "role": "female",
+   "bytes": 16128,
+   "text": "What did you think of the presentation?",
+   "ok": true
+  },
+  {
+   "file": "f_1l66b2x.mp3",
+   "role": "female",
+   "bytes": 22464,
+   "text": "The interview is scheduled for 2 p.m. in Room 5.",
+   "ok": true
+  },
+  {
+   "file": "f_1mgueoc.mp3",
+   "role": "female",
+   "bytes": 44496,
+   "text": "The pool will be closed for cleaning from 9 to 11 a.m. tomorrow. We apologize for the inconvenience.",
+   "ok": true
+  },
+  {
+   "file": "f_1owma1l.mp3",
+   "role": "female",
+   "bytes": 29376,
+   "text": "I'm sorry about that. Let me check the tracking number for you.",
+   "ok": true
+  },
+  {
+   "file": "f_1pghypj.mp3",
+   "role": "female",
+   "bytes": 11232,
+   "text": "confirm",
+   "ok": true
+  },
+  {
+   "file": "f_1q7ch5.mp3",
+   "role": "female",
+   "bytes": 19152,
+   "text": "Would it be possible to change my reservation?",
+   "ok": true
+  },
+  {
+   "file": "f_1qh6sw0.mp3",
+   "role": "female",
+   "bytes": 17712,
+   "text": "You've finished the report, haven't you?",
+   "ok": true
+  },
+  {
+   "file": "f_1ug9p75.mp3",
+   "role": "female",
+   "bytes": 26784,
+   "text": "Not yet. I'm waiting for the director's approval.",
+   "ok": true
+  },
+  {
+   "file": "f_1uikulf.mp3",
+   "role": "female",
+   "bytes": 17424,
+   "text": "Could you tell me where the nearest bank is?",
+   "ok": true
+  },
+  {
+   "file": "f_1wgwnrn.mp3",
+   "role": "female",
+   "bytes": 32112,
+   "text": "I'll call the repair service. Use the one on the second floor for now.",
+   "ok": true
+  },
+  {
+   "file": "f_21x407.mp3",
+   "role": "female",
+   "bytes": 14688,
+   "text": "How long does the flight take?",
+   "ok": true
+  },
+  {
+   "file": "f_25zq8f.mp3",
+   "role": "female",
+   "bytes": 14400,
+   "text": "When does the workshop start?",
+   "ok": true
+  },
+  {
+   "file": "f_3ds38r.mp3",
+   "role": "female",
+   "bytes": 20736,
+   "text": "It'll be closed all next week for repairs.",
+   "ok": true
+  },
+  {
+   "file": "f_3p5bq4.mp3",
+   "role": "female",
+   "bytes": 11232,
+   "text": "available",
+   "ok": true
+  },
+  {
+   "file": "f_501d83.mp3",
+   "role": "female",
+   "bytes": 49392,
+   "text": "Guests are invited to a welcome dinner at 7 p.m. in the garden restaurant. Please inform the front desk by 5 p.m.",
+   "ok": true
+  },
+  {
+   "file": "f_7eo7pg.mp3",
+   "role": "female",
+   "bytes": 43776,
+   "text": "All staff must wear safety helmets and goggles in this area. Visitors must be accompanied by an employee.",
+   "ok": true
+  },
+  {
+   "file": "f_7s8u7f.mp3",
+   "role": "female",
+   "bytes": 18432,
+   "text": "Did you see the notice about the parking garage?",
+   "ok": true
+  },
+  {
+   "file": "f_assbuh.mp3",
+   "role": "female",
+   "bytes": 18144,
+   "text": "I heard the new branch opens next month.",
+   "ok": true
+  },
+  {
+   "file": "f_cyrfzy.mp3",
+   "role": "female",
+   "bytes": 15984,
+   "text": "Do you know if Mr. Lee is available?",
+   "ok": true
+  },
+  {
+   "file": "f_dac8zi.mp3",
+   "role": "female",
+   "bytes": 14112,
+   "text": "Why was the meeting canceled?",
+   "ok": true
+  },
+  {
+   "file": "f_hh17b0.mp3",
+   "role": "female",
+   "bytes": 24048,
+   "text": "The catering company needs the final headcount by Thursday.",
+   "ok": true
+  },
+  {
+   "file": "f_i01gmp.mp3",
+   "role": "female",
+   "bytes": 17856,
+   "text": "Our flight is delayed by two hours.",
+   "ok": true
+  },
+  {
+   "file": "f_iijpso.mp3",
+   "role": "female",
+   "bytes": 15120,
+   "text": "Could you send me the file by noon?",
+   "ok": true
+  },
+  {
+   "file": "f_jgk0vw.mp3",
+   "role": "female",
+   "bytes": 16416,
+   "text": "Please submit the report by Friday.",
+   "ok": true
+  },
+  {
+   "file": "f_jiea2e.mp3",
+   "role": "female",
+   "bytes": 11232,
+   "text": "expire",
+   "ok": true
+  },
+  {
+   "file": "f_megqz5.mp3",
+   "role": "female",
+   "bytes": 14112,
+   "text": "Your order has been shipped.",
+   "ok": true
+  },
+  {
+   "file": "f_o2kamn.mp3",
+   "role": "female",
+   "bytes": 17424,
+   "text": "Who should I contact about the invoice?",
+   "ok": true
+  },
+  {
+   "file": "f_pdd4j9.mp3",
+   "role": "female",
+   "bytes": 32976,
+   "text": "It might be overheating. Bring it to the service center on the first floor.",
+   "ok": true
+  },
+  {
+   "file": "f_rgv81i.mp3",
+   "role": "female",
+   "bytes": 55152,
+   "text": "Good morning, everyone. The elevator on the west side is out of service today. Please use the stairs or the east elevator.",
+   "ok": true
+  },
+  {
+   "file": "f_up6g07.mp3",
+   "role": "female",
+   "bytes": 22608,
+   "text": "The client wants to move Friday's meeting to Monday morning.",
+   "ok": true
+  },
+  {
+   "file": "f_uzolgm.mp3",
+   "role": "female",
+   "bytes": 14400,
+   "text": "Why don't we take a taxi?",
+   "ok": true
+  },
+  {
+   "file": "f_y2imqj.mp3",
+   "role": "female",
+   "bytes": 14256,
+   "text": "Thank you for your patience.",
+   "ok": true
+  },
+  {
+   "file": "f_ytogve.mp3",
+   "role": "female",
+   "bytes": 17568,
+   "text": "Should we book the conference room for Friday?",
+   "ok": true
+  },
+  {
+   "file": "f_yx6xro.mp3",
+   "role": "female",
+   "bytes": 45216,
+   "text": "Thank you for calling Bella's Kitchen. We're fully booked tonight, but we have tables available tomorrow at 7.",
+   "ok": true
+  },
+  {
+   "file": "m_11fc6ez.mp3",
+   "role": "male",
+   "bytes": 17280,
+   "text": "The office is closed on weekends.",
+   "ok": true
+  },
+  {
+   "file": "m_147ccs6.mp3",
+   "role": "male",
+   "bytes": 22320,
+   "text": "Two men are shaking hands in front of the office building.",
+   "ok": true
+  },
+  {
+   "file": "m_1562qqt.mp3",
+   "role": "male",
+   "bytes": 22176,
+   "text": "A man is typing on a laptop at an outdoor table.",
+   "ok": true
+  },
+  {
+   "file": "m_16f3pfm.mp3",
+   "role": "male",
+   "bytes": 19008,
+   "text": "The clerk is stacking boxes on a shelf.",
+   "ok": true
+  },
+  {
+   "file": "m_16z0n0k.mp3",
+   "role": "male",
+   "bytes": 16272,
+   "text": "When will the new employees start?",
+   "ok": true
+  },
+  {
+   "file": "m_170c072.mp3",
+   "role": "male",
+   "bytes": 16704,
+   "text": "How often do you hold these meetings?",
+   "ok": true
+  },
+  {
+   "file": "m_18xhco5.mp3",
+   "role": "male",
+   "bytes": 18000,
+   "text": "The meeting is scheduled for three o'clock.",
+   "ok": true
+  },
+  {
+   "file": "m_1air5k6.mp3",
+   "role": "male",
+   "bytes": 34416,
+   "text": "Books borrowed after October 1 must be returned by November 30 to avoid a late fee.",
+   "ok": true
+  },
+  {
+   "file": "m_1dpivip.mp3",
+   "role": "male",
+   "bytes": 19152,
+   "text": "Have you had a chance to look at the proposal?",
+   "ok": true
+  },
+  {
+   "file": "m_1em54zv.mp3",
+   "role": "male",
+   "bytes": 15552,
+   "text": "Has the package been delivered?",
+   "ok": true
+  },
+  {
+   "file": "m_1gzzl0p.mp3",
+   "role": "male",
+   "bytes": 16848,
+   "text": "Isn't the store open until nine?",
+   "ok": true
+  },
+  {
+   "file": "m_1hejhlp.mp3",
+   "role": "male",
+   "bytes": 21024,
+   "text": "Did you send the revised budget to the finance team?",
+   "ok": true
+  },
+  {
+   "file": "m_1i1ujaj.mp3",
+   "role": "male",
+   "bytes": 11664,
+   "text": "negotiate",
+   "ok": true
+  },
+  {
+   "file": "m_1kz6mh3.mp3",
+   "role": "male",
+   "bytes": 21456,
+   "text": "I'll let the candidate know and prepare the questions.",
+   "ok": true
+  },
+  {
+   "file": "m_1l1pm16.mp3",
+   "role": "male",
+   "bytes": 39312,
+   "text": "The next train to Chuncheon will arrive on platform 3. Please stand behind the yellow line.",
+   "ok": true
+  },
+  {
+   "file": "m_1l83zlt.mp3",
+   "role": "male",
+   "bytes": 22032,
+   "text": "Right, and they're looking for three sales assistants.",
+   "ok": true
+  },
+  {
+   "file": "m_1oqz84q.mp3",
+   "role": "male",
+   "bytes": 49680,
+   "text": "Attention shoppers. The store will close in 15 minutes. Please bring your items to the checkout counter.",
+   "ok": true
+  },
+  {
+   "file": "m_1qmjvxz.mp3",
+   "role": "male",
+   "bytes": 11232,
+   "text": "priority",
+   "ok": true
+  },
+  {
+   "file": "m_1qzgx9q.mp3",
+   "role": "male",
+   "bytes": 19872,
+   "text": "The woman is watering the plants in the lobby.",
+   "ok": true
+  },
+  {
+   "file": "m_1rq7k2b.mp3",
+   "role": "male",
+   "bytes": 20304,
+   "text": "A mechanic is repairing a car in the garage.",
+   "ok": true
+  },
+  {
+   "file": "m_1sc37gl.mp3",
+   "role": "male",
+   "bytes": 14400,
+   "text": "What time should we arrive?",
+   "ok": true
+  },
+  {
+   "file": "m_1w6aowy.mp3",
+   "role": "male",
+   "bytes": 15984,
+   "text": "We apologize for the delay.",
+   "ok": true
+  },
+  {
+   "file": "m_1y58y39.mp3",
+   "role": "male",
+   "bytes": 14976,
+   "text": "How do you get to the airport?",
+   "ok": true
+  },
+  {
+   "file": "m_4b0bhu.mp3",
+   "role": "male",
+   "bytes": 20448,
+   "text": "The printer on the third floor is broken again.",
+   "ok": true
+  },
+  {
+   "file": "m_4dikha.mp3",
+   "role": "male",
+   "bytes": 19008,
+   "text": "I'll email everyone today and confirm.",
+   "ok": true
+  },
+  {
+   "file": "m_6ok6tw.mp3",
+   "role": "male",
+   "bytes": 20736,
+   "text": "No. What does it say?",
+   "ok": true
+  },
+  {
+   "file": "m_7oqm51.mp3",
+   "role": "male",
+   "bytes": 20016,
+   "text": "This laptop keeps shutting down by itself.",
+   "ok": true
+  },
+  {
+   "file": "m_8v3rqk.mp3",
+   "role": "male",
+   "bytes": 33120,
+   "text": "Monday doesn't work for me. Can we do Tuesday afternoon instead?",
+   "ok": true
+  },
+  {
+   "file": "m_cnrqn8.mp3",
+   "role": "male",
+   "bytes": 42336,
+   "text": "Due to the snow, the mountain road will be closed until tomorrow morning. Please use the coastal route.",
+   "ok": true
+  },
+  {
+   "file": "m_csfg5.mp3",
+   "role": "male",
+   "bytes": 34128,
+   "text": "I'm calling about the order I placed last week. It still hasn't arrived.",
+   "ok": true
+  },
+  {
+   "file": "m_djc712.mp3",
+   "role": "male",
+   "bytes": 21456,
+   "text": "Passengers are boarding the bus through the front door.",
+   "ok": true
+  },
+  {
+   "file": "m_dl4uzn.mp3",
+   "role": "male",
+   "bytes": 19152,
+   "text": "Then let's grab something to eat before boarding.",
+   "ok": true
+  },
+  {
+   "file": "m_e2a1r9.mp3",
+   "role": "male",
+   "bytes": 40896,
+   "text": "Photography is not permitted in this exhibition hall. Please leave large bags at the entrance.",
+   "ok": true
+  },
+  {
+   "file": "m_f9d7no.mp3",
+   "role": "male",
+   "bytes": 20304,
+   "text": "The woman is handing a document to her colleague.",
+   "ok": true
+  },
+  {
+   "file": "m_gfoo41.mp3",
+   "role": "male",
+   "bytes": 21600,
+   "text": "Workers are paving the road with heavy machinery.",
+   "ok": true
+  },
+  {
+   "file": "m_gpmz2y.mp3",
+   "role": "male",
+   "bytes": 22896,
+   "text": "Several people are waiting in line at the ticket counter.",
+   "ok": true
+  },
+  {
+   "file": "m_h7adb4.mp3",
+   "role": "male",
+   "bytes": 11232,
+   "text": "schedule",
+   "ok": true
+  },
+  {
+   "file": "m_ir654u.mp3",
+   "role": "male",
+   "bytes": 11232,
+   "text": "temporary",
+   "ok": true
+  },
+  {
+   "file": "m_isx3i.mp3",
+   "role": "male",
+   "bytes": 22752,
+   "text": "A customer is trying on a jacket in front of a mirror.",
+   "ok": true
+  },
+  {
+   "file": "m_ivkfbh.mp3",
+   "role": "male",
+   "bytes": 15696,
+   "text": "Who is in charge of the shipment?",
+   "ok": true
+  },
+  {
+   "file": "m_mwbx95.mp3",
+   "role": "male",
+   "bytes": 11232,
+   "text": "receipt",
+   "ok": true
+  },
+  {
+   "file": "m_n4qj11.mp3",
+   "role": "male",
+   "bytes": 38016,
+   "text": "The keynote speech will begin in ten minutes. Please take your seats and silence your phones.",
+   "ok": true
+  },
+  {
+   "file": "m_ol6yo1.mp3",
+   "role": "male",
+   "bytes": 21600,
+   "text": "The man is checking his watch while waiting for the train.",
+   "ok": true
+  },
+  {
+   "file": "m_olhru3.mp3",
+   "role": "male",
+   "bytes": 17280,
+   "text": "The printer is out of toner again.",
+   "ok": true
+  },
+  {
+   "file": "m_qq3ww3.mp3",
+   "role": "male",
+   "bytes": 18288,
+   "text": "Which floor is the HR department on?",
+   "ok": true
+  },
+  {
+   "file": "m_r85mk9.mp3",
+   "role": "male",
+   "bytes": 28656,
+   "text": "I'd like to return this jacket. The zipper is broken.",
+   "ok": true
+  },
+  {
+   "file": "m_synid2.mp3",
+   "role": "male",
+   "bytes": 15984,
+   "text": "Would you like tea or coffee?",
+   "ok": true
+  },
+  {
+   "file": "m_u3pg58.mp3",
+   "role": "male",
+   "bytes": 32976,
+   "text": "Could you cover my shift this Saturday? My son has a soccer game.",
+   "ok": true
+  },
+  {
+   "file": "m_xdn9im.mp3",
+   "role": "male",
+   "bytes": 19440,
+   "text": "The waiter is pouring water into a glass.",
+   "ok": true
+  },
+  {
+   "file": "m_z828cd.mp3",
+   "role": "male",
+   "bytes": 17856,
+   "text": "Where did you put the revised contract?",
+   "ok": true
+  },
+  {
+   "file": "test_female.mp3",
+   "role": "female",
+   "bytes": 40608,
+   "text": "The woman is handing a document to her colleague. Your order has been shipped and will arrive by Friday.",
+   "ok": true
+  },
+  {
+   "file": "test_male.mp3",
+   "role": "male",
+   "bytes": 59904,
+   "text": "Attention passengers. Flight 208 to Busan has been delayed due to heavy fog. Boarding will begin at four thirty at Gate twelve.",
+   "ok": true
+  }
+ ]
+}
