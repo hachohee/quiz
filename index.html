@@ -271,6 +271,22 @@ body{
 .stage .s-t span{display:block;font-size:11.5px;color:var(--muted2);margin-top:2px}
 .stage .s-arrow{color:var(--muted2);font-size:16px}
 .stage .s-btns{display:flex;gap:8px;margin-top:11px}
+/* ✨ 오늘의 단어 — 맨 위 최신 회차 카드 (2026-12-01) */
+.stage.today{
+  border-color:rgba(253,230,138,.55);
+  background:linear-gradient(160deg,rgba(88,58,160,.98),rgba(120,38,96,.95));
+  box-shadow:0 10px 30px -18px rgba(253,230,138,.55),inset 0 0 0 1px rgba(253,230,138,.18);
+}
+.stage.today .s-num{
+  background:linear-gradient(145deg,#fbbf24,#f472b6);border-color:rgba(255,255,255,.35);font-size:16px;
+}
+.stage.today .s-t b{color:#fff;text-shadow:0 1px 10px rgba(253,230,138,.35)}
+.stage.today .s-t span{color:#fde9c8}
+.stage .s-tdg{
+  display:inline-block;font-style:normal;font-size:9.5px;font-weight:900;letter-spacing:.04em;
+  padding:1px 5px;margin-right:3px;border-radius:6px;color:#3b1d00;
+  background:linear-gradient(135deg,#fde68a,#fbbf24);vertical-align:1px;
+}
 .mini{
   flex:1 1 auto;min-height:42px;border-radius:12px;cursor:pointer;font-family:inherit;
   font-size:12.5px;font-weight:800;border:1px solid rgba(255,255,255,.14);
@@ -960,7 +976,7 @@ body{padding-top:calc(54px + env(safe-area-inset-top))}
 .hc-tab:active{transform:scale(.98)}
 @media(min-width:640px){#hcBar .hc-bar-in{max-width:600px}}
 </style>
-<link rel="stylesheet" href="hotcho_modes.css?v=55">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
+<link rel="stylesheet" href="hotcho_modes.css?v=56">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
 </head>
 <body>
 <nav id="hcBar" aria-label="핫초 모드 전환">
@@ -3006,14 +3022,14 @@ var BTS_MEMBERS = [
 ];
 
 var CATS = [
- {id:"words",emoji:"📜",name:"도파민 단어",desc:"Day 1~9 + A to Z 빈출 어휘",c1:"#8b5cf6",c2:"#f472b6",showStages:true},
+ {id:"words",emoji:"📜",name:"도파민 단어",desc:"오늘의 단어 + Day 1~19 · A to Z 빈출 어휘",c1:"#8b5cf6",c2:"#f472b6",showStages:true},
  {id:"grammar",emoji:"⚡",name:"3초 문법 퍼즐",desc:"실전 Part 5 · 3초 컷 공식",c1:"#22d3ee",c2:"#6366f1"},
  {id:"reading",emoji:"📖",name:"한 줄 해석",desc:"실전 구문 읽고 뜻 고르기",c1:"#fbbf24",c2:"#f97316"},
  {id:"listening",emoji:"🎧",name:"실전 LC 듣기",desc:"LC Part 1~4 실전형",c1:"#34d399",c2:"#10b981",showStages:true},
  {id:"sense",emoji:"🌍",name:"한국사·세계사·상식",desc:"한국사 9강 · 세계사 12강 연계 퀴즈",c1:"#fb7185",c2:"#f43f5e",showStages:true}
 ];
 
-/* A to Z 단어 묶음 이름 (Day 10~19) */
+/* A to Z 단어 묶음 이름 (Day 10~19 — 매일 18:00에 한 묶음씩 늘어남) */
 var THEME_BY_DAY = {
   10:"👥 인사·채용", 11:"💰 재무·회계", 12:"📑 계약·법무", 13:"📣 마케팅·영업",
   14:"📦 물류·생산", 15:"💻 IT·기술", 16:"🗓️ 회의·일정", 17:"🏢 시설·안전", 18:"🗂️ 사무·일상",
@@ -3025,16 +3041,16 @@ var STAGE_DEFS = {
     {n:1,name:"Day 1~3",sub:"기초 빈출 단어",days:[1,2,3]},
     {n:2,name:"Day 4~6",sub:"목적어·수동태 구간",days:[4,5,6]},
     {n:3,name:"Day 7~9",sub:"계약·업무·보고 구간",days:[7,8,9]},
-    {n:4,name:"👥 인사·채용",sub:"A to Z · 채용·급여·평가",days:[10]},
-    {n:5,name:"💰 재무·회계",sub:"A to Z · 매출·자산·감사",days:[11]},
-    {n:6,name:"📑 계약·법무",sub:"A to Z · 조항·해지·분쟁",days:[12]},
-    {n:7,name:"📣 마케팅·영업",sub:"A to Z · 광고·판촉·영업",days:[13]},
-    {n:8,name:"📦 물류·생산",sub:"A to Z · 배송·재고·제조",days:[14]},
-    {n:9,name:"💻 IT·기술",sub:"A to Z · 시스템·네트워크",days:[15]},
-    {n:10,name:"🗓️ 회의·일정",sub:"A to Z · 안건·일정·조율",days:[16]},
-    {n:11,name:"🏢 시설·안전",sub:"A to Z · 보수·위험·대피",days:[17]},
-    {n:12,name:"🗂️ 사무·일상",sub:"A to Z · 문서·요약·절차",days:[18]},
-    {n:13,name:"🛎️ 고객·거래",sub:"A to Z · 문의·보증·이전",days:[19]}
+    {n:4,name:"👥 인사·채용",sub:"Day 10 · A to Z 채용·급여·평가",days:[10]},
+    {n:5,name:"💰 재무·회계",sub:"Day 11 · A to Z 매출·자산·감사",days:[11]},
+    {n:6,name:"📑 계약·법무",sub:"Day 12 · A to Z 조항·해지·분쟁",days:[12]},
+    {n:7,name:"📣 마케팅·영업",sub:"Day 13 · A to Z 광고·판촉·영업",days:[13]},
+    {n:8,name:"📦 물류·생산",sub:"Day 14 · A to Z 배송·재고·제조",days:[14]},
+    {n:9,name:"💻 IT·기술",sub:"Day 15 · A to Z 시스템·네트워크",days:[15]},
+    {n:10,name:"🗓️ 회의·일정",sub:"Day 16 · A to Z 안건·일정·조율",days:[16]},
+    {n:11,name:"🏢 시설·안전",sub:"Day 17 · A to Z 보수·위험·대피",days:[17]},
+    {n:12,name:"🗂️ 사무·일상",sub:"Day 18 · A to Z 문서·요약·절차",days:[18]},
+    {n:13,name:"🛎️ 고객·거래",sub:"Day 19 · A to Z 문의·보증·이전",days:[19]}
   ],
   listening:[
     {n:1,name:"Part 1 사진 묘사",sub:"문장 듣고 상황 고르기",p:1},
@@ -3050,6 +3066,50 @@ var STAGE_DEFS = {
     {n:4,name:"4단계 경제",sub:"금리·환율 + 2026 재테크 8문항",st:4}
   ]
 };
+
+/* ============================================================
+   ✨ 오늘의 단어 — '📒 도파민 단어' 맨 위 카드 (2026-12-01 추가)
+   - WORDS에서 day가 가장 큰 회차(= 매일 18:00 에 새로 붙는 최신 회차)를 자동으로 찾아 맨 위에 띄웁니다.
+     Day 20이 붙으면 손대지 않아도 자동으로 '오늘의 단어 (Day 20)'이 됩니다.
+   - n:0 은 어떤 날짜에도 쓰지 않는 예약 번호입니다. 기존 카드의 n(1~13...)은 그대로 두어
+     학습 기록(localStorage 'w:단어')이 하나도 깨지지 않습니다.
+   - Day 1 = 2026-11-12. 그래서 N일차 날짜 = 11/12 + (N-1)일.
+   ============================================================ */
+var TODAY_WORD_DEF = (function(){
+  var i, maxD = 0;
+  if(typeof WORDS === "undefined" || !WORDS) return null;
+  for(i=0;i<WORDS.length;i++){ if(WORDS[i] && WORDS[i].d > maxD) maxD = WORDS[i].d; }
+  if(!maxD) return null;
+  var seen = {}, cnt = 0;
+  for(i=0;i<WORDS.length;i++){
+    if(WORDS[i].d !== maxD) continue;
+    if(seen[WORDS[i].w]) continue;
+    seen[WORDS[i].w] = 1; cnt++;
+  }
+  var dt = new Date(2026, 10, 12);          /* Day 1 = 2026-11-12 */
+  dt.setDate(dt.getDate() + maxD - 1);
+  var now = new Date();
+  var isToday = (dt.getFullYear()===now.getFullYear() && dt.getMonth()===now.getMonth() && dt.getDate()===now.getDate());
+  var md = (dt.getMonth()+1) + "/" + dt.getDate();
+  return {
+    n:0,
+    name:"✨ 오늘의 단어 (Day " + maxD + ")",
+    sub:(isToday ? "오늘 발송" : md + " 발송") + " · " + cnt + "개 · 3초 썰 + 짝꿍",
+    days:[maxD],
+    today:true,
+    day:maxD,
+    date:dt,
+    count:cnt
+  };
+})();
+STAGE_DEFS.words.unshift(TODAY_WORD_DEF || {n:0,name:"✨ 오늘의 단어",sub:"최신 회차",days:[],today:true,day:0,count:0});
+
+/* 전체 단어(중복 제외) 개수 — 홈 카드 설명·단계 목록 하단 안내에 같이 씁니다 */
+function wordUniqueCount(){
+  var uniq={}, n=0, i;
+  for(i=0;i<WORDS.length;i++){ if(!uniq[WORDS[i].w]){ uniq[WORDS[i].w]=1; n++; } }
+  return n;
+}
 
 /* ============================================================
    📺 2개월 공부방 (영어 · 역사 · 경제 · 시사 · 재테크)
@@ -3838,16 +3898,16 @@ function takeRound(catId, pool){
 function renderStages(){
   var c=state.cat, defs=STAGE_DEFS[state.catId]||[];
   $("stageTitle").textContent=c.emoji+" "+c.name;
-  $("stageSub").textContent = state.catId==="words" ? "주제별 A to Z · 10문제씩 라운드로 계속"
+  $("stageSub").textContent = state.catId==="words" ? "맨 위 ✨ 오늘의 단어부터 · 주제별 A to Z · 10문제씩 라운드"
     : (state.catId==="listening" ? "Part별로 골라 듣고 풀기 · 10문제씩 라운드" : "1줄 설명으로 공부하고 바로 BTS 잡기!");
   var canStudy = (state.catId==="words" || state.catId==="sense");
   var html="";
   for(var i=0;i<defs.length;i++){
     var d=defs[i], pool=stagePool(state.catId,d), n=pool.length, nn=newCountOf(state.catId,pool);
-    html+='<div class="stage"'+(canStudy?(' data-study="'+d.n+'"'):'')+'>'
+    html+='<div class="stage'+(d.today?' today':'')+'"'+(canStudy?(' data-study="'+d.n+'"'):'')+'>'
       +'<div class="s-row">'
-        +'<div class="s-num">'+d.n+'</div>'
-        +'<div class="s-t"><b>'+esc(d.name)+'</b><span>'+esc(d.sub)+' · '+n+'개'
+        +'<div class="s-num">'+(d.today?'✨':d.n)+'</div>'
+        +'<div class="s-t"><b>'+esc(d.name)+'</b><span>'+(d.today?'<i class="s-tdg">NEW</i> ':'')+esc(d.sub)+' · '+n+'개'
           +(nn!==n ? (' · <i style="color:#fde68a;font-style:normal">새 '+nn+'</i>') : '')+'</span></div>'
         +'<div class="s-arrow">›</div>'
       +'</div>'
@@ -3858,7 +3918,10 @@ function renderStages(){
   }
   $("stageList").innerHTML=html;
   $("stageNote").textContent = state.catId==="words"
-    ? "Day 1~9 실제 발송 단어 74 + A to Z 빈출 어휘 — 라운드마다 아직 안 본 단어를 먼저 내요"
+    ? (TODAY_WORD_DEF && TODAY_WORD_DEF.day
+        ? ("Day 1~"+TODAY_WORD_DEF.day+" 전체 어휘 "+wordUniqueCount()+"개 · 최신 '오늘의 단어'는 매일 18:00 새 회차로 자동 반영"
+           +" — 라운드마다 아직 안 본 단어를 먼저 내요")
+        : "Day 1~9 실제 발송 단어 74 + A to Z 빈출 어휘 — 라운드마다 아직 안 본 단어를 먼저 내요")
     : (state.catId==="listening"
        ? "Part 2는 질문이 화면에 안 보여요 — 🔊 듣고 고른 뒤 스크립트로 확인! 총 "+LISTEN.length+"문제"
        : "한국사 "+senseCount(1)+"(9강) · 세계사 "+senseCount(2)+"(12강) · 시사상식 "+senseCount(3)+" · 경제 "+senseCount(4)+" — 1·2단계는 1강부터 강의 순서대로 출제돼요");
@@ -4088,7 +4151,8 @@ function startBattleForCat(catId){
 function startRoundBattle(catId, stageN){
   var cat=byId(CATS,catId); if(!cat) return;
   var st=null, pool;
-  if(stageN){
+  var hasStage = (stageN!==null && stageN!==undefined && stageN!=="");   /* n:0(오늘의 단어)도 진짜 단계로 처리 */
+  if(hasStage){
     var defs=STAGE_DEFS[catId]||[];
     for(var i=0;i<defs.length;i++){ if(defs[i].n===stageN) st=defs[i]; }
     if(!st) return;
@@ -4102,7 +4166,7 @@ function startRoundBattle(catId, stageN){
   var label = st ? (cat.emoji+" "+st.name) : (cat.emoji+" "+cat.name+" · 전체");
   startBattleForPool(catId, catId, cat, round, label, 3);
   var b=state.battle; if(!b) return;
-  b.round = {catId:catId, stageN:(st?st.n:0), size:round.length, total:full, newLeft:newCountOf(catId, pool)};
+  b.round = {catId:catId, stageN:(st?st.n:null), size:round.length, total:full, newLeft:newCountOf(catId, pool)};
   $("battleMode").textContent = label + " · 라운드";
   paintHp();
 }
@@ -4479,9 +4543,9 @@ function finishBattle(ranOut){
     var rr=b.round, rnb="";
     var key=rr.catId+":"+rr.stageN;
     rnb+='<button class="cta next" type="button" data-roundnext="'+key+'">➡️ 다음 10문제 이어서</button>';
-    if(rr.stageN && (rr.catId==="words" || rr.catId==="listening")){
+    if(rr.stageN!==null && rr.stageN!==undefined && (rr.catId==="words" || rr.catId==="listening")){
       var nds=STAGE_DEFS[rr.catId]||[], nxt=null;
-      for(var di=0;di<nds.length;di++){ if(nds[di].n===rr.stageN+1) nxt=nds[di]; }
+      if(rr.stageN>0){ for(var di=0;di<nds.length;di++){ if(nds[di].n===rr.stageN+1) nxt=nds[di]; } }
       if(nxt) rnb+='<button class="cta ghost mini2" type="button" data-qzstagecat="'+rr.catId+':'+nxt.n+'">다음 단계 · '+esc(nxt.name)+'</button>';
       rnb+='<button class="cta ghost mini2" type="button" data-go="stages">📚 단계 목록으로</button>';
     }
@@ -4532,7 +4596,7 @@ function restartBattle(){
   var b=state.battle; if(!b) return;
   var mode=b.mode, defs, i;
   if(b.lecQuiz){ startLectureQuiz(b.lecQuiz.track, b.lecQuiz.n); return; }
-  if(b.round){ startRoundBattle(b.round.catId, b.round.stageN||null); return; }
+  if(b.round){ startRoundBattle(b.round.catId, (b.round.stageN===null||b.round.stageN===undefined)?null:b.round.stageN); return; }
   if(mode==="review"){ startReview(); return; }
   if(mode==="words"){
     defs=STAGE_DEFS.words;
@@ -4879,7 +4943,8 @@ document.addEventListener("click", function(ev){
   }
   if(t.hasAttribute && t.hasAttribute("data-roundnext")){
     var rk=String(t.getAttribute("data-roundnext")).split(":");
-    startRoundBattle(rk[0], parseInt(rk[1],10)||null);
+    var rn=parseInt(rk[1],10);
+    startRoundBattle(rk[0], isNaN(rn)?null:rn);
     return;
   }
   if(t.hasAttribute && t.hasAttribute("data-qzstagecat")){
@@ -5007,7 +5072,7 @@ document.addEventListener("visibilitychange", function(){
   var uniq={}, wn=0, i;
   for(i=0;i<WORDS.length;i++){ if(!uniq[WORDS[i].w]){ uniq[WORDS[i].w]=1; wn++; } }
   var cw=byId(CATS,"words"), cg=byId(CATS,"grammar"), cr=byId(CATS,"reading"), cl=byId(CATS,"listening");
-  if(cw) cw.desc = "Day 1~9 + A to Z · "+wn+"단어 · 10문제 라운드";
+  if(cw) cw.desc = "✨ 오늘의 단어 · Day 1~"+((TODAY_WORD_DEF&&TODAY_WORD_DEF.day)||9)+" · "+wn+"단어";
   if(cg) cg.desc = "실전 Part 5 · "+GRAMMAR.length+"공식 · 3초 컷";
   if(cr) cr.desc = "실전 구문 · "+READING.length+"문장";
   if(cl) cl.desc = "Part 1~4 실전 · "+LISTEN.length+"문제";
@@ -5339,7 +5404,7 @@ var rsRafId=0, rsLineEls=[], rsBarIdx=-2;
     직접 움직이면 '내가 옮긴 위치'를 정확히 알 수 있어 오판이 없습니다.) */
 var rsScrollRAF=0, rsScrollFrom=0, rsScrollTo=-1, rsScrollT0=0, rsScrollDur=0, rsScrollCheck=0;
 var rsTouchY=0, rsTouchTop=0;
-var APP_VER="v55";
+var APP_VER="v56";
 
 function rsBodyEl(){ return $("rsBody"); }
 function rsOpenState(){ return document.body.classList.contains("script-on"); }
@@ -5977,7 +6042,7 @@ show("home");
 })();
 </script>
 <script src="fridge_engine.js"></script>
-<script src="hotcho_modes.js?v=55"></script>
+<script src="hotcho_modes.js?v=56"></script>
 <script>
 /* ================= 📅 주간 공부 스케줄 (2026-11-25 시작) =================
    초희 지시(11/24): "똑똑핫초에는 낼부터 공부 시작으로 잡고 상단에 스케쥴 주간으로 넣어줘 공부하면 체크할게."

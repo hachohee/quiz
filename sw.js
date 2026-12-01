@@ -104,8 +104,13 @@
    v55: 📚 Day 19(2026-11-30) 토익 단어 8개(inquire·assemble·establish·excessive·promptly·
         transaction·warranty·relocate)·3초 문법 2문제·상식 '앵커링 효과(Anchoring Effect)' 반영 ·
         A to Z 13묶음 '🛎️ 고객·거래' 추가.
-        (index.html ?v=55 · APP_VER v55 · hotcho_modes.js·css?v=55) */
-const CACHE = 'toeic-bts-v55';
+        (index.html ?v=55 · APP_VER v55 · hotcho_modes.js·css?v=55)
+   v56: 📒 도파민 단어 맨 위에 '✨ 오늘의 단어' 카드 — WORDS에서 가장 큰 day(최신 회차)를 자동으로 잡아
+        '오늘의 단어 (Day N)' + 발송일·단어 수로 보여 주고, 📖 훑어보기/💜 잡으러 가기가 그 회차만 봄.
+        Day 10~19 카드 부제에 'Day 10'…'Day 19' 표기, 하단 안내는 'Day 1~N 전체 어휘'로 자동 계산.
+        (index.html ?v=56 · APP_VER v56 · hotcho_modes.js·css?v=56)
+ */
+const CACHE = 'toeic-bts-v56';
 const SHELL = [
   './',
   './index.html',
