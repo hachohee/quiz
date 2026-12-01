@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T06:11:00+09:00",
- "updatedLabel": "12/2 06:11",
+ "updated": "2026-12-02T07:34:40+09:00",
+ "updatedLabel": "12/2 07:34",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "Oscar-Winning Icon Michael Caine Dead at 93",
+     "guid": "5cd07900-b04d-11f0-a7a7-e72a224af0d5",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9274533536.mp3",
+     "dateISO": "2026-12-02T06:37:00+09:00",
+     "dateLabel": "12/2(수) 06:37",
+     "dateShort": "12/2(수)",
+     "durationSec": 422,
+     "durationLabel": "7분 02초"
+    },
     {
      "title": "Huang in the Hot Seat",
      "guid": "a7bb3ab8-b04d-11f0-b754-dbdc04afc79f",
@@ -83,16 +93,6 @@
      "dateShort": "11/28(토)",
      "durationSec": 1109,
      "durationLabel": "18분 29초"
-    },
-    {
-     "title": "Black Friday Deals as Holiday Retail Sales Climb",
-     "guid": "01017cc2-b04e-11f0-adaa-9fc7c237369a",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3778173172.mp3",
-     "dateISO": "2026-11-27T18:00:00+09:00",
-     "dateLabel": "11/27(금) 18:00",
-     "dateShort": "11/27(금)",
-     "durationSec": 520,
-     "durationLabel": "8분 40초"
     }
    ],
    "ok": true,
@@ -300,6 +300,16 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/I0000-2014-goodmorningpops",
    "episodes": [
     {
+     "title": "12/2(수) This and That - WIM",
+     "guid": "gid://kbs-podcast/6b0f435dfaec22a014536cef",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0f435dfaec22a014536cef.mp3",
+     "dateISO": "2026-12-02T06:59:30+09:00",
+     "dateLabel": "12/2(수) 06:59",
+     "dateShort": "12/2(수)",
+     "durationSec": 625,
+     "durationLabel": "10분 25초"
+    },
+    {
      "title": "12/1(화) That Man - Caro Emerald",
      "guid": "gid://kbs-podcast/6b0df23e045adfc305c6148b",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0df23e045adfc305c6148b.mp3",
@@ -368,16 +378,6 @@
      "dateShort": "11/23(월)",
      "durationSec": 673,
      "durationLabel": "11분 13초"
-    },
-    {
-     "title": "11/20(금) Million - Allen Stone",
-     "guid": "gid://kbs-podcast/6aff747cc29f64c502ea8463",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6aff747cc29f64c502ea8463.mp3",
-     "dateISO": "2026-11-20T07:13:30+09:00",
-     "dateLabel": "11/20(금) 07:13",
-     "dateShort": "11/20(금)",
-     "durationSec": 558,
-     "durationLabel": "9분 18초"
     }
    ],
    "ok": true,
@@ -395,7 +395,7 @@
    "rss": "https://minicast.imbc.com/PodCast/pod.aspx?code=1000674100000100000",
    "episodes": [
     {
-     "title": "12/1(화) [안보어때]",
+     "title": "12/1(화) [안보어때] 김정은 중국 국빈방문. 트럼프, 보고 있나? (노규덕 한라대 교수, 조용근 한국군사문제연구원 군사전략연구실장)",
      "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261201_11.mp3",
      "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261201_11.mp3",
      "dateISO": "2026-12-01T08:30:00+09:00",
@@ -425,7 +425,7 @@
      "durationLabel": "21분 58초"
     },
     {
-     "title": "12/1(화) 1부 [JB TIMES] (더 막내작가)",
+     "title": "12/1(화) 1부 [JB TIMES] 법관대표들 \"재판독립 흔드는 부당한 탄핵 반대\" | 한덕수 징역 3년... 이진관 \"12·3 내란 극복 늦어졌다\" | 교내 2시간 숨어있다 칼부림… 교사 1명 심정지 | 이해욱 DL그룹 회장…'갑질 폭로글' 잇따라 | 커닝 이어 학교 출결 서류도 AI 조작 (더 막내작가)",
      "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261201_1.mp3",
      "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261201_1.mp3",
      "dateISO": "2026-12-01T07:05:00+09:00",
