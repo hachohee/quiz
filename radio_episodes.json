@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T13:01:55+09:00",
- "updatedLabel": "12/1 13:01",
+ "updated": "2026-12-02T06:11:00+09:00",
+ "updatedLabel": "12/2 06:11",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,26 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "Huang in the Hot Seat",
+     "guid": "a7bb3ab8-b04d-11f0-b754-dbdc04afc79f",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY8756658911.mp3",
+     "dateISO": "2026-12-02T01:45:00+09:00",
+     "dateLabel": "12/2(수) 01:45",
+     "dateShort": "12/2(수)",
+     "durationSec": 492,
+     "durationLabel": "8분 12초"
+    },
+    {
+     "title": "\"Catastrophic\" Flooding Expected in Southern California",
+     "guid": "028f6630-b04e-11f0-adaa-6f23b39b34c6",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9532225681.mp3",
+     "dateISO": "2026-12-01T20:48:00+09:00",
+     "dateLabel": "12/1(화) 20:48",
+     "dateShort": "12/1(화)",
+     "durationSec": 523,
+     "durationLabel": "8분 43초"
+    },
     {
      "title": "Iran Threatens to Inflict ‘Greatest Economic Crisis of the Century’",
      "guid": "0146f32e-b04e-11f0-adaa-fbacefd4a2af",
@@ -73,26 +93,6 @@
      "dateShort": "11/27(금)",
      "durationSec": 520,
      "durationLabel": "8분 40초"
-    },
-    {
-     "title": "100th Macy’s Thanksgiving Day Parade Rescheduled",
-     "guid": "2aae1c60-af7c-11f0-9be7-4b1e63bbfdb8",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY5141691410.mp3",
-     "dateISO": "2026-11-26T06:58:00+09:00",
-     "dateLabel": "11/26(목) 06:58",
-     "dateShort": "11/26(목)",
-     "durationSec": 457,
-     "durationLabel": "7분 37초"
-    },
-    {
-     "title": "The Army Blew Up Unstable Bomb-Making Chemicals. Now What?",
-     "guid": "a6b11994-b04d-11f0-b754-3b1719a2bc7d",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2877681127.mp3",
-     "dateISO": "2026-11-26T01:42:00+09:00",
-     "dateLabel": "11/26(목) 01:42",
-     "dateShort": "11/26(목)",
-     "durationSec": 452,
-     "durationLabel": "7분 32초"
     }
    ],
    "ok": true,
@@ -109,6 +109,26 @@
    "desc": "하루 두 번, 세계 뉴스를 깊이 있게 (보통 25~30분)",
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
+    {
+     "title": "North Korea leader on historic visit to China",
+     "guid": "urn:bbc:podcast:p0pqvp84",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pqvndy.mp3",
+     "dateISO": "2026-12-02T01:53:00+09:00",
+     "dateLabel": "12/2(수) 01:53",
+     "dateShort": "12/2(수)",
+     "durationSec": 1940,
+     "durationLabel": "32분 20초"
+    },
+    {
+     "title": "US judge halts firing squad execution of army killer",
+     "guid": "urn:bbc:podcast:p0pqqm0q",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pqqm0b.mp3",
+     "dateISO": "2026-12-01T14:25:00+09:00",
+     "dateLabel": "12/1(화) 14:25",
+     "dateShort": "12/1(화)",
+     "durationSec": 1564,
+     "durationLabel": "26분 04초"
+    },
     {
      "title": "Ex-Philippine President Duterte pleads not guilty at ICC",
      "guid": "urn:bbc:podcast:p0pqnv8k",
@@ -168,26 +188,6 @@
      "dateShort": "11/28(토)",
      "durationSec": 1498,
      "durationLabel": "24분 58초"
-    },
-    {
-     "title": "Can Pedro Sanchez hold on to Spain?",
-     "guid": "urn:bbc:podcast:p0pq8vbc",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pq8rz2.mp3",
-     "dateISO": "2026-11-28T01:13:00+09:00",
-     "dateLabel": "11/28(토) 01:13",
-     "dateShort": "11/28(토)",
-     "durationSec": 1818,
-     "durationLabel": "30분 18초"
-    },
-    {
-     "title": "President Zelensky voices his frustration with the US",
-     "guid": "urn:bbc:podcast:p0pq5lhm",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pq5lc7.mp3",
-     "dateISO": "2026-11-27T14:20:00+09:00",
-     "dateLabel": "11/27(금) 14:20",
-     "dateShort": "11/27(금)",
-     "durationSec": 1573,
-     "durationLabel": "26분 13초"
     }
    ],
    "ok": true,
@@ -585,6 +585,26 @@
    "rss": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/rss/R2018-0169-mightysuccess",
    "episodes": [
     {
+     "title": "원탁의 기자들K - 2037년엔 65세 정년?… 노사 모두 불만",
+     "guid": "gid://kbs-podcast/6b0e4b9d08062234165b1829",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0e4b9d08062234165b1829.mp3",
+     "dateISO": "2026-12-01T13:22:30+09:00",
+     "dateLabel": "12/1(화) 13:22",
+     "dateShort": "12/1(화)",
+     "durationSec": 1972,
+     "durationLabel": "32분 52초"
+    },
+    {
+     "title": "12/1(화) - [심층 인터뷰] 꺾인 서울 집값, 치솟는 전월세… 연말 부동산 시장 전망",
+     "guid": "gid://kbs-podcast/6b0e4b9113134bfa93adbb75",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0e4b9113134bfa93adbb75.mp3",
+     "dateISO": "2026-12-01T13:22:29+09:00",
+     "dateLabel": "12/1(화) 13:22",
+     "dateShort": "12/1(화)",
+     "durationSec": 5974,
+     "durationLabel": "1시간 39분"
+    },
+    {
      "title": "개미스쿨 - 코스피 반토막 시점, 자산 배분의 황금률은?",
      "guid": "gid://kbs-podcast/6b0cfbb913134bfa93ada400",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0cfbb913134bfa93ada400.mp3",
@@ -643,26 +663,6 @@
      "dateShort": "11/26(목)",
      "durationSec": 1097,
      "durationLabel": "18분 17초"
-    },
-    {
-     "title": "11/26(목) - [돈쭐상담소] 신용카드 리볼빙에 빠진 40대 싱글 여성",
-     "guid": "gid://kbs-podcast/6b07b36408062234165ab58a",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b07b36408062234165ab58a.mp3",
-     "dateISO": "2026-11-26T13:19:29+09:00",
-     "dateLabel": "11/26(목) 13:19",
-     "dateShort": "11/26(목)",
-     "durationSec": 5991,
-     "durationLabel": "1시간 39분"
-    },
-    {
-     "title": "오늘의 경제 뉴스 - '젠슨 황 복귀 효과' 하루만에 주춤",
-     "guid": "gid://kbs-podcast/6b0662e913134bfa93ad3d8b",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0662e913134bfa93ad3d8b.mp3",
-     "dateISO": "2026-11-25T13:24:30+09:00",
-     "dateLabel": "11/25(수) 13:24",
-     "dateShort": "11/25(수)",
-     "durationSec": 1206,
-     "durationLabel": "20분 06초"
     }
    ],
    "ok": true,
@@ -679,6 +679,16 @@
    "desc": "국제 정세를 기자들이 풀어 주는 45분",
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/todayworld",
    "episodes": [
+    {
+     "title": "12/1(화) - [글로벌 이슈] 김정은, 첫 '국빈' 방중… 트럼프 바람맞히고 북한 외교 새판 짠다?",
+     "guid": "gid://kbs-podcast/6b0e47a713134bfa93adbb4d",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0e47a713134bfa93adbb4d.mp3",
+     "dateISO": "2026-12-01T13:05:30+09:00",
+     "dateLabel": "12/1(화) 13:05",
+     "dateShort": "12/1(화)",
+     "durationSec": 2769,
+     "durationLabel": "46분 09초"
+    },
     {
      "title": "11/30(월) - [글로벌 이슈] 8년 만의 정권 교체, 스페인은 왜 오른쪽으로 갔나?",
      "guid": "gid://kbs-podcast/6b0cf80808062234165afee1",
@@ -748,16 +758,6 @@
      "dateShort": "11/20(금)",
      "durationSec": 2846,
      "durationLabel": "47분 26초"
-    },
-    {
-     "title": "11/19(목) - [글로벌 경제] 인플레이션 2차 파도 남았다. 연준 ‘금리 인상' 시계 빨라지나?",
-     "guid": "gid://kbs-podcast/6afe7789d0caccfeb83599a7",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6afe7789d0caccfeb83599a7.mp3",
-     "dateISO": "2026-11-19T13:14:30+09:00",
-     "dateLabel": "11/19(목) 13:14",
-     "dateShort": "11/19(목)",
-     "durationSec": 2879,
-     "durationLabel": "47분 59초"
     }
    ],
    "ok": true,
