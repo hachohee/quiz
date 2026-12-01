@@ -8,6 +8,18 @@
 - 구조: `index.html` (앱 전체), `members/` (BTS 7인 대표 사진), `manifest.webmanifest`, `sw.js`, 아이콘
 - 원본: `work/toeic_monster_quiz.html` (이 저장소의 `index.html`과 동일하게 유지 — **배포되지 않는 사본**이라 앱 수정은 `index.html`만 합니다)
 
+## 🔥 12/1 2차 추가 세트 — '오늘의 단어 (Day 21)' 15개 (v58, 2026-12-01)
+
+초희 지시(12/1 15:50): *"또줘 또할게"* — Day 20 열다섯 개를 다 끝내고 한 세트 더 요청해 바로 올린 두 번째 회차입니다.
+
+- 새 단어 **15개**: adhere·boost·commute·compile·retrieve(동사 5) · merger·voucher·subsidiary·amenity(명사 4) · portable·moderate·abundant·ongoing(형용사 4) · nevertheless·merely(부사 2). Day 1~20과 11/12 이전 목록, 앱에 이미 있는 A to Z 어휘 어느 것과도 겹치지 않습니다.
+- Part 5 1개: `The ___ between the two companies was approved by the board.` → 정답 **merger** (공식 `the + [ ] + 전치사 = 명사`).
+- 🧠 상식 한 조각: **제로섬 게임(Zero-sum game)** — 죄수의 딜레마와 구분해 설명했습니다.
+- 단계 목록에 `15 🔥 추가 15단어 (Day 21)` 카드 추가(Day 21 회차만 봅니다).
+- `TODAY_WORD_DEF`에 **추가 회차 날짜 보정표(`EXTRA`)** 를 넣었습니다. Day 1 = 11/12 계산만 쓰면 Day 21이 12/2로 밀리는데, `{21:1}`을 적어 두면 Day 20·21이 둘 다 **12/1**이 되고 카드 부제가 `12/1 추가 세트`로 바뀝니다. Day 22부터는 다시 12/2, 12/3 …으로 하루씩 갑니다.
+- `python3 scripts/check_data.py`(Day 21 15개 검사 추가) · `python3 scripts/test_today_mix.py`(오늘 15개 + 오답 3~5개 섞기) 통과.
+- `sw.js` 캐시 `toeic-bts-v58`, `APP_VER="v58"`, `hotcho_modes.js·css?v=58`.
+
 ## 📅 똑똑핫초 상단 '주간 공부 스케줄' — 2026-11-25(수) 시작 (v42 → v43, 2026-11-24)
 
 초희 지시(11/24): *"똑똑핫초에는 낼부터 공부 시작으로 잡고 상단에 스케쥴 주간으로 넣어줘 공부하면 체크할게."*

@@ -99,7 +99,7 @@ for target in ["compensate", "guarantee", "estimate", "alternative",
         errors.append(f"Day 12에 '{target}' 없음")
 print("Day 12:", len(d12), "개")
 
-# 2026-11-24(Day 13)·11-25(Day 14)·11-26(Day 15)·11-27(Day 16)·11-28(Day 17)·11-29(Day 18)·11-30(Day 19) 회차 발송분 — 앱에 빠지지 않고 들어갔는지
+# 2026-11-24(Day 13)·11-25(Day 14)·11-26(Day 15)·11-27(Day 16)·11-28(Day 17)·11-29(Day 18)·11-30(Day 19)·12-01(Day 20·21) 회차 발송분 — 앱에 빠지지 않고 들어갔는지
 for day, targets in (
     (13, ["dedicate", "revenue", "obtain", "prohibit",
           "substantial", "capable", "acknowledge", "briefly"]),
@@ -118,6 +118,9 @@ for day, targets in (
     (20, ["adjust", "assume", "appoint", "retain", "proceed",
           "agenda", "allowance", "appliance", "shipment", "accessible",
           "ambiguous", "durable", "vacant", "approximately", "occasionally"]),
+    (21, ["adhere", "boost", "commute", "compile", "retrieve",
+          "merger", "voucher", "subsidiary", "amenity", "portable",
+          "moderate", "abundant", "ongoing", "nevertheless", "merely"]),
 ):
     names = [w["w"] for w in words if w.get("d") == day]
     for target in targets:

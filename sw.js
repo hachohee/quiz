@@ -115,8 +115,14 @@
         💜 잡으러 가기는 오늘 15개에 **틀린 이력 단어 3~5개를 중간중간 섞어** 한 라운드(15~20문제)로 냅니다.
         단어별 틀린 횟수는 `tmq_miss_v1` 에 따로 쌓아 정답을 맞혀도 이력이 남습니다.
         (index.html ?v=57 · APP_VER v57 · hotcho_modes.js·css?v=57)
+   v58: 🔥 12/1 2차 추가 세트 — Day 21 토익 단어 **15개**(adhere·boost·commute·compile·retrieve·
+        merger·voucher·subsidiary·amenity·portable·moderate·abundant·ongoing·nevertheless·merely)·
+        Part 5 1문제(the + [ ] + 전치사 = 명사, merger)·상식 '제로섬 게임(Zero-sum game)' 반영.
+        '오늘의 단어 (Day 21)' 카드가 `12/1 추가 세트 · 15개`로 보이고, 같은 날 두 회차(Day 20·21)는
+        날짜가 겹치도록 보정(EXTRA 표) — Day 1=11/12 계산으로 생기는 하루 밀림을 막습니다.
+        (index.html ?v=58 · APP_VER v58 · hotcho_modes.js·css?v=58)
  */
-const CACHE = 'toeic-bts-v57';
+const CACHE = 'toeic-bts-v58';
 const SHELL = [
   './',
   './index.html',
