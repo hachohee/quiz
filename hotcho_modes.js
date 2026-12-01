@@ -3227,11 +3227,12 @@
       '<button type="button" class="hc-refresh" data-act="refresh">↻ 새로고침</button></div>' +
 
       '<nav class="hc-menu home" id="hcHomeMenu" aria-label="행복핫초 메뉴">' +
+      /* 🙏 감사일기 — 초희 요청(12/2): 행복핫초 맨 위에 고정 (v62) */
+      menuBtn('home', 'gratitude', '🙏', '감사일기', 'pin') +
       menuBtn('home', 'events', '📅', '가족일정') +
       menuBtn('home', 'kids', '🎒', '찬우학업') +
       menuBtn('home', 'money', '💰', '재정') +
       menuBtn('home', 'fridge', '🍳', '냉파') +
-      menuBtn('home', 'gratitude', '🙏', '감사일기') +
       '<button type="button" class="wide" data-act="sync-jump" aria-label="내 기록 백업 · 기기 옮기기 (전체) — 화면 맨 아래로"><span class="e">⚙️</span>백업/이동 ↓</button>' +
       '</nav>' +
 

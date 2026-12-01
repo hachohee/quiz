@@ -241,6 +241,21 @@
 }
 .hc-menu button:active { transform: scale(.98); }
 .hc-menu.home button { flex: 1 1 calc(50% - 6px); font-size: 12.5px; padding: 10px 6px; }
+/* 🙏 감사일기 — 초희 요청(12/2): 행복핫초 맨 위 고정 배너 (v62) */
+.hc-menu.home button.pin {
+  flex: 1 1 100%; justify-content: flex-start; gap: 7px; padding: 12px 14px; font-size: 14px;
+  background: linear-gradient(135deg, rgba(139, 92, 246, .32), rgba(244, 114, 182, .2));
+  border-color: rgba(196, 181, 253, .4); color: #fff; letter-spacing: -.3px;
+}
+.hc-menu.home button.pin .e { font-size: 18px; }
+.hc-menu.home button.pin::after {
+  content: '오늘 세 줄 적기 ›'; margin-left: auto; font-size: 11.5px; font-weight: 700;
+  color: #fbcfe8; opacity: .92; white-space: nowrap;
+}
+.hc-menu.home button.pin.on {
+  background: linear-gradient(135deg, #8b5cf6, #f472b6); border-color: transparent;
+  box-shadow: 0 8px 20px rgba(139, 92, 246, .28);
+}
 .hc-sec[hidden] { display: none !important; }
 
 /* ---------- 📌 오늘의 뉴스 브리핑 (실시간 뉴스 맨 위) ---------- */

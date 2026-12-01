@@ -150,8 +150,12 @@
         - 밤 11:50 노션 1분 일지가 scripts/fetch_gratitude.py 로 오늘 감사일기를 함께 적음.
         - supabase_gratitude.sql 한 번 실행하면 서버 연동 시작.
         (index.html ?v=61 · APP_VER v61 · hotcho_modes.js·css?v=61)
+   v62: 🙏 감사일기 맨 위 고정 — 초희 요청(12/2): 🏠 행복핫초 메뉴에서 🙏 감사일기를
+        가족일정·찬우학업·재정·냉파 2x2 그리드 위 전체 폭 배너로 올림(누르면 바로 감사일기).
+        - 기능·Supabase(hotcho_gratitude)·localStorage(hotcho_gratitude_v1)는 v61 그대로.
+        (index.html ?v=62 · APP_VER v62 · hotcho_modes.js·css?v=62)
  */
-const CACHE = 'toeic-bts-v61';
+const CACHE = 'toeic-bts-v62';
 const SHELL = [
   './',
   './index.html',
