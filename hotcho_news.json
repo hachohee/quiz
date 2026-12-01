@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 06:01",
+ "updated": "2026-12-02 06:11",
  "daily_brief": {
   "date": "2026-12-01",
   "context": [
@@ -18,74 +18,74 @@
    "label": "세계",
    "items": [
     {
-     "title": "에스토니아, 러 국경 전면 폐쇄‥러시아와 긴장 고조",
-     "source": "MBC 뉴스",
-     "when": "12/01 05:35",
-     "ts": "2026-12-01T05:35+09:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aa3RqNnJiTnlGYi1NWXR2NzF4dVBuTnRCejM2YjZKN2JwVWZWOGp2a2FHSTZ3blRIX3QtNVVkSkZmX28yb1F4OWlqZndqYmpIVEphaWYyQ3plYnZid3RCWW0yZ0ljX1dzU0YzeU5jTUp6OTJ20gF0QVVfeXFMTkFsUEQtbGZyOW92dU9KNGszNGM1Wks5SmtsNjlNU0Fob1YtZkNycWROamxuc3ZRcExCeVRZNEt1ZzI3SmhWZ2N0UkQtaVE5Z2ZTc28zTGVQbzg3cTFfVEtfeUczY1M0YkpibHVpMk9SOW5tNmQ?oc=5"
-    },
-    {
-     "title": "모더나, 우간다서 아프리카 첫 에볼라 mRNA 백신 임상 착수에 주목",
-     "source": "매일경제",
-     "when": "12/01 04:50",
-     "ts": "2026-12-01T04:50+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvUTRyd3cyenplN2JFbnF3bDdmNzlFUm9TZVRpck1xcUNtTUpUOWQza2JBUi1lMVR0c2lycWpfU2xUYU1wU3JCQVlVTWQ4OHpMNkE?oc=5"
-    },
-    {
-     "title": "\"예멘 후티 반군, 사우디에 '포괄적 휴전' 제안…교전은 지속\"",
-     "source": "뉴스1",
-     "when": "12/01 03:00",
-     "ts": "2026-12-01T03:00+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiT3IzU1NaSld5QU04enRFY1R5TUJkaHlrX3M1X2VCMjNINnhiZ3RrUE1Qb1V1eFNVbzdVMjJyV1Z3TTQ3NWU2Y0xmWFNqNER6RG1mcGxyLTFyZ2pxWDZiSlZR?oc=5"
-    },
-    {
-     "title": "호르무즈 선박 사고 4건서 7건으로…위험 커져도 원유 수송 증가",
-     "source": "글로벌이코노믹",
-     "when": "12/01 03:00",
-     "ts": "2026-12-01T03:00+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWjhnWFc2LVRPd014YjFoM0tkQXJVSXplcW43U0dQZ1paMUJtenpxRElSelBpeGFNMFlwQUNwSzlSdXV4YWdyd3liNmNGM01QQUJ0Nlc1cFR6TVh0V0ZORU5hb1E5c3NRZFRJMWg1X2lLY0RXUEZCRDlfblIzUFR0NWI1MTBveHlu?oc=5"
-    },
-    {
-     "title": "러시아, 에너지 시설 공격...우크라이나 9개 지역 정전",
-     "source": "VOA 한국어 홈페이지",
-     "when": "12/01 02:27",
-     "ts": "2026-12-01T02:27+09:00",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wakVOa3NoU21rQ1hHd2Z3VWl2dGJITDZHT0kyOWVlM09HamQtdGF5QVRCX2JFRmkzR09WZ3Y3eF9DczdHTWhobDBiRUVvaUQ5RDhQaThLQWlrZTFNV2U4YkJCUWowc0V6LXptOFA1aGlYd9IBdEFVX3lxTFA0M25vMjNiNjZsY09HNkYzWkJtVVJkNXJ2WFpySS12QnRJc3BXNkJoNThoNFNRS1B5MWZpVzZpdXBFVENCZXVQdVZCYzZ3NWRqamgxb1kydG1IMmRjb29tdmVGTFM3a3ljZWYzck9KZTl3WFlq?oc=5"
-    },
-    {
-     "title": "이란 안보수장 \"전쟁 재개시 美데이터센터 타격…최악 대공황 시작\"",
-     "source": "연합뉴스",
-     "when": "12/01 00:56",
-     "ts": "2026-12-01T00:56+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yeFFsZGVIZFpDZ2FPX2llQnp4SlhwN2tfZ3h6Y21CT2pVZ3VkVUxRNDVvRFd5Uk5oSDhvSmNKQ0RJZTFmbFpPUThQS1lqdUFkOW9WWkVoenJ0VHfSAWBBVV95cUxOVm9QajdjdEZKVWxBQjlEa3N0YW1mYU1mZEZYNGRYT19kODFnejBWQ1pDRUVhOEFhdXZGb1k3Q01TVmR3bUhtdUNWUWZVd0wxc0ZhNUZ4dl8wazNpUTMtSG8?oc=5"
-    },
-    {
-     "title": "스페인 총선 우파 승리에…멜로니 \"우리와 공통점 많아\"",
-     "source": "연합뉴스",
-     "when": "12/01 00:39",
-     "ts": "2026-12-01T00:39+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FTWZyMHJVOHBMTlkxUC1TNnFNenRkamZVS2lxUkdHZlRwVmJuOU5vd3ZZbHNkZ1M5OUJ0ank4cVZGdkNBZ2hzdnZEUEQ5RUpNNmlzU0o2WkR6NHPSAWBBVV95cUxOcGRJYkZKY3FXbmd4dFljQUtRUER4Tmw4YjFNdjBUQ0l6UXNONFdBUEswUUhOd2Q4Y3dKZXZvSldhZ0ZKc04tSmp2TDRCdEJmNHRuakV5MDNQXzUwdFZiT08?oc=5"
-    },
-    {
-     "title": "사르코지 '카다피 뒷돈 혐의' 2심도 징역 5년…재수감은 모면",
-     "source": "연합뉴스",
-     "when": "12/01 00:04",
-     "ts": "2026-12-01T00:04+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LanRFa0FGZEMtS01iTklFaEZFcTlXSFdkdGh5Qzh3S2ltc29vOWl4WWNGb1cwSUFGRnNsYjVlUFdrZC1wTnBsV1V1Z2F2QkVqbWFOMHJobFVuYU3SAWBBVV95cUxPZ1NWRzZad1p6OTR4a1o1b1BGb0dPWXVTbzhtODc3andiTkhUcGxOZmNZVVZZYWhzMnlnamd1b1VqeVRkcG80cXFDdlRrOW9jZ05xM1U5cG82RHAtY1hYSDQ?oc=5"
-    },
-    {
-     "title": "김정은, 첫 국빈 방중…시진핑과 한반도 정세·경협 논의 예상",
+     "title": "러 ‘크림대교 보복’ 나섰나…우크라 전역 공습해 최소 6명 사망",
      "source": "한겨레",
-     "when": "11/30 22:03",
-     "ts": "2026-11-30T22:03+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yTEJyZkdzVmhQVnRYa19WZDV5bHdYZW9DaGM5a0VsTVl5cW5GX012RktKX2x5dXJ1T0NjSklKbHo4UmNBakQ5WUZXNTZTVmlSZlY2RG1jMDlpdDF4NG9sTVlfS1FKelRT?oc=5"
+     "when": "12/02 05:24",
+     "ts": "2026-12-02T05:24+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRUNiWGlzOTRDeUZ2SFBoZHJQRkdoc0xGSUhGSHhQVmRTejA2UnE5NzhjVUZ2UVJEWjdzVjI2VUE2OXpRaHRHUTAtaHBTb1JDa29qeW5RTXItcDhNR25FNnRqZTk5N0xLckRTN3d2ZHBQQ3RJMEFLQVh5dHhvNEJsRUR3?oc=5"
     },
     {
-     "title": "트럼프 \"이스라엘, 새 정부 구성전까지 이란 공격안돼\"",
-     "source": "YTN",
-     "when": "11/30 21:50",
-     "ts": "2026-11-30T21:50+09:00",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hbFliN2xPTTVNYWFVVUNoWUtqVzJKWC12UFBQajFzcUtIZU9TX3g1R1plb0xWalhERkduVGNQS0FlVWIxaGNKUF9rWENoV1NDY1VVSDVhZGtRRTdPazFaT3doRkFZekM4djNOUHVMZHYtM3ZXWEE?oc=5"
+     "title": "트럼프 \"이스라엘 새 총리 후보와 이란 문제에서 같은 견해\"(종합)",
+     "source": "연합뉴스",
+     "when": "12/02 04:24",
+     "ts": "2026-12-02T04:24+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yTDYtYWVHcUoyV3lyRTR2dW9EY25pc0dGVFVWUUVuZnM0RzgxX3MxNk8yN0dEMllJeUVscW5wVkoxU09WSWREbzlMTUR3MzFJdV91YktZT0EyN3fSAWBBVV95cUxPWDdxaWtITWJzY28xUzl3aDBaczR0MEFmbThiWU1GV08tNEt4V2NJVG1sRm1zSjVGSkJKMGxJUkZoRFZWQTlERzhjeml2WS1SQkhMX0JtOWxDV0lpb1JyazI?oc=5"
+    },
+    {
+     "title": "교전으로 콩고 에볼라 확산 차단 노력 차질…사망자 6천 명 넘어",
+     "source": "VOA 한국어 홈페이지",
+     "when": "12/02 03:31",
+     "ts": "2026-12-02T03:31+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Rb2dtbmVRVFcxNlVjRWRKM0kyVm1xa25JZmJRYWNDN3RFOVhRbjNUTThVdkZyWFNhMGhURnk4ZHRCLW14QU1OVmN5bExibkdnWTdZQjM4dU1hZDJVckxUbzVGTnlNUnVvcFHSAWxBVV95cUxOMnc2V0tDMFRFUUZ4ZkI2TVRCTXIwMzV0d3pJOWgzelZTMzJfSExUeG9zWVFtQzBoZEJiOFhkeG8xVXFFeW41WXcyOWh2bk1NRXVMV21fVmFPcHBSa3NlclVTSm9uQk1LcUFvWnE?oc=5"
+    },
+    {
+     "title": "이란 협상단장 \"우리가 석유 수출 못 하면 아무도 못 해\"",
+     "source": "연합뉴스",
+     "when": "12/02 02:05",
+     "ts": "2026-12-02T02:05+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sQnZqdWpjbDlPb0FmS3prSTllM0xUUzZRb0REX3I5Z3dMTU0tRVFVWFU4UVhqa29Fcjc0dHNSSEZBSTFZU0k4blJ4bUJfbUozcU5KRUZiRHVFcmvSAWBBVV95cUxOMjlSWmN2UlBBSXdjZ1N6eEZFeWxwY19jZ2hQeXJ1ODh1MDNrUUVjWE9FdWV6UmFQZFk1R3JOanhyOE5zMkNvWC1jbXlVVjBPdzJiQjVDOFZwa1ltcmVYU0E?oc=5"
+    },
+    {
+     "title": "‘킹메이커’ 된 스페인 강경 우파 “이민자 떠나게 할 것”",
+     "source": "조선일보",
+     "when": "12/02 00:44",
+     "ts": "2026-12-02T00:44+09:00",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdFktT2ltWGhMOGpVN0tvRjBySENrNEwtRGF2Z056Y2ExaWhmcjdwbnJHdF9ybXlyeENOeHZMZEREbGdHUmxILTJXWkViQmxxX2pGT005SXBoNGFGQ1dSN2NJRUhqRE1UejNfclVLdG8tZmFNVXVJN2h5Y2NnQjc3S1JWVGVTTFNjR0xGYU5YNm1MczFVN2JYOVFHU0ZHQQ?oc=5"
+    },
+    {
+     "title": "러시아로 끌려간 우크라 아이들…푸틴 위해 총 들기도 [핫이슈]",
+     "source": "나우뉴스",
+     "when": "12/01 22:27",
+     "ts": "2026-12-01T22:27+09:00",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11MTBkNk9HYkZpZ0FkRGw5UkxqSjg2cDVxakV5TlJFTzdPVm5ic2ZpcDd4b0tIY0V6YVFXMGRIcG15R1I1RDUxQzk2NmVaVGU3QkdiNXhldlhLcm1idGFQZ0s0dVUwVG8zYUlDTmh6S3M?oc=5"
+    },
+    {
+     "title": "폴란드 국방 \"나토 동부 영토, 러 공격 받으면 즉각 군사 지원\"",
+     "source": "뉴스1",
+     "when": "12/01 21:40",
+     "ts": "2026-12-01T21:40+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44Sk9WZl9zcXhSZ1hxbnFGelcwZElSLXRRdVd1MVp6Z3U0MmY5LUxMamVRekNtS0p3d0xabFV0aFh4QXZqbVdwYUNIMFEydC1PNU40?oc=5"
+    },
+    {
+     "title": "시진핑, 김정은과 정상회담…“교류 위한 국경 인프라 구축해야”",
+     "source": "한겨레",
+     "when": "12/01 21:16",
+     "ts": "2026-12-01T21:16+09:00",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xcXAxZTZYOU9FenZsRS1IdjBRTktVTEw0RklNV3dybEhUS2NDMDNxTUxPaFpOTFRnSlhnTEh2YUdRaS1JLTdmYnF2aF9RelVybGFyQ1JFVTl5ZS1aVnBEdUxJdXlvSzVrTlI0ekxvUVdOLXlH?oc=5"
+    },
+    {
+     "title": "“중국 내 사업 리스크 커졌다”…트럼프, 자국 기업에 이례적 경고",
+     "source": "경향신문",
+     "when": "12/01 20:45",
+     "ts": "2026-12-01T20:45+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnZ2RRYU5FUVJWdWMwWlRHaHlHdDZtb3pxNUFZdzdRRHM1VUd4QTRPeGhsZ2tUR0xmbGdFa2VjX1E5Mko2cVBxUnBHVC1hZ3VoVHM5S2plZ0NFd9IBX0FVX3lxTE1oNzZLcmVPVHRjM0xuSjNpSHpaREFpMEpaZUhiNmFQUjRBR1BORmkzZmJtcEJxUmZZdDBna21YOV9pN0hodlF5Ry14S3U1N1AtcUNZUi1JTlBQMk81VEpj?oc=5"
+    },
+    {
+     "title": "유니클로·자라, 생활임금 준 공장 0곳?…월급 14만원 ‘옷에 묻은 착취’",
+     "source": "한겨레",
+     "when": "12/01 20:15",
+     "ts": "2026-12-01T20:15+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQUk3OWcxRi12TmJ5YTd3dG9PdnZHaUprOTRIcGtoMUJ4YngtUXFPYTgtMEYxUGRLR002VTN2WjBrNkRfTEtvQ2JTNzJ5anh6OENUMlFqczNtT09TbGpsaFRwaEVVeXNEZG0xblI1b2NPRllIaFRlS3NLa0daLVBvNkFR?oc=5"
     }
    ]
   },
@@ -93,74 +93,74 @@
    "label": "전국",
    "items": [
     {
-     "title": "강릉 산불, 강풍에 빠른 확산‥대응 2단계 발령",
-     "source": "MBC 뉴스",
-     "when": "12/01 05:08",
-     "ts": "2026-12-01T05:08+09:00",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BQ09nVHpMbGxfaVVSdndNQU9heDNlc0NIRndDeFgzemhxejc1bGw1dmNRY1RhQXBlY1F4c2xnbjhTZDdJcHpoWUhoenRHczNxRkR1MU44TnVWQjd1WkU3VkFJc0NBLWprWWJpRE1QclJ4Tko0RGU00gF3QVVfeXFMTlZiYXJMSnpTRGRXT0Q0LXp3blM4c25lVDNxd0hhVDRhT2pFcWItMFlwcjlpNmxRallKMmRtZ0xrcFpSTWNraTYxYkpkTnJxSmUwSmdyaFFfWUV5TlFscUE3QnRWRm1WemFyeDlzc0VKelpFQ2psWWs?oc=5"
-    },
-    {
-     "title": "한준호, 6년간 주소 이전만 6번…실거주 안 했다면 논란 불가피",
-     "source": "한겨레",
-     "when": "12/01 03:21",
-     "ts": "2026-12-01T03:21+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjQ0NXZUpVcTJmMmJ1WHJOWVdmdjlycVh4M29kQktZaUFabjJ1eGZGNHZ2MnE3MnpTbjh0NEVMY1p6bTlJNnR1SDJfYXhZTmxXYy1UNVd5dFZrYTFqN2xmVUR0eWJWUXc4X0E?oc=5"
-    },
-    {
-     "title": "[날씨] 12월 첫날 '포근'‥낮 최고 서울 13도·부산 20도",
-     "source": "MBC 뉴스",
-     "when": "12/01 00:03",
-     "ts": "2026-12-01T00:03+09:00",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mNE1hQzRWd2ZQYVRFcTd2X2NNMlYxMENiZkQ5N1VYX3hKbFRfdjY1eWFSdlhzQXJVRlJRaS1RRjNDX0NIM29ya3UxUThEUG94eVJ4SnEzZDlDMnNxMjl3Q1IwWl9WYVRiSDcya3NyMW93RE5QWlRz0gF3QVVfeXFMTzdvNG16MVhuNzJmQTI5WUZPLV8zMzdhTERDMU1uTEF5dTVSSExzcl9ETzFJSVV2RFV0ZlFXczdWa1F6Ty1pSHl0SGIyYmFtbG0xQjZlMllFRkhwZkR4Y0hBX0JyTFduaEJhdndSal9NRVctaDZCMGs?oc=5"
-    },
-    {
-     "title": "‘원조 친노’에서 보수 비대위원장까지…김병준 전 회장 별세",
-     "source": "한겨레",
-     "when": "11/30 23:39",
-     "ts": "2026-11-30T23:39+09:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UcHZrVy1hZFl4YVJ6clVuWlBtNUJ0QkRWYlJTSEp2UlpUbTJqczM5RGZrUUdhOXVSNzVoMEM3dUhja3JqZDdfTVpTa2tMWXZ3WUk5b3FyTFNIMXFfaDVnS3VIRWptTV9uUnhQWkdndE1oQ3U1?oc=5"
-    },
-    {
-     "title": "이 대통령, ‘조작기소 특검’에 민주당 추천 이임성 변호사 임명",
-     "source": "한겨레",
-     "when": "11/30 23:20",
-     "ts": "2026-11-30T23:20+09:00",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iWDZ1NXlEb1BmdkJWRVJsMUpqbFF2ekJLNk9GZ05GbzlGREtBN3EwVm9RUktVR285OTZ0TExudGpwYW03OWpCRGhTazI4TVJBaWdwRmhyOWFwUm1ncDE4MzBnbkVsMnQ1Ql9V?oc=5"
-    },
-    {
-     "title": "\"주변에선 다 서울로 가요\"…암환자 서울행, 지역 병원 노력만으론 '한계'",
-     "source": "MEDI:GATE NEWS",
-     "when": "11/30 22:28",
-     "ts": "2026-11-30T22:28+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96cENIQlZGaTA4RmlvdDV4RVhnalZKQU5iQmN6b3Z2eFZSbzIzSkFHWUZ0cEtZNE50RHJMTUlUSzFva2JOUXBFZ1FLV0hhSGVyNFRhSGh2WQ?oc=5"
-    },
-    {
-     "title": "계명대 서버 해킹…2만여 명 개인정보 유출",
+     "title": "이 대통령, 재외공관 업무보고 주재…사상 첫 생중계",
      "source": "KBS 뉴스",
-     "when": "11/30 22:08",
-     "ts": "2026-11-30T22:08+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qeWZ1MUtNRkFMNlZOVFd5bGJNa3JVZzNtSzg4QTJOWWUyc2pGLVdHTGwyR0Jhci14VThJUUx2dTFNMzdpd2pFbGU2UFRnWkdkV1VhSkplVWVPQ28?oc=5"
+     "when": "12/02 01:04",
+     "ts": "2026-12-02T01:04+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00TWdnU3VnRG4wZGFxQmp6UkZZWXl6LV9LRmh2RFpCR25yWk53b2Y4dVV4czV4N3ZyVGw5X0FGS0ZELTJ4NEx5ZjB2ZWhtb21SaVRNQmhoenp1Y2c?oc=5"
     },
     {
-     "title": "파란 천에 싸인 빳빳한 5만원권 106장…딸 치료비였다",
+     "title": "국민의힘, 중앙공소청 찾아 ‘조작기소 특검법’ 규탄대회",
+     "source": "KBS 뉴스",
+     "when": "12/02 01:04",
+     "ts": "2026-12-02T01:04+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1MllWWG9tTUhrWTRERFhCMENHVzRyMU5QT1JySHZfZ2tWdDBxWEtfRFlZVk9INmhIX0VtYTNyR1ZZRVpWbURpOGVQejA5V3JGOTVDVkRGQUJRcVE?oc=5"
+    },
+    {
+     "title": "[날씨] 전국 큰 일교차‥밤부터 수도권에 빗줄기",
+     "source": "MBC 뉴스",
+     "when": "12/02 00:03",
+     "ts": "2026-12-02T00:03+09:00",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PLTRYUHBobXg3QWpLb1FPTDB4Ym9ZVDhXNXN1cHJub3V1NHpkV2JIU1QwRE9EZm84cXNNQVh3c0JFSl9MbVZYU043T3JKQVpoeFE3S1plY3RmTGVPMkc1dnJfWDJxUjRUUmJacW9nZGx3N09wbERz0gF3QVVfeXFMUDJMc0dBbEpfeDNuTzB0M3Vna01JYVFiYTAzZVZHbDdYa2dtUXk4X0l0MDc3MTRncGtLSGpVdkViN05ZTVlYUERuYkVadllqQXhMdmNKVktUcHhIcHloOVNYSW1Bd1dhVjFuYlNaXy1aZG1KaHdGZHc?oc=5"
+    },
+    {
+     "title": "[속보]대전 흉기 살인 피의자 “금품 노리고 범행”",
+     "source": "경향신문",
+     "when": "12/01 23:19",
+     "ts": "2026-12-01T23:19+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzd3JXMjVBYi1ROFlsSFRGcnVHRTAyeWtZQktzY3hWclNpMS1hVWMybkxCc3ZsZFJVSHlObE9wMTBSZXFTTmhMNE5rZ19SSDA3SVhUM3ZFWTUtd9IBX0FVX3lxTE1adkFKS3R0RHE3anlZak13VjVCNVZpUzFncnh6aHRpQ05vS0U1YnpPYkNLd2dCekRDSlJOM2tSV2RkNjlVaUVFN1J6THREUUVQVWdMbEo3ZEJTUlo2bnVR?oc=5"
+    },
+    {
+     "title": "오세훈, 부동산 책임론에 “박원순 때 43만호 사라져”…李에 “적반하장”",
+     "source": "주간조선",
+     "when": "12/01 23:10",
+     "ts": "2026-12-01T23:10+09:00",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Dc1kzcTlNSHFPRlltanRIeTkzUnVuTmt4dk5CVnhRRXBSS2lTY0lwdno1ZlhMZzF6NW0ydUVXOUR2aVhuWEJITXBWbGJpNG5GNS1MdWtZRnk1c0dkSFUxdkxBMUZhT3dEeHdJ?oc=5"
+    },
+    {
+     "title": "‘교회 자금 102억 불법 기부’ 전광훈, 구속영장 기각",
      "source": "한겨레",
-     "when": "11/30 22:08",
-     "ts": "2026-11-30T22:08+09:00",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJMFZXWVJEa2tYRGtxSV96aEFjNGd2Wkxjd0VoWFRoVUUxZExNR2ZwaWc2OUNFRHZhN1hINXBWSHpfX0dneDJJN0xpUzJvaDRGVTNQRXlUSVNfTk5aX19MaWV0U2x1aHRJdTBlY2RuUEZTZw?oc=5"
+     "when": "12/01 22:30",
+     "ts": "2026-12-01T22:30+09:00",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Xc0pscV9vZjFJTDcxbWs1NmFFZGJtMzlIVjdZNU0wanBTR1RDSUQybFRvbFc3SXJnVjlMU0lCVVY4ckdZUFVRbTNuQjFPMHYwcWk3Z1J2SWRaN1N5YVNQT3Iycng3dUJRakR1dFZxTkZXQQ?oc=5"
     },
     {
-     "title": "[단독] ‘파친코’ 이민진 “앤트로픽, 저작권 침해에 사과·인정도 안 해 충격”",
+     "title": "“세상에 자랑할 정도로 멋있던 밤”…12·3계엄 맞선 시민들 담은 다큐",
      "source": "한겨레",
-     "when": "11/30 22:08",
-     "ts": "2026-11-30T22:08+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2a1ZlR2R2Z1ZFTnZ1VTVZMldlMVllU0RZMVU2Rm5jdThXX3BLY2tMMmQ5T041djU4NThkdVRYV0dDeG93NGxoRXRIX0RTNUhfMHRxdFYweTBjSTZnUkZLZHRQbw?oc=5"
+     "when": "12/01 22:16",
+     "ts": "2026-12-01T22:16+09:00",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0MFlBWHhBbDFhaUhsT1ByLTRwbE0zQ2U0WHh3blZ3bTdRVmVGZUlvOUpscHEzUW9oZ0FZaWU5enIxMjZYTnlHajA0Qnp6azRicnhIWGp4SF9rMDVXU3FXRE40ZTYweUNVSVdJY0UyRWZSdw?oc=5"
     },
     {
-     "title": "함양∼창녕 고속도로 개통, 통행 시간 28분 단축",
-     "source": "조선일보",
-     "when": "11/30 21:37",
-     "ts": "2026-11-30T21:37+09:00",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORE4yN0pCMUZ6OTNtMnE5WVVtb0JnaUxINWNBbmVmeGRkWlN3WGRpaDVNQy03SGZOZVYyT2dleEdqeGtJNTl0cnV6REFEWkVPd3l3bXBMMFlESGVQN2ZndjFsd3pkMFlBZWhlazhaSnBRY0k5TThFQV9leFhiZUdncFpEOUxOUl81ZW5sbWZuQ2hONHZjUEJv?oc=5"
+     "title": "[단독] 의대 시험서도 AI 안경 부정행위 적발",
+     "source": "KBS 뉴스",
+     "when": "12/01 21:29",
+     "ts": "2026-12-01T21:29+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sQ0ZMVEh3ZWZyUW9XMTBUTUxGelZrRmdGTGJIeEpQYnJMamktM0Joa2NiZWxIOU9WSGRFdzg0b1FZN2RJSFJsZ2dsWi1FNzNDTFZZb2pjMktRMTZEdWZmYVczT3pKQQ?oc=5"
+    },
+    {
+     "title": "이 대통령, 대구 월배시장서 순대 먹고…가게 알림 ‘찰칵’",
+     "source": "한겨레",
+     "when": "12/01 21:22",
+     "ts": "2026-12-01T21:22+09:00",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50a1ZvdzRqZzliYmlFZmxPcnZnb2xzaVpfSHRWTWtxcXJ6SEN1QTExR1pyWk56WEc4RUdHeW56Z0NXd1JyQVFhX2VSMno2Qnp0Z3pmU2NBQ1hwU1A5VHFTaWQ5eW1PdVVvZDNmZzM0MUxyQUpz?oc=5"
+    },
+    {
+     "title": "한양대 부정행위자 \"다른 대학 논술고사 때도 부정행위\"",
+     "source": "MBC 뉴스",
+     "when": "12/01 20:20",
+     "ts": "2026-12-01T20:20+09:00",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FQ0dCNllvOE1KTGlGOTlDUHRVYWx3Ni1uMGFTS2RPTHc4c2FfbVJjMEVVMEZFNjBhM1Jqell5OFJLVnlDZUp5UzN4by16MVFqbG9xQzNuUW1zNl9PaEhuVXFuRm9ER3B1WDVRdjRxWXZ3aFF3RXd30gF3QVVfeXFMTUktcjJPalNiQWJIY1hLRWpXVWp1dDVXbTBRRFZWbExRSFd4WVI5Um5iaUdBQmFXMzBPRW9zcWsxQm4ycU9lZG9QcGJkcnVWdWpDX3VNTm5VdEdRTEtrM2JfZ2RqYzVtN3FWTDBhN2taOGFmQmtaSzQ?oc=5"
     }
    ]
   },
@@ -168,74 +168,74 @@
    "label": "강원",
    "items": [
     {
-     "title": "‘강릉 산불’ 영동대·TG 방면 확산…주민 추가 대피·고속도로 통제",
+     "title": "강릉아산병원-KIST 강릉분원 천연물연구소, '2026 공동 연구 워크숍' 개최",
+     "source": "의학신문",
+     "when": "12/02 06:00",
+     "ts": "2026-12-02T06:00+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94czJfelRIMS1UZk83bU5DaVh6aVZLbV9TUVlDUzVwYzRBbWNMang4UjZLeS1MVHRwdU9Ib3Y0NHVsZUZHRzlIWHlrMW5DUk9aUmd1MTJyYUNrTUU0T0hXcmlnaTEtNW9pVlE?oc=5"
+    },
+    {
+     "title": "원주미래산업진흥원, 미래모빌리티 신사업 발굴 나서",
+     "source": "원주신문",
+     "when": "12/02 05:51",
+     "ts": "2026-12-02T05:51+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlNmczZEtaVmYwc2UzQ2pRSkhmVWo4YXlKNjEzSXZ5TXR4N3VzWjVMQVpQcktoamU5a2NRb3dhM2p4bmU0TUtDQ0lXNEJQTFc5dXFGRlVydjhsbWtFdEFnYUF4WVhoS1U?oc=5"
+    },
+    {
+     "title": "강원대 원주캠퍼스, 지역·대학 상생협력 성과 확산…내년 공동사업 확대 모색",
+     "source": "강원신문",
+     "when": "12/02 04:50",
+     "ts": "2026-12-02T04:50+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TSkc2S2FoTEZMODcwb3ZCR2VkeTJST1FsVHY0aTJ3T2RiZzdEUFhjUGE4WTA4OU4zMXdFZzBVVW5iTk1ObURJbHh0OWNRcy1mcVhjSGdJQi1pV3FnajRKakhDV3oyLVVH?oc=5"
+    },
+    {
+     "title": "철렁했던 강릉 산불… 38ha 태우고 7시간만에 진화",
      "source": "동아일보",
-     "when": "12/01 05:43",
-     "ts": "2026-12-01T05:43+09:00",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFLUoyaW5SckhzTXYySUNlclhiRDdFTHZMQzZFS25FLU9CZnNBZUdibUFPUXZZLWdaVS1jSGx5X3ZDRHdDVVpVdTRGUUhiaHBWT1YwbGVQa3A2c1I0S2ZQRTl0U0M3STA5X3ducHdrWlQyMGJRelHSAWZBVV95cUxOOWJlWkdydWFfM1oxSEhkQ1VXRGJqdFB6QXB5dHNadzdybXh4cDZvNXRjd1hOQU0xeVdOazdNSjJ6MEszNHZzekM0ZzNsYVRnWk9ITFhucWY5dGNGUUFyNWJONzlIbEE?oc=5"
+     "when": "12/02 04:30",
+     "ts": "2026-12-02T04:30+09:00",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vRzlWQ1EwNFdrdWFkd01yam5BMFpoeDM1djVfUDVZSHYtclpQamRvMVcxZUlrZVlNalotWGRpaFdoR3NWdHd1eS1mWlV1N2ZMREtUdlVpaFYyT2FsaHduanNMLWtGZXNGbVlJbzN6ZTRPTTZpTXfSAWZBVV95cUxPeGlDZkZfOW1oQ2V5LVB0ZkJoUmpqQmZzcE5STFh4cS1SX1oxdzA2bUJ4M0FjYmp6bVNUQUlqdlM4RFVaYW0wYUdicUdtTks4OUh5cnlobW9qX3RWN1hKVDU4WWYtTEE?oc=5"
     },
     {
-     "title": "강릉 산불 확산 중…대응 2단계 발령(종합)",
-     "source": "뉴시스",
-     "when": "12/01 05:42",
-     "ts": "2026-12-01T05:42+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHMVVyOGtvOHlPWUUzeDhQUDVFZ1lHQXRDWGpodzJVdy00UXVTc1ljX1JmdTVfa21aOGhDaVhFdUd0cWhtVHlzamVLYmVZbk11M19RZjJIRXlPLWM5a3lLU9IBeEFVX3lxTE5HNmltd0J6OWRMNm45QnNSS0drZE1Vdk5OckRGcHl3aDZlVllhRk1HNER5UzFXNVpjbGd3dHAtNW54TTNWckVjaWpzN0dOY095SkdwUGQ2dW81elZJU1M0N0hsNGZrb3Y2Q0tYSXVWNTVVdVJpejBLYw?oc=5"
+     "title": "강릉 산불 7시간 만에 큰불 잡혀… 주민 512명 긴급 대피, 인명 피해는 없어",
+     "source": "조선일보",
+     "when": "12/02 00:46",
+     "ts": "2026-12-02T00:46+09:00",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ1NWaHlzZEFaSWRuVGhhSlg3OHg3czdscTJwZzhWek0wZ0owbU5jR09lSThqMGNoMVZpXzEyU2ljTElRY1VaNFNpbURrRW5aQzdhZWdEV3FkUjJ1T3BhQ29BMnFnTEdLTDNQa2o5R01PQ1NIb254Qm1qdXczbTRqclJ6VjRLdw?oc=5"
     },
     {
-     "title": "강릉 성산면 금산리 야산 산불 발생 .... 금산리 주민 대피명령",
-     "source": "강원도민일보",
-     "when": "12/01 05:40",
-     "ts": "2026-12-01T05:40+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lOU1na25PMW9OcGgxcEl3V0ZVV3ZqWVF6ZXZzaFVISWRBR2p0ZGN0SkUtZTBaMFNGWW9kUkVoakpNb3Z2WDhuQ2lfenZyaEw5ZldEUEJpSmVUb1dUdEtmZEZWNUlHcTg?oc=5"
-    },
-    {
-     "title": "강릉 성산면서 산불…강릉시, 주민 대피 명령",
-     "source": "뉴시스",
-     "when": "12/01 05:40",
-     "ts": "2026-12-01T05:40+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyOW53STZvcEgyZFpHSVlCdkJ3WDBKYWVmRVF4dkYzUEd4MGtBNm8tdjh1Wkh6Q3hyZVptSVBuRm43Y25xVE50YVMzbW9BSVk0c3UxM29kdkNidEpOVFBaQ9IBeEFVX3lxTE1fbEpGWXVPNzlVcmZseWdfdHEzRjVSZEU5OThnUjdiRWxyWHgxdXFnX3MwWW5idzQ5S2lJMUVCM1Q1U0JBMG81aC1SUTBMVFYyMTZqZjY0bmdUdzhsdDZxVTRtQ0d6VGZTd0xBQnZQVnkwQlYxVHMwUw?oc=5"
-    },
-    {
-     "title": "강릉 산불 강풍에 확산…윤호중 \"인력·장비 총동원, 주민 신속 대피\"",
-     "source": "머니투데이",
-     "when": "12/01 05:30",
-     "ts": "2026-12-01T05:30+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MYmdKSzFYNkpDZHBYclp1MktYZkltMGJ0WjhqQV9zaGRwM1VwMkhxM3lqdV9QRkJqY0xqN1RIcVhJRXQ2M0IwTHIyNC1KbGZLd2RRSThQM2d5NDJfekJaNVNvUkdHdXhjUGfSAW9BVV95cUxQWWg2TWItYzh4OUZDbUw0dEhUZkV2Y3JjUl9KX1FHV2xtM2FTRkNEY2ZVTkFqczFLNzdmMUpjNTVDcXhYdm15UFV6UnVtNUtpY3o4TlhVQzI5cEtNYUJJWGlUYWZCVXU2LWNMOVZPc2s?oc=5"
-    },
-    {
-     "title": "[영상] 강릉 성산면 산불 확산…소방 대응 2단계 발령·주민 대피명령",
+     "title": "강릉산불 축구장 53개 태우고 진화…주민 500여명 긴급 대피",
      "source": "강원일보",
-     "when": "12/01 05:29",
-     "ts": "2026-12-01T05:29+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Eb0ZGSG1UWGJybGdraWpPNlhKbzFmNzBaeUF5TjJRbFB6ZDZJRXhKY0FucW5LTjdNc0RzTDRrelZ5dDFuRW9PUjV6TUhqY3M2SjBFVHNxMnlCQUk?oc=5"
+     "when": "12/02 00:20",
+     "ts": "2026-12-02T00:20+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50ZHlEZTdLOXNRdmlNNXJJVjFDbE9RWVZEYlBpa2R1ZXpRbHVid1VCMGc4Vms4OTh2SGl3ZV9qSkJCNVJrUFliSEM4VTNpQXlxbXJmeC02UE93Zk0?oc=5"
     },
     {
-     "title": "강릉 야산서 산불 확산…주민 대피령 및 도로 전면 통제",
-     "source": "문화일보",
-     "when": "12/01 05:28",
-     "ts": "2026-12-01T05:28+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE95czhpOGJRc1l1MFBfSUxzZWp1eURkNXdDMGtzczEtNlFZcHZYSldZZUZIZUdrWllyNjV5LURFU1FtUTNsY0RseEt6ZzFVUXc5?oc=5"
+     "title": "횡성·원주, 치악권 공동발전 손잡았다…18개 협력과제 본격 추진",
+     "source": "강원신문",
+     "when": "12/02 00:07",
+     "ts": "2026-12-02T00:07+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEcmlLWTFLY2plbHFTX04zWTNhZGxfTlVmLUMwam5PTHRlaGNFa29qUVNxY0RGLXpCYTl4VUVxUEZiVHc0Y21mNF9wVERxQzIydFRrN0d5aVVSTTVIUml5TjU3UnNYcktQ?oc=5"
     },
     {
-     "title": "강릉 성산면 산불, 영동대학교·강릉 톨게이트 방면 확산…주민 대피안내 추가",
+     "title": "강릉 산불, 시민들 새벽을 깨웠다",
      "source": "강원일보",
-     "when": "12/01 05:26",
-     "ts": "2026-12-01T05:26+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tdnlrNWVFSlVqZlVTaGc1WnZXOFdjaXA5NFZ4QTZBVlVuWVpaRmtJT09ianQ0VHVmQmJRYnNqSmVlN1o4NWxNOEd1cGZPb3FiRnN0V3ZVX1pEQmM?oc=5"
+     "when": "12/02 00:05",
+     "ts": "2026-12-02T00:05+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPeXotc05ZTWFoZjR4QkpIdzR2YXBqTXQybTJKRUZmNzhiam9vV0NWNVYyeGYtU2YtTGNKV0p0VVhLS0IyWkd6SjhaZGRGanZjdUpDVTIyNUV3SFU?oc=5"
     },
     {
-     "title": "강릉 성산면 산불 강풍 타고 확산…인근 주민들 새벽 대피 명령",
-     "source": "중앙일보",
-     "when": "12/01 05:26",
-     "ts": "2026-12-01T05:26+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ObTlJTXNfSXpaOHlDaWZoemt0a0lXS1VNYWNJVW9IMThIN1ptMXlRanhqVnozaC1mYTVlM21lRW1ydXNEWHoyUTRhMzNrcjJnUnY1WkFn?oc=5"
+     "title": "강원대 원주캠퍼스, 초등 방과후 교육사업 수도권·강원권 공급기관 선정",
+     "source": "강원일보",
+     "when": "12/02 00:05",
+     "ts": "2026-12-02T00:05+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vUkFfX2k4dVVTV1pfeDRmMmV4cnV0bWl3dHJxSGZsdkFJd3lTYU1fekpiOHdzTHNiSHpTVGVoNDF1aDB5Wl85MnZPQ3VpeTBoOWhlZ09pYmpQeE0?oc=5"
     },
     {
-     "title": "강릉 야산 화재로 주민 대피...소방 대응 2단계 발령",
-     "source": "YTN",
-     "when": "12/01 05:21",
-     "ts": "2026-12-01T05:21+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KYkpRa3Vqa1BaUUxmQzBkMGxfeFdfcnZkLVhLekZCaFA1a3ZvaVFBOEVJUWNoaFpzYWkxb3diQS00ektsRVZPZ3VNUkZTU3FJTFk4elB0c3oxeWt3RUE?oc=5"
+     "title": "원주문화재단 연말 다양한 문화행사 잇따라 마련",
+     "source": "강원일보",
+     "when": "12/02 00:05",
+     "ts": "2026-12-02T00:05+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Zdmx5Wmd1X2d2STlZMkxZV1lUMm5sSVhLMnp3cUhsSHhoUERSbkNsaFZhVWQ3ZEFlRHIxcTBlTzNRbjF2Q0dDT3piTGdXdGZZYVRLd0otTlpKUUE?oc=5"
     }
    ]
   }
