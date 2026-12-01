@@ -1,35 +1,26 @@
 {
- "updated": "2026-12-02 06:11",
+ "updated": "2026-12-02 06:33",
  "cartelwatch": {
-  "updated": "2026-12-01 21:09",
-  "collected": 12724,
-  "total_amount": 1011839284398,
+  "updated": "2026-12-02 06:30",
+  "collected": 13366,
+  "total_amount": 1077053006188,
   "period": {
    "from": "2026-08-10",
-   "to": "2026-12-03"
+   "to": "2026-12-18"
   },
-  "anomaly_count": 319,
+  "anomaly_count": 334,
   "by_type": {
    "CONCENTRATION": 4,
-   "SPLIT": 290,
+   "SPLIT": 305,
    "NEWCOMER": 25
   },
   "recent": [
    {
     "type_label": "일감 몰아주기",
     "severity": "상",
-    "agency": "고성군",
-    "title": "상하수도사업소 · 주식회사 넥스트워터 점유율 66.2%",
-    "summary": "상하수도사업소 계약 138.4억 원 중 주식회사 넥스트워터가 91.7억 원 (66.2%, 3건 / 모집단 60건)",
-    "amount": 9167888960,
-    "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R25TA01302178&ctrtChgOrd=02&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y"
-   },
-   {
-    "type_label": "일감 몰아주기",
-    "severity": "상",
     "agency": "춘천시",
-    "title": "농업정책과 농정기획 · 춘천시산림조합 점유율 71.0%",
-    "summary": "농업정책과 농정기획 계약 55.2억 원 중 춘천시산림조합이 39.2억 원 (71.0%, 17건 / 모집단 85건)",
+    "title": "농업정책과 농정기획 · 춘천시산림조합 점유율 69.5%",
+    "summary": "농업정책과 농정기획 계약 56.4억 원 중 춘천시산림조합이 39.2억 원 (69.5%, 17건 / 모집단 95건)",
     "amount": 3918924340,
     "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01791418&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y"
    },
@@ -41,6 +32,15 @@
     "summary": "대호건기가 7일 안에 13건을 나눠 받음 · 합산 1.9억 원 (건별 최대 1,468만 원)",
     "amount": 188751620,
     "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02357562&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y"
+   },
+   {
+    "type_label": "쪼개기 수의계약",
+    "severity": "상",
+    "agency": "횡성군",
+    "title": "횡성군  · 강림면도 102호(강림면 강림리 1106번지) 도로유지보수 공사",
+    "summary": "대호건설 주식회사가 7일 안에 6건을 나눠 받음 · 합산 1.1억 원 (건별 최대 1,939만 원)",
+    "amount": 113306000,
+    "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02376855&ctrtChgOrd=00&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y"
    }
   ],
   "url": "https://hachohee.github.io/cartelwatch/"
