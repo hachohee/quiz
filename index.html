@@ -3557,12 +3557,11 @@ function pickVoiceInfo(role){
   if(!en.length) return {v:null, exact:false, alt:false};
   if(role==="male"){
     for(i=0;i<en.length;i++){ if(isMaleV(en[i])) return {v:en[i], exact:true, alt:false}; }
-    /* 남성 전용 음성이 없을 때: 여성 음성과 '다른' 음성을 골라 음색이라도 갈라 둔다 */
-    var fem=-1;
-    for(i=0;i<en.length;i++){ if(isFemaleV(en[i])){ fem=i; break; } }
-    for(i=0;i<en.length;i++){ if(i!==fem && !isFemaleV(en[i]) && !isMaleV(en[i])) return {v:en[i], exact:false, alt:true}; }
-    for(i=1;i<en.length;i++){ if(i!==fem) return {v:en[i], exact:false, alt:true}; }
-    return {v:en[fem>=0?fem:0], exact:false, alt:false};
+    /* 남성 전용 음성이 없을 때: 여자 목소리로 고를 음성과 '다른' 음성을 골라 음색이라도 갈라 둔다 */
+    var fv=pickVoiceInfo("female").v;
+    for(i=0;i<en.length;i++){ if(en[i]!==fv && !isFemaleV(en[i]) && !isMaleV(en[i])) return {v:en[i], exact:false, alt:true}; }
+    for(i=0;i<en.length;i++){ if(en[i]!==fv) return {v:en[i], exact:false, alt:true}; }
+    return {v:fv||en[0], exact:false, alt:false};
   }
   if(role==="female"){
     for(i=0;i<en.length;i++){ if(isFemaleV(en[i]) && !isMaleV(en[i])) return {v:en[i], exact:true, alt:false}; }
