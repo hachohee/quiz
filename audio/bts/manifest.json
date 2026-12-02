@@ -1,0 +1,286 @@
+{
+ "note": "합성 음성(edge_tts)입니다. 실제 BTS 멤버 육성 녹음이 아닙니다. 같은 파일 이름으로 진짜 클립을 넣으면 앱이 그 파일을 재생합니다.",
+ "count": 28,
+ "clips": [
+  {
+   "member": "RM",
+   "id": "rm",
+   "kind": "cheer1",
+   "file": "audio/bts/rm_cheer1.mp3",
+   "text": "좋아, 이 흐름이야!",
+   "voice": "ko-KR-InJoonNeural",
+   "rate": "-4%",
+   "pitch": "-8Hz"
+  },
+  {
+   "member": "RM",
+   "id": "rm",
+   "kind": "cheer2",
+   "file": "audio/bts/rm_cheer2.mp3",
+   "text": "리더가 인정했어.",
+   "voice": "ko-KR-InJoonNeural",
+   "rate": "-4%",
+   "pitch": "-8Hz"
+  },
+  {
+   "member": "RM",
+   "id": "rm",
+   "kind": "oops",
+   "file": "audio/bts/rm_oops.mp3",
+   "text": "괜찮아, 한 번 더 보면 돼.",
+   "voice": "ko-KR-InJoonNeural",
+   "rate": "-4%",
+   "pitch": "-8Hz"
+  },
+  {
+   "member": "RM",
+   "id": "rm",
+   "kind": "catch",
+   "file": "audio/bts/rm_catch.mp3",
+   "text": "리더는 내 편이야. 이제 안 흔들려.",
+   "voice": "ko-KR-InJoonNeural",
+   "rate": "-4%",
+   "pitch": "-8Hz"
+  },
+  {
+   "member": "진",
+   "id": "jin",
+   "kind": "cheer1",
+   "file": "audio/bts/jin_cheer1.mp3",
+   "text": "잘했어요!",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "rate": "+3%",
+   "pitch": "+24Hz"
+  },
+  {
+   "member": "진",
+   "id": "jin",
+   "kind": "cheer2",
+   "file": "audio/bts/jin_cheer2.mp3",
+   "text": "오, 센스 있는데요?",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "rate": "+3%",
+   "pitch": "+24Hz"
+  },
+  {
+   "member": "진",
+   "id": "jin",
+   "kind": "oops",
+   "file": "audio/bts/jin_oops.mp3",
+   "text": "어? 아깝다! 다시 해봐요.",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "rate": "+3%",
+   "pitch": "+24Hz"
+  },
+  {
+   "member": "진",
+   "id": "jin",
+   "kind": "catch",
+   "file": "audio/bts/jin_catch.mp3",
+   "text": "월드와이드 핸섬, 내 편 완료!",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "rate": "+3%",
+   "pitch": "+24Hz"
+  },
+  {
+   "member": "슈가",
+   "id": "suga",
+   "kind": "cheer1",
+   "file": "audio/bts/suga_cheer1.mp3",
+   "text": "그렇지.",
+   "voice": "ko-KR-InJoonNeural",
+   "rate": "-12%",
+   "pitch": "-22Hz"
+  },
+  {
+   "member": "슈가",
+   "id": "suga",
+   "kind": "cheer2",
+   "file": "audio/bts/suga_cheer2.mp3",
+   "text": "나쁘지 않아.",
+   "voice": "ko-KR-InJoonNeural",
+   "rate": "-12%",
+   "pitch": "-22Hz"
+  },
+  {
+   "member": "슈가",
+   "id": "suga",
+   "kind": "oops",
+   "file": "audio/bts/suga_oops.mp3",
+   "text": "천천히. 다시.",
+   "voice": "ko-KR-InJoonNeural",
+   "rate": "-12%",
+   "pitch": "-22Hz"
+  },
+  {
+   "member": "슈가",
+   "id": "suga",
+   "kind": "catch",
+   "file": "audio/bts/suga_catch.mp3",
+   "text": "말수는 적어도, 내 편은 확실해.",
+   "voice": "ko-KR-InJoonNeural",
+   "rate": "-12%",
+   "pitch": "-22Hz"
+  },
+  {
+   "member": "제이홉",
+   "id": "jhope",
+   "kind": "cheer1",
+   "file": "audio/bts/jhope_cheer1.mp3",
+   "text": "선샤인!",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "rate": "+10%",
+   "pitch": "+14Hz"
+  },
+  {
+   "member": "제이홉",
+   "id": "jhope",
+   "kind": "cheer2",
+   "file": "audio/bts/jhope_cheer2.mp3",
+   "text": "분위기 좋아!",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "rate": "+10%",
+   "pitch": "+14Hz"
+  },
+  {
+   "member": "제이홉",
+   "id": "jhope",
+   "kind": "oops",
+   "file": "audio/bts/jhope_oops.mp3",
+   "text": "괜찮아! 다음에 맞히면 돼!",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "rate": "+10%",
+   "pitch": "+14Hz"
+  },
+  {
+   "member": "제이홉",
+   "id": "jhope",
+   "kind": "catch",
+   "file": "audio/bts/jhope_catch.mp3",
+   "text": "분위기 메이커, 접수 완료!",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "rate": "+10%",
+   "pitch": "+14Hz"
+  },
+  {
+   "member": "지민",
+   "id": "jimin",
+   "kind": "cheer1",
+   "file": "audio/bts/jimin_cheer1.mp3",
+   "text": "완벽해!",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "rate": "+5%",
+   "pitch": "+32Hz"
+  },
+  {
+   "member": "지민",
+   "id": "jimin",
+   "kind": "cheer2",
+   "file": "audio/bts/jimin_cheer2.mp3",
+   "text": "딱 맞았어!",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "rate": "+5%",
+   "pitch": "+32Hz"
+  },
+  {
+   "member": "지민",
+   "id": "jimin",
+   "kind": "oops",
+   "file": "audio/bts/jimin_oops.mp3",
+   "text": "아깝다~ 한 번 더!",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "rate": "+5%",
+   "pitch": "+32Hz"
+  },
+  {
+   "member": "지민",
+   "id": "jimin",
+   "kind": "catch",
+   "file": "audio/bts/jimin_catch.mp3",
+   "text": "지민이 하트까지, 내 거야!",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "rate": "+5%",
+   "pitch": "+32Hz"
+  },
+  {
+   "member": "뷔",
+   "id": "v",
+   "kind": "cheer1",
+   "file": "audio/bts/v_cheer1.mp3",
+   "text": "좋아, 딱 맞았어.",
+   "voice": "ko-KR-InJoonNeural",
+   "rate": "-2%",
+   "pitch": "+4Hz"
+  },
+  {
+   "member": "뷔",
+   "id": "v",
+   "kind": "cheer2",
+   "file": "audio/bts/v_cheer2.mp3",
+   "text": "그거지!",
+   "voice": "ko-KR-InJoonNeural",
+   "rate": "-2%",
+   "pitch": "+4Hz"
+  },
+  {
+   "member": "뷔",
+   "id": "v",
+   "kind": "oops",
+   "file": "audio/bts/v_oops.mp3",
+   "text": "이런, 조금만 더!",
+   "voice": "ko-KR-InJoonNeural",
+   "rate": "-2%",
+   "pitch": "+4Hz"
+  },
+  {
+   "member": "뷔",
+   "id": "v",
+   "kind": "catch",
+   "file": "audio/bts/v_catch.mp3",
+   "text": "뷔는 내 편이야. 오늘 최고야.",
+   "voice": "ko-KR-InJoonNeural",
+   "rate": "-2%",
+   "pitch": "+4Hz"
+  },
+  {
+   "member": "정국",
+   "id": "jungkook",
+   "kind": "cheer1",
+   "file": "audio/bts/jungkook_cheer1.mp3",
+   "text": "오케이!",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "rate": "+7%",
+   "pitch": "+8Hz"
+  },
+  {
+   "member": "정국",
+   "id": "jungkook",
+   "kind": "cheer2",
+   "file": "audio/bts/jungkook_cheer2.mp3",
+   "text": "그 정도면 합격!",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "rate": "+7%",
+   "pitch": "+8Hz"
+  },
+  {
+   "member": "정국",
+   "id": "jungkook",
+   "kind": "oops",
+   "file": "audio/bts/jungkook_oops.mp3",
+   "text": "괜찮아요, 다시 가면 되죠!",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "rate": "+7%",
+   "pitch": "+8Hz"
+  },
+  {
+   "member": "정국",
+   "id": "jungkook",
+   "kind": "catch",
+   "file": "audio/bts/jungkook_catch.mp3",
+   "text": "막내까지 접수 완료! 7명 다 모으자!",
+   "voice": "ko-KR-HyunsuMultilingualNeural",
+   "rate": "+7%",
+   "pitch": "+8Hz"
+  }
+ ]
+}

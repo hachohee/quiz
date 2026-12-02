@@ -647,3 +647,32 @@ Day 1 = 2026-11-12 로 세던 회차를 그대로 이어 **Day 20 = 12/1(화)이
 | `jimin.jpg` | 지민 | [Park Ji-min on the Billboard Music Awards red carpet, 1 May 2019](https://commons.wikimedia.org/wiki/File:Park_Ji-min_on_the_Billboard_Music_Awards_red_carpet,_1_May_2019.jpg) | Dispatch | CC BY 3.0 |
 | `v.jpg` | 뷔 | [V on the Billboard Music Awards red carpet, 1 May 2019 02](https://commons.wikimedia.org/wiki/File:V_on_the_Billboard_Music_Awards_red_carpet,_1_May_2019_02.jpg) | Dispatch | CC BY 3.0 |
 | `jungkook.jpg` | 정국 | [Jungkook on the Billboard Music Awards red carpet, 1 May 2019](https://commons.wikimedia.org/wiki/File:Jungkook_on_the_Billboard_Music_Awards_red_carpet,_1_May_2019.jpg) | Dispatch | CC BY 3.0 |
+
+## 🎙 BTS 잡기 — 멤버별 목소리 (v64, 2026-12-02 추가)
+
+배틀 중 정답을 맞히면 그 멤버의 응원 한 마디, 틀리면 격려 한 마디, 하트를 다 채워
+포획하면 포획 인사가 들립니다. 도감에서 잡은 멤버 사진을 누르면 그 멤버가 다시 인사합니다.
+
+- 파일: `audio/bts/{id}_{kind}.mp3` — `kind` 는 `cheer1` · `cheer2` · `oops` · `catch`
+  (`id` = `rm` `jin` `suga` `jhope` `jimin` `v` `jungkook`, 7명 × 4 = 28개 · 544KB)
+- 생성기: `python3 scripts/gen_bts_audio.py` (edge_tts · `--force` 로 전부 다시 생성)
+
+### ⚠️ 이 파일들은 실제 BTS 멤버의 육성 녹음이 아닙니다
+
+방송·위버스 라이브 같은 영상에서 목소리를 뜯어 온 파일이 아니라, 멤버마다 음색·속도·높낮이를
+다르게 준 **합성 음성(AI TTS)** 입니다. 목소리 주인공의 실제 녹음을 공개 저장소에 올려
+재배포하는 것은 저작권·초상권 문제가 있어, 이 저장소는 사진(`members/*.jpg`, CC BY 3.0)과
+마찬가지로 **자유롭게 쓸 수 있는 소리**만 담습니다.
+
+### 진짜 목소리로 바꾸고 싶다면
+
+앱은 파일 이름만 보고 재생합니다. 재생 권한을 가진 클립(직접 녹음·라이선스·본인 사용 범위)이
+있다면 **같은 이름으로 `audio/bts/` 에 덮어쓰기만** 하면 됩니다. 코드는 고치지 않아도 됩니다.
+
+| 파일 | 쓰이는 순간 | 지금 들어 있는 대사(합성) |
+|---|---|---|
+| `rm_cheer1.mp3` / `rm_cheer2.mp3` | 정답 (무작위) | "좋아, 이 흐름이야!" / "리더가 인정했어." |
+| `rm_oops.mp3` | 오답 | "괜찮아, 한 번 더 보면 돼." |
+| `rm_catch.mp3` | 포획 완료 · 도감에서 누를 때 | "리더는 내 편이야. 이제 안 흔들려." |
+
+멤버별 대사 전문은 `audio/bts/manifest.json` 에 있습니다.
