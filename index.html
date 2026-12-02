@@ -976,7 +976,7 @@ body{padding-top:calc(54px + env(safe-area-inset-top))}
 .hc-tab:active{transform:scale(.98)}
 @media(min-width:640px){#hcBar .hc-bar-in{max-width:600px}}
 </style>
-<link rel="stylesheet" href="hotcho_modes.css?v=62">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
+<link rel="stylesheet" href="hotcho_modes.css?v=63">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
 </head>
 <body>
 <nav id="hcBar" aria-label="핫초 모드 전환">
@@ -3305,13 +3305,13 @@ var ROOM = [
   {id:"cur", emoji:"📰", name:"시사", sub:"AI·기후 · 인구 · 지정학 · 법과 언론", tracks:[
     {id:"now", name:"시사상식", emoji:"📰",
      pitch:"2026년 6~11월 실제 이슈로 — AI·기후·인구·연금·지정학·국회·사법·언론을 2개월에 꿰는 기자의 교양",
-     concepts:["AI 반도체 HBM→HBF, AI가 바꾸는 일자리","COP31: 화석연료 퇴출을 둘러싼 200개국 협상","인구전략 대전환과 기초연금 개편","미중러 정상회담·희토류 공급망","국회·예산(821조)·사법(대법원 확정)·언론 규제"],
+     concepts:["AI 반도체 HBM→HBF, AI가 바꾸는 일자리","COP31: 화석연료·기후재원 갈등 끝 17년 만에 합의문 없이 폐막(2026.11.22)","인구전략 대전환과 기초연금 개편","미중러 정상회담·희토류 공급망","국회·예산(821조)·사법(대법원 확정)·언론 규제"],
      flows:[["1개월차 테마","AI·기후·인구·연금 — 지금 우리를 바꾸는 것들"],["2개월차 테마","지정학·국회·사법·언론·과학 — 세상을 읽는 틀"],["매일 연결","'상식 한 조각'이 12강과 이어져요"],["퀴즈 연결","시사상식 문제를 틀리면 설명 아래 '📺 관련 유튜브 강의 보기' 버튼"]],
      months:[
       {label:"1개월차", sub:"1~6강 · AI 반도체 → AI와 일자리 → COP31 → 전력·에너지 → 저출생·인구 → 기초연금", lec:[
         {n:1,topic:"AI 반도체: HBM 다음은 HBF",title:"[KDB이슈터치] EP.12 메모리반도체, HBM 그 다음은? AI 추론시대, HBF의 등장",ch:"한국산업은행",vid:"kwys82GfGI8"},
         {n:2,topic:"AI와 일자리: 신입사원 실종",title:"[PD수첩] AI 딜레마 1부 - 일자리 종말론",ch:"MBC PD수첩",vid:"-xg5NP1sj2Y"},
-        {n:3,topic:"기후위기와 COP31",title:"COP31: 2026년 기후 정상회의에서 무엇이 걸려 있는가?",ch:"UN Climate Change",vid:"jdOqzqD_QOI"},
+        {n:3,topic:"COP31 결렬과 에너지 전환",title:"판 깨진 기후총회...기름값·AI가 에너지 판도 바꾼다 / YTN",ch:"YTN",vid:"GG-GCHpvlZY"},
         {n:4,topic:"AI 시대의 전력·에너지",title:"AI 데이터센터 더 못 짓는다? 결국 전력이 발목 잡는다 | 경읽남과 토론합시다",ch:"경제 읽어주는 남자(김광석TV)",vid:"VlZMZ9gZbUg"},
         {n:5,topic:"저출생·인구전략 대전환",title:"출산율 넘어 '삶의 질' 목표로…새 인구전략 발표",ch:"KBS News",vid:"CfOHk8Slx20"},
         {n:6,topic:"기초연금 개편과 노후 소득",title:"기초연금 3구간 차등지급안 \"사회적 논의 실종\"",ch:"안동MBC NEWS",vid:"2TUc4NHJCdE"}
@@ -5707,7 +5707,7 @@ var rsRafId=0, rsLineEls=[], rsBarIdx=-2;
     직접 움직이면 '내가 옮긴 위치'를 정확히 알 수 있어 오판이 없습니다.) */
 var rsScrollRAF=0, rsScrollFrom=0, rsScrollTo=-1, rsScrollT0=0, rsScrollDur=0, rsScrollCheck=0;
 var rsTouchY=0, rsTouchTop=0;
-var APP_VER="v62";
+var APP_VER="v63";
 
 function rsBodyEl(){ return $("rsBody"); }
 function rsOpenState(){ return document.body.classList.contains("script-on"); }
@@ -6345,7 +6345,7 @@ show("home");
 })();
 </script>
 <script src="fridge_engine.js"></script>
-<script src="hotcho_modes.js?v=62"></script>
+<script src="hotcho_modes.js?v=63"></script>
 <script>
 /* ================= 📅 주간 공부 스케줄 (2026-11-25 시작) =================
    초희 지시(11/24): "똑똑핫초에는 낼부터 공부 시작으로 잡고 상단에 스케쥴 주간으로 넣어줘 공부하면 체크할게."

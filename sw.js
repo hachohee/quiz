@@ -154,8 +154,12 @@
         가족일정·찬우학업·재정·냉파 2x2 그리드 위 전체 폭 배너로 올림(누르면 바로 감사일기).
         - 기능·Supabase(hotcho_gratitude)·localStorage(hotcho_gratitude_v1)는 v61 그대로.
         (index.html ?v=62 · APP_VER v62 · hotcho_modes.js·css?v=62)
+   v63: 📺 2개월 공부방 시사상식 3강 교체 — 한국어 자막도 없는 UN Climate Change 스페인어
+        영상(COP31: ¿Qué está en juego...?) 대신 YTN 한국어 보도(2026.11.28)로. 공부방 81강
+        전수 점검에서 해외·외국어 채널은 이 1건뿐이었고 나머지는 그대로.
+        (index.html ?v=63 · APP_VER v63 · hotcho_modes.js·css?v=63)
  */
-const CACHE = 'toeic-bts-v62';
+const CACHE = 'toeic-bts-v63';
 const SHELL = [
   './',
   './index.html',
