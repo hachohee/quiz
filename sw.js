@@ -187,11 +187,10 @@
         - 살린 육성 17자리: RM 응원 2·인사 / 진 응원 2·오답·인사 / 슈가 응원 2·오답·인사 /
           제이홉 오답 / 지민 인사 / 뷔 인사 / 정국 응원 1·오답·인사.
         - 나머지 11자리(rm_oops · jhope catch/cheer1/cheer2 · jimin cheer1/cheer2/oops ·
-          v cheer1/cheer2/oops · jungkook_cheer2)는 목소리 대신 Web Audio 효과음.
-          정답 = 맑은 딩동댕 화음 · 오답 = 부드러운 띡 · 포획 = 반짝이는 팡파레.
-          효과음이 나갈 때는 기존 ok/no/kill 효과음을 겹치지 않게 멈추고, 화면 말풍선은
-          멤버에 어울리는 응원·오답 문구(“정답! 최고야 💜”·“조금만 더 힘내자!”)로 교체.
-        - 효과음 자리는 mp3를 미리 받지 않게 preload 에서 제외.
+          v cheer1/cheer2/oops · jungkook_cheer2)는 **아무 소리도 내지 않는 무음**. 억지 효과음도 넣지 않음.
+          화면 말풍선에는 그 멤버에 어울리는 응원·오답 문구(“정답! 최고야 💜”·“조금만 더 힘내자!”)만 뜸.
+        - 무음 자리는 mp3를 미리 받지 않게 preload 에서 제외. 도감에서 무음 멤버를 누르면
+          목소리 대신 그 멤버의 인사 문구를 토스트로 보여 줌.
         (index.html ?v=67 · APP_VER v67 · hotcho_modes.js·css?v=67)
  */
 const CACHE = 'toeic-bts-v67';

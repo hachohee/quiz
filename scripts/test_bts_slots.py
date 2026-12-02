@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """BTS 잡기 목소리/효과음 자리 검사 (v67).
 
-index.html 에서 BTS_MEMBERS·BTS_SFX·playBtsVoice·preloadBtsVoice 를 그대로 떼어 내
+index.html 에서 BTS_MEMBERS·BTS_MUTE·playBtsVoice·preloadBtsVoice 를 그대로 떼어 내
 quickjs(브라우저 없이)에서 돌려, 슬롯마다
 
   - 실제 육성 mp3 를 부르는지 (?v=67 주소)
-  - 아니면 Web Audio 효과음(btsSfxPlay)으로 가는지
+  - 아니면 아무 소리도 내지 않고(무음) mp3 도 받지 않는지
   - 화면 말풍선 문구가 그 자리에 맞는 문구인지
 
 를 확인한다. 실패하면 exit 1.
@@ -19,7 +19,7 @@ import quickjs
 HTML = sys.argv[1] if len(sys.argv) > 1 else "index.html"
 src = open(HTML, encoding="utf-8").read()
 
-# --- 살릴 육성 17자리 / 효과음 11자리 (v67 확정 목록) ---
+# --- 살릴 육성 17자리 / 무음 11자리 (v67 확정 목록) ---
 KEEP = {
     "rm/catch", "rm/cheer1", "rm/cheer2",
     "jin/catch", "jin/cheer1", "jin/cheer2", "jin/oops",
@@ -29,7 +29,7 @@ KEEP = {
     "v/catch",
     "jungkook/catch", "jungkook/cheer1", "jungkook/oops",
 }
-SFX = {
+MUTE = {
     "rm/oops",
     "jhope/catch", "jhope/cheer1", "jhope/cheer2",
     "jimin/cheer1", "jimin/cheer2", "jimin/oops",
@@ -101,10 +101,10 @@ kinds = ["cheer1", "cheer2", "oops", "catch"]
 kinds = ["cheer1", "cheer2", "oops", "catch"]
 
 # 1) 슬롯 분류가 확정 목록과 같은지
-mapped = json.loads(ctx.eval("JSON.stringify(BTS_SFX)"))
-if set(mapped) != SFX:
-    errors.append("BTS_SFX 목록이 확정 11자리와 다름: 빠짐 %s / 더 있음 %s"
-                  % (sorted(SFX - set(mapped)), sorted(set(mapped) - SFX)))
+mapped = json.loads(ctx.eval("JSON.stringify(BTS_MUTE)"))
+if set(mapped) != MUTE:
+    errors.append("BTS_MUTE 목록이 확정 11자리와 다름: 빠짐 %s / 더 있음 %s"
+                  % (sorted(MUTE - set(mapped)), sorted(set(mapped) - MUTE)))
 if len(member_ids) != 7:
     errors.append("멤버가 7명이 아님: %d" % len(member_ids))
 
@@ -115,15 +115,11 @@ for mid in member_ids:
         ctx.eval("record(); playBtsVoice(%r, %r);" % (mid, kind))
         played = json.loads(ctx.eval("JSON.stringify(played)"))
         sfxed = json.loads(ctx.eval("JSON.stringify(sfxed)"))
-        if key in SFX:
+        if key in MUTE:
             if played:
-                errors.append(f"{key}: 효과음 자리인데 mp3 재생 {played}")
-            if len(sfxed) != 1:
-                errors.append(f"{key}: 효과음이 {len(sfxed)}번 울림")
-            else:
-                want = {"cheer1": "cheer", "cheer2": "cheer", "oops": "oops", "catch": "catch"}[kind]
-                if sfxed[0] != want:
-                    errors.append(f"{key}: 효과음 종류 {sfxed[0]} (기대 {want})")
+                errors.append(f"{key}: 무음 자리인데 mp3 재생 {played}")
+            if sfxed:
+                errors.append(f"{key}: 무음 자리인데 효과음 {sfxed}")
         elif key in KEEP:
             if sfxed:
                 errors.append(f"{key}: 육성 자리인데 효과음 {sfxed}")
@@ -133,8 +129,8 @@ for mid in member_ids:
         else:
             errors.append(f"{key}: 어느 목록에도 없음")
 
-# 3) 효과음 자리의 말풍선 문구가 자연스러운 새 문구인지
-for key in sorted(SFX):
+# 3) 무음 자리의 말풍선 문구가 자연스러운 새 문구인지
+for key in sorted(MUTE):
     mid, kind = key.split("/")
     t = by_id[mid]
     line = t["catch"] if kind == "catch" else (t["oops"] if kind == "oops" else t["cheer"][0 if kind == "cheer1" else 1])
@@ -165,14 +161,14 @@ for mid in member_ids:
     ctx.eval("record(); preloadBtsVoice(%r);" % mid)
     pre = json.loads(ctx.eval("JSON.stringify(made)"))
     for url in pre:
-        k = url.split("/")[-1].split(".mp3")[0]
-        if k in SFX:
-            errors.append(f"preload 가 효과음 자리 mp3 를 받음: {url}")
+        slot = url.split("/")[-1].split(".mp3")[0]
+        if slot in MUTE:
+            errors.append(f"preload 가 무음 자리 mp3 를 받음: {url}")
     total_pre += len(pre)
 if total_pre != len(KEEP):
     errors.append(f"미리 받는 클립 {total_pre}개 (육성 자리 {len(KEEP)}개여야 함)")
 
-print(f"멤버 {len(member_ids)}명 · 육성 {len(KEEP)}자리 · 효과음 {len(SFX)}자리")
+print(f"멤버 {len(member_ids)}명 · 육성 {len(KEEP)}자리 · 무음 {len(MUTE)}자리")
 for t in texts:
     print("  %-4s 응원 %s | 오답 %s | 포획 %s" % (t["n"], " / ".join(t["cheer"]), t["oops"], t["catch"]))
 
@@ -181,4 +177,4 @@ if errors:
     for e in errors:
         print(" -", e)
     sys.exit(1)
-print("\n✅ BTS 목소리/효과음 자리 검사 통과")
+print("\n✅ BTS 목소리/무음 자리 검사 통과")
