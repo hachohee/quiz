@@ -37,7 +37,7 @@
    "id": "rm",
    "kind": "catch",
    "file": "audio/bts/rm_catch.mp3",
-   "text": "리더는 내 편이야. 이제 안 흔들려.",
+   "text": "리더는 내 편이야.",
    "voice": "ko-KR-InJoonNeural",
    "rate": "-4%",
    "pitch": "-8Hz"
@@ -117,7 +117,7 @@
    "id": "suga",
    "kind": "catch",
    "file": "audio/bts/suga_catch.mp3",
-   "text": "말수는 적어도, 내 편은 확실해.",
+   "text": "내 편은 확실해.",
    "voice": "ko-KR-InJoonNeural",
    "rate": "-12%",
    "pitch": "-22Hz"
@@ -237,7 +237,7 @@
    "id": "v",
    "kind": "catch",
    "file": "audio/bts/v_catch.mp3",
-   "text": "뷔는 내 편이야. 오늘 최고야.",
+   "text": "뷔는 내 편이야.",
    "voice": "ko-KR-InJoonNeural",
    "rate": "-2%",
    "pitch": "+4Hz"
@@ -277,7 +277,7 @@
    "id": "jungkook",
    "kind": "catch",
    "file": "audio/bts/jungkook_catch.mp3",
-   "text": "막내까지 접수 완료! 7명 다 모으자!",
+   "text": "막내까지 접수 완료!",
    "voice": "ko-KR-HyunsuMultilingualNeural",
    "rate": "+7%",
    "pitch": "+8Hz"
