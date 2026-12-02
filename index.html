@@ -74,6 +74,7 @@ body{
   background:rgba(255,255,255,.05);color:var(--ink);font-size:18px;cursor:pointer;
 }
 .icon-btn:active{transform:scale(.94)}
+.icon-btn.sm{width:28px;height:28px;border-radius:10px;font-size:13px;line-height:1}
 
 /* ---------- home hero ---------- */
 .hero{
@@ -1156,6 +1157,7 @@ body{padding-top:calc(54px + env(safe-area-inset-top))}
       <div class="mode" id="battleMode">BTS 잡기</div>
       <div class="pill" id="battleCaught">💜 0/3</div>
       <div class="pill hot hidden" id="battleCombo">🔥 x2</div>
+      <button id="battleSound" class="icon-btn sm" type="button" aria-label="소리 켜기/끄기">🔊</button>
     </div>
 
     <div class="monster-zone" id="monsterZone">
@@ -3602,6 +3604,16 @@ function deckVoice(id){
   if(!soundOn){ toast("🔇 소리가 꺼져 있어요 — 오른쪽 위 스피커를 눌러 켜 주세요"); return; }
   if(!playBtsVoice(id,"catch")) toast("🔊 "+m.n+" 목소리를 못 불러왔어요 (한 번 더 눌러 주세요)");
 }
+/* 🔊 소리 상태 — 홈 토글과 배틀 상단 토글이 같은 값을 쓰게 */
+function syncBattleSound(){ var b=$("battleSound"); if(b) b.textContent = soundOn?"🔊":"🔇"; }
+function setSound(on){
+  soundOn=!!on; save(LS_SOUND,soundOn);
+  var hs=$("btnSound"); if(hs) hs.textContent=soundOn?"🔊":"🔇";
+  syncBattleSound();
+  if(!soundOn) stopBtsVoice();
+  toast(soundOn?"소리 켜짐":"소리 꺼짐");
+  if(soundOn) sfx("ok");
+}
 
 /* ---------------- 영어 음성 ---------------- */
 var speechOK = (typeof window!=="undefined") && ("speechSynthesis" in window) && ("SpeechSynthesisUtterance" in window);
@@ -4129,6 +4141,7 @@ function renderHome(){
   var wb=$("btnWrong");
   if(wc>0) wb.classList.remove("empty"); else wb.classList.add("empty");
   $("btnSound").textContent = soundOn?"🔊":"🔇";
+  syncBattleSound();
   renderDeck();
 
   var html="";
@@ -5392,12 +5405,9 @@ function openCat(id){
 }
 
 $("btnSound").addEventListener("click", function(){
-  soundOn=!soundOn; save(LS_SOUND,soundOn);
-  $("btnSound").textContent=soundOn?"🔊":"🔇";
-  if(!soundOn) stopBtsVoice();
-  toast(soundOn?"소리 켜짐":"소리 꺼짐");
-  if(soundOn) sfx("ok");
+  setSound(!soundOn);
 });
+var bsb=$("battleSound"); if(bsb) bsb.addEventListener("click", function(){ setSound(!soundOn); });
 var dba=$("btnDeckAll"); if(dba) dba.addEventListener("click", function(){ unlockAllDeck(); });
 /* 도감 멤버: 누르면(또는 Enter·Space) 목소리 재생 */
 var drw=$("deckRow");
