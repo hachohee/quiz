@@ -192,8 +192,16 @@
         - 무음 자리는 mp3를 미리 받지 않게 preload 에서 제외. 도감에서 무음 멤버를 누르면
           목소리 대신 그 멤버의 인사 문구를 토스트로 보여 줌.
         (index.html ?v=67 · APP_VER v67 · hotcho_modes.js·css?v=67)
+   v68: 🎙 v67 무음 11자리 폐기 — **있는 육성으로 전 슬롯 돌려막기** (초희 님 “효과음 말고 있는 소리로 돌려막자”).
+        - 같은 날 초희 님이 7명 모음 mp3를 직접 들어 보고 최종 판정: **본인 육성 22개 유지 + 6자리만 돌려막기**.
+          · 유지: 진·슈가·제이홉·정국 4개 전부, RM 응원 2·인사, 지민 인사·오답, 뷔 인사, 정국 4개
+          · 대체: rm_oops · jimin_cheer1·jimin_cheer2 · v_cheer1·v_cheer2 · v_oops
+        - 대체 자리는 합격한 멤버들의 실제 육성 풀에서 무작위 — cheer 풀 10개, oops 풀 4개.
+        - 화자가 바뀌는 자리는 화면 말풍선을 **실제 재생되는 멤버 이름·대사**로 표시(예: 「슈가: 파이팅 하세요!」).
+        - 모든 28자리에서 소리가 남. BTS_MUTE·무음 분기 삭제. mp3 주소 ?v=68 로 갱신(예전 캐시 차단).
+        (index.html ?v=68 · APP_VER v68 · hotcho_modes.js·css?v=68)
  */
-const CACHE = 'toeic-bts-v67';
+const CACHE = 'toeic-bts-v68';
 const SHELL = [
   './',
   './index.html',
