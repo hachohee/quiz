@@ -3449,7 +3449,7 @@ function renderDeck(){
   var html="";
   for(var i=0;i<BTS_MEMBERS.length;i++){
     var m=BTS_MEMBERS[i], got=!!deck[m.id];
-    html+='<div class="deck-cell'+(got?' on':'')+'" role="button" tabindex="0" data-mid="'+esc(m.id)+'" onclick="deckVoice(\''+m.id+'\')" title="'+(got?esc(m.n)+' 목소리 듣기':'배틀에서 잡으면 목소리가 열려요')+'">'
+    html+='<div class="deck-cell'+(got?' on':'')+'" role="button" tabindex="0" data-mid="'+esc(m.id)+'" title="'+(got?esc(m.n)+' 목소리 듣기':'배틀에서 잡으면 목소리가 열려요')+'">'
       +'<div class="dphoto">'
       + (m.img ? '<img src="'+m.img+'" alt="'+esc(m.n)+'" loading="lazy" decoding="async">'
               : '<span class="de">'+m.e+'</span>')
@@ -5399,13 +5399,25 @@ $("btnSound").addEventListener("click", function(){
   if(soundOn) sfx("ok");
 });
 var dba=$("btnDeckAll"); if(dba) dba.addEventListener("click", function(){ unlockAllDeck(); });
-/* 도감 멤버: 키보드(Enter·Space)로도 목소리 재생 */
+/* 도감 멤버: 누르면(또는 Enter·Space) 목소리 재생 */
 var drw=$("deckRow");
-if(drw) drw.addEventListener("keydown", function(e){
-  if(e.key!=="Enter" && e.key!==" " && e.key!=="Spacebar") return;
-  var t=e.target, id=t&&t.getAttribute?t.getAttribute("data-mid"):null;
-  if(id){ e.preventDefault(); deckVoice(id); }
-});
+function deckCellOf(el){
+  while(el && el!==drw){
+    if(el.getAttribute && el.getAttribute("data-mid")) return el.getAttribute("data-mid");
+    el=el.parentNode;
+  }
+  return null;
+}
+if(drw){
+  drw.addEventListener("click", function(e){
+    var id=deckCellOf(e.target); if(id) deckVoice(id);
+  });
+  drw.addEventListener("keydown", function(e){
+    if(e.key!=="Enter" && e.key!==" " && e.key!=="Spacebar") return;
+    var id=deckCellOf(e.target); if(!id) return;
+    e.preventDefault(); deckVoice(id);
+  });
+}
 $("btnWrong").addEventListener("click", function(){ startReview(); });
 $("studyPrev").addEventListener("click", function(){ if(state.deckIdx>0){ state.deckIdx--; renderStudy(); } });
 $("studyNext").addEventListener("click", function(){ if(state.deckIdx<state.deck.length-1){ state.deckIdx++; renderStudy(); } });
