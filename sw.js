@@ -200,8 +200,18 @@
         - 화자가 바뀌는 자리는 화면 말풍선을 **실제 재생되는 멤버 이름·대사**로 표시(예: 「슈가: 파이팅 하세요!」).
         - 모든 28자리에서 소리가 남. BTS_MUTE·무음 분기 삭제. mp3 주소 ?v=68 로 갱신(예전 캐시 차단).
         (index.html ?v=68 · APP_VER v68 · hotcho_modes.js·css?v=68)
+   v69: 🎙 v68에서 돌려막던 **6자리를 각 멤버 본인 단독 육성으로 새로 뽑아 28/28 본인 목소리**로 복원.
+        · rm_oops 「아, 이거 어떡해요」 — 2019.12.14 VLIVE RM 'It's been forever' 단독
+        · jimin_cheer1 「와! 말도 안 돼!」 — 2023.03.28 JIMIN WEVERSE LIVE 단독
+        · jimin_cheer2 「축하해!」 — 2019.08.12 VLIVE JIMIN 'Smiling' 단독
+        · v_cheer1 「좋다 좋다 좋다」 / v_cheer2 「아 좋네」 — 2022.07.09 [BTS VLOG] V DRIVE VLOG 단독
+        · v_oops 「더 잘할게요」 — 2020.12.30 VLIVE TAEHYUNG 'V DAY' 단독
+        - 돌려막기 풀(BTS_CHEER_POOL·BTS_OOPS_POOL) 삭제, 슬롯마다 본인 클립 하나씩.
+        - 클립마다 추출 시점 프레임을 열어 멤버 혼자 말하는 장면인지 확인, 잘라낸 mp3를 다시 받아써서 대사 일치 확인.
+        - mp3 주소 ?v=69 로 갱신(예전 캐시 차단).
+        (index.html ?v=69 · APP_VER v69 · hotcho_modes.js·css?v=69)
  */
-const CACHE = 'toeic-bts-v68';
+const CACHE = 'toeic-bts-v69';
 const SHELL = [
   './',
   './index.html',

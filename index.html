@@ -980,7 +980,7 @@ body{padding-top:calc(54px + env(safe-area-inset-top))}
 .hc-tab:active{transform:scale(.98)}
 @media(min-width:640px){#hcBar .hc-bar-in{max-width:600px}}
 </style>
-<link rel="stylesheet" href="hotcho_modes.css?v=68">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
+<link rel="stylesheet" href="hotcho_modes.css?v=69">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
 </head>
 <body>
 <nav id="hcBar" aria-label="핫초 모드 전환">
@@ -3065,9 +3065,9 @@ var BTS_MEMBERS = [
   {id:"rm", n:"RM", e:"🐨", img:"./members/rm.jpg", c1:"#8b5cf6", c2:"#6366f1",
    say:"일단 문제부터 보자. 같이 가자!",
    cheer:["축하합니다, 진짜!","좋습니다, 매우 좋아요!"],
-   oops:"괜찮아요, 다음엔 잘할 거예요",
+   oops:"아, 이거 어떡해요",
    catch:"아, 저는 RM이고요!",
-   v:["축하합니다, 진짜!","좋습니다, 매우 좋아요!","괜찮아요, 다음엔 잘할 거예요","아, 저는 RM이고요!"]},
+   v:["축하합니다, 진짜!","좋습니다, 매우 좋아요!","아, 이거 어떡해요","아, 저는 RM이고요!"]},
   {id:"jin", n:"진", e:"🐹", img:"./members/jin.jpg", c1:"#f9a8d4", c2:"#fb7185",
    say:"형이 왔어요~ 😄",
    cheer:["좋아, 좋아, 좋아!","화이팅!"],
@@ -3088,16 +3088,16 @@ var BTS_MEMBERS = [
    v:["너무 마음에 들어요","뭔가 좀 홀가분해요","어떡하지?","다시 왔네요, 여러분들!"]},
   {id:"jimin", n:"지민", e:"🐥", img:"./members/jimin.jpg", c1:"#f472b6", c2:"#ec4899",
    say:"하트 준비됐어?",
-   cheer:["정답! 최고야 💜","너무 잘했어요!"],
+   cheer:["와! 말도 안 돼!","축하해!"],
    oops:"그래서 큰일이에요",
    catch:"안녕하세요, 여러분!",
-   v:["정답! 최고야 💜","너무 잘했어요!","그래서 큰일이에요","안녕하세요, 여러분!"]},
+   v:["와! 말도 안 돼!","축하해!","그래서 큰일이에요","안녕하세요, 여러분!"]},
   {id:"v", n:"뷔", e:"🐯", img:"./members/v.jpg", c1:"#10b981", c2:"#22d3ee",
    say:"오늘도 컴포즈 한 잔?",
-   cheer:["정답! 최고야 💜","역시 최고예요!"],
-   oops:"괜찮아요, 다시 해 봐요!",
+   cheer:["좋다 좋다 좋다","아 좋네"],
+   oops:"더 잘할게요",
    catch:"여러분, 안녕하십니까!",
-   v:["정답! 최고야 💜","역시 최고예요!","괜찮아요, 다시 해 봐요!","여러분, 안녕하십니까!"]},
+   v:["좋다 좋다 좋다","아 좋네","더 잘할게요","여러분, 안녕하십니까!"]},
   {id:"jungkook", n:"정국", e:"🐰", img:"./members/jungkook.jpg", c1:"#a78bfa", c2:"#fbbf24",
    say:"황금막내 왔다!",
    cheer:["요즘 영어 공부 열심히 하고 있어요","너무 감사합니다!"],
@@ -3560,42 +3560,33 @@ function sfx(kind){
 }
 function buzz(ms){ try{ if(navigator.vibrate) navigator.vibrate(ms); }catch(e){} }
 
-/* ---------------- BTS 7인 목소리 (실제 육성 22개 · v68 6자리만 돌려막기) ----------------
+/* ---------------- BTS 7인 목소리 (28자리 전부 본인 육성 · v69) ----------------
    audio/bts/{id}_{kind}.mp3 — kind = cheer1 | cheer2 | oops | catch
-   v68: 2026-12-02 초희 님이 7명 모음 mp3를 직접 들어 보고 판정한 최종본.
-        · 본인 육성 22개 유지 — RM 응원 2·인사 / 진 4 / 슈가 4 / 제이홉 4 / 지민 인사·오답 /
-          뷔 인사 / 정국 4
-        · 대체한 6자리만 돌려막기: rm_oops → oops 풀 / jimin_cheer1·jimin_cheer2 ·
-          v_cheer1·v_cheer2 → cheer 풀 / v_oops → oops 풀
-        · cheer 풀 10개(합격한 멤버의 cheer1·cheer2), oops 풀 4개(진·슈가·제이홉·정국)
-        화자가 바뀔 수 있으므로 화면 말풍선은 **실제 재생되는 멤버 이름과 그 클립의 대사**를 그대로 띄웁니다.
-        (예: 뷔 문제인데 슈가 목소리가 나가면 「슈가: 파이팅 하세요!」)
-   파일을 못 받으면 그 클립 주인의 목소리 대신 기기 한국어 음성으로 읽습니다. */
+   v69: 2026-12-03. v68에서 다른 멤버로 돌려막던 6자리를 **각 멤버 본인의 단독 방송 육성**으로 새로 뽑았습니다.
+        · rm_oops 「아, 이거 어떡해요」 — 2019.12.14 VLIVE RM 단독
+        · jimin_cheer1 「와! 말도 안 돼!」 — 2023.03.28 JIMIN WEVERSE LIVE 단독
+        · jimin_cheer2 「축하해!」 — 2019.08.12 VLIVE JIMIN 'Smiling' 단독
+        · v_cheer1 「좋다 좋다 좋다」 / v_cheer2 「아 좋네」 — 2022.07.09 BTS V DRIVE VLOG 단독
+        · v_oops 「더 잘할게요」 — 2020.12.30 VLIVE TAEHYUNG 'V DAY' 단독
+        이제 28자리 모두 그 멤버 본인 목소리이고, 화면 말풍선 이름도 실제 재생되는 멤버와 같습니다.
+   파일을 못 받으면 그 클립 주인의 기기 한국어 음성으로 읽습니다. */
 var BTS_KIND={"cheer1":0,"cheer2":1,"oops":2,"catch":3};
-/* v68: 실제 재생하는 육성 22개 — 돌려막기 풀도 여기 안에서만 고른다 */
-var BTS_CHEER_POOL=[["rm","cheer1"],["rm","cheer2"],["jin","cheer1"],["jin","cheer2"],["suga","cheer1"],["suga","cheer2"],["jhope","cheer1"],["jhope","cheer2"],["jungkook","cheer1"],["jungkook","cheer2"]];
-var BTS_OOPS_POOL=[["jin","oops"],["suga","oops"],["jhope","oops"],["jungkook","oops"]];
-/* 슬롯(멤버/종류)마다 실제로 낼 클립 후보 목록 */
+/* v69: 슬롯(멤버/종류)마다 실제로 낼 클립 후보 목록 — 28자리 전부 본인 클립 하나씩 */
 var BTS_VOICE={};
 (function(){
-  var own=["rm/catch","rm/cheer1","rm/cheer2",
+  var own=["rm/catch","rm/cheer1","rm/cheer2","rm/oops",
     "jin/catch","jin/cheer1","jin/cheer2","jin/oops",
     "suga/catch","suga/cheer1","suga/cheer2","suga/oops",
     "jhope/catch","jhope/cheer1","jhope/cheer2","jhope/oops",
-    "jimin/catch","jimin/oops","v/catch",
+    "jimin/catch","jimin/cheer1","jimin/cheer2","jimin/oops",
+    "v/catch","v/cheer1","v/cheer2","v/oops",
     "jungkook/catch","jungkook/cheer1","jungkook/cheer2","jungkook/oops"], i, p;
   for(i=0;i<own.length;i++){ p=own[i].split("/"); BTS_VOICE[own[i]]=[[p[0],p[1]]]; }
-  var fill={
-    "rm/oops":BTS_OOPS_POOL, "v/oops":BTS_OOPS_POOL,
-    "jimin/cheer1":BTS_CHEER_POOL, "jimin/cheer2":BTS_CHEER_POOL,
-    "v/cheer1":BTS_CHEER_POOL, "v/cheer2":BTS_CHEER_POOL
-  };
-  for(var k in fill) BTS_VOICE[k]=fill[k];
 })();
 var BTS_PITCH={rm:0.80,jin:1.20,suga:0.62,jhope:1.14,jimin:1.30,v:0.95,jungkook:1.06};
 var btsPool={};
-/* v68: 폰 브라우저·서비스워커가 예전(v64 AI 음성·v65~v67) 파일을 재생하지 않도록 ?v=68 을 붙인다 */
-function btsVoiceUrl(id,kind){ return "./audio/bts/"+id+"_"+kind+".mp3?v=68"; }
+/* v69: 폰 브라우저·서비스워커가 예전 파일을 재생하지 않도록 ?v=69 를 붙인다 */
+function btsVoiceUrl(id,kind){ return "./audio/bts/"+id+"_"+kind+".mp3?v=69"; }
 function btsLine(id,kind){
   var m=byId(BTS_MEMBERS,id), i=BTS_KIND[kind];
   if(!m || !m.v || i==null) return "";
@@ -3608,8 +3599,7 @@ function btsGet(id,kind){
   btsPool[key]=a;
   return a;
 }
-/* v68: 슬롯 → 실제 낼 목소리를 고르고, 말풍선에 쓸 화자 이름·대사까지 같이 돌려준다.
-   돌려막기로 다른 멤버 클립이 나갈 수 있으므로 화면은 반드시 이 값으로 그린다. */
+/* v69: 슬롯 → 실제 낼 목소리(본인 클립)와 말풍선에 쓸 화자 이름·대사를 돌려준다. */
 function btsVoicePick(id,kind){
   if(kind==="cheer") kind=(Math.random()<0.5?"cheer1":"cheer2");
   var m=byId(BTS_MEMBERS,id); if(!m) return null;
@@ -4862,13 +4852,13 @@ function onCorrect(q){
     var fresh=markDeck(b.member);
     if(fresh) toast("💜 "+b.member.n+" 도감 등록! ("+deckCount()+"/"+BTS_MEMBERS.length+")");
     head = crit ? "⚡ 크리티컬 포획! 💜" : "💜 "+esc(b.member.n)+" 포획 성공!";
-    /* v68: 포획 인사는 7명 모두 본인 catch — 말풍선 대사도 실제 나가는 클립 그대로 */
+    /* v69: 포획 인사는 7명 모두 본인 catch — 말풍선 대사도 실제 나가는 클립 그대로 */
     body = '<b>'+esc(b.member.n)+'</b>이(가) 내 편이 됐어요. '
       + (pc && pc.id!==b.member.id ? '<b>'+esc(pc.name)+'</b>: '+esc(pc.text) : esc((pc&&pc.text)||b.member.catch))
       + '<br>'+q.tip;
     paintHp();
   } else {
-    /* v68: 실제 나가는 클립의 화자·대사를 말풍선에 그대로 쓴다(돌려막기로 화자가 바뀔 수 있음) */
+    /* v69: 실제 나가는 클립의 화자·대사를 말풍선에 그대로 쓴다(이제 28자리 모두 본인) */
     var pv=playBtsVoice(b.member.id,"cheer");
     head = crit ? "⚡ 크리티컬! 하트 +"+added+" 💜" : "💜 하트 +"+added+"  ("+b.heart+"/"+b.heartMax+")";
     body = '<b>'+esc(pv?pv.name:b.member.n)+'</b>: '+esc(pv?pv.text:"")+'<br>'+q.tip;
@@ -5899,7 +5889,7 @@ var rsRafId=0, rsLineEls=[], rsBarIdx=-2;
     직접 움직이면 '내가 옮긴 위치'를 정확히 알 수 있어 오판이 없습니다.) */
 var rsScrollRAF=0, rsScrollFrom=0, rsScrollTo=-1, rsScrollT0=0, rsScrollDur=0, rsScrollCheck=0;
 var rsTouchY=0, rsTouchTop=0;
-var APP_VER="v68";
+var APP_VER="v69";
 
 function rsBodyEl(){ return $("rsBody"); }
 function rsOpenState(){ return document.body.classList.contains("script-on"); }
@@ -6537,7 +6527,7 @@ show("home");
 })();
 </script>
 <script src="fridge_engine.js"></script>
-<script src="hotcho_modes.js?v=68"></script>
+<script src="hotcho_modes.js?v=69"></script>
 <script>
 /* ================= 📅 주간 공부 스케줄 (2026-11-25 시작) =================
    초희 지시(11/24): "똑똑핫초에는 낼부터 공부 시작으로 잡고 상단에 스케쥴 주간으로 넣어줘 공부하면 체크할게."
