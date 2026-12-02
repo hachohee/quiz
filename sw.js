@@ -174,8 +174,16 @@
         - 클립별 출처 영상·시각은 audio/bts/manifest.json에 기록.
         - 정답 때 화면 대사와 재생 클립이 어긋나지 않게 인덱스를 한 번만 뽑아 같이 씀.
         (index.html ?v=65 · APP_VER v65 · hotcho_modes.js·css?v=65)
+   v66: 🎙 v65 '다 딴 목소리' 지적 → **기자간담회·단체 영상 전부 제거, 100% 단독 VLIVE/단독 방송만** 사용.
+        - 25개 클립을 멤버 단독 생방송에서 새로 뽑음(26~28개 중 진의 응원·오답 3개는 v65 그대로 유지).
+          · RM 2019.12.14 'It's been forever' · 진 2019.05.12 '진~!' · 슈가 2022.03.01 · 제이홉 2019.09.27 'j-hope! 2'
+          · 지민 2019.08.12 'Smiling' · 뷔 2020.12.30 'V DAY' · 정국 2019.04.14 '감사합니다앙!'
+        - 클립마다 그 시점 비디오 프레임을 뽑아 **멤버 혼자 나와 말하는 장면**인지 눈으로 확인함.
+        - 실사용 음원은 720p(64kbps AAC) 구간에서 잘라 loudnorm -16 LUFS · 44.1kHz 모노 128kbps.
+        - 폰이 v64 AI 음성·v65 옛 클립을 캐시에서 재생하지 않도록 mp3 주소에 ?v=66 추가.
+        (index.html ?v=66 · APP_VER v66 · hotcho_modes.js·css?v=66)
  */
-const CACHE = 'toeic-bts-v65';
+const CACHE = 'toeic-bts-v66';
 const SHELL = [
   './',
   './index.html',
