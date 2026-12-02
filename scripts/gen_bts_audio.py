@@ -4,6 +4,9 @@
 ⚠️ 실제 BTS 멤버의 육성 녹음이 아니라, 멤버마다 다른 한국어 신경망 음성·높낮이·속도로
    만든 '합성 음성'입니다. (방송·위버스 클립에서 목소리를 뜯어 오지 않습니다.)
 
+   v65(2026-12-02)부터 audio/bts/ 에는 실제 멤버 육성 클립 28개가 들어 있습니다.
+   이 스크립트는 '합성 음성으로 되돌릴 때' 쓰는 복구용입니다(--force 필요).
+
 파일 이름 규칙 (index.html 의 btsVoiceUrl() 과 같음):
   audio/bts/{id}_{kind}.mp3      kind = cheer1 | cheer2 | oops | catch
   → 같은 이름의 '진짜 목소리' 파일을 이 자리에 넣으면 앱이 그 파일을 그대로 재생합니다.
@@ -123,6 +126,10 @@ async def main(force):
             size = os.path.getsize(path)
             print("  ✓ %-22s %6d B  %s" % (name, size, text))
             made += 1
+    if made == 0:
+        print("이미 28개가 있습니다. 그대로 두었습니다(실제 육성 클립일 수 있음).")
+        print("합성 음성으로 되돌리려면 --force 로 다시 생성하세요.")
+        return
     with open(os.path.join(OUT, "manifest.json"), "w", encoding="utf-8") as f:
         json.dump({
             "note": "합성 음성(edge_tts)입니다. 실제 BTS 멤버 육성 녹음이 아닙니다. "

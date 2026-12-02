@@ -648,34 +648,43 @@ Day 1 = 2026-11-12 로 세던 회차를 그대로 이어 **Day 20 = 12/1(화)이
 | `v.jpg` | 뷔 | [V on the Billboard Music Awards red carpet, 1 May 2019 02](https://commons.wikimedia.org/wiki/File:V_on_the_Billboard_Music_Awards_red_carpet,_1_May_2019_02.jpg) | Dispatch | CC BY 3.0 |
 | `jungkook.jpg` | 정국 | [Jungkook on the Billboard Music Awards red carpet, 1 May 2019](https://commons.wikimedia.org/wiki/File:Jungkook_on_the_Billboard_Music_Awards_red_carpet,_1_May_2019.jpg) | Dispatch | CC BY 3.0 |
 
-## 🎙 BTS 잡기 — 멤버별 목소리 (v64, 2026-12-02 추가)
+## 🎙 BTS 잡기 — 멤버별 목소리 (v65, 2026-12-02 실제 육성으로 교체)
 
-배틀 중 정답을 맞히면 그 멤버의 응원 한 마디, 틀리면 격려 한 마디, 하트를 다 채워
+배틀 중 정답을 맞히면 그 멤버의 응원 한 마디, 틀리면 한 마디, 하트를 다 채워
 포획하면 포획 인사가 들립니다. 도감에서 잡은 멤버 사진을 누르면 그 멤버가 다시 인사합니다.
 
 - 파일: `audio/bts/{id}_{kind}.mp3` — `kind` 는 `cheer1` · `cheer2` · `oops` · `catch`
-  (`id` = `rm` `jin` `suga` `jhope` `jimin` `v` `jungkook`, 7명 × 4 = 28개 · 544KB)
-- 생성기: `python3 scripts/gen_bts_audio.py` (edge_tts · `--force` 로 전부 다시 생성)
+  (`id` = `rm` `jin` `suga` `jhope` `jimin` `v` `jungkook`, 7명 × 4 = 28개 · 652KB)
+- 볼륨: 전부 loudnorm `-16 LUFS` 로 통일, 0.7~3.9초
+- 클립별 출처 영상 · 시각 · 대사는 `audio/bts/manifest.json` 에 한 줄씩 적혀 있습니다.
 
-### ⚠️ 이 파일들은 실제 BTS 멤버의 육성 녹음이 아닙니다
+### 어떤 영상에서 잘랐나
 
-방송·위버스 라이브 같은 영상에서 목소리를 뜯어 온 파일이 아니라, 멤버마다 음색·속도·높낮이를
-다르게 준 **합성 음성(AI TTS)** 입니다. 목소리 주인공의 실제 녹음을 공개 저장소에 올려
-재배포하는 것은 저작권·초상권 문제가 있어, 이 저장소는 사진(`members/*.jpg`, CC BY 3.0)과
-마찬가지로 **자유롭게 쓸 수 있는 소리**만 담습니다.
-
-### 진짜 목소리로 바꾸고 싶다면
-
-앱은 파일 이름만 보고 재생합니다. 재생 권한을 가진 클립(직접 녹음·라이선스·본인 사용 범위)이
-있다면 **같은 이름으로 `audio/bts/` 에 덮어쓰기만** 하면 됩니다. 코드는 고치지 않아도 됩니다.
-
-| 파일 | 쓰이는 순간 | 지금 들어 있는 대사(합성) |
+| 멤버 | 포획 인사(자기소개) | 응원 · 한 마디 |
 |---|---|---|
-| `rm_cheer1.mp3` / `rm_cheer2.mp3` | 정답 (무작위) | "좋아, 이 흐름이야!" / "리더가 인정했어." |
-| `rm_oops.mp3` | 오답 | "괜찮아, 한 번 더 보면 돼." |
-| `rm_catch.mp3` | 포획 완료 · 도감에서 누를 때 | "리더는 내 편이야." |
+| RM | 2021-05-21 'Butter' 기자간담회 | 2020-09-12 VLIVE 'Hello' · 2019-12-14 VLIVE |
+| 진 | 2021-05-21 'Butter' 기자간담회 | 2019-05-12 VLIVE '찐~!' |
+| 슈가 | 2021-05-21 'Butter' 기자간담회 | 2022-03-01 VLIVE |
+| 제이홉 | 2019-09-27 VLIVE 'j-hope! 2' | 2019-09-27 VLIVE 'j-hope! 2' |
+| 지민 | 2021-05-21 'Butter' 기자간담회 | 2019-08-12 VLIVE 'Smiling' · 2019-05-19 VLIVE |
+| 뷔 | 2021-05-21 'Butter' 기자간담회 | 2021-05-21 기자간담회 · 2020-12-30 VLIVE 'V DAY!' |
+| 정국 | 2021-05-21 'Butter' 기자간담회 | 2021-05-21 기자간담회 · 2022-06-07 VLIVE |
 
-멤버별 대사 전문은 `audio/bts/manifest.json` 에 있습니다.
+포획 인사는 7명 모두 기자간담회에서 각자 「안녕하세요, 방탄소년단 ○○입니다」라고
+자기 이름을 말한 구간을 그대로 썼습니다(카메라에 그 멤버가 잡히는 순간).
+나머지는 멤버 혼자 말하는 VLIVE 구간에서, 말 사이가 조용한(배경음악·잡음이 없는) 대사만 골랐습니다.
+
+### ⚠️ 쓰는 범위
+
+이 28개는 **집에서 쓰는 개인 학습용**으로 넣은 실제 육성 클립입니다. 방송·생방송에서
+1~4초를 잘라 온 것이라 재배포·상업적 이용 권한은 없습니다. 저장소를 공개·판매용으로
+돌리거나 다른 사람에게 나눠 줄 때는 아래 합성 음성으로 되돌리세요.
+
+합성 음성으로 되돌리기: `python3 scripts/gen_bts_audio.py --force`
+(멤버별 음색·높낮이를 달리한 edge_tts 음성 28개를 다시 만듭니다. 원래 v64가 이 상태였습니다.)
+
+멤버별 대사 전문과 출처는 `audio/bts/manifest.json` 에 있습니다.
+
 ### 소리 켜기/끄기
 
 - 홈 오른쪽 위 🔊 와 **배틀 화면 오른쪽 위 작은 🔊** 가 같은 값(`tmq_sound_v1`)을 씁니다.

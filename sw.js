@@ -167,8 +167,15 @@
         - 🔊 소리 토글 그대로 연동(끄면 멤버 목소리·효과음 모두 멈춤), 배틀 화면 오른쪽 위에 작은 🔊 토글 추가
           (홈·배틀 두 버튼이 같은 tmq_sound_v1 값을 씀), 배틀 시작 때 4마디 미리 받기.
         (index.html ?v=64 · APP_VER v64 · hotcho_modes.js·css?v=64)
+   v65: 🎙 BTS 잡기 28개 클립을 **실제 멤버 육성**으로 교체 — 합성 TTS 폐기.
+        - 포획 인사 7개는 2021-05-21 'Butter' 기자간담회 자기소개(「안녕하세요, 방탄소년단 ○○입니다」),
+          응원·격려 21개는 VLIVE 생방송에서 멤버 단독 육성 구간을 0.7~3.9초로 잘라 썼음.
+        - 볼륨은 loudnorm -16 LUFS로 통일, 조용한 구간이 살아 있는(음악·잡음 없는) 구간만 골랐음.
+        - 클립별 출처 영상·시각은 audio/bts/manifest.json에 기록.
+        - 정답 때 화면 대사와 재생 클립이 어긋나지 않게 인덱스를 한 번만 뽑아 같이 씀.
+        (index.html ?v=65 · APP_VER v65 · hotcho_modes.js·css?v=65)
  */
-const CACHE = 'toeic-bts-v64';
+const CACHE = 'toeic-bts-v65';
 const SHELL = [
   './',
   './index.html',
