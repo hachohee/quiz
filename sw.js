@@ -182,8 +182,19 @@
         - 실사용 음원은 720p(64kbps AAC) 구간에서 잘라 loudnorm -16 LUFS · 44.1kHz 모노 128kbps.
         - 폰이 v64 AI 음성·v65 옛 클립을 캐시에서 재생하지 않도록 mp3 주소에 ?v=66 추가.
         (index.html ?v=66 · APP_VER v66 · hotcho_modes.js·css?v=66)
+   v67: 🎙 v66 실제 육성 중 **상황에 안 맞는 문장 11자리**를 덜어 냄 (“딸기 케이크입니다”·“어제 너무 재밌었어요”·
+        “하루 만에 잃어버려서”·“그래서 큰일이에요”·“다시 왔네요”·“너무 감사합니다” 등).
+        - 살린 육성 17자리: RM 응원 2·인사 / 진 응원 2·오답·인사 / 슈가 응원 2·오답·인사 /
+          제이홉 오답 / 지민 인사 / 뷔 인사 / 정국 응원 1·오답·인사.
+        - 나머지 11자리(rm_oops · jhope catch/cheer1/cheer2 · jimin cheer1/cheer2/oops ·
+          v cheer1/cheer2/oops · jungkook_cheer2)는 목소리 대신 Web Audio 효과음.
+          정답 = 맑은 딩동댕 화음 · 오답 = 부드러운 띡 · 포획 = 반짝이는 팡파레.
+          효과음이 나갈 때는 기존 ok/no/kill 효과음을 겹치지 않게 멈추고, 화면 말풍선은
+          멤버에 어울리는 응원·오답 문구(“정답! 최고야 💜”·“조금만 더 힘내자!”)로 교체.
+        - 효과음 자리는 mp3를 미리 받지 않게 preload 에서 제외.
+        (index.html ?v=67 · APP_VER v67 · hotcho_modes.js·css?v=67)
  */
-const CACHE = 'toeic-bts-v66';
+const CACHE = 'toeic-bts-v67';
 const SHELL = [
   './',
   './index.html',

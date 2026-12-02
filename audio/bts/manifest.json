@@ -1,5 +1,5 @@
 {
- "note": "BTS 멤버 7명의 실제 육성 클립 28개입니다(합성 TTS 아님). v66: 기자간담회·단체 영상은 모두 빼고, 멤버가 혼자 출연해 혼자 말하는 단독 VLIVE/단독 방송에서만 25개를 다시 뽑았습니다(진의 응원·오답 3개는 v65 그대로 유지). 클립마다 그 시점 비디오 프레임을 뽑아 멤버 단독 장면인지 눈으로 확인했습니다. 개인 학습용 똑똑핫초 앱 안에서만 재생합니다.",
+ "note": "BTS 멤버 7명의 실제 육성 클립 28개 중, v67에서 상황에 맞는 17개만 앱이 재생합니다. 상황과 맞지 않는 11개(oops 3·cheer 5·catch 3)는 active=false 로 표시했고 앱에서는 그 자리에 Web Audio 효과음(정답=맑은 딩동댕 화음, 오답=부드러운 띡, 포획=반짝이는 팡파레)이 나갑니다. v66: 기자간담회·단체 영상은 모두 빼고, 멤버가 혼자 출연해 혼자 말하는 단독 VLIVE/단독 방송에서만 25개를 다시 뽑았습니다(진의 응원·오답 3개는 v65 그대로 유지). 클립마다 그 시점 비디오 프레임을 뽑아 멤버 단독 장면인지 눈으로 확인했습니다. 개인 학습용 똑똑핫초 앱 안에서만 재생합니다.",
  "count": 28,
  "clips": [
   {
@@ -13,7 +13,8 @@
    "sourceTimeSec": 2078.0,
    "dur": 2.08,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": true
   },
   {
    "member": "RM",
@@ -26,7 +27,8 @@
    "sourceTimeSec": 676.5,
    "dur": 1.25,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": true
   },
   {
    "member": "RM",
@@ -39,7 +41,8 @@
    "sourceTimeSec": 1198.3,
    "dur": 2.39,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": true
   },
   {
    "member": "RM",
@@ -52,7 +55,9 @@
    "sourceTimeSec": 1571.0,
    "dur": 2.08,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": false,
+   "useInApp": "v67부터 앱에서 쓰지 않음 — 같은 자리는 Web Audio 효과음(딩동댕·띡·팡파레). 파일은 출처 기록용으로 남김"
   },
   {
    "member": "진",
@@ -65,7 +70,8 @@
    "sourceTimeSec": 5.5,
    "dur": 1.87,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": true
   },
   {
    "member": "진",
@@ -78,7 +84,8 @@
    "sourceTimeSec": 540.2,
    "dur": 1.78,
    "voice": "실제 BTS 멤버 육성",
-   "note": "v65 그대로 유지(2026-12-02 초희 님 '진은 좋네' 확인)"
+   "note": "v65 그대로 유지(2026-12-02 초희 님 '진은 좋네' 확인)",
+   "active": true
   },
   {
    "member": "진",
@@ -91,7 +98,8 @@
    "sourceTimeSec": 1133.8,
    "dur": 0.7,
    "voice": "실제 BTS 멤버 육성",
-   "note": "v65 그대로 유지(2026-12-02 초희 님 '진은 좋네' 확인)"
+   "note": "v65 그대로 유지(2026-12-02 초희 님 '진은 좋네' 확인)",
+   "active": true
   },
   {
    "member": "진",
@@ -104,7 +112,8 @@
    "sourceTimeSec": 1218.9,
    "dur": 0.98,
    "voice": "실제 BTS 멤버 육성",
-   "note": "v65 그대로 유지(2026-12-02 초희 님 '진은 좋네' 확인)"
+   "note": "v65 그대로 유지(2026-12-02 초희 님 '진은 좋네' 확인)",
+   "active": true
   },
   {
    "member": "슈가",
@@ -117,7 +126,8 @@
    "sourceTimeSec": 117.0,
    "dur": 1.6,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": true
   },
   {
    "member": "슈가",
@@ -130,7 +140,8 @@
    "sourceTimeSec": 1434.5,
    "dur": 1.98,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": true
   },
   {
    "member": "슈가",
@@ -143,7 +154,8 @@
    "sourceTimeSec": 1350.0,
    "dur": 1.51,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": true
   },
   {
    "member": "슈가",
@@ -156,7 +168,8 @@
    "sourceTimeSec": 1519.5,
    "dur": 2.19,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": true
   },
   {
    "member": "제이홉",
@@ -169,7 +182,9 @@
    "sourceTimeSec": 36.0,
    "dur": 2.82,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": false,
+   "useInApp": "v67부터 앱에서 쓰지 않음 — 같은 자리는 Web Audio 효과음(딩동댕·띡·팡파레). 파일은 출처 기록용으로 남김"
   },
   {
    "member": "제이홉",
@@ -182,7 +197,9 @@
    "sourceTimeSec": 682.0,
    "dur": 1.39,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": false,
+   "useInApp": "v67부터 앱에서 쓰지 않음 — 같은 자리는 Web Audio 효과음(딩동댕·띡·팡파레). 파일은 출처 기록용으로 남김"
   },
   {
    "member": "제이홉",
@@ -195,7 +212,9 @@
    "sourceTimeSec": 390.2,
    "dur": 2.28,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": false,
+   "useInApp": "v67부터 앱에서 쓰지 않음 — 같은 자리는 Web Audio 효과음(딩동댕·띡·팡파레). 파일은 출처 기록용으로 남김"
   },
   {
    "member": "제이홉",
@@ -208,7 +227,8 @@
    "sourceTimeSec": 990.6,
    "dur": 1.25,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": true
   },
   {
    "member": "지민",
@@ -221,7 +241,8 @@
    "sourceTimeSec": 346.5,
    "dur": 1.57,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": true
   },
   {
    "member": "지민",
@@ -234,7 +255,9 @@
    "sourceTimeSec": 797.6,
    "dur": 2.2,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": false,
+   "useInApp": "v67부터 앱에서 쓰지 않음 — 같은 자리는 Web Audio 효과음(딩동댕·띡·팡파레). 파일은 출처 기록용으로 남김"
   },
   {
    "member": "지민",
@@ -247,7 +270,9 @@
    "sourceTimeSec": 1816.0,
    "dur": 1.49,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": false,
+   "useInApp": "v67부터 앱에서 쓰지 않음 — 같은 자리는 Web Audio 효과음(딩동댕·띡·팡파레). 파일은 출처 기록용으로 남김"
   },
   {
    "member": "지민",
@@ -260,7 +285,9 @@
    "sourceTimeSec": 979.0,
    "dur": 1.62,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": false,
+   "useInApp": "v67부터 앱에서 쓰지 않음 — 같은 자리는 Web Audio 효과음(딩동댕·띡·팡파레). 파일은 출처 기록용으로 남김"
   },
   {
    "member": "뷔",
@@ -273,7 +300,8 @@
    "sourceTimeSec": 56.2,
    "dur": 1.52,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": true
   },
   {
    "member": "뷔",
@@ -286,7 +314,9 @@
    "sourceTimeSec": 225.4,
    "dur": 1.57,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": false,
+   "useInApp": "v67부터 앱에서 쓰지 않음 — 같은 자리는 Web Audio 효과음(딩동댕·띡·팡파레). 파일은 출처 기록용으로 남김"
   },
   {
    "member": "뷔",
@@ -299,7 +329,9 @@
    "sourceTimeSec": 181.5,
    "dur": 1.46,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": false,
+   "useInApp": "v67부터 앱에서 쓰지 않음 — 같은 자리는 Web Audio 효과음(딩동댕·띡·팡파레). 파일은 출처 기록용으로 남김"
   },
   {
    "member": "뷔",
@@ -312,7 +344,9 @@
    "sourceTimeSec": 1729.0,
    "dur": 2.41,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": false,
+   "useInApp": "v67부터 앱에서 쓰지 않음 — 같은 자리는 Web Audio 효과음(딩동댕·띡·팡파레). 파일은 출처 기록용으로 남김"
   },
   {
    "member": "정국",
@@ -325,7 +359,8 @@
    "sourceTimeSec": 56.5,
    "dur": 1.54,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": true
   },
   {
    "member": "정국",
@@ -338,7 +373,8 @@
    "sourceTimeSec": 531.0,
    "dur": 1.34,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": true
   },
   {
    "member": "정국",
@@ -351,7 +387,9 @@
    "sourceTimeSec": 482.0,
    "dur": 1.8,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": false,
+   "useInApp": "v67부터 앱에서 쓰지 않음 — 같은 자리는 Web Audio 효과음(딩동댕·띡·팡파레). 파일은 출처 기록용으로 남김"
   },
   {
    "member": "정국",
@@ -364,7 +402,8 @@
    "sourceTimeSec": 348.6,
    "dur": 1.25,
    "verified": "단독 출연 프레임 확인(멤버 혼자 말하는 장면)",
-   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps"
+   "note": "720p 구간 음원 · loudnorm -16 LUFS · 44.1kHz 모노 128kbps",
+   "active": true
   }
  ]
 }

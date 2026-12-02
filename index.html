@@ -980,7 +980,7 @@ body{padding-top:calc(54px + env(safe-area-inset-top))}
 .hc-tab:active{transform:scale(.98)}
 @media(min-width:640px){#hcBar .hc-bar-in{max-width:600px}}
 </style>
-<link rel="stylesheet" href="hotcho_modes.css?v=66">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
+<link rel="stylesheet" href="hotcho_modes.css?v=67">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
 </head>
 <body>
 <nav id="hcBar" aria-label="핫초 모드 전환">
@@ -3065,9 +3065,9 @@ var BTS_MEMBERS = [
   {id:"rm", n:"RM", e:"🐨", img:"./members/rm.jpg", c1:"#8b5cf6", c2:"#6366f1",
    say:"일단 문제부터 보자. 같이 가자!",
    cheer:["축하합니다, 진짜!","좋습니다, 매우 좋아요!"],
-   oops:"하루 만에 잃어버려서 너무 슬퍼요",
+   oops:"괜찮아요, 다음엔 잘할 거예요",
    catch:"아, 저는 RM이고요!",
-   v:["축하합니다, 진짜!","좋습니다, 매우 좋아요!","하루 만에 잃어버려서 너무 슬퍼요","아, 저는 RM이고요!"]},
+   v:["축하합니다, 진짜!","좋습니다, 매우 좋아요!","괜찮아요, 다음엔 잘할 거예요","아, 저는 RM이고요!"]},
   {id:"jin", n:"진", e:"🐹", img:"./members/jin.jpg", c1:"#f9a8d4", c2:"#fb7185",
    say:"형이 왔어요~ 😄",
    cheer:["좋아, 좋아, 좋아!","화이팅!"],
@@ -3082,28 +3082,28 @@ var BTS_MEMBERS = [
    v:["파이팅 하세요!","화이팅 하시길 바랍니다!","여러분들 탓이 아니에요.","반갑습니다, 여러분들!"]},
   {id:"jhope", n:"제이홉", e:"🐿️", img:"./members/jhope.jpg", c1:"#fbbf24", c2:"#34d399",
    say:"우리 희망이 왔다!",
-   cheer:["너무 마음에 들어요","뭔가 좀 홀가분해요"],
+   cheer:["정답! 최고야 💜","완전 멋져요!"],
    oops:"어떡하지?",
-   catch:"다시 왔네요, 여러분들!",
-   v:["너무 마음에 들어요","뭔가 좀 홀가분해요","어떡하지?","다시 왔네요, 여러분들!"]},
+   catch:"우리 희망이 왔다! 💜",
+   v:["정답! 최고야 💜","완전 멋져요!","어떡하지?","우리 희망이 왔다! 💜"]},
   {id:"jimin", n:"지민", e:"🐥", img:"./members/jimin.jpg", c1:"#f472b6", c2:"#ec4899",
    say:"하트 준비됐어?",
-   cheer:["근데 어제 너무 재밌었어요","요즘 제일 좋아하는 노래예요"],
-   oops:"그래서 큰일이에요",
+   cheer:["정답! 최고야 💜","너무 잘했어요!"],
+   oops:"조금만 더 힘내자!",
    catch:"안녕하세요, 여러분!",
-   v:["근데 어제 너무 재밌었어요","요즘 제일 좋아하는 노래예요","그래서 큰일이에요","안녕하세요, 여러분!"]},
+   v:["정답! 최고야 💜","너무 잘했어요!","조금만 더 힘내자!","안녕하세요, 여러분!"]},
   {id:"v", n:"뷔", e:"🐯", img:"./members/v.jpg", c1:"#10b981", c2:"#22d3ee",
    say:"오늘도 컴포즈 한 잔?",
-   cheer:["생일 축하를 되게 많이 받았어요","딸기 케이크입니다!"],
-   oops:"제가 원하는 멜로디가 안 나올 때도 있고",
+   cheer:["정답! 최고야 💜","역시 최고예요!"],
+   oops:"괜찮아요, 다시 해 봐요!",
    catch:"여러분, 안녕하십니까!",
-   v:["생일 축하를 되게 많이 받았어요","딸기 케이크입니다!","제가 원하는 멜로디가 안 나올 때도 있고","여러분, 안녕하십니까!"]},
+   v:["정답! 최고야 💜","역시 최고예요!","괜찮아요, 다시 해 봐요!","여러분, 안녕하십니까!"]},
   {id:"jungkook", n:"정국", e:"🐰", img:"./members/jungkook.jpg", c1:"#a78bfa", c2:"#fbbf24",
    say:"황금막내 왔다!",
-   cheer:["요즘 영어 공부 열심히 하고 있어요","너무 감사합니다!"],
+   cheer:["요즘 영어 공부 열심히 하고 있어요","완벽해요! 💜"],
    oops:"이거 뭐지?",
    catch:"안녕하세요!",
-   v:["요즘 영어 공부 열심히 하고 있어요","너무 감사합니다!","이거 뭐지?","안녕하세요!"]}
+   v:["요즘 영어 공부 열심히 하고 있어요","완벽해요! 💜","이거 뭐지?","안녕하세요!"]}
 ];
 
 var CATS = [
@@ -3536,14 +3536,16 @@ function ac(){
   try{ var C=window.AudioContext||window.webkitAudioContext; if(!C) return null; AC=new C(); }catch(e){ AC=null; }
   return AC;
 }
-function tone(freq,t0,dur,type,vol){
+function tone(freq,t0,dur,type,vol,slideTo){
   var c=ac(); if(!c) return;
   try{
     if(c.state==="suspended" && c.resume) c.resume();
     var o=c.createOscillator(), g=c.createGain();
-    o.type=type||"sine"; o.frequency.value=freq;
-    o.connect(g); g.connect(c.destination);
+    o.type=type||"sine";
     var now=c.currentTime+t0;
+    o.frequency.setValueAtTime(freq,now);
+    if(slideTo) o.frequency.exponentialRampToValueAtTime(slideTo,now+dur);
+    o.connect(g); g.connect(c.destination);
     g.gain.setValueAtTime(0.0001,now);
     g.gain.exponentialRampToValueAtTime(vol||0.07, now+0.012);
     g.gain.exponentialRampToValueAtTime(0.0001, now+dur);
@@ -3558,17 +3560,75 @@ function sfx(kind){
   else if(kind==="kill"){ tone(523,0,0.10,"triangle",0.06); tone(659,0.09,0.10,"triangle",0.06); tone(784,0.18,0.12,"triangle",0.06); tone(1046,0.28,0.16,"triangle",0.05); }
   else if(kind==="win"){ tone(659,0,0.12,"sine",0.06); tone(880,0.11,0.12,"sine",0.06); tone(1318,0.23,0.22,"sine",0.05); }
 }
+/* 🎵 반짝임 — 아주 짧은 화이트노이즈를 높은 대역만 남겨 ‘은가루’처럼 흩는다 (팡파레 끝에 붙임) */
+function sparkle(t0,dur,vol){
+  var c=ac(); if(!c) return;
+  try{
+    var n=Math.max(1,Math.floor(c.sampleRate*dur));
+    var buf=c.createBuffer(1,n,c.sampleRate), d=buf.getChannelData(0), i;
+    for(i=0;i<n;i++) d[i]=(Math.random()*2-1)*Math.pow(1-i/n,2.2);
+    var s=c.createBufferSource(); s.buffer=buf;
+    var f=c.createBiquadFilter(); f.type="bandpass"; f.frequency.value=6400; f.Q.value=0.9;
+    var g=c.createGain(); g.gain.value=vol||0.03;
+    s.connect(f); f.connect(g); g.connect(c.destination);
+    s.start(c.currentTime+t0);
+  }catch(e){}
+}
+/* ---------------- BTS 자리별 효과음 (v67) ----------------
+   상황과 맞지 않는 육성 11개 자리는 목소리 대신 이 효과음을 냅니다.
+   cheer = 맑은 딩동댕 화음 · oops = 부드러운 띡 · catch = 반짝이는 팡파레 */
+function btsSfxPlay(kind){
+  if(!soundOn) return;
+  var c=ac(); if(!c) return;
+  try{ if(c.state==="suspended" && c.resume) c.resume(); }catch(e){}
+  if(kind==="cheer"){
+    /* 딩-동-댕: 세 음이 살짝 겹치며 맑게 올라간다 */
+    tone(784,0,0.20,"sine",0.055);
+    tone(1046.5,0.07,0.22,"triangle",0.05);
+    tone(1318.5,0.14,0.26,"sine",0.045);
+    tone(1568,0.21,0.34,"sine",0.034);
+    tone(2093,0.21,0.18,"sine",0.017);
+  } else if(kind==="oops"){
+    /* 부드러운 뾱 — 낮게 살짝 내려앉는 두 음, 쇠소리 없이 */
+    tone(392,0,0.16,"sine",0.05,294);
+    tone(294,0.10,0.20,"sine",0.034,220);
+  } else if(kind==="catch"){
+    /* 반짝이는 팡파레 — 도미솔도솔 올라가고 위에서 은가루 */
+    tone(523.25,0,0.16,"triangle",0.05);
+    tone(659.25,0.09,0.16,"triangle",0.05);
+    tone(783.99,0.18,0.18,"triangle",0.05);
+    tone(1046.5,0.27,0.30,"sine",0.048);
+    tone(1318.5,0.27,0.30,"sine",0.028);
+    sparkle(0.27,0.30,0.03);
+    tone(1568,0.42,0.34,"sine",0.026);
+    sparkle(0.42,0.26,0.022);
+  }
+}
 function buzz(ms){ try{ if(navigator.vibrate) navigator.vibrate(ms); }catch(e){} }
 
-/* ---------------- BTS 7인 목소리 (합성 음성 · 실제 육성 녹음 아님) ----------------
+/* ---------------- BTS 7인 목소리 (실제 육성 클립 · v67 상황 맞는 클립만) ----------------
    audio/bts/{id}_{kind}.mp3 — kind = cheer1 | cheer2 | oops | catch
-   같은 이름으로 '진짜 목소리' 클립을 넣으면 앱이 그 파일을 그대로 재생합니다.
-   파일이 없거나 오프라인이면 기기 한국어 음성으로 같은 대사를 멤버별 높낮이로 읽어 줍니다. */
+   v67: 상황에 맞지 않는 문장(‘딸기 케이크입니다’·‘어제 너무 재밌었어요’ 등) 11자리는 육성을 뺐습니다.
+        그 자리는 BTS_SFX 에 적힌 대로 btsSfxPlay() 효과음(딍동댕·띡·팡파레)이 나가고,
+        화면 말풍선은 그 멤버에 어울리는 응원/오답 문구(BTS_MEMBERS 의 cheer·oops·catch)를 보여 줍니다.
+   남은 17자리는 실제 육성 mp3를 그대로 재생하고, 파일을 못 받으면 기기 한국어 음성으로 읽습니다. */
 var BTS_KIND={"cheer1":0,"cheer2":1,"oops":2,"catch":3};
+/* v67: 육성 대신 효과음으로 바꾼 자리 — key 는 id/kind */
+var BTS_SFX={
+  "rm/oops":"oops",
+  "jhope/catch":"catch", "jhope/cheer1":"cheer", "jhope/cheer2":"cheer",
+  "jimin/cheer1":"cheer", "jimin/cheer2":"cheer", "jimin/oops":"oops",
+  "v/cheer1":"cheer", "v/cheer2":"cheer", "v/oops":"oops",
+  "jungkook/cheer2":"cheer"
+};
+function btsSfxKind(id,kind){
+  if(kind==="cheer") kind=(Math.random()<0.5?"cheer1":"cheer2");
+  return BTS_SFX[id+"/"+kind]||"";
+}
 var BTS_PITCH={rm:0.80,jin:1.20,suga:0.62,jhope:1.14,jimin:1.30,v:0.95,jungkook:1.06};
 var btsPool={};
-/* v66: 폰 브라우저·서비스워커가 예전(v64 AI 음성·v65) 파일을 재생하지 않도록 ?v=66 을 붙인다 */
-function btsVoiceUrl(id,kind){ return "./audio/bts/"+id+"_"+kind+".mp3?v=66"; }
+/* v67: 폰 브라우저·서비스워커가 예전(v64 AI 음성·v65·v66) 파일을 재생하지 않도록 ?v=67 을 붙인다 */
+function btsVoiceUrl(id,kind){ return "./audio/bts/"+id+"_"+kind+".mp3?v=67"; }
 function btsLine(id,kind){
   var m=byId(BTS_MEMBERS,id), i=BTS_KIND[kind];
   if(!m || !m.v || i==null) return "";
@@ -3581,10 +3641,10 @@ function btsGet(id,kind){
   btsPool[key]=a;
   return a;
 }
-/* 배틀에 나온 멤버의 네 마디를 미리 받아 둔다 (다음 문제 넘길 때 첫소리 밀림 방지) */
+/* 배틀에 나온 멤버의 네 마디 중 실제 육성 자리만 미리 받아 둔다 (효과음 자리는 내려받지 않음) */
 function preloadBtsVoice(id){
   var ks=["cheer1","cheer2","oops","catch"], i;
-  for(i=0;i<ks.length;i++) btsGet(id,ks[i]);
+  for(i=0;i<ks.length;i++){ if(btsSfxKind(id,ks[i])) continue; btsGet(id,ks[i]); }
 }
 function stopBtsVoice(){
   for(var k in btsPool){
@@ -3609,8 +3669,11 @@ function playBtsVoice(id,kind){
   if(!soundOn) return false;
   var m=byId(BTS_MEMBERS,id); if(!m) return false;
   if(kind==="cheer") kind = (Math.random()<0.5 ? "cheer1" : "cheer2");
-  var text=btsLine(id,kind);
   stopBtsVoice();
+  /* v67: 이 자리가 효과음으로 바뀐 자리면 육성 대신 깔끔한 효과음 */
+  var fx=btsSfxKind(id,kind);
+  if(fx){ btsSfxPlay(fx); return true; }
+  var text=btsLine(id,kind);
   var a=btsGet(id,kind);
   if(!a){ speakBtsKo(id,text); return false; }
   var spoke=false;
@@ -3628,6 +3691,7 @@ function deckVoice(id){
   var m=byId(BTS_MEMBERS,id); if(!m) return;
   if(!deck[id]){ toast("🔒 "+m.n+"은(는) 아직 안 잡았어요 — 하트를 채워 잡으면 목소리가 열려요"); return; }
   if(!soundOn){ toast("🔇 소리가 꺼져 있어요 — 오른쪽 위 스피커를 눌러 켜 주세요"); return; }
+  if(btsSfxKind(id,"catch")){ playBtsVoice(id,"catch"); toast(m.e+" "+m.n+": "+m.catch); return; }
   if(!playBtsVoice(id,"catch")) toast("🔊 "+m.n+" 목소리를 못 불러왔어요 (한 번 더 눌러 주세요)");
 }
 /* 🔊 소리 상태 — 홈 토글과 배틀 상단 토글이 같은 값을 쓰게 */
@@ -4791,19 +4855,22 @@ function onCorrect(q){
   var before=b.heart;
   b.heart=Math.min(b.heartMax, b.heart+(crit?2:1));
   var added=b.heart-before;
+  var caught=(b.heart>=b.heartMax);
+  /* 화면에 띄울 마디를 먼저 뽑는다 — 효과음으로 바뀐 자리면 그 자리에 맞는 효과음이 나간다 */
+  var ck=(Math.random()<0.5?0:1);
+  var btsFx = b.member ? btsSfxKind(b.member.id, caught?"catch":("cheer"+(ck+1))) : "";
   var em=$("monsterEmoji");
   em.classList.remove("spark","caught");
   void em.offsetWidth;
   em.classList.add("spark");
   floatHeart("+"+added+(crit?" 💜💜":" 💜"), crit);
-  if(crit) sfx("crit"); else sfx("ok");
+  if(!btsFx){ if(crit) sfx("crit"); else sfx("ok"); }
   buzz(25);
   paintHp();
   var cb=$("battleCombo");
   if(b.combo>1){ cb.classList.remove("hidden"); cb.textContent="🔥 x"+b.combo; }
   if(crit){ cb.classList.remove("hot"); void cb.offsetWidth; cb.classList.add("hot"); }
 
-  var caught=(b.heart>=b.heartMax);
   var head, body;
   if(caught){
     b.caught++;
@@ -4811,7 +4878,8 @@ function onCorrect(q){
     em.classList.remove("spark");
     em.classList.add("caught");
     heartBurst();
-    sfx("kill"); buzz([20,40,60]);
+    if(!btsFx) sfx("kill");
+    buzz([20,40,60]);
     playBtsVoice(b.member.id,"catch");
     var fresh=markDeck(b.member);
     if(fresh) toast("💜 "+b.member.n+" 도감 등록! ("+deckCount()+"/"+BTS_MEMBERS.length+")");
@@ -4819,8 +4887,7 @@ function onCorrect(q){
     body = '<b>'+esc(b.member.n)+'</b>이(가) 내 편이 됐어요. '+esc(b.member.catch)+'<br>'+q.tip;
     paintHp();
   } else {
-    /* 화면에 띄운 대사와 같은 클립이 나가도록 인덱스를 한 번만 뽑는다 */
-    var ck=(Math.random()<0.5?0:1);
+    /* 화면에 띄운 대사(ck)와 같은 자리의 소리가 나가도록 위에서 뽑은 ck 를 그대로 쓴다 */
     playBtsVoice(b.member.id,"cheer"+(ck+1));
     head = crit ? "⚡ 크리티컬! 하트 +"+added+" 💜" : "💜 하트 +"+added+"  ("+b.heart+"/"+b.heartMax+")";
     body = '<b>'+esc(b.member.n)+'</b>: '+esc((b.member.cheer||[])[ck]||pick(b.member.cheer))+'<br>'+q.tip;
@@ -4855,7 +4922,9 @@ function onWrong(q, idx){
     save(LS_WRONG,wrong);
   }
   if(b.wrongNew.indexOf(q.label)<0) b.wrongNew.push(q.label);
-  sfx("no"); buzz(70);
+  var btsFx = b.member ? btsSfxKind(b.member.id,"oops") : "";
+  if(!btsFx) sfx("no");
+  buzz(70);
   if(b.member) playBtsVoice(b.member.id,"oops");
   var em=$("monsterEmoji");
   em.classList.remove("spark","caught"); void em.offsetWidth; em.classList.add("spark");
@@ -5851,7 +5920,7 @@ var rsRafId=0, rsLineEls=[], rsBarIdx=-2;
     직접 움직이면 '내가 옮긴 위치'를 정확히 알 수 있어 오판이 없습니다.) */
 var rsScrollRAF=0, rsScrollFrom=0, rsScrollTo=-1, rsScrollT0=0, rsScrollDur=0, rsScrollCheck=0;
 var rsTouchY=0, rsTouchTop=0;
-var APP_VER="v66";
+var APP_VER="v67";
 
 function rsBodyEl(){ return $("rsBody"); }
 function rsOpenState(){ return document.body.classList.contains("script-on"); }
@@ -6489,7 +6558,7 @@ show("home");
 })();
 </script>
 <script src="fridge_engine.js"></script>
-<script src="hotcho_modes.js?v=66"></script>
+<script src="hotcho_modes.js?v=67"></script>
 <script>
 /* ================= 📅 주간 공부 스케줄 (2026-11-25 시작) =================
    초희 지시(11/24): "똑똑핫초에는 낼부터 공부 시작으로 잡고 상단에 스케쥴 주간으로 넣어줘 공부하면 체크할게."
