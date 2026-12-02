@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 06:11",
+ "updated": "2026-12-03 06:12",
  "window_days": 10,
  "keywords": [
   "교육",
@@ -858,11 +858,11 @@
    "time": "04:30"
   },
   {
-   "id": "e723ac8fc1ef",
+   "id": "0583edbda36a",
    "kind": "nation",
    "source": "조선일보",
-   "title": "“환전 수수료 떼면 얼마에요?”… ‘How much’ 뒤에 올 단어는",
-   "url": "https://www.chosun.com/national/education/2026/12/03/DDIJNSXL4JEPJBL3WVTID32FUA/",
+   "title": "[굿모닝 멤버십] 콜라·팝콘에도 모두 ‘6g’씩… 미국은 식이섬유 시대",
+   "url": "https://www.chosun.com/national/2026/12/03/TWY47GIR4RFDZDE74YYRDCZ3ZY/",
    "date": "2026-12-03",
    "org": "조선일보",
    "field": "",
@@ -872,11 +872,11 @@
    "time": "03:00"
   },
   {
-   "id": "0583edbda36a",
+   "id": "e723ac8fc1ef",
    "kind": "nation",
    "source": "조선일보",
-   "title": "[굿모닝 멤버십] 콜라·팝콘에도 모두 ‘6g’씩… 미국은 식이섬유 시대",
-   "url": "https://www.chosun.com/national/2026/12/03/TWY47GIR4RFDZDE74YYRDCZ3ZY/",
+   "title": "“환전 수수료 떼면 얼마에요?”… ‘How much’ 뒤에 올 단어는",
+   "url": "https://www.chosun.com/national/education/2026/12/03/DDIJNSXL4JEPJBL3WVTID32FUA/",
    "date": "2026-12-03",
    "org": "조선일보",
    "field": "",
@@ -1026,11 +1026,11 @@
    "time": "00:46"
   },
   {
-   "id": "714045a1bd41",
+   "id": "fbdf68f0196a",
    "kind": "nation",
    "source": "조선일보",
-   "title": "결국 합의 없이 추진되는 ’65세 정년연장'",
-   "url": "https://www.chosun.com/national/labor/2026/12/03/ESZR7Y643VDKZHRAWS6MNOMFPM/",
+   "title": "“우리 나이가 어때서” 졸업장 품은 어르신들",
+   "url": "https://www.chosun.com/national/welfare-medical/2026/12/03/LFPQ7B6XMRESLMEKBLTI4ARMUM/",
    "date": "2026-12-03",
    "org": "조선일보",
    "field": "",
@@ -1054,11 +1054,11 @@
    "time": "00:45"
   },
   {
-   "id": "fbdf68f0196a",
+   "id": "714045a1bd41",
    "kind": "nation",
    "source": "조선일보",
-   "title": "“우리 나이가 어때서” 졸업장 품은 어르신들",
-   "url": "https://www.chosun.com/national/welfare-medical/2026/12/03/LFPQ7B6XMRESLMEKBLTI4ARMUM/",
+   "title": "결국 합의 없이 추진되는 ’65세 정년연장'",
+   "url": "https://www.chosun.com/national/labor/2026/12/03/ESZR7Y643VDKZHRAWS6MNOMFPM/",
    "date": "2026-12-03",
    "org": "조선일보",
    "field": "",
@@ -1073,20 +1073,6 @@
    "source": "조선일보",
    "title": "정신혜 국립국악원 무용단 예술감독",
    "url": "https://www.chosun.com/national/obituary-personnel/2026/12/03/O3IAAENWXFEKLH4IEKTJLODFZE/",
-   "date": "2026-12-03",
-   "org": "조선일보",
-   "field": "",
-   "status": "",
-   "summary": "",
-   "tags": [],
-   "time": "00:43"
-  },
-  {
-   "id": "a32a1028719a",
-   "kind": "nation",
-   "source": "조선일보",
-   "title": "[인사] 문화체육관광부 외",
-   "url": "https://www.chosun.com/national/obituary-personnel/2026/12/03/R7ZEDRHR2VFBTDNL3F63SURWXA/",
    "date": "2026-12-03",
    "org": "조선일보",
    "field": "",
@@ -1152,11 +1138,25 @@
    "time": "00:43"
   },
   {
-   "id": "318a6656cee1",
+   "id": "a32a1028719a",
    "kind": "nation",
    "source": "조선일보",
-   "title": "[신문은 선생님] [꼭 읽어야하는 고전] 일자리 찾아 갔다가 노예로 12년… 자유를 납치당한 남자의 회고록",
-   "url": "https://www.chosun.com/national/nie/2026/12/03/CEGBIY5TKZCFVGW5ADNCIAGSOU/",
+   "title": "[인사] 문화체육관광부 외",
+   "url": "https://www.chosun.com/national/obituary-personnel/2026/12/03/R7ZEDRHR2VFBTDNL3F63SURWXA/",
+   "date": "2026-12-03",
+   "org": "조선일보",
+   "field": "",
+   "status": "",
+   "summary": "",
+   "tags": [],
+   "time": "00:43"
+  },
+  {
+   "id": "cd010bf7d142",
+   "kind": "nation",
+   "source": "조선일보",
+   "title": "[신문은 선생님] [뉴스 속의 한국사] 은 캐내려 전재산 ‘올인’, 쌀값 도박에 땅문서 팔기도",
+   "url": "https://www.chosun.com/national/nie/2026/12/03/7USNF3UCURBYLB55Y6T4POZ2LM/",
    "date": "2026-12-03",
    "org": "조선일보",
    "field": "",
@@ -1166,11 +1166,11 @@
    "time": "00:40"
   },
   {
-   "id": "1c4ec04ebe39",
+   "id": "318a6656cee1",
    "kind": "nation",
    "source": "조선일보",
-   "title": "[신문은 선생님] [한입 테크 사전] 사람처럼 얘기하는 AI… ‘생각’하는 것일까, ‘흉내’ 내는 것일까",
-   "url": "https://www.chosun.com/national/nie/2026/12/03/LKVD2U5QTZEW5CCBKZZYKJ2N4Y/",
+   "title": "[신문은 선생님] [꼭 읽어야하는 고전] 일자리 찾아 갔다가 노예로 12년… 자유를 납치당한 남자의 회고록",
+   "url": "https://www.chosun.com/national/nie/2026/12/03/CEGBIY5TKZCFVGW5ADNCIAGSOU/",
    "date": "2026-12-03",
    "org": "조선일보",
    "field": "",
