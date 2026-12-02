@@ -648,38 +648,41 @@ Day 1 = 2026-11-12 로 세던 회차를 그대로 이어 **Day 20 = 12/1(화)이
 | `v.jpg` | 뷔 | [V on the Billboard Music Awards red carpet, 1 May 2019 02](https://commons.wikimedia.org/wiki/File:V_on_the_Billboard_Music_Awards_red_carpet,_1_May_2019_02.jpg) | Dispatch | CC BY 3.0 |
 | `jungkook.jpg` | 정국 | [Jungkook on the Billboard Music Awards red carpet, 1 May 2019](https://commons.wikimedia.org/wiki/File:Jungkook_on_the_Billboard_Music_Awards_red_carpet,_1_May_2019.jpg) | Dispatch | CC BY 3.0 |
 
-## 🎙 BTS 잡기 — 멤버별 목소리 (v68, 2026-12-02 본인 육성 22개 + 6자리 돌려막기)
+## 🎙 BTS 잡기 — 멤버별 목소리 (v69, 2026-12-03 · 28자리 전부 본인 육성)
 
 배틀 중 정답을 맞히면 응원 한 마디, 틀리면 한 마디, 하트를 다 채워
 포획하면 포획 인사가 들립니다. 도감에서 잡은 멤버 사진을 누르면 다시 인사합니다.
 
-### v68 — 무음 자리 폐지, 6자리만 실제 육성으로 돌려막기
+### v69 — 빈자리 6개를 각 멤버 본인 단독 육성으로 채움 (28/28 본인 목소리)
 
-“효과음 말고 있는 소리로 돌려막자”에 따라 **v67의 무음 11자리를 없앴습니다.** 같은 날 초희 님이
-7명 모음 mp3를 직접 들어 보고 최종 판정한 결과, **본인 육성 22개는 그대로 두고 6자리만** 다른 멤버의
-실제 육성으로 돌려막습니다. 새로 뽑은 음성은 없습니다. 28자리 전부에서 소리가 납니다.
+v68에서 다른 멤버 목소리로 돌려막던 6자리를, **각 멤버가 혼자 출연해 혼자 말하는 단독 방송**에서
+새로 뽑아 채웠습니다. 이제 28자리 전부 그 멤버 본인 목소리이고, 화면 말풍선의 이름·대사도
+실제 재생되는 클립과 1:1로 같습니다.
 
-| 자리 | 실제 나가는 육성 |
-|---|---|
-| 본인 육성 22자리 | 그 멤버 본인 클립 |
-| `rm_oops` | oops 풀 4개(`jin_oops`·`suga_oops`·`jhope_oops`·`jungkook_oops`) 중 무작위 |
-| `jimin_cheer1`·`jimin_cheer2` | cheer 풀 10개 중 무작위 |
-| `v_cheer1`·`v_cheer2` | cheer 풀 10개 중 무작위 |
-| `v_oops` | oops 풀 4개 중 무작위 |
+| 자리 | 새 육성 (대사 · 길이) | 원본 (100% 단독) |
+|---|---|---|
+| `rm_oops` | 「아, 이거 어떡해요」 1.27초 | 2019.12.14 VLIVE RM 'It's been forever' `x8lbhbe` |
+| `jimin_cheer1` | 「와! 말도 안 돼!」 1.76초 | 2023.03.28 JIMIN WEVERSE LIVE `x8jisbm` |
+| `jimin_cheer2` | 「축하해!」 1.05초 | 2019.08.12 VLIVE JIMIN 'Smiling' `x8l9vyi` |
+| `v_cheer1` | 「좋다 좋다 좋다」 2.45초 | 2022.07.09 [BTS VLOG] V DRIVE VLOG `x8ccqvu` |
+| `v_cheer2` | 「아 좋네」 1.34초 | 2022.07.09 [BTS VLOG] V DRIVE VLOG `x8ccqvu` |
+| `v_oops` | 「더 잘할게요」 1.77초 | 2020.12.30 VLIVE TAEHYUNG 'V DAY' `x8lkhgi` |
 
-- **유지한 본인 육성 22개**: 진·슈가·제이홉·정국 4개 전부 / RM 응원 2·인사 / 지민 인사·오답 /
-  뷔 인사 / 정국 4개(포함). 제이홉 인사·응원 2와 정국 `cheer2`, 지민 `oops`는 이번 판정으로 다시 살렸습니다.
-- **cheer 풀 10개**: `rm_cheer1`·`rm_cheer2`·`jin_cheer1`·`jin_cheer2`·`suga_cheer1`·`suga_cheer2`·
-  `jhope_cheer1`·`jhope_cheer2`·`jungkook_cheer1`·`jungkook_cheer2`
-- **화자 혼동 방지**: 다른 멤버 목소리가 대신 나가면 화면 말풍선을 **실제 재생되는 멤버 이름과
-  그 클립의 대사**로 그립니다. (예: 뷔 문제인데 슈가 목소리가 나가면 「슈가: 파이팅 하세요!」)
-  정답·오답·포획 말풍선 모두 화면 대사와 mp3 대사가 항상 일치합니다.
-- 도감에서 포획된 멤버를 누르면 7명 모두 본인 `catch` 인사가 나갑니다.
-- `BTS_MUTE`·무음 분기는 삭제했습니다. 미리 받기도 그 멤버가 낼 수 있는 클립(합쳐서 22개)만 받습니다.
-- 앱의 기존 정답/오답/포획 효과음(`ok`·`crit`·`no`·`kill`)은 그대로 납니다.
-- 검사: `python3 scripts/test_bts_slots.py index.html` — 28자리가 모두 육성 22개 안에서 나가는지,
-  본인 자리·풀 자리 배분, 풀 후보가 전부 나오는지, 말풍선 화자·대사가 클립과 같은지,
-  미리 받는 파일이 22개를 넘지 않는지, 도감 클릭이 본인 인사로 나가는지 확인합니다.
+- **나머지 22자리는 v68 그대로** 유지했습니다(진·슈가·제이홉·정국 4개 전부, RM 응원 2·인사, 지민 인사·오답, 뷔 인사, 정국 4개).
+- **검수**: 클립마다 추출 시점 비디오 프레임을 열어 그 멤버 혼자 말하는 장면인지 눈으로 확인했고,
+  잘라낸 mp3를 다시 받아쓰기(ASR)해 화면 대사와 실제 육성이 같은지 확인했습니다.
+  기자간담회·단체 영상·MC 개입 영상은 한 개도 쓰지 않았습니다.
+- **음질**: 전부 two-pass loudnorm `-16 LUFS` · 44.1kHz 모노 128kbps. 앞뒤는 단어가 잘리지 않게 잡았습니다.
+- **코드**: 돌려막기 풀(`BTS_CHEER_POOL`·`BTS_OOPS_POOL`)을 삭제하고 `BTS_VOICE` 28자리를 전부 본인 클립으로 바꿨습니다.
+  mp3 주소는 `?v=69`, `APP_VER="v69"`, `sw.js` 캐시 `toeic-bts-v69`.
+- **검사**: `python3 scripts/test_bts_slots.py index.html` — 28자리 전부 본인 클립인지, 말풍선 이름·대사가
+  클립·manifest와 같은지, 미리 받는 파일이 28개를 넘지 않는지, 도감 클릭이 본인 인사로 나가는지 확인합니다.
+- **미리 듣기**: `downloads/bts_v69_new6_preview.mp3`(새 6개) · `downloads/bts_v69_all7_preview.mp3`(28개 전체).
+
+### v68 (이력) — 무음 자리 폐지, 6자리만 실제 육성으로 돌려막기
+
+v67의 무음 11자리를 없애고, 초희 님이 7명 모음 mp3를 직접 들어 보고 판정한 결과로 본인 육성 22개는 유지하고
+6자리만 다른 멤버 육성 풀(cheer 10 · oops 4)에서 돌려막았습니다. v69에서 그 6자리를 본인 육성으로 모두 채웠습니다.
 
 ### v67~v66 (이력)
 
@@ -691,9 +694,9 @@ v67에서 “딸기 케이크입니다”·“어제 너무 재밌었어요”�
 ### 파일·출처 (v66에서 이어짐)
 
 - 파일: `audio/bts/{id}_{kind}.mp3` — `kind` 는 `cheer1` · `cheer2` · `oops` · `catch`
-  (`id` = `rm` `jin` `suga` `jhope` `jimin` `v` `jungkook`, 7명 × 4 = 28개 · 이 중 17개 사용)
-- 볼륨: 전부 loudnorm `-16 LUFS` · 44.1kHz 모노 128kbps, 길이 1.2~3.5초
-- 주소: `index.html` 이 `audio/bts/...mp3?v=68` 으로 불러 v64 합성 음성·v65~v67 옛 클립이
+  (`id` = `rm` `jin` `suga` `jhope` `jimin` `v` `jungkook`, 7명 × 4 = 28개 · 28개 전부 사용)
+- 볼륨: 전부 loudnorm `-16 LUFS` · 44.1kHz 모노 128kbps, 길이 0.7~2.8초
+- 주소: `index.html` 이 `audio/bts/...mp3?v=69` 으로 불러 v64 합성 음성·v65~v68 옛 클립이
   폰 캐시에서 재생되지 않게 했습니다.
 - 클립별 출처 영상 · 시각 · 대사는 `audio/bts/manifest.json` 에 한 줄씩 적혀 있습니다.
 
