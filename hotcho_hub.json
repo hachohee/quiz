@@ -1,29 +1,20 @@
 {
- "updated": "2026-12-03 06:12",
+ "updated": "2026-12-03 06:33",
  "cartelwatch": {
-  "updated": "2026-12-02 06:30",
-  "collected": 13366,
-  "total_amount": 1077053006188,
+  "updated": "2026-12-03 06:32",
+  "collected": 14178,
+  "total_amount": 1139713113378,
   "period": {
    "from": "2026-08-10",
    "to": "2026-12-18"
   },
-  "anomaly_count": 334,
+  "anomaly_count": 346,
   "by_type": {
-   "CONCENTRATION": 4,
-   "SPLIT": 305,
+   "SPLIT": 318,
+   "CONCENTRATION": 3,
    "NEWCOMER": 25
   },
   "recent": [
-   {
-    "type_label": "일감 몰아주기",
-    "severity": "상",
-    "agency": "춘천시",
-    "title": "농업정책과 농정기획 · 춘천시산림조합 점유율 69.5%",
-    "summary": "농업정책과 농정기획 계약 56.4억 원 중 춘천시산림조합이 39.2억 원 (69.5%, 17건 / 모집단 95건)",
-    "amount": 3918924340,
-    "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01791418&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y"
-   },
    {
     "type_label": "쪼개기 수의계약",
     "severity": "상",
@@ -41,6 +32,15 @@
     "summary": "대호건설 주식회사가 7일 안에 6건을 나눠 받음 · 합산 1.1억 원 (건별 최대 1,939만 원)",
     "amount": 113306000,
     "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02376855&ctrtChgOrd=00&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y"
+   },
+   {
+    "type_label": "쪼개기 수의계약",
+    "severity": "상",
+    "agency": "원주시",
+    "title": "원주시 회계과 · 2026~2027년 동절기 제설장비(덤프트럭 15톤) 임차용역(강문봉)",
+    "summary": "진흥중기가 7일 안에 6건을 나눠 받음 · 합산 8,695만 원 (건별 최대 1,449만 원)",
+    "amount": 86945880,
+    "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02360468&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y"
    }
   ],
   "url": "https://hachohee.github.io/cartelwatch/"
