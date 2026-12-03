@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T06:11:18+09:00",
- "updatedLabel": "12/4 06:11",
+ "updated": "2026-12-04T07:31:59+09:00",
+ "updatedLabel": "12/4 07:31",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "Longtime NPR Host Diane Rehm Plans Medically Assisted Death",
+     "guid": "603f6880-b04d-11f0-a7a7-6bf498a79373",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2569478181.mp3",
+     "dateISO": "2026-12-04T07:08:00+09:00",
+     "dateLabel": "12/4(금) 07:08",
+     "dateShort": "12/4(금)",
+     "durationSec": 481,
+     "durationLabel": "8분 01초"
+    },
     {
      "title": "Huang Gets Grilled",
      "guid": "a84ad6fa-b04d-11f0-b754-e315d6aac4a1",
@@ -83,16 +93,6 @@
      "dateShort": "12/2(수)",
      "durationSec": 492,
      "durationLabel": "8분 12초"
-    },
-    {
-     "title": "\"Catastrophic\" Flooding Expected in Southern California",
-     "guid": "028f6630-b04e-11f0-adaa-6f23b39b34c6",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9532225681.mp3",
-     "dateISO": "2026-12-01T20:48:00+09:00",
-     "dateLabel": "12/1(화) 20:48",
-     "dateShort": "12/1(화)",
-     "durationSec": 523,
-     "durationLabel": "8분 43초"
     }
    ],
    "ok": true,
@@ -300,6 +300,16 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/I0000-2014-goodmorningpops",
    "episodes": [
     {
+     "title": "12/4(금) I Like It - DeBarge",
+     "guid": "gid://kbs-podcast/6b11e783faec22a014539d2d",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b11e783faec22a014539d2d.mp3",
+     "dateISO": "2026-12-04T07:04:30+09:00",
+     "dateLabel": "12/4(금) 07:04",
+     "dateShort": "12/4(금)",
+     "durationSec": 633,
+     "durationLabel": "10분 33초"
+    },
+    {
      "title": "12/3(목) Lash Out - Alice Merton",
      "guid": "gid://kbs-podcast/6b10966efaec22a014538594",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b10966efaec22a014538594.mp3",
@@ -368,16 +378,6 @@
      "dateShort": "11/25(수)",
      "durationSec": 581,
      "durationLabel": "9분 41초"
-    },
-    {
-     "title": "11/24(화) Good to Go - Daphne Willis and LÒNIS",
-     "guid": "gid://kbs-podcast/6b04b91f08062234165a81ab",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b04b91f08062234165a81ab.mp3",
-     "dateISO": "2026-11-24T07:07:30+09:00",
-     "dateLabel": "11/24(화) 07:07",
-     "dateShort": "11/24(화)",
-     "durationSec": 659,
-     "durationLabel": "10분 59초"
     }
    ],
    "ok": true,
