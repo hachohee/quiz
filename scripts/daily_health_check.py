@@ -201,13 +201,16 @@ def check_briefings(fix=False):
     if len(set(day_dates)) != len(day_dates):
         add(FAIL, sec, "같은 날짜가 두 번 들어 있음")
 
-    # 최신성 — 하루 한 번은 새 날짜가 붙어야 함(아침 자동 갱신)
+    # 최신성 — 아침 6시 20분 갱신이 끝나면(보통 6시 40~50분 커밋) 오늘 날짜가 있어야 함
     newest = dt.date.fromisoformat(max(day_dates))
     lag = (NOW.date() - newest).days
     if lag >= 2:
         add(FAIL, sec, "최신 브리핑이 %s — %d일째 새 날짜가 없습니다(아침 갱신 중단 의심)" % (newest, lag))
-    elif lag == 1 and NOW.hour >= 12:
-        add(WARN, sec, "오늘 날짜 브리핑이 아직 없습니다(최신 %s)" % newest)
+    elif lag == 1:
+        if NOW.hour >= 7:
+            add(FAIL, sec, "오늘(%s) 브리핑이 아직 없습니다 — 아침 갱신이 실패한 것 같습니다(최신 %s)" % (NOW.date(), newest))
+        else:
+            add(INFO, sec, "최신 브리핑은 %s — 아직 아침 갱신 전" % newest)
 
     check_policy_cards(data)
 
