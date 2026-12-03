@@ -36,6 +36,7 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCRIPT_DIR = os.path.join(ROOT, "scripts")
@@ -568,8 +569,7 @@ def check_js_syntax():
         add(FAIL, "JS문법", "index.html 을 읽지 못함: %s" % e)
         return
     blocks = re.findall(r"<script(?![^>]*\bsrc=)[^>]*>(.*?)</script>", html, re.S)
-    tmpdir = os.path.join(SCRIPT_DIR, ".tmp_check")
-    os.makedirs(tmpdir, exist_ok=True)
+    tmpdir = tempfile.mkdtemp(prefix="hc-check-")   # 저장소가 읽기 전용인 점검 환경에서도 돌도록 /tmp 사용
     for i, body in enumerate(blocks):
         p = os.path.join(tmpdir, "inline%d.js" % i)
         with open(p, "w", encoding="utf-8") as f:
