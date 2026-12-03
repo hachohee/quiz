@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""BTS 잡기 목소리 자리 검사 (v69).
+"""BTS 잡기 목소리 자리 검사 (v70).
 
 index.html 에서 BTS_MEMBERS·BTS_VOICE·btsVoicePick·playBtsVoice·preloadBtsVoice·deckVoice 를
 그대로 떼어 내 quickjs(브라우저 없이)에서 돌려, 28자리 전부가
 
-  - 그 멤버 본인 클립 하나만 내는지 (돌려막기·무음·효과음 자리 없음, ?v=69 주소)
+  - 그 멤버 본인 클립 하나만 내는지 (돌려막기·무음·효과음 자리 없음, ?v=70 주소)
   - 말풍선에 쓸 화자 이름·대사가 실제 재생 클립과 같은지
   - 미리 받는 파일이 28개 밖으로 새지 않는지
   - 도감 클릭이 7명 모두 본인 인사로 나가는지
@@ -90,8 +90,8 @@ for bad in ("BTS_MUTE", "btsMuted", "btsSfxPlay", "BTS_CHEER_POOL", "BTS_OOPS_PO
         errors.append(f"v68 이전 흔적이 남음: {bad}")
 if len(member_ids) != 7:
     errors.append("멤버가 7명이 아님: %d" % len(member_ids))
-if "?v=69" not in src:
-    errors.append("mp3 주소에 ?v=69 이 없음")
+if "?v=70" not in src:
+    errors.append("mp3 주소에 ?v=70 이 없음")
 
 # 1) BTS_VOICE 가 28자리를 모두 덮고, 자리마다 정확히 본인 클립 하나인지
 voice_map = json.loads(ctx.eval(
@@ -125,7 +125,7 @@ for mid in member_ids:
                 errors.append(f"{key}: slot 표기 {p['slot']}")
             if p["name"] != name_of.get(mid):
                 errors.append(f"{key}: 화자 이름 '{p['name']}' ≠ {name_of.get(mid)}")
-            want = [f"./audio/bts/{mid}_{kind}.mp3?v=69"]
+            want = [f"./audio/bts/{mid}_{kind}.mp3?v=70"]
             if played != want:
                 errors.append(f"{key}: 재생 {played} (기대 {want})")
             if not p["text"]:
@@ -170,8 +170,8 @@ for mid in member_ids:
         clip = mid2 + "/" + kind2
         if clip not in all_slots:
             errors.append(f"preload 가 28자리 밖 파일을 받음: {url}")
-        if not url.endswith("?v=69"):
-            errors.append(f"preload 주소에 ?v=69 없음: {url}")
+        if not url.endswith("?v=70"):
+            errors.append(f"preload 주소에 ?v=70 없음: {url}")
         if clip in mine:
             errors.append(f"preload 중복: {url}")
         mine.add(clip)
@@ -192,7 +192,7 @@ if not p or not p.get("text"):
 ctx.eval("""
 record();
 var _origGet = btsGet;
-btsGet = function(){ var a=new Audio('./audio/bts/jin_oops.mp3?v=69'); a._fail=true; return a; };
+btsGet = function(){ var a=new Audio('./audio/bts/jin_oops.mp3?v=70'); a._fail=true; return a; };
 var _pf = playBtsVoice('jin','oops');
 btsGet = _origGet;
 """)
@@ -220,13 +220,13 @@ for mid in member_ids:
             errors.append(f"도감 {mid}: 본인 육성인데 안내 토스트가 뜸 {toasts}")
 
 # 8) 버전 표기
-if 'var APP_VER="v69"' not in src:
-    errors.append("APP_VER 가 v69 이 아님")
+if 'var APP_VER="v70"' not in src:
+    errors.append("APP_VER 가 v70 이 아님")
 sw = open("sw.js", encoding="utf-8").read()
-if "toeic-bts-v69" not in sw:
-    errors.append("sw.js CACHE 가 v69 이 아님")
-if "hotcho_modes.js?v=69" not in src or "hotcho_modes.css?v=69" not in src:
-    errors.append("hotcho_modes ?v=69 표기 누락")
+if "toeic-bts-v70" not in sw:
+    errors.append("sw.js CACHE 가 v70 이 아님")
+if "hotcho_modes.js?v=70" not in src or "hotcho_modes.css?v=70" not in src:
+    errors.append("hotcho_modes ?v=70 표기 누락")
 
 print(f"멤버 {len(member_ids)}명 · 슬롯 {len(all_slots)}자리 · 전부 본인 육성 (돌려막기 0 · 무음 0)")
 
@@ -235,4 +235,4 @@ if errors:
     for e in dict.fromkeys(errors):
         print(" -", e)
     sys.exit(1)
-print("\n✅ BTS 목소리 자리 검사 통과 (v69 · 28/28 본인 육성)")
+print("\n✅ BTS 목소리 자리 검사 통과 (v70 · 28/28 본인 육성)")
