@@ -665,23 +665,33 @@ def check_html():
 USER_AGENT = "Mozilla/5.0 (compatible; hotcho-healthcheck/1.0)"
 
 
-def _head(url):
+def _head(url, tries=2):
     import ssl
+    import time
     import urllib.request
     ctx = ssl.create_default_context()
     ctx.check_hostname = False
     ctx.verify_mode = ssl.CERT_NONE
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    try:
-        with urllib.request.urlopen(req, timeout=8, context=ctx) as r:
-            return url, r.status, None
-    except Exception as e:                     # noqa: BLE001
-        msg = str(getattr(e, "code", "")) or type(e).__name__
-        return url, getattr(e, "code", 0), msg
+    last = (url, 0, "")
+    for n in range(tries):
+        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        try:
+            with urllib.request.urlopen(req, timeout=6, context=ctx) as r:
+                return url, r.status, None
+        except Exception as e:                 # noqa: BLE001
+            last = (url, getattr(e, "code", 0), str(getattr(e, "code", "")) or type(e).__name__)
+            if getattr(e, "code", 0):         # HTTP 응답이 온 경우(404 등)는 재시도 무의미
+                return last
+            time.sleep(1.2 * (n + 1))
+    return last
 
 
 def check_links():
-    """최신 브리핑 날짜와 같은 날짜의 정책 카드 원문 주소가 살아 있는지(연결 실패만 문제로 봄)"""
+    """최신 브리핑 날짜와 같은 날짜의 정책 카드 원문 주소가 살아 있는지.
+
+    언론사 사이트는 자동 접속을 막거나 느리게 답하는 일이 많아, 연결 실패·차단은 참고(INFO)로만 남기고
+    '페이지가 진짜 없어졌다'(404·410)만 살펴볼 것으로 올린다. 점검을 여는 조건에는 쓰지 않는다.
+    """
     data, err = load_json("hotcho_briefings.json")
     if err:
         return
@@ -700,25 +710,29 @@ def check_links():
         return
 
     import concurrent.futures as cf
-    bad = []
+    gone, blocked, unreachable = [], [], 0
     try:
-        with cf.ThreadPoolExecutor(max_workers=8) as ex:
+        with cf.ThreadPoolExecutor(max_workers=6) as ex:
             for url, status, why in ex.map(_head, list(urls)):
                 if status and 200 <= status < 400:
                     continue
-                if status in (401, 403, 405, 429):    # 사이트가 자동 접속을 막는 경우가 흔함
-                    add(INFO, "링크", "%s 응답 %s — 막는 사이트일 수 있음: %s" % (urls[url], status, url[:60]))
-                elif status and status >= 400:
-                    bad.append("%s(%s) HTTP %s" % (urls[url], url[:50], status))
+                if status in (404, 410):
+                    gone.append("%s(%s) HTTP %s" % (urls[url], url[:50], status))
+                elif status:
+                    blocked.append(status)          # 401·403·405·429·5xx — 막거나 잠시 고장
                 else:
-                    bad.append("%s(%s) 연결 실패 %s" % (urls[url], url[:50], why))
+                    unreachable += 1                # 연결 자체가 안 됨(언론사 차단·지연이 흔함)
     except Exception as e:                     # noqa: BLE001
         add(INFO, "링크", "링크 검사를 마치지 못함: %s" % e)
         return
-    for b in bad[:10]:
-        add(WARN, "링크", b)
-    if len(bad) > 10:
-        add(WARN, "링크", "그 밖에 %d건 더 응답이 이상함" % (len(bad) - 10))
+    for b in gone[:10]:
+        add(WARN, "링크", "원문이 사라짐 — %s" % b)
+    if len(gone) > 10:
+        add(WARN, "링크", "원문이 사라진 카드가 %d건 더 있습니다" % (len(gone) - 10))
+    if blocked:
+        add(INFO, "링크", "응답을 막거나 잠시 오류인 곳 %d건(정상일 수 있음)" % len(blocked))
+    if unreachable:
+        add(INFO, "링크", "연결이 닿지 않은 곳 %d건(언론사 차단·지연이 흔함)" % unreachable)
 
 
 # ---------------------------------------------------------------- 출력
