@@ -980,7 +980,7 @@ body{padding-top:calc(54px + env(safe-area-inset-top))}
 .hc-tab:active{transform:scale(.98)}
 @media(min-width:640px){#hcBar .hc-bar-in{max-width:600px}}
 </style>
-<link rel="stylesheet" href="hotcho_modes.css?v=72">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
+<link rel="stylesheet" href="hotcho_modes.css?v=73">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
 </head>
 <body>
 <nav id="hcBar" aria-label="핫초 모드 전환">
@@ -4110,7 +4110,7 @@ function adviceFor(strong, weak, totalWrong){
     if(lec) head="'경제·재테크'는 틀린 <b>"+esc(miss)+"</b> — 공부방 <b>"+esc(roomGroupName(lec.track)||"경제")+" "+lec.n+"강</b>에서 5분만 확인하면 딱이에요.";
     else head="'경제·재테크'는 <b>2026년 현행 숫자</b>(비과세 한도·세액공제)만 정리하면 한 번에 잡혀요.";
   }
-  else if(id==="WORD") head="'도파민 단어'가 "+acc+"% — "+(miss?"<b>"+esc(miss)+"</b>부터 ":"")+"3개만 다시 잡으면 금방 돌아와요. 뜻보다 소리(썰)로 기억!";
+  else if(id==="WORD") head="'도파민 단어'가 "+acc+"% — "+(miss?"<b>"+esc(miss)+"</b>부터 ":"")+(totalWrong?totalWrong+"개만 다시 잡으면 금방 돌아와요.":"한 번 더 보면 금방 돌아와요.")+" 뜻보다 소리(썰)로 기억!";
   else if(id==="READ") head="'한 줄 해석'은 <b>주어+동사</b>만 먼저 찾는 습관이 약점을 지워요. "+(miss?"「"+esc(miss)+"」 문장부터 한 번 더.":"");
   else if(id==="LISTEN") head="'실전 LC'는 <b>질문·대화를 끝까지 듣는 것</b>이 먼저예요. Part 2는 특히 의문사(Who/Where/When) 한 단어만 잡히면 3초예요. "+(miss?"「"+esc(miss)+"」부터 한 번 더.":"");
   else head="'한국사·세계사·시사'는 사건을 <b>왜 → 무엇이 바뀌었나</b> 한 줄로 이어 붙이면 오래 남아요.";
@@ -5917,7 +5917,7 @@ var rsRafId=0, rsLineEls=[], rsBarIdx=-2;
     직접 움직이면 '내가 옮긴 위치'를 정확히 알 수 있어 오판이 없습니다.) */
 var rsScrollRAF=0, rsScrollFrom=0, rsScrollTo=-1, rsScrollT0=0, rsScrollDur=0, rsScrollCheck=0;
 var rsTouchY=0, rsTouchTop=0;
-var APP_VER="v72";
+var APP_VER="v73";
 
 function rsBodyEl(){ return $("rsBody"); }
 function rsOpenState(){ return document.body.classList.contains("script-on"); }
@@ -6555,7 +6555,7 @@ show("home");
 })();
 </script>
 <script src="fridge_engine.js"></script>
-<script src="hotcho_modes.js?v=72"></script>
+<script src="hotcho_modes.js?v=73"></script>
 <script>
 /* ================= 📅 주간 공부 스케줄 (2026-11-25 시작) =================
    초희 지시(11/24): "똑똑핫초에는 낼부터 공부 시작으로 잡고 상단에 스케쥴 주간으로 넣어줘 공부하면 체크할게."

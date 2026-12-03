@@ -963,7 +963,9 @@
     rows.sort(function (a, b) { return a.date < b.date ? 1 : (a.date > b.date ? -1 : 0); });
     if (!rows.length) return '<div class="hc-empty">조건에 맞는 항목이 없어요.<br>주제를 풀거나 검색어를 지워 보세요.</div>';
     var h = '';
-    for (var j = 0; j < rows.length; j++) {
+    /* 폰에서 한 번에 너무 많이 그리지 않도록 40건까지 — 나머지는 주제·검색어로 좁힘 */
+    var limit = Math.min(rows.length, 40);
+    for (var j = 0; j < limit; j++) {
       var it = rows[j];
       var picked = isPicked(it.url);
       h += '<div class="hc-acc">' +
@@ -975,6 +977,9 @@
         '<div class="hc-mon-act">' + srcLink(it.url, '원문 보기') +
         '<button type="button" class="hc-btn sm' + (picked ? ' picked' : '') + '" data-brief-add="' + esc(it.id) + '">' +
         (picked ? '✓ 담았어요' : '💡 아이템으로 담기') + '</button></div></div>';
+    }
+    if (rows.length > limit) {
+      h += '<p class="hc-note">' + num(rows.length - limit) + '건 더 있어요 — 위 주제나 검색어로 좁혀 보세요.</p>';
     }
     return h;
   }
