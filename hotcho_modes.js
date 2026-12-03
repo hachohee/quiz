@@ -1002,13 +1002,22 @@
     el.innerHTML = h;
   }
 
+  /* 🏔 춘천·강원 판정용 — 강원 18개 시·군 이름까지 포함 */
+  var POL_LOCAL_RE = /춘천|강원|원주|강릉|속초|동해|태백|삼척|홍천|횡성|영월|평창|정선|철원|화천|양구|인제|고성|양양/;
+  /* 카드 '자체'가 춘천·강원을 다루는지 = 기관명(org)·제목(title)·원문 사실(summary)로 판단.
+     [전후 비교·장단점](analysis)·[추가 취재 방향](reporting)은 초희 시각의 '강원 연결 아이디어'라
+     거의 모든 카드에 강원이 등장해(전체 90건 중 reporting 87건) 필터로서 의미가 없어져 제외한다. */
+  function polIsLocal(p) {
+    return POL_LOCAL_RE.test([p.org, p.title, p.summary].join(' '));
+  }
+
   function polCards(filter) {
     var src = briefPolicy(), out = [], today = kstToday();
     for (var i = 0; i < src.length; i++) {
       var p = src[i];
       if (filter === 'all') out.push(p);
       else if (filter === 'today') { if (p.date === today) out.push(p); }
-      else if (filter === 'local') { if (String(p.org || '').search(/춘천|강원/) >= 0) out.push(p); }
+      else if (filter === 'local') { if (polIsLocal(p)) out.push(p); }
       else if (p.tab === filter) out.push(p);
     }
     out.sort(function (a, b) { return a.date < b.date ? 1 : (a.date > b.date ? -1 : 0); });
@@ -1073,6 +1082,10 @@
     }
     var out = '';
     for (var j = 0; j < list.length; j++) out += polCardHTML(list[j]);
+    if (S.polTab === 'local') {
+      out = '<p class="hc-note" style="margin:0 2px 10px">기관명·제목·원문 사실에 춘천·강원(원주·강릉·속초·동해·태백·삼척·홍천·횡성·영월·평창·정선·철원·화천·양구·인제·고성·양양)이 나오는 카드 ' +
+        list.length + '건이에요.</p>' + out;
+    }
     if (S.polTab === 'today') {
       out = (fallback || ('<p class="hc-note" style="margin:0 2px 10px">' + esc(monDay(kstToday())) +
         ' 기준으로 새로 나온 정책·입법·통계·지자체 항목입니다. 카드마다 [원문 사실] · [전후 비교·장단점] · [추가 취재 방향]이 붙어 있어요.</p>')) + out;

@@ -218,8 +218,13 @@
    v71: 📚 Day 23 (2026-12-03 목) 새 단어 15개 + Part 5 2문제 + 상식 '승자의 저주' 반영.
         · BTS 육성·mp3 는 v70 그대로(오디오 변경 없음)
         (index.html ?v=71 · APP_VER v71 · hotcho_modes.js·css?v=71)
+   v72: 🔧 🏛 정책 모니터 「🏔 춘천·강원」 필터 버그 수정.
+        · 기존엔 기관명(org)에 '춘천·강원'이 든 카드만 남겨, 기관이 중앙부처·국회인 12/2·12/3 강원 카드가 통째로 빠짐
+        · 기관명·제목·원문 사실(summary)에 강원 18개 시·군까지 검사하도록 확대(춘천·강원·원주·강릉·속초·동해·태백·삼척·홍천·횡성·영월·평창·정선·철원·화천·양구·인제·고성·양양)
+        · analysis·reporting 은 '강원 연결 아이디어'라 거의 모든 카드에 지명이 나와(90건 중 87건) 판정에서 제외
+        (index.html ?v=72 · APP_VER v72 · hotcho_modes.js·css?v=72)
  */
-const CACHE = 'toeic-bts-v71';
+const CACHE = 'toeic-bts-v72';
 const SHELL = [
   './',
   './index.html',
