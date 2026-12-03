@@ -980,7 +980,7 @@ body{padding-top:calc(54px + env(safe-area-inset-top))}
 .hc-tab:active{transform:scale(.98)}
 @media(min-width:640px){#hcBar .hc-bar-in{max-width:600px}}
 </style>
-<link rel="stylesheet" href="hotcho_modes.css?v=69">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
+<link rel="stylesheet" href="hotcho_modes.css?v=70">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
 </head>
 <body>
 <nav id="hcBar" aria-label="핫초 모드 전환">
@@ -3072,8 +3072,8 @@ var BTS_MEMBERS = [
    say:"형이 왔어요~ 😄",
    cheer:["좋아, 좋아, 좋아!","화이팅!"],
    oops:"뭐야?",
-   catch:"방탄소년단 진입니다!",
-   v:["좋아, 좋아, 좋아!","화이팅!","뭐야?","방탄소년단 진입니다!"]},
+   catch:"아미야 오빠가 간다아~",
+   v:["좋아, 좋아, 좋아!","화이팅!","뭐야?","아미야 오빠가 간다아~"]},
   {id:"suga", n:"슈가", e:"🐱", img:"./members/suga.jpg", c1:"#22d3ee", c2:"#34d399",
    say:"…뭐, 해봐.",
    cheer:["파이팅 하세요!","화이팅 하시길 바랍니다!"],
@@ -3560,8 +3560,9 @@ function sfx(kind){
 }
 function buzz(ms){ try{ if(navigator.vibrate) navigator.vibrate(ms); }catch(e){} }
 
-/* ---------------- BTS 7인 목소리 (28자리 전부 본인 육성 · v69) ----------------
+/* ---------------- BTS 7인 목소리 (28자리 전부 본인 육성 · v70) ----------------
    audio/bts/{id}_{kind}.mp3 — kind = cheer1 | cheer2 | oops | catch
+   v70: 2026-12-03. 진 포획 인사(jin_catch)를 초희 님이 보내 준 영상의 「아미야 오빠가 간다아~」로 교체했습니다.
    v69: 2026-12-03. v68에서 다른 멤버로 돌려막던 6자리를 **각 멤버 본인의 단독 방송 육성**으로 새로 뽑았습니다.
         · rm_oops 「아, 이거 어떡해요」 — 2019.12.14 VLIVE RM 단독
         · jimin_cheer1 「와! 말도 안 돼!」 — 2023.03.28 JIMIN WEVERSE LIVE 단독
@@ -3585,8 +3586,8 @@ var BTS_VOICE={};
 })();
 var BTS_PITCH={rm:0.80,jin:1.20,suga:0.62,jhope:1.14,jimin:1.30,v:0.95,jungkook:1.06};
 var btsPool={};
-/* v69: 폰 브라우저·서비스워커가 예전 파일을 재생하지 않도록 ?v=69 를 붙인다 */
-function btsVoiceUrl(id,kind){ return "./audio/bts/"+id+"_"+kind+".mp3?v=69"; }
+/* v70: 폰 브라우저·서비스워커가 예전 파일을 재생하지 않도록 ?v=70 를 붙인다 */
+function btsVoiceUrl(id,kind){ return "./audio/bts/"+id+"_"+kind+".mp3?v=70"; }
 function btsLine(id,kind){
   var m=byId(BTS_MEMBERS,id), i=BTS_KIND[kind];
   if(!m || !m.v || i==null) return "";
@@ -5889,7 +5890,7 @@ var rsRafId=0, rsLineEls=[], rsBarIdx=-2;
     직접 움직이면 '내가 옮긴 위치'를 정확히 알 수 있어 오판이 없습니다.) */
 var rsScrollRAF=0, rsScrollFrom=0, rsScrollTo=-1, rsScrollT0=0, rsScrollDur=0, rsScrollCheck=0;
 var rsTouchY=0, rsTouchTop=0;
-var APP_VER="v69";
+var APP_VER="v70";
 
 function rsBodyEl(){ return $("rsBody"); }
 function rsOpenState(){ return document.body.classList.contains("script-on"); }
@@ -6527,7 +6528,7 @@ show("home");
 })();
 </script>
 <script src="fridge_engine.js"></script>
-<script src="hotcho_modes.js?v=69"></script>
+<script src="hotcho_modes.js?v=70"></script>
 <script>
 /* ================= 📅 주간 공부 스케줄 (2026-11-25 시작) =================
    초희 지시(11/24): "똑똑핫초에는 낼부터 공부 시작으로 잡고 상단에 스케쥴 주간으로 넣어줘 공부하면 체크할게."

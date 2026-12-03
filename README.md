@@ -648,10 +648,25 @@ Day 1 = 2026-11-12 로 세던 회차를 그대로 이어 **Day 20 = 12/1(화)이
 | `v.jpg` | 뷔 | [V on the Billboard Music Awards red carpet, 1 May 2019 02](https://commons.wikimedia.org/wiki/File:V_on_the_Billboard_Music_Awards_red_carpet,_1_May_2019_02.jpg) | Dispatch | CC BY 3.0 |
 | `jungkook.jpg` | 정국 | [Jungkook on the Billboard Music Awards red carpet, 1 May 2019](https://commons.wikimedia.org/wiki/File:Jungkook_on_the_Billboard_Music_Awards_red_carpet,_1_May_2019.jpg) | Dispatch | CC BY 3.0 |
 
-## 🎙 BTS 잡기 — 멤버별 목소리 (v69, 2026-12-03 · 28자리 전부 본인 육성)
+## 🎙 BTS 잡기 — 멤버별 목소리 (v70, 2026-12-03 · 28자리 전부 본인 육성)
 
 배틀 중 정답을 맞히면 응원 한 마디, 틀리면 한 마디, 하트를 다 채워
 포획하면 포획 인사가 들립니다. 도감에서 잡은 멤버 사진을 누르면 다시 인사합니다.
+
+### v70 — 진 포획 인사 「아미야 오빠가 간다아~」로 교체
+
+진이 내 편이 될 때(포획 인사) 나오는 육성을 초희 님이 보내 준 영상의 **「아미야 오빠가 간다아~」** 로 바꿨습니다.
+
+| 자리 | 대사 · 길이 | 원본 |
+|---|---|---|
+| `jin_catch` | 「아미야 오빠가 간다아~」 2.75초 | 2026-12-03 초희 님 제공 영상(진 단독) 5.65~8.42초 |
+
+- **구간 잡기**: 파형(300~3400Hz 대역 10ms 단위)을 찍어 앞 여백 0.17초(5.65초)부터 말끝 여운이 끝나는 8.42초까지를
+  잘랐습니다. 앞뒤가 잘리지 않게 페이드 0.03·0.06초만 넣었습니다.
+- **음질**: two-pass loudnorm `-16 LUFS` · 44.1kHz 모노 128kbps (다른 27개와 동일 기준).
+- **검수**: 잘라낸 mp3를 다시 받아쓰기(ASR)해 「아미야 오빠가 간다아~~」가 온전히 들어 있는지 확인했습니다.
+- **코드**: 나머지 27자리는 v69 그대로. mp3 주소 `?v=70`, `APP_VER="v70"`, `sw.js` 캐시 `toeic-bts-v70`.
+- **미리 듣기**: `downloads/bts_v70_jin_catch.mp3`(바뀐 진 인사 1개).
 
 ### v69 — 빈자리 6개를 각 멤버 본인 단독 육성으로 채움 (28/28 본인 목소리)
 
@@ -696,7 +711,7 @@ v67에서 “딸기 케이크입니다”·“어제 너무 재밌었어요”�
 - 파일: `audio/bts/{id}_{kind}.mp3` — `kind` 는 `cheer1` · `cheer2` · `oops` · `catch`
   (`id` = `rm` `jin` `suga` `jhope` `jimin` `v` `jungkook`, 7명 × 4 = 28개 · 28개 전부 사용)
 - 볼륨: 전부 loudnorm `-16 LUFS` · 44.1kHz 모노 128kbps, 길이 0.7~2.8초
-- 주소: `index.html` 이 `audio/bts/...mp3?v=69` 으로 불러 v64 합성 음성·v65~v68 옛 클립이
+- 주소: `index.html` 이 `audio/bts/...mp3?v=70` 으로 불러 v64 합성 음성·v65~v69 옛 클립이
   폰 캐시에서 재생되지 않게 했습니다.
 - 클립별 출처 영상 · 시각 · 대사는 `audio/bts/manifest.json` 에 한 줄씩 적혀 있습니다.
 

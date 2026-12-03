@@ -210,8 +210,13 @@
         - 클립마다 추출 시점 프레임을 열어 멤버 혼자 말하는 장면인지 확인, 잘라낸 mp3를 다시 받아써서 대사 일치 확인.
         - mp3 주소 ?v=69 로 갱신(예전 캐시 차단).
         (index.html ?v=69 · APP_VER v69 · hotcho_modes.js·css?v=69)
+   v70: 🎙 진 포획 인사 교체 — jin_catch 「방탄소년단 진입니다!」 → 「아미야 오빠가 간다아~」.
+        · 초희 님이 보내 준 영상(진 단독) 5.65~8.42초 구간을 잘라 2.75초 클립으로 교체
+        · two-pass loudnorm -16 LUFS · 44.1kHz 모노 128kbps · 잘라낸 mp3 재인식으로 대사 확인
+        - 나머지 27자리는 v69 그대로. mp3 주소 ?v=70 으로 갱신(예전 캐시 차단).
+        (index.html ?v=70 · APP_VER v70 · hotcho_modes.js·css?v=70)
  */
-const CACHE = 'toeic-bts-v69';
+const CACHE = 'toeic-bts-v70';
 const SHELL = [
   './',
   './index.html',
