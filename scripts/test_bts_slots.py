@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""BTS 잡기 목소리 자리 검사 (v70).
+"""BTS 잡기 목소리 자리 검사 (v71).
 
 index.html 에서 BTS_MEMBERS·BTS_VOICE·btsVoicePick·playBtsVoice·preloadBtsVoice·deckVoice 를
 그대로 떼어 내 quickjs(브라우저 없이)에서 돌려, 28자리 전부가
@@ -220,13 +220,13 @@ for mid in member_ids:
             errors.append(f"도감 {mid}: 본인 육성인데 안내 토스트가 뜸 {toasts}")
 
 # 8) 버전 표기
-if 'var APP_VER="v70"' not in src:
-    errors.append("APP_VER 가 v70 이 아님")
+if 'var APP_VER="v71"' not in src:
+    errors.append("APP_VER 가 v71 이 아님")
 sw = open("sw.js", encoding="utf-8").read()
-if "toeic-bts-v70" not in sw:
-    errors.append("sw.js CACHE 가 v70 이 아님")
-if "hotcho_modes.js?v=70" not in src or "hotcho_modes.css?v=70" not in src:
-    errors.append("hotcho_modes ?v=70 표기 누락")
+if "toeic-bts-v71" not in sw:
+    errors.append("sw.js CACHE 가 v71 이 아님")
+if "hotcho_modes.js?v=71" not in src or "hotcho_modes.css?v=71" not in src:
+    errors.append("hotcho_modes ?v=71 표기 누락")
 
 print(f"멤버 {len(member_ids)}명 · 슬롯 {len(all_slots)}자리 · 전부 본인 육성 (돌려막기 0 · 무음 0)")
 
@@ -235,4 +235,4 @@ if errors:
     for e in dict.fromkeys(errors):
         print(" -", e)
     sys.exit(1)
-print("\n✅ BTS 목소리 자리 검사 통과 (v70 · 28/28 본인 육성)")
+print("\n✅ BTS 목소리 자리 검사 통과 (v71 · 28/28 본인 육성)")

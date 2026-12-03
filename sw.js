@@ -215,8 +215,11 @@
         · two-pass loudnorm -16 LUFS · 44.1kHz 모노 128kbps · 잘라낸 mp3 재인식으로 대사 확인
         - 나머지 27자리는 v69 그대로. mp3 주소 ?v=70 으로 갱신(예전 캐시 차단).
         (index.html ?v=70 · APP_VER v70 · hotcho_modes.js·css?v=70)
+   v71: 📚 Day 23 (2026-12-03 목) 새 단어 15개 + Part 5 2문제 + 상식 '승자의 저주' 반영.
+        · BTS 육성·mp3 는 v70 그대로(오디오 변경 없음)
+        (index.html ?v=71 · APP_VER v71 · hotcho_modes.js·css?v=71)
  */
-const CACHE = 'toeic-bts-v70';
+const CACHE = 'toeic-bts-v71';
 const SHELL = [
   './',
   './index.html',
