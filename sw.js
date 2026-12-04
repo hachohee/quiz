@@ -231,8 +231,15 @@
         · 📊 실력 리포트 조언의 '3개만 다시 잡으면'을 실제 오답 수로 표시
         · scripts/daily_health_check.py 추가 — 매일 아침 데이터·코드·자산·버전을 자동 점검
         (index.html ?v=73 · APP_VER v73 · hotcho_modes.js·css?v=73)
+   v74: 📚 Day 24 (2026-12-04) 새 단어 15개 + 상식 '풍선효과' + 📡 18:00 언론·정책 모니터 갱신.
+        · (이때 APP_VER·css 만 v74 로 올라가고 sw.js CACHE·js ?v 가 v73 에 남아 있던 것을 v75 에서 함께 맞춤)
+   v75: 🛡️ 매일 점검(2026-12-05) — 중복 카드 3건 정리 + 캐시 버전 동기화.
+        · 일일브리핑 12/05 카드에 다시 실린 같은 기사 3건 삭제(앞 날짜 카드 유지)
+          예: 미래대응기금 시행령 입법예고(12/03 유지) · 강원 국비 11조(12/04 유지) · 가계금융복지조사(12/04 유지)
+        · sw.js CACHE · index.html APP_VER · hotcho_modes.js·css?v= 를 모두 v75 로 맞춤
+        (index.html ?v=75 · APP_VER v75 · hotcho_modes.js·css?v=75)
  */
-const CACHE = 'toeic-bts-v73';
+const CACHE = 'toeic-bts-v75';
 const SHELL = [
   './',
   './index.html',
