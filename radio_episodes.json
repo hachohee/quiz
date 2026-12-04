@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T07:31:59+09:00",
- "updatedLabel": "12/4 07:31",
+ "updated": "2026-12-04T13:01:53+09:00",
+ "updatedLabel": "12/4 13:01",
  "perProgram": 8,
  "programs": [
   {
@@ -395,6 +395,46 @@
    "rss": "https://minicast.imbc.com/PodCast/pod.aspx?code=1000674100000100000",
    "episodes": [
     {
+     "title": "12/4(금) [언론어때] '법관들 탄핵 반대' 보도에서 언론이 놓친 것들 (구교형 경향TV 기자, 노지민 미디어오늘 기자)",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261204_11.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261204_11.mp3",
+     "dateISO": "2026-12-04T08:30:00+09:00",
+     "dateLabel": "12/4(금) 08:30",
+     "dateShort": "12/4(금)",
+     "durationSec": 1950,
+     "durationLabel": "32분 30초"
+    },
+    {
+     "title": "12/4(금) 3부 일상에 스며든 극단주의의 위협 (신진욱 교수)",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_3/LOOK_20261204_3.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_3/LOOK_20261204_3.mp3",
+     "dateISO": "2026-12-04T08:00:00+09:00",
+     "dateLabel": "12/4(금) 08:00",
+     "dateShort": "12/4(금)",
+     "durationSec": 1430,
+     "durationLabel": "23분 50초"
+    },
+    {
+     "title": "12/4(금) 2부 국민주권의 날 기념식 나홀로 참석, 왜? (조경태 국민의힘 의원) | [6분집중] 초등학교에서 김일성 생일 교육? (유승민 작가)",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_2/LOOK_20261204_2.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_2/LOOK_20261204_2.mp3",
+     "dateISO": "2026-12-04T07:30:00+09:00",
+     "dateLabel": "12/4(금) 07:30",
+     "dateShort": "12/4(금)",
+     "durationSec": 1364,
+     "durationLabel": "22분 44초"
+    },
+    {
+     "title": "12/4(금) 1부 [JB TIMES] 김건희 '매관매직' 징역 5년 최종 확정 | 尹 부부 영치금 21억9000만원 | 靑 \"中 비핵화 침묵, 길어지면 北에 잘못된 신호” | ‘중러 한반도 개입 저지’ 한미軍, 대응TF 가동중 | 서울 아파트값, 95주만에 꺾였다 | ‘근로감독’ 권한 넘겨받은 지자체, 인건비 부담 증가 (더 막내작가)",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261204_1.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261204_1.mp3",
+     "dateISO": "2026-12-04T07:05:00+09:00",
+     "dateLabel": "12/4(금) 07:05",
+     "dateShort": "12/4(금)",
+     "durationSec": 1241,
+     "durationLabel": "20분 41초"
+    },
+    {
      "title": "12/3(목) [경제어때] 이재명 정부 경제정책 디지털 시대의 박정희? (이용우 서울대 경영대학 객원교수, 김원장 경제학전 대표)",
      "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261203_11.mp3",
      "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261203_11.mp3",
@@ -433,46 +473,6 @@
      "dateShort": "12/3(목)",
      "durationSec": 1258,
      "durationLabel": "20분 58초"
-    },
-    {
-     "title": "12/2(수) [사법어때] 사법부를 향한 의심의 눈길 내란 재판들 이대로 괜찮나 (이춘재 한겨레 논설위원, 임재성 변호사)",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261202_11.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261202_11.mp3",
-     "dateISO": "2026-12-02T08:30:00+09:00",
-     "dateLabel": "12/2(수) 08:30",
-     "dateShort": "12/2(수)",
-     "durationSec": 1723,
-     "durationLabel": "28분 43초"
-    },
-    {
-     "title": "12/2(수) 3부 김정은 첫 국빈방중, 의미와 영향은? (문일현 중국 정법대 교수) | [6분집중] 음식물쓰레기 탱크 추락사, 무슨 일? (유승민 작가)",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_3/LOOK_20261202_3.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_3/LOOK_20261202_3.mp3",
-     "dateISO": "2026-12-02T08:00:00+09:00",
-     "dateLabel": "12/2(수) 08:00",
-     "dateShort": "12/2(수)",
-     "durationSec": 1424,
-     "durationLabel": "23분 44초"
-    },
-    {
-     "title": "12/2(수) 2부 12.3 내란 2년, 아직도 수사는 진행형 (장우성 변호사(前내란특검 특검보))",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_2/LOOK_20261202_2.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_2/LOOK_20261202_2.mp3",
-     "dateISO": "2026-12-02T07:30:00+09:00",
-     "dateLabel": "12/2(수) 07:30",
-     "dateShort": "12/2(수)",
-     "durationSec": 1314,
-     "durationLabel": "21분 54초"
-    },
-    {
-     "title": "12/2(수) 1부 [JB TIMES] 44년 만의 국빈 방중… 비핵화 언급 없었다 | 흉기 피습 세종시 중학교 교직원 끝내 사망 | 김민석 \"국민 배당, 좋은 아이디어 차원\" | 전광훈, 구속심사 앞두고 혐의 부인‥\"너 죽을래?” | HD현대중 관리자 “집회 가면 잘려”… ‘표적 해고’ 의혹 (더 막내작가)",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261202_1.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261202_1.mp3",
-     "dateISO": "2026-12-02T07:05:00+09:00",
-     "dateLabel": "12/2(수) 07:05",
-     "dateShort": "12/2(수)",
-     "durationSec": 1256,
-     "durationLabel": "20분 56초"
     }
    ],
    "ok": true,
@@ -489,6 +489,56 @@
    "desc": "아침 7시 30분, 뉴스 뒤 이야기",
    "rss": "https://www.omnycontent.com/d/playlist/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/b28168e2-c100-4ce4-92b3-af56000e0f7a/podcast.rss",
    "episodes": [
+    {
+     "title": "[2026/12/04] [뉴스쇼 방송 전체듣기]",
+     "guid": "1314c4bd-5c19-46d8-9e61-b51600285349",
+     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/1314c4bd-5c19-46d8-9e61-b51600285349/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
+     "dateISO": "2026-12-04T11:37:07+09:00",
+     "dateLabel": "12/4(금) 11:37",
+     "dateShort": "12/4(금)",
+     "durationSec": 7460,
+     "durationLabel": "2시간 04분"
+    },
+    {
+     "title": "[2026/12/04] '문무'가 숨긴 삼국 찐역사 \"연개소문은 진짜 미친X일까?\" | 안정준 서울시립대 국사학과 교수",
+     "guid": "2d9026e6-8033-4270-b807-b516001285ee",
+     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/2d9026e6-8033-4270-b807-b516001285ee/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
+     "dateISO": "2026-12-04T11:27:22+09:00",
+     "dateLabel": "12/4(금) 11:27",
+     "dateShort": "12/4(금)",
+     "durationSec": 2784,
+     "durationLabel": "46분 24초"
+    },
+    {
+     "title": "[2026/12/04] [뉴스 연구소] 김민석 옆자리 거부한 정청래? '투항 거부 신호' 분석한 김준일 | 김준일 평론가, 박순봉 경향신문 기자",
+     "guid": "1b2a2804-96da-4604-be55-b5150180b17b",
+     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/1b2a2804-96da-4604-be55-b5150180b17b/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
+     "dateISO": "2026-12-04T10:08:07+09:00",
+     "dateLabel": "12/4(금) 10:08",
+     "dateShort": "12/4(금)",
+     "durationSec": 1751,
+     "durationLabel": "29분 11초"
+    },
+    {
+     "title": "[2026/12/04] [뉴스락 2부] \"최민희의 강? 개울 아니고?\" 송영길 과대평가 조롱한(?) 하헌기 | 노영희 김종혁 하헌기 서정욱",
+     "guid": "dd5976c7-7166-4508-b10a-b51600047680",
+     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/dd5976c7-7166-4508-b10a-b51600047680/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
+     "dateISO": "2026-12-04T10:02:54+09:00",
+     "dateLabel": "12/4(금) 10:02",
+     "dateShort": "12/4(금)",
+     "durationSec": 1218,
+     "durationLabel": "20분 18초"
+    },
+    {
+     "title": "[2026/12/04] [뉴스락 1부] \"윤석열은 왜 사과 안 하냐!\" 옥중기도문에 서정욱 소신발언! | 노영희 김종혁 하헌기 서정욱",
+     "guid": "77e6b7b0-bbf1-4c20-9d13-b5160004767f",
+     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/77e6b7b0-bbf1-4c20-9d13-b5160004767f/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
+     "dateISO": "2026-12-04T09:34:17+09:00",
+     "dateLabel": "12/4(금) 09:34",
+     "dateShort": "12/4(금)",
+     "durationSec": 1619,
+     "durationLabel": "26분 59초"
+    },
     {
      "title": "[2026/12/03] [뉴스쇼 방송 전체듣기]",
      "guid": "8bb568ba-52cd-4808-bd5a-b5150014b933",
@@ -518,56 +568,6 @@
      "dateShort": "12/3(목)",
      "durationSec": 942,
      "durationLabel": "15분 42초"
-    },
-    {
-     "title": "[2026/12/03] [뉴스 연구소] \"한동훈 전당대회 안 나갔으면?\" 김준일도 솔깃한 친한계 취재! | 김준일 평론가, 박순봉 경향신문 기자",
-     "guid": "e3c27e7e-5f08-4f61-ba9a-b5150004e24b",
-     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/e3c27e7e-5f08-4f61-ba9a-b5150004e24b/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
-     "dateISO": "2026-12-03T09:38:20+09:00",
-     "dateLabel": "12/3(목) 09:38",
-     "dateShort": "12/3(목)",
-     "durationSec": 1796,
-     "durationLabel": "29분 56초"
-    },
-    {
-     "title": "[2026/12/03] \"70세 다 됐는데 눈빛이 이상해!\" 유시민 인상 관찰한 송영길! | 송영길 더불어민주당 의원",
-     "guid": "89952054-678e-4960-99a3-b5150004e24b",
-     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/89952054-678e-4960-99a3-b5150004e24b/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
-     "dateISO": "2026-12-03T09:20:49+09:00",
-     "dateLabel": "12/3(목) 09:20",
-     "dateShort": "12/3(목)",
-     "durationSec": 1280,
-     "durationLabel": "21분 20초"
-    },
-    {
-     "title": "[2026/12/02] [뉴스쇼 방송 전체듣기]",
-     "guid": "8885e7f1-c01c-477c-bcd6-b514001dea9e",
-     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/8885e7f1-c01c-477c-bcd6-b514001dea9e/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
-     "dateISO": "2026-12-02T11:13:03+09:00",
-     "dateLabel": "12/2(수) 11:13",
-     "dateShort": "12/2(수)",
-     "durationSec": 6006,
-     "durationLabel": "1시간 40분"
-    },
-    {
-     "title": "[2026/12/02] [뉴스 연구소 2부] \"조작기소특검은 보수성향?\" 박순봉 취재한 검사들 반응 | 하헌기 이재영 김준일 박순봉",
-     "guid": "92cabee4-f50b-4ee5-8770-b51301845ecb",
-     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/92cabee4-f50b-4ee5-8770-b51301845ecb/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
-     "dateISO": "2026-12-02T11:09:01+09:00",
-     "dateLabel": "12/2(수) 11:09",
-     "dateShort": "12/2(수)",
-     "durationSec": 1205,
-     "durationLabel": "20분 05초"
-    },
-    {
-     "title": "[2026/12/02] \"162조 민주당 선거대응기금?\" 미래대응기금 직격한 송언석! | 송언석 국민의힘 의원",
-     "guid": "a8ecb2b8-676f-40ec-bf46-b514001deaa1",
-     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/a8ecb2b8-676f-40ec-bf46-b514001deaa1/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
-     "dateISO": "2026-12-02T11:00:25+09:00",
-     "dateLabel": "12/2(수) 11:00",
-     "dateShort": "12/2(수)",
-     "durationSec": 1611,
-     "durationLabel": "26분 51초"
     }
    ],
    "ok": true,
