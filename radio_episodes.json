@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T13:01:53+09:00",
- "updatedLabel": "12/4 13:01",
+ "updated": "2026-12-05T06:10:36+09:00",
+ "updatedLabel": "12/5 06:10",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,26 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "The US Lost 6,000 Jobs in November. What Happened?",
+     "guid": "a88e6a32-b04d-11f0-b754-b7a1a78b6b2c",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY6003992776.mp3",
+     "dateISO": "2026-12-05T02:07:00+09:00",
+     "dateLabel": "12/5(토) 02:07",
+     "dateShort": "12/5(토)",
+     "durationSec": 469,
+     "durationLabel": "7분 49초"
+    },
+    {
+     "title": "CNN Visits Site of Deadly Missile Strike on Iranian School",
+     "guid": "034e4e1a-b04e-11f0-adaa-9b6ca19e2137",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7130606724.mp3",
+     "dateISO": "2026-12-04T21:10:00+09:00",
+     "dateLabel": "12/4(금) 21:10",
+     "dateShort": "12/4(금)",
+     "durationSec": 559,
+     "durationLabel": "9분 19초"
+    },
     {
      "title": "Longtime NPR Host Diane Rehm Plans Medically Assisted Death",
      "guid": "603f6880-b04d-11f0-a7a7-6bf498a79373",
@@ -73,26 +93,6 @@
      "dateShort": "12/2(수)",
      "durationSec": 585,
      "durationLabel": "9분 45초"
-    },
-    {
-     "title": "Oscar-Winning Icon Michael Caine Dead at 93",
-     "guid": "5cd07900-b04d-11f0-a7a7-e72a224af0d5",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9274533536.mp3",
-     "dateISO": "2026-12-02T06:37:00+09:00",
-     "dateLabel": "12/2(수) 06:37",
-     "dateShort": "12/2(수)",
-     "durationSec": 422,
-     "durationLabel": "7분 02초"
-    },
-    {
-     "title": "Huang in the Hot Seat",
-     "guid": "a7bb3ab8-b04d-11f0-b754-dbdc04afc79f",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY8756658911.mp3",
-     "dateISO": "2026-12-02T01:45:00+09:00",
-     "dateLabel": "12/2(수) 01:45",
-     "dateShort": "12/2(수)",
-     "durationSec": 492,
-     "durationLabel": "8분 12초"
     }
    ],
    "ok": true,
@@ -109,6 +109,26 @@
    "desc": "하루 두 번, 세계 뉴스를 깊이 있게 (보통 25~30분)",
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
+    {
+     "title": "Five killed in explosion at Russian nuclear facility",
+     "guid": "urn:bbc:podcast:p0prjdxx",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0prj8wk.mp3",
+     "dateISO": "2026-12-05T01:08:00+09:00",
+     "dateLabel": "12/5(토) 01:08",
+     "dateShort": "12/5(토)",
+     "durationSec": 1781,
+     "durationLabel": "29분 41초"
+    },
+    {
+     "title": "Jensen Huang gets fierce public grilling in Congress",
+     "guid": "urn:bbc:podcast:p0prdwhz",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0prdw9n.mp3",
+     "dateISO": "2026-12-04T14:15:00+09:00",
+     "dateLabel": "12/4(금) 14:15",
+     "dateShort": "12/4(금)",
+     "durationSec": 1631,
+     "durationLabel": "27분 11초"
+    },
     {
      "title": "This year's El Niño weather pattern strongest ever",
      "guid": "urn:bbc:podcast:p0pr95bg",
@@ -168,26 +188,6 @@
      "dateShort": "12/1(화)",
      "durationSec": 1564,
      "durationLabel": "26분 04초"
-    },
-    {
-     "title": "Ex-Philippine President Duterte pleads not guilty at ICC",
-     "guid": "urn:bbc:podcast:p0pqnv8k",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pqnsmg.mp3",
-     "dateISO": "2026-12-01T01:37:00+09:00",
-     "dateLabel": "12/1(화) 01:37",
-     "dateShort": "12/1(화)",
-     "durationSec": 1596,
-     "durationLabel": "26분 36초"
-    },
-    {
-     "title": "Spain's right-wing parties claim election victory",
-     "guid": "urn:bbc:podcast:p0pqks2q",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pqks0q.mp3",
-     "dateISO": "2026-11-30T14:26:00+09:00",
-     "dateLabel": "11/30(월) 14:26",
-     "dateShort": "11/30(월)",
-     "durationSec": 1628,
-     "durationLabel": "27분 08초"
     }
    ],
    "ok": true,
@@ -585,6 +585,26 @@
    "rss": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/rss/R2018-0169-mightysuccess",
    "episodes": [
     {
+     "title": "원탁의 기자들 - 825조 '슈퍼예산'… 늘어나는 빚 vs 경제 마중물",
+     "guid": "gid://kbs-podcast/6b123f9908062234165b5ff9",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b123f9908062234165b5ff9.mp3",
+     "dateISO": "2026-12-04T13:20:30+09:00",
+     "dateLabel": "12/4(금) 13:20",
+     "dateShort": "12/4(금)",
+     "durationSec": 2140,
+     "durationLabel": "35분 40초"
+    },
+    {
+     "title": "12/4(금) - [뿌리 깊은 제조업] 증기 기관부터 K-보일러까지… 보일러의 모든 것",
+     "guid": "gid://kbs-podcast/6b123f7e045adfc305c66031",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b123f7e045adfc305c66031.mp3",
+     "dateISO": "2026-12-04T13:20:29+09:00",
+     "dateLabel": "12/4(금) 13:20",
+     "dateShort": "12/4(금)",
+     "durationSec": 5988,
+     "durationLabel": "1시간 39분"
+    },
+    {
      "title": "오늘의 경제 뉴스 - 서학개미, 지난달 미국 주식 7.3조 순매수… 올해 '최대'",
      "guid": "gid://kbs-podcast/6b10ef6713134bfa93adecb4",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b10ef6713134bfa93adecb4.mp3",
@@ -643,26 +663,6 @@
      "dateShort": "12/1(화)",
      "durationSec": 5974,
      "durationLabel": "1시간 39분"
-    },
-    {
-     "title": "개미스쿨 - 코스피 반토막 시점, 자산 배분의 황금률은?",
-     "guid": "gid://kbs-podcast/6b0cfbb913134bfa93ada400",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0cfbb913134bfa93ada400.mp3",
-     "dateISO": "2026-11-30T13:29:30+09:00",
-     "dateLabel": "11/30(월) 13:29",
-     "dateShort": "11/30(월)",
-     "durationSec": 2790,
-     "durationLabel": "46분 30초"
-    },
-    {
-     "title": "오늘의 경제 뉴스 - 10억 이상 이익 등 상장폐지 조건 완화된다",
-     "guid": "gid://kbs-podcast/6b0cfbb4045adfc305c6013d",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0cfbb4045adfc305c6013d.mp3",
-     "dateISO": "2026-11-30T13:29:29+09:00",
-     "dateLabel": "11/30(월) 13:29",
-     "dateShort": "11/30(월)",
-     "durationSec": 1126,
-     "durationLabel": "18분 46초"
     }
    ],
    "ok": true,
@@ -679,6 +679,16 @@
    "desc": "국제 정세를 기자들이 풀어 주는 45분",
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/todayworld",
    "episodes": [
+    {
+     "title": "12/4(금) - [수상한 GPS] 엇갈린 강대국 셈법… 유엔 사무총장 공석 위기",
+     "guid": "gid://kbs-podcast/6b123d9d13134bfa93ae02a2",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b123d9d13134bfa93ae02a2.mp3",
+     "dateISO": "2026-12-04T13:12:30+09:00",
+     "dateLabel": "12/4(금) 13:12",
+     "dateShort": "12/4(금)",
+     "durationSec": 2814,
+     "durationLabel": "46분 54초"
+    },
     {
      "title": "12/3(목) - [글로벌 경제] \"중국차 물량까지 막았다”… EU, 중국 하이브리드 ‘수입상한' 파장",
      "guid": "gid://kbs-podcast/6b10ebddfaec22a014538c6f",
@@ -748,16 +758,6 @@
      "dateShort": "11/25(수)",
      "durationSec": 2870,
      "durationLabel": "47분 50초"
-    },
-    {
-     "title": "11/24(화) - [글로벌 이슈] 트럼프의 중·러 틈 벌리기… 미·중·러 정상회담은 '역키신저' 전략?",
-     "guid": "gid://kbs-podcast/6b050d6d13134bfa93ad280f",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b050d6d13134bfa93ad280f.mp3",
-     "dateISO": "2026-11-24T13:07:30+09:00",
-     "dateLabel": "11/24(화) 13:07",
-     "dateShort": "11/24(화)",
-     "durationSec": 2847,
-     "durationLabel": "47분 27초"
     }
    ],
    "ok": true,
