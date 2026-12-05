@@ -32,7 +32,7 @@
       k: '글루텐·밀', why: '밀·보리·호밀·귀리(글루텐 곡물)는 21일간 쉬어요', alt: '현미·기장·퀴노아·메밀(100%)로',
       words: ['밀가루', '통밀', '우리밀', '호밀', '보리', '귀리', '오트밀', '스펠트', '빵', '부침가루',
         '튀김가루', '빵가루', '라면', '우동', '소면', '중면', '칼국수', '파스타', '스파게티', '마카로니',
-        '쿠스쿠스', '카레가루', '카레', '수제비'],
+        '쿠스쿠스', '카레가루', '카레', '수제비', '백미', '흰쌀', '쌀밥', '찹쌀'],
       except: ['메밀', '메밀면', '메밀가루', '메밀국수']
     },
     {
@@ -93,9 +93,11 @@
   var CLEAN_WARN = [
     { words: ['김치'], note: '시판 김치는 설탕·젓갈(새우젓·액젓)이 들어요 — 씻어 쓰거나 성분표 확인' },
     { words: ['고춧가루'], note: '고추(가지과) 가루예요 — 소량만, 성분표 확인' },
+    { words: ['고추'], except: ['고추냉이'], note: '가지과 고추예요 — 소량만' },
     { words: ['콩나물'], note: '대두 제품이에요 — 가이드 기준으로는 쉬어가는 편' },
     { words: ['참치캔', '통조림'], note: '물참치(워터 베이스)만, 소금·첨가물 성분표 확인' },
-    { words: ['와사비', '겨자'], note: '씨겨자는 괜찮아요 — 설탕·밀이 든 제품인지 확인' }
+    { words: ['와사비', '겨자'], note: '씨겨자는 괜찮아요 — 설탕·밀이 든 제품인지 확인' },
+    { exact: ['밥'], note: '백미밥은 쉬어가요 — 현미·기장밥으로 바꿔 보세요' }
   ];
 
   function norm(s) {
@@ -151,8 +153,15 @@
     var n = normRule(name);
     if (!n) return '';
     for (var i = 0; i < CLEAN_WARN.length; i++) {
-      for (var j = 0; j < CLEAN_WARN[i].words.length; j++) {
-        if (n.indexOf(normRule(CLEAN_WARN[i].words[j])) >= 0) return CLEAN_WARN[i].note;
+      var w = CLEAN_WARN[i], j, skip = false;
+      if (w.exact) {
+        for (j = 0; j < w.exact.length; j++) if (n === normRule(w.exact[j])) return w.note;
+        continue;
+      }
+      for (j = 0; w.except && j < w.except.length; j++) if (n.indexOf(normRule(w.except[j])) >= 0) skip = true;
+      if (skip) continue;
+      for (j = 0; j < w.words.length; j++) {
+        if (n.indexOf(normRule(w.words[j])) >= 0) return w.note;
       }
     }
     return '';

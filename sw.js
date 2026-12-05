@@ -25,6 +25,9 @@
         🏠 가족일정·찬우학업·냉파·백업/이동에서 고른 한 칸만 보임. 🛰 옥토 구조 이식:
         언론 모니터(일일브리핑 = 날짜별 달력·문단 요약·기타 출처·보도 흐름 막대 / 뉴스데이터 누적·추가취재 제안)
         + 정책 모니터(오늘의 변화·정책브리핑·국회·국가데이터처·정책 히스토리·실시간 소식) — hotcho_briefings.json.
+   v79: 클린 모드 카드 배지 정리 — 레시피북 39개는 🥗 클린, 일반 레시피 중 클린 규칙을 통과한 것은
+        ✓ 규칙 통과, 걸리는 것만 ⚠️ 클린 제외. 백미·흰쌀·쌀밥을 제외 곡물 규칙에 넣고,
+        '밥'은 '성분표 확인(현미·기장밥으로)' 안내로만 알림.
    v78: 🐛 냉파 탭에 들어올 때 frEnter() 가 빠져 클린 카드·재료 찾기 목록이 비어 보이던 것을 고침
         (v77 첫 배포분은 마크업만 있고 렌더 호출이 없었음 — 캐시 이름을 v78로 올려 폰이 새 파일을 받게 함).
    v77: 🥗 행복핫초 → 냉파 탭에 '21일 클린 모드'(소마토 웰니스 큐레이션) — 유제품·달걀·글루텐·설탕·
@@ -247,9 +250,9 @@
    v76: 📚 Day 25 (2026-12-05 트) 새 단어 15개 + Part 5 2문제 + 상식 '코브라 효과' 반영.
         · rectify stipulate commence attain devise / liaison remuneration proficiency disposal settlement / intact imminent impartial / solely consequently
         · BTS 육성·mp3 는 v70 그대로(오디오 변경 없음)
-        (index.html ?v=78 · APP_VER v78 · hotcho_modes.js·css?v=78)
+        (index.html ?v=79 · APP_VER v79 · hotcho_modes.js·css?v=79)
  */
-const CACHE = 'toeic-bts-v78';
+const CACHE = 'toeic-bts-v79';
 const SHELL = [
   './',
   './index.html',

@@ -162,10 +162,10 @@ for act in ['fr-clean', 'fr-showbad', 'fr-rule', 'fr-cat']:
     check("동작 " + act, ("data-act=\\\"" + act + "\\\"") in src or ("data-act=\"" + act + "\"") in src)
 
 html = open(HTML, encoding="utf-8").read()
-check("index.html 이 hotcho_modes.js?v=78", 'hotcho_modes.js?v=78' in html)
-check("APP_VER v78", 'var APP_VER="v78"' in html)
+check("index.html 이 hotcho_modes.js?v=79", 'hotcho_modes.js?v=79' in html)
+check("APP_VER v79", 'var APP_VER="v79"' in html)
 sw = open('sw.js', encoding='utf-8').read()
-check("sw.js CACHE v78", "const CACHE = 'toeic-bts-v78';" in sw)
+check("sw.js CACHE v78", "const CACHE = 'toeic-bts-v79';" in sw)
 check("sw.js 가 recipes.json·engine precache", "'./recipes.json'" in sw and "'./fridge_engine.js'" in sw)
 
 print()

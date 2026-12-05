@@ -1814,7 +1814,8 @@
     h += '<button type="button" class="hc-fr-btn" data-act="fr-open" data-i="' + i + '" aria-expanded="' + (open ? 'true' : 'false') + '">';
     h += '<span class="hc-fr-nm">' + esc(r.recipe.name) +
       (isClean ? ' <span class="cl">🥗 클린</span>' : '') +
-      (FR.clean && !isClean ? ' <span class="warn">⚠️ 클린 제외</span>' : '') +
+      (FR.clean && !isClean && r.cleanBad && r.cleanBad.length ? ' <span class="warn">⚠️ 클린 제외</span>' : '') +
+      (FR.clean && !isClean && !(r.cleanBad && r.cleanBad.length) ? ' <span class="ok">✓ 규칙 통과</span>' : '') +
       (i === 0 && r.missingCount === 0 && r.have.length >= 2 && !FR.q ? ' <span class="cr">👑 오늘 추천</span>' : '') + '</span>';
     h += '<span class="hc-fr-meta">⏱ ' + r.recipe.minutes + '분 · ' + esc(r.recipe.difficulty) +
       (r.recipe.category ? ' · ' + esc(r.recipe.category) : '') +
