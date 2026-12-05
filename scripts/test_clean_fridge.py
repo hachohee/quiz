@@ -165,7 +165,7 @@ html = open(HTML, encoding="utf-8").read()
 check("index.html 이 hotcho_modes.js?v=79", 'hotcho_modes.js?v=79' in html)
 check("APP_VER v79", 'var APP_VER="v79"' in html)
 sw = open('sw.js', encoding='utf-8').read()
-check("sw.js CACHE v78", "const CACHE = 'toeic-bts-v79';" in sw)
+check("sw.js CACHE v79", "const CACHE = 'toeic-bts-v79';" in sw)
 check("sw.js 가 recipes.json·engine precache", "'./recipes.json'" in sw and "'./fridge_engine.js'" in sw)
 
 print()
