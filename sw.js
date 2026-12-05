@@ -25,6 +25,10 @@
         🏠 가족일정·찬우학업·냉파·백업/이동에서 고른 한 칸만 보임. 🛰 옥토 구조 이식:
         언론 모니터(일일브리핑 = 날짜별 달력·문단 요약·기타 출처·보도 흐름 막대 / 뉴스데이터 누적·추가취재 제안)
         + 정책 모니터(오늘의 변화·정책브리핑·국회·국가데이터처·정책 히스토리·실시간 소식) — hotcho_briefings.json.
+   v77: 🥗 행복핫초 → 냉파 탭에 '21일 클린 모드'(소마토 웰니스 큐레이션) — 유제품·달걀·글루텐·설탕·
+        카페인·일반 간장(국간장만 허용)·가지과·갑각류·대두·가공육을 제외 재료로 두고, 재료·레시피에
+        경고 배지를 붙임. 클린 점심 고형식 레시피 39개를 recipes.json에 clean=1 태그로 넣어
+        클린 모드에서만 골라 주고(클린 아닌 요리도 보기 선택), 카테고리 10갈래·대체 재료 안내 포함.
    v33: 🍳 행복핫초 → 냉파 탭에 1,018개 레시피 매칭 내장(recipes.json + fridge_engine.js, AI·키 없이 동작)
         + 🤖 Gemini AI 추천(선택, 무료 키는 hotcho_gemini_key_v1) · 재료는 hotcho_fridge_ing_v1에 자동 저장.
    v34: 📌 뿌듯핫초 → 실시간 뉴스 맨 위에 '오늘의 뉴스 브리핑' 카드 — 그날 하루 맥락 3~4줄 +
@@ -241,9 +245,9 @@
    v76: 📚 Day 25 (2026-12-05 트) 새 단어 15개 + Part 5 2문제 + 상식 '코브라 효과' 반영.
         · rectify stipulate commence attain devise / liaison remuneration proficiency disposal settlement / intact imminent impartial / solely consequently
         · BTS 육성·mp3 는 v70 그대로(오디오 변경 없음)
-        (index.html ?v=76 · APP_VER v76 · hotcho_modes.js·css?v=76)
+        (index.html ?v=77 · APP_VER v77 · hotcho_modes.js·css?v=77)
  */
-const CACHE = 'toeic-bts-v76';
+const CACHE = 'toeic-bts-v77';
 const SHELL = [
   './',
   './index.html',

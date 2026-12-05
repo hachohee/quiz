@@ -34,6 +34,9 @@
     ui: 'hotcho_ui_v1',
     frIng: 'hotcho_fridge_ing_v1',
     frPrio: 'hotcho_fridge_prio_v1',
+    frClean: 'hotcho_fridge_clean_v1',
+    frShowBad: 'hotcho_fridge_showbad_v1',
+    frCat: 'hotcho_fridge_cat_v1',
     frKey: 'hotcho_gemini_key_v1',
     myart: 'hotcho_my_articles_v1',
     fin: 'hotcho_finance_v1',     /* 💰 재정 — 예산·지출·마감일(이 폰에만) */
@@ -1550,6 +1553,12 @@
        hotcho_fridge_prio_v1 — '먼저 먹어야 할 재료'
        hotcho_gemini_key_v1  — 구글 Gemini 무료 키(선택) */
   var FR_TOP = ['대파', '계란', '양파', '두부', '김치', '감자', '당근', '밥', '돼지고기', '닭고기', '우유', '치즈', '버터', '밀가루', '마요네즈', '오이'];
+  /* 🥗 클린 모드에서 자주 쓰는 재료 — 클린 기준에 걸리는 것은 빼 둡니다 */
+  var FR_CLEAN_TOP = ['닭가슴살', '닭고기', '오리고기', '연어', '고등어', '양파', '당근', '애호박', '양배추',
+    '브로콜리', '알배추', '청경채', '시금치', '버섯', '오이', '단호박', '고구마', '대파', '깻잎',
+    '현미밥', '병아리콩', '렌틸콩', '아보카도', '레몬', '미역'];
+  /* 클린 레시피북 카테고리(원문 순서) */
+  var FR_CATS = ['닭고기', '오리', '양고기', '생선', '밥·김밥', '면', '채소·드레싱', '콩', '한식', '수프'];
   var FR_BASIC_TXT = '소금, 후추, 간장, 설탕, 식용유, 참기름, 고춧가루, 다진마늘, 고추장, 된장, 물, 식초, 맛술';
   /* 모델 이름이 바뀌거나 내 계정에서 막힐 때를 대비한 순서(2026-11 확인: 3.5-flash-lite → 200) */
   var FR_MODELS = ['gemini-3.5-flash-lite', 'gemini-flash-lite-latest', 'gemini-flash-latest'];
@@ -1558,6 +1567,7 @@
   var FR = {
     recipes: null, loading: false, fail: '',
     ing: '', prio: '', filter: 'all', q: '', shown: FR_PAGE, open: -1, results: [],
+    clean: false, showBad: false, cat: '', rule: '',
     ai: { busy: false, outHTML: '', err: '', editing: false, model: '' }
   };
 
@@ -1568,6 +1578,9 @@
     /* 저장해 둔 재료는 앞뒤 공백만 다듬어 그대로 살립니다(잃지 않게). */
     FR.ing = String(rawGet(K.frIng, '') || '').trim();
     FR.prio = String(rawGet(K.frPrio, '') || '').trim();
+    FR.clean = rawGet(K.frClean, '') === '1';
+    FR.showBad = rawGet(K.frShowBad, '') === '1';
+    FR.cat = String(rawGet(K.frCat, '') || '');
   }
 
   function frTokens() {
@@ -1591,6 +1604,8 @@
     if (a && document.activeElement !== a) a.value = FR.ing;
     if (b && document.activeElement !== b) b.value = FR.prio;
     if (c && document.activeElement !== c) c.value = FR.q;
+    frRenderClean();
+    frRenderCats();
     frRenderChips();
     frRenderAi();
     if (FR.recipes) frRender();
@@ -1613,7 +1628,7 @@
         FR.recipes = window.FridgeEngine.parseRecipes(rows);
         FR.loading = false; FR.fail = '';
         var bd = $('hcFrBadge');
-        if (bd) bd.textContent = '레시피 ' + FR.recipes.length.toLocaleString('ko-KR');
+        if (bd) bd.textContent = '레시피 ' + FR.recipes.length.toLocaleString('ko-KR') + ' · 클린 ' + frCleanCount();
         frRender();
       })
       .catch(function (e) {
@@ -1623,13 +1638,111 @@
       });
   }
 
+  function frCleanCount() {
+    if (!FR.recipes) return 39;
+    var n = 0;
+    for (var i = 0; i < FR.recipes.length; i++) if (FR.recipes[i].clean) n++;
+    return n;
+  }
+
+  /* 재료 하나하나가 클린에서 쉬어가는지 — {k, why, alt} 또는 null */
+  function frCleanHit(name) {
+    var E = window.FridgeEngine;
+    return (E && E.cleanHit) ? E.cleanHit(name) : null;
+  }
+
+  /* ---------- 🥗 21일 클린 모드 카드 ---------- */
+  function frRenderClean() {
+    var btn = $('hcClToggle'), st = $('hcClState'), bd = $('hcClBadge'), rules = $('hcClRules'), alt = $('hcClAlt');
+    if (btn) {
+      btn.classList.toggle('on', !!FR.clean);
+      btn.setAttribute('aria-pressed', FR.clean ? 'true' : 'false');
+    }
+    if (bd) bd.textContent = '레시피 39 · 21일'; 
+    if (st) {
+      st.innerHTML = FR.clean
+        ? '<b>클린 모드 켜짐</b> — 클린 ' + frCleanCount() + '개 안에서 먼저 골라 드려요. 재료 중 쉬어가는 것은 아래에 표시해요.'
+        : '<b>클린 모드 꺼짐</b> — 지금은 모든 레시피를 봐요. 켜면 클린 레시피 39개 안에서만 골라 드려요.';
+    }
+    if (rules) rules.innerHTML = frRulesHTML();
+    var badRow = $('hcClBadRow'), sb = $('hcClShowBad');
+    if (badRow) badRow.hidden = !FR.clean;
+    if (sb) {
+      sb.textContent = FR.showBad ? '🥗 클린 요리만 보기' : '⚠️ 클린 아닌 요리도 보기';
+      sb.classList.toggle('on', !!FR.showBad);
+    }
+    if (alt) {
+      var r = frRule(FR.rule);
+      alt.hidden = !r;
+      alt.innerHTML = r ? ('<b>' + esc(r.k) + '</b> — ' + esc(r.why) + '<br>대신 <b>' + esc(r.alt) + '</b>') : '';
+    }
+  }
+
+  function frRule(key) {
+    var E = window.FridgeEngine, rs = (E && E.CLEAN_RULES) || [];
+    for (var i = 0; i < rs.length; i++) if (rs[i].k === key) return rs[i];
+    return null;
+  }
+
+  function frRulesHTML() {
+    var E = window.FridgeEngine, rs = (E && E.CLEAN_RULES) || [];
+    if (!rs.length) return '<p class="hc-note">클린 규칙을 불러오는 중…</p>';
+    var h = '<p class="hc-cl-lbl">21일간 쉬어가는 것 <span class="hc-tiny">(누르면 대체 재료)</span></p><div class="hc-cl-chips">';
+    for (var i = 0; i < rs.length; i++) {
+      h += '<button type="button" class="hc-cl-chip' + (FR.rule === rs[i].k ? ' on' : '') + '" data-act="fr-rule" data-k="' + esc(rs[i].k) + '">' + esc(rs[i].k) + '</button>';
+    }
+    h += '</div>';
+    h += '<p class="hc-cl-lbl" style="margin-top:10px">허용 식품</p>';
+    h += '<p class="hc-cl-ok">무가당 과일(사과·배·키위·베리류·레몬·라임) · 신선 채소·해조류·아보카도·올리브 · 현미·기장·퀴노아·메밀(100%) · 익힌 생선(연어·고등어·광어·틸라피아) · 닭·오리·양고기 · 콩류(병아리콩·렌틸콩) · 견과·씨앗 · 냉압착 올리브유·들기름·참기름 · 국간장·천일염·허브·스테비아</p>';
+    return h;
+  }
+
+  /* 입력한 재료 중 클린에서 쉬어가는 것 — 경고 배지 */
+  function frRenderWarn() {
+    var el = $('hcFrWarn');
+    if (!el) return;
+    if (!FR.clean) { el.hidden = true; el.innerHTML = ''; return; }
+    var toks = frTokens(), bad = [], seen = {};
+    for (var i = 0; i < toks.length; i++) {
+      var h = frCleanHit(toks[i]);
+      if (h && !seen[toks[i]]) { bad.push({ n: toks[i], k: h.k, alt: h.alt }); seen[toks[i]] = 1; }
+    }
+    if (!bad.length) {
+      el.hidden = false;
+      el.className = 'hc-fr-warn ok';
+      el.innerHTML = toks.length ? '✓ 입력한 재료는 모두 클린 통과 — 이대로 찾아 드릴게요.' : '클린 모드 — 재료를 적으면 클린 레시피에서 골라 드려요.';
+      return;
+    }
+    var h2 = '<b>⚠️ 클린에서 쉬어가는 재료</b>';
+    for (var j = 0; j < bad.length && j < 4; j++) {
+      h2 += '<span class="w"><b>' + esc(bad[j].n) + '</b> · ' + esc(bad[j].k) + ' → ' + esc(bad[j].alt) + '</span>';
+    }
+    el.hidden = false;
+    el.className = 'hc-fr-warn';
+    el.innerHTML = h2;
+  }
+
+  /* 클린 레시피북 카테고리 칩 (클린 모드에서만) */
+  function frRenderCats() {
+    var box = $('hcFrCats');
+    if (!box) return;
+    if (!FR.clean) { box.hidden = true; box.innerHTML = ''; return; }
+    box.hidden = false;
+    var h = '<button type="button" class="hc-fr-chip' + (FR.cat === '' ? ' on' : '') + '" data-act="fr-cat" data-k="">전체</button>';
+    for (var i = 0; i < FR_CATS.length; i++) {
+      h += '<button type="button" class="hc-fr-chip' + (FR.cat === FR_CATS[i] ? ' on' : '') + '" data-act="fr-cat" data-k="' + esc(FR_CATS[i]) + '">' + esc(FR_CATS[i]) + '</button>';
+    }
+    box.innerHTML = h;
+  }
+
   function frRenderChips() {
     var el = $('hcFrChips');
     if (!el) return;
+    var list = FR.clean ? FR_CLEAN_TOP : FR_TOP;
     var h = '';
-    for (var i = 0; i < FR_TOP.length; i++) {
-      var on = frHasChip(FR_TOP[i]);
-      h += '<button type="button" class="hc-fr-chip' + (on ? ' on' : '') + '" data-act="fr-chip" data-n="' + esc(FR_TOP[i]) + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(FR_TOP[i]) + '</button>';
+    for (var i = 0; i < list.length; i++) {
+      var on = frHasChip(list[i]);
+      h += '<button type="button" class="hc-fr-chip' + (on ? ' on' : '') + '" data-act="fr-chip" data-n="' + esc(list[i]) + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(list[i]) + '</button>';
     }
     el.innerHTML = h;
   }
@@ -1645,29 +1758,37 @@
     var el = $('hcFrCount');
     if (!el) return;
     if (!FR.recipes) {
-      el.textContent = FR.loading ? '레시피 1,018개를 준비하고 있어요…' : (FR.fail || '레시피를 불러오는 중…');
+      el.textContent = FR.loading ? '레시피 1,057개를 준비하고 있어요…' : (FR.fail || '레시피를 불러오는 중…');
       return;
     }
     if (!frTokens().length && !FR.q) {
-      el.textContent = '재료를 적으면 만들 수 있는 요리를 찾아 드려요. (요리 이름으로만 찾아도 돼요)';
+      el.textContent = FR.clean
+        ? '클린 레시피 ' + frCleanCount() + '개 — 카테고리를 고르거나 냉장고 재료를 적어 보세요.'
+        : '재료를 적으면 만들 수 있는 요리를 찾아 드려요. (요리 이름으로만 찾아도 돼요)';
       return;
     }
     if (!FR.results.length) {
       el.textContent = FR.filter === 'ready'
-        ? '지금 있는 재료로 바로 되는 요리가 없어요. “전체”로 바꾸면 부족한 재료를 알려 드려요.'
-        : '조건에 맞는 요리가 없어요. 재료를 줄이거나 “전체”로 바꿔 보세요.';
+        ? (FR.clean ? '클린 레시피 중 지금 재료로 바로 되는 게 없어요. “전체”로 바꾸거나 클린 아닌 요리도 보기를 켜 보세요.'
+                    : '지금 있는 재료로 바로 되는 요리가 없어요. “전체”로 바꾸면 부족한 재료를 알려 드려요.')
+        : (FR.clean ? '조건에 맞는 클린 요리가 없어요. 재료를 줄이거나 “클린 아닌 요리도 보기”를 켜 보세요.'
+                    : '조건에 맞는 요리가 없어요. 재료를 줄이거나 “전체”로 바꿔 보세요.');
       return;
     }
-    var ready = 0;
-    for (var i = 0; i < FR.results.length; i++) if (FR.results[i].missingCount === 0) ready++;
-    el.textContent = '추천 ' + FR.results.length + '개 · 지금 바로 만들 수 있는 요리 ' + ready + '개';
+    var ready = 0, cl = 0;
+    for (var i = 0; i < FR.results.length; i++) {
+      if (FR.results[i].missingCount === 0) ready++;
+      if (FR.results[i].recipe.clean) cl++;
+    }
+    el.textContent = (FR.clean ? '🥗 클린 추천 ' + FR.results.length + '개 (클린 레시피 ' + cl + '개)' : '추천 ' + FR.results.length + '개') +
+      ' · 지금 바로 만들 수 있는 요리 ' + ready + '개';
   }
 
   function frRenderList() {
     var el = $('hcFrList');
     if (!el) return;
     if (!FR.recipes) {
-      el.innerHTML = '<div class="hc-empty">' + esc(FR.loading ? '레시피 1,018개를 준비하고 있어요…' : (FR.fail || '준비 중…')) + '</div>';
+      el.innerHTML = '<div class="hc-empty">' + esc(FR.loading ? '레시피 1,057개를 준비하고 있어요…' : (FR.fail || '준비 중…')) + '</div>';
       var mb0 = $('hcFrMore'); if (mb0) mb0.hidden = true;
       return;
     }
@@ -1688,11 +1809,15 @@
 
   function frCardHTML(r, i) {
     var open = FR.open === i;
-    var h = '<div class="hc-fr-card' + (open ? ' open' : '') + '">';
+    var isClean = !!r.recipe.clean;
+    var h = '<div class="hc-fr-card' + (open ? ' open' : '') + (isClean && FR.clean ? ' clean' : '') + '">';
     h += '<button type="button" class="hc-fr-btn" data-act="fr-open" data-i="' + i + '" aria-expanded="' + (open ? 'true' : 'false') + '">';
     h += '<span class="hc-fr-nm">' + esc(r.recipe.name) +
+      (isClean ? ' <span class="cl">🥗 클린</span>' : '') +
+      (FR.clean && !isClean ? ' <span class="warn">⚠️ 클린 제외</span>' : '') +
       (i === 0 && r.missingCount === 0 && r.have.length >= 2 && !FR.q ? ' <span class="cr">👑 오늘 추천</span>' : '') + '</span>';
     h += '<span class="hc-fr-meta">⏱ ' + r.recipe.minutes + '분 · ' + esc(r.recipe.difficulty) +
+      (r.recipe.category ? ' · ' + esc(r.recipe.category) : '') +
       ' · 보유 ' + r.have.length + '개 · ' + (open ? '접기' : '조리법') + '</span>';
     h += '<span class="hc-fr-ing">';
     if (r.have.length) h += '<b class="have">보유 ' + esc(r.have.join(', ')) + '</b>';
@@ -1701,6 +1826,16 @@
     h += '</span></button>';
     if (open) {
       h += '<div class="hc-fr-steps">';
+      if (FR.clean && r.cleanBad && r.cleanBad.length) {
+        h += '<div class="hc-fr-badbox"><b>⚠️ 클린에서 쉬어가는 재료</b>';
+        for (var b = 0; b < r.cleanBad.length; b++) {
+          h += '<span class="w"><b>' + esc(r.cleanBad[b].name) + '</b> · ' + esc(r.cleanBad[b].k) + ' → ' + esc(r.cleanBad[b].alt) + '</span>';
+        }
+        h += '</div>';
+      }
+      if (r.recipe.fullIngredients) {
+        h += '<p class="hc-fr-full"><b>재료</b> ' + esc(r.recipe.fullIngredients) + '</p>';
+      }
       if (r.recipe.steps.length) {
         h += '<ol>';
         for (var j = 0; j < r.recipe.steps.length; j++) h += '<li>' + esc(r.recipe.steps[j]) + '</li>';
@@ -1708,7 +1843,15 @@
       } else {
         h += '<p class="hc-fr-note">조리법이 짧게 정리돼 있지 않아요. 유튜브에서 확인해 보세요.</p>';
       }
+      if (r.recipe.tips && r.recipe.tips.length) {
+        h += '<ul class="hc-fr-tips">';
+        for (var t = 0; t < r.recipe.tips.length; t++) h += '<li>' + esc(r.recipe.tips[t]) + '</li>';
+        h += '</ul>';
+      }
       if (r.viaSub && r.viaSub.length) h += '<p class="hc-fr-note">대체 재료: ' + esc(r.viaSub.join(', ')) + '</p>';
+      if (FR.clean && r.cleanWarn && r.cleanWarn.length) {
+        h += '<p class="hc-fr-note">📋 성분표 확인 — ' + esc(r.cleanWarn.map(function (w) { return w.name + ': ' + w.note; }).join(' / ')) + '</p>';
+      }
       h += '<a class="hc-fr-yt" href="https://www.youtube.com/results?search_query=' +
         encodeURIComponent(r.recipe.name + ' 만드는 법') + '" target="_blank" rel="noopener noreferrer">▶ 유튜브에서 ' +
         esc(r.recipe.name) + ' 만드는 법</a></div>';
@@ -1718,14 +1861,23 @@
   }
 
   function frRender() {
+    frRenderClean();
     frRenderFilters();
+    frRenderCats();
     frRenderChips();
+    frRenderWarn();
     if (FR.recipes) {
+      var toks = frTokens();
+      var browse = FR.clean && !toks.length && !FR.q;   /* 클린 목록 둘러보기 */
       FR.results = window.FridgeEngine.recommend(FR.recipes, FR.ing, FR.prio, {
         query: FR.q, onlyReady: FR.filter === 'ready', maxMinutes: FR.filter === 'quick' ? 15 : 0,
-        /* 재료를 적었으면 그 재료가 하나라도 드는 요리만(1,018개를 다 늘어놓지 않게).
+        /* 재료를 적었으면 그 재료가 하나라도 드는 요리만(전체를 다 늘어놓지 않게).
            요리 이름으로만 찾을 땐 이름이 걸린 요리를 모두 보여 줍니다. */
-        allowEmpty: frTokens().length === 0
+        allowEmpty: toks.length === 0,
+        cleanMode: FR.clean, cleanOnly: FR.clean && !FR.showBad,
+        cleanTagged: FR.clean && browse && !FR.showBad,
+        listAll: browse,
+        category: FR.clean ? FR.cat : ''
       });
     } else {
       FR.results = [];
@@ -1898,6 +2050,37 @@
 
   function frAct(act, t) {
     if (act === 'fr-chip') { frToggleChip(t.getAttribute('data-n')); return; }
+    if (act === 'fr-clean') {
+      FR.clean = !FR.clean;
+      FR.cat = ''; FR.shown = FR_PAGE; FR.open = -1;
+      rawSet(K.frClean, FR.clean ? '1' : '0');
+      if (!FR.clean) FR.showBad = false;
+      rawSet(K.frShowBad, FR.showBad ? '1' : '0');
+      rawSet(K.frCat, '');
+      frRender();
+      toast(FR.clean ? '🥗 클린 모드 — 클린 레시피 39개로 골라 드릴게요' : '클린 모드를 껐어요 — 전체 레시피');
+      return;
+    }
+    if (act === 'fr-showbad') {
+      FR.showBad = !FR.showBad;
+      FR.shown = FR_PAGE; FR.open = -1;
+      rawSet(K.frShowBad, FR.showBad ? '1' : '0');
+      frRender();
+      return;
+    }
+    if (act === 'fr-rule') {
+      var key = t.getAttribute('data-k') || '';
+      FR.rule = (FR.rule === key ? '' : key);
+      frRenderClean();
+      return;
+    }
+    if (act === 'fr-cat') {
+      FR.cat = t.getAttribute('data-k') || '';
+      FR.shown = FR_PAGE; FR.open = -1;
+      rawSet(K.frCat, FR.cat);
+      frRender();
+      return;
+    }
     if (act === 'fr-f') {
       FR.filter = t.getAttribute('data-fr-f') || 'all';
       FR.shown = FR_PAGE; FR.open = -1;
@@ -3277,7 +3460,7 @@
       '<p class="hc-note">체크는 오늘 날짜로만 남고, 날이 바뀌면 새로 시작해요</p>' +
       '</section></div>' +
 
-      /* 🍳 냉파 — 초희 요청(11/24): 잡다한 블록은 다 빼고 '미션! 건강 냉파!' 앱으로 바로 가는 카드만 */
+      /* 🍳 냉파 — 미션! 건강 냉파! 앱으로 바로 + 🥗 21일 클린 모드 + 재료로 요리 찾기 (v77) */
       '<div class="hc-sec" id="hcHSec-fridge" hidden>' +
       '<section class="hc-card hc-fr-hero">' +
       '<div class="hc-card-head"><h3>🍳 냉파</h3><span class="hc-tiny">냉장고 정리 앱으로 바로</span></div>' +
@@ -3286,6 +3469,40 @@
       '<span class="b"><b>미션! 건강 냉파!</b><span>재료 · 유통기한 관리 · 메뉴 추천 · 장보기까지 앱에서 한 번에</span></span>' +
       '<span class="go">열기 ↗</span></a>' +
       '<p class="hc-note">누르면 냉파 앱이 새 화면으로 열려요 · 기록은 앱 안에만 저장돼요</p>' +
+      '</section>' +
+
+      /* 🥗 21일 클린 모드 — 초희 선택(12/5) */
+      '<section class="hc-card hc-cl-card">' +
+      '<div class="hc-card-head"><h3>🥗 21일 클린 모드</h3><span class="hc-tiny" id="hcClBadge">레시피 39 · 21일</span></div>' +
+      '<button type="button" class="hc-cl-toggle" id="hcClToggle" data-act="fr-clean" aria-pressed="false">' +
+      '<span class="sw" aria-hidden="true"></span>' +
+      '<span class="tx"><b>클린 모드</b><span>유제품·달걀·밀·설탕·카페인·일반 간장·가지과·갑각류·대두를 쉬어요</span></span>' +
+      '</button>' +
+      '<p class="hc-cl-state" id="hcClState"></p>' +
+      '<div id="hcClRules"></div>' +
+      '<p class="hc-cl-alt" id="hcClAlt" hidden></p>' +
+      '<p class="hc-note">클린 레시피는 소마토 웰니스 큐레이션 클린 점심 고형식 레시피북 39개를 그대로 옮겼어요. 약·질병 치료 중이면 담당 전문의와 먼저 상의하세요.</p>' +
+      '</section>' +
+
+      '<section class="hc-card">' +
+      '<div class="hc-card-head"><h3>🍳 재료로 요리 찾기</h3><span class="hc-tiny" id="hcFrBadge">레시피 1,057</span></div>' +
+      '<div class="hc-field"><label>냉장고에 있는 재료</label>' +
+      '<input class="hc-input" id="hcFrHeld" placeholder="예: 두부, 양파, 계란, 김치" autocomplete="off" enterkeyhint="done"></div>' +
+      '<div class="hc-fr-warn" id="hcFrWarn" hidden></div>' +
+      '<div class="hc-fr-chips" id="hcFrChips"></div>' +
+      '<div class="hc-field" style="margin-top:12px"><label>먼저 먹어야 할 재료 (선택)</label>' +
+      '<input class="hc-input" id="hcFrPrio" placeholder="예: 두부, 시금치" autocomplete="off" enterkeyhint="done"></div>' +
+      '<div class="hc-seg" id="hcFrFilters">' +
+      '<button type="button" data-act="fr-f" data-fr-f="all" class="on">전체</button>' +
+      '<button type="button" data-act="fr-f" data-fr-f="ready">재료 다 있어요</button>' +
+      '<button type="button" data-act="fr-f" data-fr-f="quick">15분 이내</button></div>' +
+      '<div class="hc-fr-chips" id="hcFrCats" hidden></div>' +
+      '<input class="hc-input" id="hcFrQ" type="search" placeholder="요리 이름으로 찾기 (예: 김치찌개)" autocomplete="off">' +
+      '<div class="hc-row" id="hcClBadRow" style="margin-top:8px" hidden><button type="button" class="hc-btn ghost sm" data-act="fr-showbad" id="hcClShowBad">⚠️ 클린 아닌 요리도 보기</button></div>' +
+      '<p class="hc-fr-count" id="hcFrCount">재료를 적으면 만들 수 있는 요리를 찾아 드려요.</p>' +
+      '<div class="hc-fr-list" id="hcFrList"></div>' +
+      '<button type="button" class="hc-btn ghost sm" data-act="fr-more" id="hcFrMore" style="width:100%;margin-top:10px" hidden></button>' +
+      '<p class="hc-note">AI·인터넷 없이 <b>레시피 1,057개</b>에서 바로 찾아요. 소금·간장·설탕·식용유 같은 기본 양념은 있다고 보고 계산해요. 클린 모드에서는 <b>국간장·올리브유·들기름</b> 등 클린 양념만 있다고 봐요.</p>' +
       '</section>' +
       '<details class="hc-fold">' +
       '<summary>🛒 장보기 · 냉장고 메모 (접힘)</summary>' +
