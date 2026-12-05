@@ -658,7 +658,7 @@
     if (sec === 'events') { renderEvents(); renderMemos(); }
     if (sec === 'kids') renderKids();
     if (sec === 'money') renderMoney();
-    if (sec === 'fridge') renderShop();
+    if (sec === 'fridge') { renderShop(); frEnter(); }
     if (sec === 'gratitude') { grFill(); grRender(); grOpen(); }
     if (jumpSync) { openSyncPanel(true); return; }
     try { window.scrollTo(0, 0); } catch (e) {}
