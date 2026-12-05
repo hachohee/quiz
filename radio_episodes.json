@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T06:10:55+09:00",
- "updatedLabel": "12/6 06:10",
+ "updated": "2026-12-06T07:32:48+09:00",
+ "updatedLabel": "12/6 07:32",
  "perProgram": 8,
  "programs": [
   {
@@ -15,6 +15,16 @@
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
     {
+     "title": "John Bolton Sentenced to Prison",
+     "guid": "6081e0e8-b04d-11f0-a7a7-e7a0a28b8505",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4947609606.mp3",
+     "dateISO": "2026-12-06T07:11:00+09:00",
+     "dateLabel": "12/6(일) 07:11",
+     "dateShort": "12/6(일)",
+     "durationSec": 490,
+     "durationLabel": "8분 10초"
+    },
+    {
      "title": "Was This Mom in Iceland Responsible for the Uncrustables Shortage?",
      "guid": "08c5dd36-af72-11f0-8a77-2f40cbc637f5",
      "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2580257832.mp3",
@@ -23,16 +33,6 @@
      "dateShort": "12/5(토)",
      "durationSec": 1065,
      "durationLabel": "17분 45초"
-    },
-    {
-     "title": "John Bolton Sentenced to Prison",
-     "guid": "6081e0e8-b04d-11f0-a7a7-e7a0a28b8505",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4947609606.mp3",
-     "dateISO": "2026-12-05T07:20:00+09:00",
-     "dateLabel": "12/5(토) 07:20",
-     "dateShort": "12/5(토)",
-     "durationSec": 490,
-     "durationLabel": "8분 10초"
     },
     {
      "title": "The US Lost 6,000 Jobs in November. What Happened?",
