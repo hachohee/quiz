@@ -238,8 +238,12 @@
           예: 미래대응기금 시행령 입법예고(12/03 유지) · 강원 국비 11조(12/04 유지) · 가계금융복지조사(12/04 유지)
         · sw.js CACHE · index.html APP_VER · hotcho_modes.js·css?v= 를 모두 v75 로 맞춤
         (index.html ?v=75 · APP_VER v75 · hotcho_modes.js·css?v=75)
+   v76: 📚 Day 25 (2026-12-05 트) 새 단어 15개 + Part 5 2문제 + 상식 '코브라 효과' 반영.
+        · rectify stipulate commence attain devise / liaison remuneration proficiency disposal settlement / intact imminent impartial / solely consequently
+        · BTS 육성·mp3 는 v70 그대로(오디오 변경 없음)
+        (index.html ?v=76 · APP_VER v76 · hotcho_modes.js·css?v=76)
  */
-const CACHE = 'toeic-bts-v75';
+const CACHE = 'toeic-bts-v76';
 const SHELL = [
   './',
   './index.html',
