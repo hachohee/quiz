@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T13:02:47+09:00",
- "updatedLabel": "12/5 13:02",
+ "updated": "2026-12-06T06:10:55+09:00",
+ "updatedLabel": "12/6 06:10",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "Was This Mom in Iceland Responsible for the Uncrustables Shortage?",
+     "guid": "08c5dd36-af72-11f0-8a77-2f40cbc637f5",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2580257832.mp3",
+     "dateISO": "2026-12-05T18:30:00+09:00",
+     "dateLabel": "12/5(토) 18:30",
+     "dateShort": "12/5(토)",
+     "durationSec": 1065,
+     "durationLabel": "17분 45초"
+    },
     {
      "title": "John Bolton Sentenced to Prison",
      "guid": "6081e0e8-b04d-11f0-a7a7-e7a0a28b8505",
@@ -83,16 +93,6 @@
      "dateShort": "12/3(목)",
      "durationSec": 469,
      "durationLabel": "7분 49초"
-    },
-    {
-     "title": "DOJ Sends Nvidia Subpoenas",
-     "guid": "a7feb9a0-b04d-11f0-b754-6f00bfa24d7a",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY1034739256.mp3",
-     "dateISO": "2026-12-03T01:51:00+09:00",
-     "dateLabel": "12/3(목) 01:51",
-     "dateShort": "12/3(목)",
-     "durationSec": 473,
-     "durationLabel": "7분 53초"
     }
    ],
    "ok": true,
@@ -109,6 +109,16 @@
    "desc": "하루 두 번, 세계 뉴스를 깊이 있게 (보통 25~30분)",
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
+    {
+     "title": "The Happy Pod: Alone for the holidays? Have lunch with 'Mrs Christmas'",
+     "guid": "urn:bbc:podcast:p0prhpss",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0prhnbf.mp3",
+     "dateISO": "2026-12-05T21:00:00+09:00",
+     "dateLabel": "12/5(토) 21:00",
+     "dateShort": "12/5(토)",
+     "durationSec": 1589,
+     "durationLabel": "26분 29초"
+    },
     {
      "title": "Ex-Trump adviser John Bolton jailed",
      "guid": "urn:bbc:podcast:p0prm60c",
@@ -178,16 +188,6 @@
      "dateShort": "12/2(수)",
      "durationSec": 1688,
      "durationLabel": "28분 08초"
-    },
-    {
-     "title": "North Korea leader on historic visit to China",
-     "guid": "urn:bbc:podcast:p0pqvp84",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pqvndy.mp3",
-     "dateISO": "2026-12-02T01:53:00+09:00",
-     "dateLabel": "12/2(수) 01:53",
-     "dateShort": "12/2(수)",
-     "durationSec": 1940,
-     "durationLabel": "32분 20초"
     }
    ],
    "ok": true,
@@ -395,6 +395,16 @@
    "rss": "https://minicast.imbc.com/PodCast/pod.aspx?code=1000674100000100000",
    "episodes": [
     {
+     "title": "12/05(토) [GB TIMES] 중국인 유학생 범죄와 일본 내 반중 정서 | 세계는 AI 부작용에 어떻게 대응하고 있나 (김영미, 송현서, 장휘)",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261205.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261205.mp3",
+     "dateISO": "2026-12-05T07:05:00+09:00",
+     "dateLabel": "12/5(토) 07:05",
+     "dateShort": "12/5(토)",
+     "durationSec": 2616,
+     "durationLabel": "43분 36초"
+    },
+    {
      "title": "12/4(금) [언론어때] '법관들 탄핵 반대' 보도에서 언론이 놓친 것들 (구교형 경향TV 기자, 노지민 미디어오늘 기자)",
      "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261204_11.mp3",
      "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261204_11.mp3",
@@ -463,16 +473,6 @@
      "dateShort": "12/3(목)",
      "durationSec": 1303,
      "durationLabel": "21분 43초"
-    },
-    {
-     "title": "12/3(목) 1부 [JB TIMES] 내년 예산 825조? 여야, 4조 1천억 원 늘려 | ‘세종 흉기난동’ 재발방지안에 여야 질타 | 법무부 \"김승원 수사기록 유출, 확인 안돼\" 잠정 결론 | 신천지 이만희, 구속집행정지 이어 보석 허가 | 검은 천 덮어쓴 남아공 ‘평화의 소녀상’ (더 막내작가)",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261203_1.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261203_1.mp3",
-     "dateISO": "2026-12-03T07:05:00+09:00",
-     "dateLabel": "12/3(목) 07:05",
-     "dateShort": "12/3(목)",
-     "durationSec": 1258,
-     "durationLabel": "20분 58초"
     }
    ],
    "ok": true,
