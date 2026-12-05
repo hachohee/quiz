@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T07:35:43+09:00",
- "updatedLabel": "12/5 07:35",
+ "updated": "2026-12-05T13:02:47+09:00",
+ "updatedLabel": "12/5 13:02",
  "perProgram": 8,
  "programs": [
   {
@@ -110,6 +110,16 @@
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
     {
+     "title": "Ex-Trump adviser John Bolton jailed",
+     "guid": "urn:bbc:podcast:p0prm60c",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0prm5x6.mp3",
+     "dateISO": "2026-12-05T12:49:00+09:00",
+     "dateLabel": "12/5(토) 12:49",
+     "dateShort": "12/5(토)",
+     "durationSec": 1681,
+     "durationLabel": "28분 01초"
+    },
+    {
      "title": "Five killed in explosion at Russian nuclear facility",
      "guid": "urn:bbc:podcast:p0prjdxx",
      "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0prj8wk.mp3",
@@ -178,16 +188,6 @@
      "dateShort": "12/2(수)",
      "durationSec": 1940,
      "durationLabel": "32분 20초"
-    },
-    {
-     "title": "US judge halts firing squad execution of army killer",
-     "guid": "urn:bbc:podcast:p0pqqm0q",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pqqm0b.mp3",
-     "dateISO": "2026-12-01T14:25:00+09:00",
-     "dateLabel": "12/1(화) 14:25",
-     "dateShort": "12/1(화)",
-     "durationSec": 1564,
-     "durationLabel": "26분 04초"
     }
    ],
    "ok": true,
