@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T13:02:48+09:00",
- "updatedLabel": "12/6 13:02",
+ "updated": "2026-12-07T06:08:09+09:00",
+ "updatedLabel": "12/7 06:08",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "How Social Media Helped Her Leave ‘America’s Most Hated Family’",
+     "guid": "2aef054a-af7c-11f0-9be7-23ee14e02f90",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3238861970.mp3",
+     "dateISO": "2026-12-06T18:30:00+09:00",
+     "dateLabel": "12/6(일) 18:30",
+     "dateShort": "12/6(일)",
+     "durationSec": 1539,
+     "durationLabel": "25분 39초"
+    },
     {
      "title": "John Bolton Sentenced to Prison",
      "guid": "6081e0e8-b04d-11f0-a7a7-e7a0a28b8505",
@@ -83,16 +93,6 @@
      "dateShort": "12/3(목)",
      "durationSec": 554,
      "durationLabel": "9분 14초"
-    },
-    {
-     "title": "SCOTUS Second Amendment Showdown",
-     "guid": "2c05bb2c-af7c-11f0-9be7-2342fc7c4488",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY1988245535.mp3",
-     "dateISO": "2026-12-03T06:59:00+09:00",
-     "dateLabel": "12/3(목) 06:59",
-     "dateShort": "12/3(목)",
-     "durationSec": 469,
-     "durationLabel": "7분 49초"
     }
    ],
    "ok": true,
@@ -109,6 +109,16 @@
    "desc": "하루 두 번, 세계 뉴스를 깊이 있게 (보통 25~30분)",
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
+    {
+     "title": "The Global Story: The journalist who took on Rodrigo Duterte",
+     "guid": "urn:bbc:podcast:p0prgyxf",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0prgypq.mp3",
+     "dateISO": "2026-12-07T05:00:00+09:00",
+     "dateLabel": "12/7(월) 05:00",
+     "dateShort": "12/7(월)",
+     "durationSec": 1661,
+     "durationLabel": "27분 41초"
+    },
     {
      "title": "US military executes Fort Hood killer by firing squad",
      "guid": "urn:bbc:podcast:p0prr3vv",
@@ -178,16 +188,6 @@
      "dateShort": "12/3(목)",
      "durationSec": 1780,
      "durationLabel": "29분 40초"
-    },
-    {
-     "title": "US concerned Ukraine war threat is growing",
-     "guid": "urn:bbc:podcast:p0pr215s",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pr1zyd.mp3",
-     "dateISO": "2026-12-02T23:35:00+09:00",
-     "dateLabel": "12/2(수) 23:35",
-     "dateShort": "12/2(수)",
-     "durationSec": 1691,
-     "durationLabel": "28분 11초"
     }
    ],
    "ok": true,
@@ -395,6 +395,16 @@
    "rss": "https://minicast.imbc.com/PodCast/pod.aspx?code=1000674100000100000",
    "episodes": [
     {
+     "title": "12/06(일) 인문학으로 읽는 세계 인.문.계. | 역사 속 선동가들 - 호레이쇼 보텀리",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261206.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261206.mp3",
+     "dateISO": "2026-12-06T07:05:00+09:00",
+     "dateLabel": "12/6(일) 07:05",
+     "dateShort": "12/6(일)",
+     "durationSec": 2625,
+     "durationLabel": "43분 45초"
+    },
+    {
      "title": "12/05(토) [GB TIMES] 중국인 유학생 범죄와 일본 내 반중 정서 | 세계는 AI 부작용에 어떻게 대응하고 있나 (김영미, 송현서, 장휘)",
      "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261205.mp3",
      "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261205.mp3",
@@ -463,16 +473,6 @@
      "dateShort": "12/3(목)",
      "durationSec": 1450,
      "durationLabel": "24분 10초"
-    },
-    {
-     "title": "12/3(목) 2부 [블루캠프] 당내 갈등, 해결의 기미가 보이나? (김영진 더불어민주당 의원) | [6분집중] AI의 신고에 경찰특공대 출동? (유승민 작가)",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_2/LOOK_20261203_2.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_2/LOOK_20261203_2.mp3",
-     "dateISO": "2026-12-03T07:30:00+09:00",
-     "dateLabel": "12/3(목) 07:30",
-     "dateShort": "12/3(목)",
-     "durationSec": 1303,
-     "durationLabel": "21분 43초"
     }
    ],
    "ok": true,
