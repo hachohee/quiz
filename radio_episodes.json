@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T06:08:09+09:00",
- "updatedLabel": "12/7 06:08",
+ "updated": "2026-12-07T07:33:25+09:00",
+ "updatedLabel": "12/7 07:33",
  "perProgram": 8,
  "programs": [
   {
@@ -300,6 +300,16 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/I0000-2014-goodmorningpops",
    "episodes": [
     {
+     "title": "12/7(월) GORGEOUS - Olivia Knox",
+     "guid": "gid://kbs-podcast/6b15dc3a045adfc305c68906",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b15dc3a045adfc305c68906.mp3",
+     "dateISO": "2026-12-07T07:05:30+09:00",
+     "dateLabel": "12/7(월) 07:05",
+     "dateShort": "12/7(월)",
+     "durationSec": 714,
+     "durationLabel": "11분 54초"
+    },
+    {
      "title": "12/4(금) I Like It - DeBarge",
      "guid": "gid://kbs-podcast/6b11e783faec22a014539d2d",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b11e783faec22a014539d2d.mp3",
@@ -368,16 +378,6 @@
      "dateShort": "11/26(목)",
      "durationSec": 697,
      "durationLabel": "11분 37초"
-    },
-    {
-     "title": "11/25(수) New Soul - Yael Naim",
-     "guid": "gid://kbs-podcast/6b060a3508062234165a95c5",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b060a3508062234165a95c5.mp3",
-     "dateISO": "2026-11-25T07:05:30+09:00",
-     "dateLabel": "11/25(수) 07:05",
-     "dateShort": "11/25(수)",
-     "durationSec": 581,
-     "durationLabel": "9분 41초"
     }
    ],
    "ok": true,
