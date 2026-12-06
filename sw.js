@@ -251,8 +251,13 @@
         · rectify stipulate commence attain devise / liaison remuneration proficiency disposal settlement / intact imminent impartial / solely consequently
         · BTS 육성·mp3 는 v70 그대로(오디오 변경 없음)
         (index.html ?v=79 · APP_VER v79 · hotcho_modes.js·css?v=79)
+   v77~v79: 🥗 행복핫초 냉파 21일 클린 모드 · 클린 카드 배지 구분 · 캐시 버전 동기화.
+   v80: 📚 Day 26 (2026-12-06 일) 새 단어 15개 + Part 5 2문제 + 상식 '밴드왜건 효과' 반영.
+        · facilitate prioritize incorporate oversee uphold / compliance consultant outcome oversight threshold / genuine robust sustainable / reportedly ultimately
+        · STAGE_DEFS.words 에 {n:20, Day 26} 카드 추가 · BTS 육성·mp3 는 v70 그대로(오디오 변경 없음)
+        (index.html ?v=80 · APP_VER v80 · hotcho_modes.js·css?v=80)
  */
-const CACHE = 'toeic-bts-v79';
+const CACHE = 'toeic-bts-v80';
 const SHELL = [
   './',
   './index.html',

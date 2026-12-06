@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""BTS 잡기 목소리 자리 검사 (v71).
+"""BTS 잡기 목소리 자리 검사.
 
 index.html 에서 BTS_MEMBERS·BTS_VOICE·btsVoicePick·playBtsVoice·preloadBtsVoice·deckVoice 를
 그대로 떼어 내 quickjs(브라우저 없이)에서 돌려, 28자리 전부가
@@ -219,14 +219,22 @@ for mid in member_ids:
         if toasts:
             errors.append(f"도감 {mid}: 본인 육성인데 안내 토스트가 뜸 {toasts}")
 
-# 8) 버전 표기
-if 'var APP_VER="v71"' not in src:
-    errors.append("APP_VER 가 v71 이 아님")
-sw = open("sw.js", encoding="utf-8").read()
-if "toeic-bts-v71" not in sw:
-    errors.append("sw.js CACHE 가 v71 이 아님")
-if "hotcho_modes.js?v=71" not in src or "hotcho_modes.css?v=71" not in src:
-    errors.append("hotcho_modes ?v=71 표기 누락")
+# 8) 버전 표기 — 고정된 번호 대신 'APP_VER · sw.js CACHE · ?v= 가 서로 같은지'를 봄
+#    (한때 v71 로 못 박아 두어 버전을 올릴 때마다 이 검사만 빨갛게 떴음 · 2026-12-06)
+import re as _re
+
+_m = _re.search(r'var APP_VER="(v\d+)"', src)
+if not _m:
+    errors.append("APP_VER 표기를 찾을 수 없음")
+else:
+    ver = _m.group(1)          # 예: v80
+    vnum = ver.lstrip("v")
+    sw = open("sw.js", encoding="utf-8").read()
+    if ("toeic-bts-" + ver) not in sw:
+        errors.append(f"sw.js CACHE 가 {ver} 와 다름")
+    if f"hotcho_modes.js?v={vnum}" not in src or f"hotcho_modes.css?v={vnum}" not in src:
+        errors.append(f"hotcho_modes ?v= 표기가 {ver} 와 다름")
+    print(f"버전 표기 일치: {ver} (APP_VER · sw.js CACHE · hotcho_modes ?v=)")
 
 print(f"멤버 {len(member_ids)}명 · 슬롯 {len(all_slots)}자리 · 전부 본인 육성 (돌려막기 0 · 무음 0)")
 
@@ -235,4 +243,4 @@ if errors:
     for e in dict.fromkeys(errors):
         print(" -", e)
     sys.exit(1)
-print("\n✅ BTS 목소리 자리 검사 통과 (v71 · 28/28 본인 육성)")
+print("\n✅ BTS 목소리 자리 검사 통과 (28/28 본인 육성 · 버전 표기 일치)")
