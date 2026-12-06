@@ -747,8 +747,9 @@ body.radio-on.radio-open #hcShared { padding-bottom: calc(var(--rph, 206px) + 16
 .hc-cl2-step:first-child { border-top: 0; }
 .hc-cl2-step.now { background: linear-gradient(135deg, rgba(52, 211, 153, .16), rgba(139, 92, 246, .12)); }
 .hc-cl2-time {
-  flex: 0 0 62px; font-size: 11px; font-weight: 800; color: #a5f3fc;
-  font-variant-numeric: tabular-nums; padding-top: 2px; letter-spacing: -.2px;
+  flex: 0 0 68px; font-size: 10px; font-weight: 800; color: #a5f3fc;
+  font-variant-numeric: tabular-nums; padding-top: 3px; letter-spacing: -.35px;
+  white-space: nowrap;
 }
 .hc-cl2-step.now .hc-cl2-time { color: #6ee7b7; }
 .hc-cl2-body { flex: 1; min-width: 0; }
