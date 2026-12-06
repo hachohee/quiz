@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T07:32:48+09:00",
- "updatedLabel": "12/6 07:32",
+ "updated": "2026-12-06T13:02:48+09:00",
+ "updatedLabel": "12/6 13:02",
  "perProgram": 8,
  "programs": [
   {
@@ -110,6 +110,16 @@
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
     {
+     "title": "US military executes Fort Hood killer by firing squad",
+     "guid": "urn:bbc:podcast:p0prr3vv",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0prr3rh.mp3",
+     "dateISO": "2026-12-06T12:50:00+09:00",
+     "dateLabel": "12/6(일) 12:50",
+     "dateShort": "12/6(일)",
+     "durationSec": 1820,
+     "durationLabel": "30분 20초"
+    },
+    {
      "title": "The Happy Pod: Alone for the holidays? Have lunch with 'Mrs Christmas'",
      "guid": "urn:bbc:podcast:p0prhpss",
      "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0prhnbf.mp3",
@@ -178,16 +188,6 @@
      "dateShort": "12/2(수)",
      "durationSec": 1691,
      "durationLabel": "28분 11초"
-    },
-    {
-     "title": "British screen legend Michael Caine dies aged 93",
-     "guid": "urn:bbc:podcast:p0pqyvr1",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pqyvdg.mp3",
-     "dateISO": "2026-12-02T14:29:00+09:00",
-     "dateLabel": "12/2(수) 14:29",
-     "dateShort": "12/2(수)",
-     "durationSec": 1688,
-     "durationLabel": "28분 08초"
     }
    ],
    "ok": true,
