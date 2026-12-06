@@ -137,6 +137,10 @@ check("12시간 공복 완료" in out, "07:30 에는 공복 완료 표시")
 check("오늘 <b>07:00</b>" in out, "익일이 되면 '오늘 07:00' 로 표시")
 check("100.0%" in out, "진행 막대 100%")
 
+js("Date.now = function(){ return %d; }; clSaveDinner('19:00');" % now_kst(2026, 12, 6, 18, 0))
+check("아직 저녁 전" in js("EL.hcClFastOut.innerHTML") and js("EL.hcClFastBadge.textContent") == "아직 시작 전",
+      "저녁 전에 넣어도 '아직 저녁 전' 으로 안내")
+
 js("clSaveDinner('')")
 check("아직 기록이 없어요" in js("EL.hcClFastOut.innerHTML"), "'지우기' 하면 기록 삭제")
 js("FIXED_TODAY = '2026-12-06'")

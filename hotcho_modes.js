@@ -3549,6 +3549,7 @@
     var endTime = pad(e.getUTCHours()) + ':' + pad(e.getUTCMinutes());
     var rest = endMs - Date.now();
     var done = rest <= 0;
+    var notYet = startMs > Date.now();   /* 저녁 시각이 아직 오지 않았을 때 */
     var pct = done ? 100 : Math.max(0, Math.min(100, (Date.now() - startMs) / (12 * 3600 * 1000) * 100));
     var hh = Math.floor(Math.abs(rest) / 3600000), mm = Math.floor((Math.abs(rest) % 3600000) / 60000);
     var dh = Math.round((endMs - startMs) / 3600000);
@@ -3557,8 +3558,9 @@
       '<div class="hc-cl2-sub">' + dayLabel(date) + ' ' + esc(d.time) + ' 완료 기준 · ' + dh + '시간 공복</div>' +
       '<div class="hc-cl2-prog"><i style="width:' + pct.toFixed(1) + '%"></i></div>' +
       '<div class="hc-cl2-rest' + (done ? ' done' : '') + '">' +
-      (done ? '✅ 12시간 공복 완료 — 첫 끼 드셔도 좋아요' : '남은 공복 ' + hh + '시간 ' + mm + '분') + '</div>';
-    if (bd) bd.textContent = done ? '완료' : hh + '시간 ' + mm + '분 남음';
+      (notYet ? '아직 저녁 전 — ' + esc(d.time) + '에 마치면 ' + endTime + ' 첫 끼'
+        : done ? '✅ 12시간 공복 완료 — 첫 끼 드셔도 좋아요' : '남은 공복 ' + hh + '시간 ' + mm + '분') + '</div>';
+    if (bd) bd.textContent = notYet ? '아직 시작 전' : done ? '완료' : hh + '시간 ' + mm + '분 남음';
   }
 
   function renderCleanChecks() {
