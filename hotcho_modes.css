@@ -715,3 +715,108 @@ body.radio-on.radio-open #hcShared { padding-bottom: calc(var(--rph, 206px) + 16
 .hc-gr-items li .n { flex: 0 0 12px; font-size: 11px; font-weight: 800; color: #8b5cf6; line-height: 1.65; }
 .hc-gr-items li .t { flex: 1 1 auto; min-width: 0; }
 .hc-gr-hint { margin: 8px 2px 0; font-size: 11.5px; line-height: 1.45; color: #cdbefa; }
+
+/* =====================================================================
+   v81 — 🥗 클린 하루일정표 (행복핫초)
+   원천: 소마토 웰니스 큐레이션 클린 식단 가이드 1~6장 · 점심 고형식 레시피북
+   ===================================================================== */
+.hc-sec[hidden] { display: none !important; }
+
+.hc-cl2-hero { background: linear-gradient(160deg, rgba(52, 211, 153, .14), rgba(139, 92, 246, .12)); border-color: rgba(110, 231, 183, .26); }
+.hc-cl2-lead { margin: 0 0 10px; font-size: 12.5px; line-height: 1.55; color: #ddd6fe; word-break: keep-all; }
+.hc-cl2-lead b { color: #6ee7b7; }
+.hc-cl2-now {
+  display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: 13px;
+  background: rgba(139, 92, 246, .2); border: 1px solid rgba(196, 181, 253, .32);
+}
+.hc-cl2-now b { font-size: 13.5px; color: #fff; letter-spacing: -.2px; }
+.hc-cl2-now span { font-size: 11.3px; color: #d5cbf5; line-height: 1.45; }
+.hc-cl2-rule { display: flex; gap: 6px; margin-top: 10px; }
+.hc-cl2-rule span {
+  flex: 1; text-align: center; font-size: 11px; color: #c9c0ea; padding: 6px 4px;
+  border-radius: 10px; background: rgba(255, 255, 255, .05); border: 1px solid rgba(255, 255, 255, .08);
+}
+.hc-cl2-rule b { color: #fff; font-size: 11.5px; }
+
+/* 하루 리듬 */
+.hc-cl2-tl { position: relative; }
+.hc-cl2-step {
+  display: flex; gap: 9px; padding: 9px 8px 9px 0; border-top: 1px solid rgba(255, 255, 255, .07);
+  border-radius: 12px; transition: background .18s ease;
+}
+.hc-cl2-step:first-child { border-top: 0; }
+.hc-cl2-step.now { background: linear-gradient(135deg, rgba(52, 211, 153, .16), rgba(139, 92, 246, .12)); }
+.hc-cl2-time {
+  flex: 0 0 62px; font-size: 11px; font-weight: 800; color: #a5f3fc;
+  font-variant-numeric: tabular-nums; padding-top: 2px; letter-spacing: -.2px;
+}
+.hc-cl2-step.now .hc-cl2-time { color: #6ee7b7; }
+.hc-cl2-body { flex: 1; min-width: 0; }
+.hc-cl2-body b { display: block; font-size: 13px; color: #f4efff; letter-spacing: -.2px; line-height: 1.35; }
+.hc-cl2-body p { margin: 3px 0 0; font-size: 11.6px; line-height: 1.55; color: #bfb6e2; word-break: keep-all; }
+
+/* 접시 구성 */
+.hc-cl2-plate { margin: 9px 0 0; padding: 9px 10px; border-radius: 12px; background: rgba(52, 211, 153, .09); border: 1px solid rgba(110, 231, 183, .22); }
+.hc-cl2-bar { display: flex; border-radius: 8px; overflow: hidden; height: 26px; font-size: 10.2px; font-weight: 800; color: #10241c; }
+.hc-cl2-bar span { display: flex; align-items: center; justify-content: center; white-space: nowrap; }
+.hc-cl2-bar .veg { flex: 0 0 50%; background: linear-gradient(135deg, #6ee7b7, #34d399); }
+.hc-cl2-bar .pro { flex: 0 0 25%; background: linear-gradient(135deg, #fcd34d, #fbbf24); color: #3b2a05; }
+.hc-cl2-bar .carb { flex: 0 0 25%; background: linear-gradient(135deg, #d8b4fe, #c084fc); color: #2a1145; }
+.hc-cl2-plate-p { margin: 6px 0 0; font-size: 11px; font-weight: 700; color: #ffe9b0; }
+.hc-cl2-plate-n { margin: 4px 0 0; font-size: 10.6px; line-height: 1.5; color: #c9c0ea; word-break: keep-all; }
+.hc-cl2-plate-n b { color: #6ee7b7; }
+.hc-cl2-go { width: 100%; margin-top: 9px; }
+
+/* 12시간 공복 */
+.hc-cl2-fast { border-color: rgba(167, 139, 250, .3); }
+.hc-cl2-p { margin: 0 0 9px; font-size: 11.8px; line-height: 1.55; color: #c9c0ea; word-break: keep-all; }
+.hc-cl2-p b { color: #fff; }
+.hc-cl2-fastin { display: flex; align-items: center; gap: 7px; }
+.hc-cl2-fastin label { flex: 0 0 auto; font-size: 11.5px; font-weight: 700; color: #c4b5fd; }
+.hc-cl2-fastin .hc-input { flex: 1 1 auto; min-width: 0; }
+.hc-cl2-fastin .hc-btn { flex: 0 0 auto; }
+.hc-cl2-fastout { margin-top: 10px; }
+.hc-cl2-empty { font-size: 11.6px; color: var(--muted2, #7f74b3); line-height: 1.5; }
+.hc-cl2-big { font-size: 15px; font-weight: 800; color: #fff; letter-spacing: -.3px; font-variant-numeric: tabular-nums; }
+.hc-cl2-big b { color: #6ee7b7; font-size: 21px; }
+.hc-cl2-big em { font-style: normal; font-size: 11px; font-weight: 700; color: #c4b5fd; }
+.hc-cl2-sub { margin-top: 3px; font-size: 11.2px; color: #b9afe0; }
+.hc-cl2-prog { margin-top: 8px; height: 8px; border-radius: 999px; background: rgba(255, 255, 255, .09); overflow: hidden; }
+.hc-cl2-prog i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #34d399, #8b5cf6); transition: width .3s ease; }
+.hc-cl2-rest { margin-top: 6px; font-size: 11.5px; font-weight: 700; color: #fcd34d; }
+.hc-cl2-rest.done { color: #6ee7b7; }
+
+/* 로드맵 */
+.hc-cl2-road { display: flex; flex-direction: column; gap: 7px; }
+.hc-cl2-rd {
+  display: flex; gap: 9px; align-items: flex-start; padding: 9px 10px; border-radius: 12px;
+  background: rgba(255, 255, 255, .04); border: 1px solid rgba(255, 255, 255, .07);
+}
+.hc-cl2-rd .n {
+  flex: 0 0 20px; width: 20px; height: 20px; border-radius: 999px; font-size: 11px; font-weight: 800;
+  display: flex; align-items: center; justify-content: center; color: #fff;
+  background: linear-gradient(135deg, #8b5cf6, #f472b6);
+}
+.hc-cl2-rd .b { flex: 1; min-width: 0; }
+.hc-cl2-rd .b b { display: block; font-size: 12.5px; color: #f4efff; }
+.hc-cl2-rd .b b em { font-style: normal; font-size: 10.5px; font-weight: 800; color: #6ee7b7; margin-left: 3px; }
+.hc-cl2-rd .b p { margin: 2px 0 0; font-size: 11.2px; line-height: 1.5; color: #b9afe0; word-break: keep-all; }
+
+/* 허용 vs 쉼 */
+.hc-cl2-food { padding: 9px 0; border-top: 1px solid rgba(255, 255, 255, .07); }
+.hc-cl2-food:first-of-type { border-top: 0; padding-top: 0; }
+.hc-cl2-food-t { font-size: 12.5px; font-weight: 800; color: #f4efff; margin-bottom: 4px; letter-spacing: -.2px; }
+.hc-cl2-ok, .hc-cl2-no { margin: 0 0 3px; font-size: 10.8px; line-height: 1.55; word-break: keep-all; }
+.hc-cl2-ok { color: #bfe9d8; }
+.hc-cl2-no { color: #f4c2cd; }
+.hc-cl2-ok b, .hc-cl2-no b {
+  display: inline-block; font-size: 9.5px; font-weight: 800; padding: 0 5px; border-radius: 999px; margin-right: 3px;
+}
+.hc-cl2-ok b { background: rgba(52, 211, 153, .22); color: #6ee7b7; }
+.hc-cl2-no b { background: rgba(251, 113, 133, .2); color: #fda4af; }
+.hc-cl2-season { margin-top: 3px; padding-top: 9px; border-top: 1px dashed rgba(255, 255, 255, .14); }
+.hc-cl2-caution {
+  margin: 0 2px 4px; font-size: 10.8px; line-height: 1.6; color: #8f84bb;
+  padding: 10px 11px; border-radius: 12px; background: rgba(255, 255, 255, .03);
+  border: 1px solid rgba(255, 255, 255, .07);
+}

@@ -39,6 +39,7 @@
     frCat: 'hotcho_fridge_cat_v1',
     frKey: 'hotcho_gemini_key_v1',
     myart: 'hotcho_my_articles_v1',
+    clean: 'hotcho_clean_v1',     /* 🥗 클린 하루일정표 — 저녁 완료 시각·오늘 체크(이 폰) */
     fin: 'hotcho_finance_v1',     /* 💰 재정 — 예산·지출·마감일(이 폰에만) */
     finCharts: 'hotcho_fin_charts_v1',  /* 📊 가계부 그래프 — 복호화된 숫자만(비밀번호는 저장 안 함) */
     gratitude: 'hotcho_gratitude_v1'    /* 🙏 감사일기 — 날짜별 세 줄(이 폰 + 서버) */
@@ -194,6 +195,16 @@
   if (!S.home.fridge) S.home.fridge = { memo: '', shop: [] };
   if (!S.home.fridge.shop) S.home.fridge.shop = [];
   if (!S.home.checks) S.home.checks = {};
+
+  /* 🥗 클린 하루일정표 — 저녁 완료 시각과 날짜별 체크는 이 폰(localStorage)에만.
+     hotcho_ 로 시작하는 키라 ⚙️ 백업·기기 옮기기 코드에도 함께 담긴다. */
+  S.clean = (function () {
+    var c = load(K.clean, null) || {};
+    if (!c.dinner || typeof c.dinner !== 'object') c.dinner = { date: '', time: '' };
+    if (!c.checks || typeof c.checks !== 'object') c.checks = {};
+    return c;
+  })();
+  function cleanSave() { save(K.clean, S.clean); }
 
   /* 💰 재정 — 예산·지출·마감일은 이 폰(localStorage)에만. hotcho_ 로 시작하니
      ⚙️ 백업·기기 옮기기 코드에도 그대로 담긴다. 처음 한 번은 마감일 몇 개를 담아 둔다. */
@@ -616,7 +627,7 @@
 
   /* ============================================================ 메뉴 버튼 전환 */
   var WORK_SECS = ['news', 'policy', 'cartel', 'items', 'article', 'myart'];
-  var HOME_SECS = ['events', 'kids', 'money', 'fridge', 'gratitude'];
+  var HOME_SECS = ['events', 'kids', 'money', 'fridge', 'gratitude', 'clean'];
   /* ⚙️ 백업/이동은 11/24부터 세 모드 공통 맨 아래 바(#hcShared)로 나갔습니다.
      예전에 저장된 homeSec 이 'backup' 이어도 그 바를 열어 주기만 하게 처리. */
 
@@ -659,6 +670,7 @@
     if (sec === 'kids') renderKids();
     if (sec === 'money') renderMoney();
     if (sec === 'fridge') { renderShop(); frEnter(); }
+    if (sec === 'clean') renderClean();
     if (sec === 'gratitude') { grFill(); grRender(); grOpen(); }
     if (jumpSync) { openSyncPanel(true); return; }
     try { window.scrollTo(0, 0); } catch (e) {}
@@ -3316,6 +3328,275 @@
     grPush(d);           /* ③ 서버는 따라온다(실패해도 ①은 그대로) */
   }
 
+  /* ------------------------------------------------------------ 🥗 클린 하루일정표 */
+  /* 원천: 소마토 웰니스 큐레이션 「클린 식단 가이드」(PART 1) + 「클린 점심 고형식
+     레시피북」(PART 2) — work/clean_diet_21days/guide_and_recipes.md 원문 그대로.
+     화면에는 원문 문구를 줄이지 않고 옮기고, 시각(≈07:00 등)만 '예시'로 붙였습니다. */
+  var CL_TIMELINE = [
+    {
+      t: '≈07:00', m: 7 * 60, h: '기상 · 공복 유지',
+      p: '미온수 한 잔으로 시작해요. 체중계 숫자보다 오늘 아침의 가벼움 · 피부 톤 · 편안한 배변을 먼저 살펴요.'
+    },
+    {
+      t: '≈07:30', m: 7 * 60 + 30, h: '아침 — 액상식 (스무디 / 수프)',
+      p: '소화기 부담 없는 액상 식사. 단호박 스프 · 야채 스프 · 베리 스무디처럼 클린 재료로 한 잔.'
+    },
+    {
+      t: '10:00~12:00', m: 10 * 60, h: '낮 활동 & 수분',
+      p: '미온수 · 허브티 · 루이보스티 · 녹차를 수시로. 틈틈이 호흡과 스트레칭으로 몸을 깨워요. (차·커피는 하루 1.5~2L에 넣지 않아요)'
+    },
+    {
+      t: '≈12:30', m: 12 * 60 + 30, h: '점심 — 고형식 (자연식)',
+      p: '채소를 먼저, 단백질 다음, 통곡물은 조금. 동물성(닭·오리·생선)과 식물성(콩류) 단백질은 한 끼에 한 가지만 담아요.',
+      plate: 1
+    },
+    {
+      t: '≈13:00', m: 13 * 60, h: '식후 루틴',
+      p: '식사 직후 눕지 말고 15분 산책. 이어서 부드러운 체성감각 요가 수련 20~30분.'
+    },
+    {
+      t: '≈18:00', m: 18 * 60, h: '저녁 — 액상식 (스무디 / 수프)',
+      p: '잠들기 전 소화기 부담을 줄이는 한 잔. 저녁을 마친 시각부터 12시간 공복이 시작돼요.'
+    }
+  ];
+  /* 06장 클린 라이프스타일 데일리 체크리스트 — 6가지 */
+  var CL_CHECKS = [
+    { k: 'water', label: '수분 — 하루 1.5~2L 미온수를 수시로 (차·커피 제외)' },
+    { k: 'walk', label: '식후 움직임 — 식사 직후 눕지 않고 10~15분 산책' },
+    { k: 'yoga', label: '체성감각요가 — 부드러운 이완·호흡·요가 20~30분' },
+    { k: 'sleep', label: '수면 리듬 — 밤 11시 이전 잠자리, 7~8시간 숙면' },
+    { k: 'full', label: '적정 포만감 — 기분 좋은 80%에서 수저 내려놓기' },
+    { k: 'body', label: '컨디션 중심 — 체중계보다 아침 가벼움·피부 톤·편안한 배변' }
+  ];
+  var CL_ROADMAP = [
+    { n: '1', s: '준비기', d: '3일', p: '제거식 식단 안에서 하루 세 끼 건강한 고형식으로 몸이 클렌즈를 맞이할 준비를 합니다.' },
+    { n: '2', s: '클렌즈기', d: '21일', p: '아침 액상 · 점심 고형식 · 저녁 액상 리듬으로 장기와 세포를 쉬게 합니다.' },
+    { n: '3', s: '재도입기', d: '7일', p: '쉬었던 음식을 하나씩 다시 먹어보며 내 몸에 진짜 맞는 식재료를 찾습니다.' }
+  ];
+  /* 03장 식재료 가이드 — 핵심만 (원문 목록을 줄이지 않고 그대로) */
+  var CL_FOODS = [
+    {
+      t: '🍎 과일 · 채소',
+      ok: '사과 · 배 · 키위 · 블루베리 · 블랙베리 · 라즈베리 · 냉동베리, 레몬 · 라임 / 신선한 채소 일체(생·찌기·볶기·굽기), 미역 · 다시마, 아보카도, 올리브, 고구마 · 단호박 · 밤',
+      no: '오렌지 · 귤 · 한라봉 · 천혜향 · 자몽 · 시판 과일주스, 딸기 · 포도 · 바나나, 토마토 · 감자 · 가지 · 고추 · 피망 · 파프리카, 옥수수, 크림에 버무린 채소'
+    },
+    {
+      t: '🌾 곡물',
+      ok: '현미 · 적미 · 흑미 · 야생쌀, 기장 · 퀴노아 · 메밀(100%) · 아마란스 · 테프',
+      no: '밀(밀가루 음식 일체) · 보리 · 호밀 · 스펠트 · 귀리(오트밀), 흰쌀(백미) · 옥수수'
+    },
+    {
+      t: '🐟 단백질 · 견과',
+      ok: '익힌 생선(연어·송어·광어·고등어·삼치·정어리·참치·물참치), 오리 · 양 · 유기농 닭 · 칠면조, 렌틸콩 · 병아리콩 · 말린 완두콩, 아몬드 · 호두 · 캐슈넛 · 호박씨 · 해바라기씨 · 참깨',
+      no: '돼지고기 · 소고기 · 소시지 · 햄 · 스팸, 새우 · 게 · 조개 · 오징어 · 문어 · 낙지, 날것(회·초밥·육회), 두부 · 두유 · 콩기름 등 대두, 땅콩'
+    },
+    {
+      t: '🫒 유제품 · 오일 · 음료 · 양념',
+      ok: '무가당 아몬드 · 코코넛 · 헴프 밀크, 냉압착 엑스트라버진 올리브유 · 생들기름 · 참기름 · 코코넛오일, 물 · 무가당 탄산수 · 녹차 · 허브티 · 루이보스티 · 코코넛워터, 천일염 · 통후추 · 자연식초 · 레몬즙 · 허브 · 향신료 · 스테비아 · 현미시럽, 조선간장(국간장) 소량',
+      no: '우유 · 치즈 · 버터 · 요거트 · 아이스크림 · 달걀, 마가린 · 쇼트닝 · 카놀라유 · 식용유 · 마요네즈 · 시판 드레싱, 커피(디카페인 포함) · 탄산음료 · 주류 · 시판 주스 · 보리차, 설탕 · 꿀 · 아가베시럽 · 인공 감미료 · 시판 소스 · MSG · 일반 간장'
+    }
+  ];
+  var CL_SEASON_OK = '소금 · 후추 · 올리브유·들기름·참기름 · 식초 · 레몬 · 씨겨자 · 마늘·생강·허브·향신료 · 통깨 · 조선간장(국간장) 조금 · 스테비아·대체당 조금';
+  var CL_SEASON_NO = '설탕 · 물엿 · 꿀 · 시판 양념·소스 · 밀이 들어간 일반 간장 · 화학조미료(MSG) · 맛술 · 달걀 · 우유·치즈·버터 · 두부·두유';
+
+  /* 이 폰 시간대와 상관없이 한국 시간의 '지금 몇 분' */
+  function kstMinutesNow() {
+    var t = new Date(Date.now() + 9 * 3600 * 1000);
+    return t.getUTCHours() * 60 + t.getUTCMinutes();
+  }
+  /* 지금이 하루 리듬의 어느 칸인지 — 없으면 -1(저녁 뒤 공복) */
+  function clNowIdx(nowM) {
+    var idx = -1;
+    for (var i = 0; i < CL_TIMELINE.length; i++) if (nowM >= CL_TIMELINE[i].m) idx = i;
+    return idx;
+  }
+
+  function cleanHTML() {
+    var i, it, h = '';
+
+    h += '<div class="hc-sec" id="hcHSec-clean" hidden>';
+
+    /* ① 머리 — 오늘의 리듬 한 줄 */
+    h += '<section class="hc-card hc-cl2-hero">' +
+      '<div class="hc-card-head"><h3>🥗 클린 하루일정표</h3><span class="hc-tiny">21일 클렌즈기 기준</span></div>' +
+      '<p class="hc-cl2-lead">아침 액상 → 점심 고형식 → 저녁 액상, 저녁을 마치면 <b>12시간 공복</b>. 21일 동안 같은 리듬으로 소화기를 쉬게 해요.</p>' +
+      '<div class="hc-cl2-now" id="hcClNow"></div>' +
+      '<div class="hc-cl2-rule"><span>아침 <b>액상</b></span><span>점심 <b>고형식</b></span><span>저녁 <b>액상</b></span></div>' +
+      '</section>';
+
+    /* ② 하루 타임테이블 */
+    h += '<section class="hc-card">' +
+      '<div class="hc-card-head"><h3>⏱ 하루 리듬</h3><span class="hc-tiny">시각은 예시 · 내 리듬대로</span></div>' +
+      '<div class="hc-cl2-tl" id="hcClTl">';
+    for (i = 0; i < CL_TIMELINE.length; i++) {
+      it = CL_TIMELINE[i];
+      h += '<div class="hc-cl2-step" data-step="' + i + '">' +
+        '<div class="hc-cl2-time">' + esc(it.t) + '</div>' +
+        '<div class="hc-cl2-body"><b>' + esc(it.h) + '</b><p>' + esc(it.p) + '</p>';
+      if (it.plate) {
+        h += '<div class="hc-cl2-plate">' +
+          '<div class="hc-cl2-bar" aria-label="접시 나누기: 채소 반, 단백질 사분의 일, 통곡물 사분의 일">' +
+          '<span class="veg">채소 ½</span><span class="pro">단백질 ¼</span><span class="carb">통곡물 ¼</span></div>' +
+          '<p class="hc-cl2-plate-p">＋ 착한 오일 1~2큰술 (냉압착 올리브유 · 생들기름 · 참기름)</p>' +
+          '<p class="hc-cl2-plate-n">레시피북 원문은 한 걸음 더 엄격하게 <b>신선한 채소 80% + 양질의 단백질 또는 건강한 지방 20%</b>를 권해요. 익숙해질수록 채소 쪽으로 더 기울이면 돼요.</p>' +
+          '</div>' +
+          '<button type="button" class="hc-btn primary hc-cl2-go" data-act="cl-fridge">🍳 냉파 탭(클린 모드)에서 점심 고르기 ›</button>';
+      }
+      h += '</div></div>';
+    }
+    h += '</div>' +
+      '<p class="hc-note">시각은 내 리듬에 맞춰 옮겨도 돼요 — 순서(액상 → 고형식 → 액상)가 핵심이에요</p>' +
+      '</section>';
+
+    /* ③ 12시간 공복 도우미 */
+    h += '<section class="hc-card hc-cl2-fast">' +
+      '<div class="hc-card-head"><h3>⏳ 12시간 공복 휴식</h3><span class="hc-tiny" id="hcClFastBadge">저녁 완료 → 다음 날 첫 끼</span></div>' +
+      '<p class="hc-cl2-p">저녁 식사를 마친 시각을 넣으면 <b>12시간 뒤 첫 끼 가능 시각</b>을 바로 계산해 드려요. (예: 19:00 완료 → 익일 07:00)</p>' +
+      '<div class="hc-cl2-fastin">' +
+      '<label for="hcClDinner">오늘 저녁 완료</label>' +
+      '<input class="hc-input" type="time" id="hcClDinner" step="300" inputmode="numeric">' +
+      '<button type="button" class="hc-btn ghost sm" data-act="cl-fast-clear">지우기</button></div>' +
+      '<div class="hc-cl2-fastout" id="hcClFastOut"></div>' +
+      '<p class="hc-note">소화 활동이 끝난 뒤에야 몸의 자가 정화가 시작돼요 · 시각은 이 폰에만 저장됩니다</p>' +
+      '</section>';
+
+    /* ④ 오늘의 데일리 체크 (06장 6가지) */
+    h += '<section class="hc-card">' +
+      '<div class="hc-card-head"><h3>✅ 오늘의 데일리 체크</h3><span class="hc-tiny" id="hcClCnt">0/' + CL_CHECKS.length + '</span></div>' +
+      '<div id="hcClChecks"></div>' +
+      '<p class="hc-note">날짜별로 따로 저장돼요 — 어제 체크는 그대로 남고 오늘은 새로 시작해요</p>' +
+      '</section>';
+
+    /* ⑤ 3단계 로드맵 */
+    h += '<section class="hc-card">' +
+      '<div class="hc-card-head"><h3>🗺 3단계 로드맵</h3><span class="hc-tiny">준비 → 클렌즈 → 재도입 · 총 31일</span></div>' +
+      '<div class="hc-cl2-road">';
+    for (i = 0; i < CL_ROADMAP.length; i++) {
+      it = CL_ROADMAP[i];
+      h += '<div class="hc-cl2-rd"><span class="n">' + it.n + '</span>' +
+        '<div class="b"><b>' + esc(it.s) + ' <em>' + esc(it.d) + '</em></b><p>' + esc(it.p) + '</p></div></div>';
+    }
+    h += '</div>' +
+      '<p class="hc-note">21일이 끝나면 재도입기 7일 — 쉬었던 음식을 <b>하루에 하나씩</b> 다시 먹어 보고 몸의 반응을 살펴요</p>' +
+      '</section>';
+
+    /* ⑥ 허용 vs 21일 제외 식품 */
+    h += '<section class="hc-card">' +
+      '<div class="hc-card-head"><h3>🥦 허용 vs 21일 쉬기</h3><span class="hc-tiny">03장 식재료 가이드</span></div>';
+    for (i = 0; i < CL_FOODS.length; i++) {
+      it = CL_FOODS[i];
+      h += '<div class="hc-cl2-food"><div class="hc-cl2-food-t">' + it.t + '</div>' +
+        '<p class="hc-cl2-ok"><b>OK</b> ' + esc(it.ok) + '</p>' +
+        '<p class="hc-cl2-no"><b>쉼</b> ' + esc(it.no) + '</p></div>';
+    }
+    h += '<div class="hc-cl2-food hc-cl2-season"><div class="hc-cl2-food-t">🧂 안심 양념 상자</div>' +
+      '<p class="hc-cl2-ok"><b>OK</b> ' + esc(CL_SEASON_OK) + '</p>' +
+      '<p class="hc-cl2-no"><b>쉼</b> ' + esc(CL_SEASON_NO) + '</p></div>' +
+      '<p class="hc-note">간장은 국간장(조선간장)으로 · 미역국·나물은 설탕·물엿·맛술·MSG 없이 들기름과 국간장·천일염으로 담백하게</p>' +
+      '</section>';
+
+    /* ⑦ 안내 */
+    h += '<p class="hc-cl2-caution">이 일정표는 「클린 식단 가이드 · 소마토 웰니스 큐레이션」 1~6장과 「클린 점심 고형식 레시피북」의 원칙을 그대로 옮긴 안내예요. 질병의 치료 중이거나 약을 복용 중이라면 담당 전문의와 먼저 상의하고, 발열·몸살 같은 증상이 이어지면 무리하지 말고 진료를 받아 주세요.</p>' +
+      '</div>';
+
+    return h;
+  }
+
+  function renderClean() {
+    var inp = $('hcClDinner');
+    if (inp) inp.value = (S.clean.dinner && S.clean.dinner.time) || '';
+    renderCleanNow();
+    renderCleanFast();
+    renderCleanChecks();
+  }
+
+  /* 지금 어느 칸인지 한 줄 */
+  function renderCleanNow() {
+    var el = $('hcClNow');
+    if (!el) return;
+    var n = kstMinutesNow(), idx = clNowIdx(n), txt, sub;
+    if (idx < 0) {
+      txt = '지금은 · 공복 시간';
+      sub = '다음 첫 끼까지 미온수만 — 소화기를 쉬게 하는 시간이에요';
+    } else {
+      txt = '지금은 · ' + CL_TIMELINE[idx].h;
+      sub = '예시 시각 ' + CL_TIMELINE[idx].t + ' · ' + (idx === 3 ? '접시는 채소부터, 단백질은 한 가지' : '내 리듬에 맞춰 편하게');
+    }
+    el.innerHTML = '<b>' + esc(txt) + '</b><span>' + esc(sub) + '</span>';
+    var tl = $('hcClTl');
+    if (tl) {
+      var steps = tl.querySelectorAll('[data-step]');
+      for (var i = 0; i < steps.length; i++) steps[i].classList.toggle('now', (+steps[i].getAttribute('data-step')) === idx);
+    }
+  }
+
+  /* 12시간 공복 계산 */
+  function renderCleanFast() {
+    var out = $('hcClFastOut'), bd = $('hcClFastBadge');
+    if (!out) return;
+    var d = S.clean.dinner || {};
+    if (!d.time) {
+      out.innerHTML = '<div class="hc-cl2-empty">아직 기록이 없어요 — 오늘 저녁을 마치면 위에 시각을 눌러 주세요</div>';
+      if (bd) bd.textContent = '저녁 완료 → 다음 날 첫 끼';
+      return;
+    }
+    var date = d.date || kstToday();
+    var p = date.split('-'), q = d.time.split(':');
+    var startMs = Date.UTC(+p[0], (+p[1] || 1) - 1, +p[2] || 1, +q[0] || 0, +q[1] || 0) - 9 * 3600 * 1000;
+    var endMs = startMs + 12 * 3600 * 1000;
+    var e = new Date(endMs + 9 * 3600 * 1000);
+    var endIso = e.getUTCFullYear() + '-' + pad(e.getUTCMonth() + 1) + '-' + pad(e.getUTCDate());
+    var endTime = pad(e.getUTCHours()) + ':' + pad(e.getUTCMinutes());
+    var rest = endMs - Date.now();
+    var done = rest <= 0;
+    var pct = done ? 100 : Math.max(0, Math.min(100, (Date.now() - startMs) / (12 * 3600 * 1000) * 100));
+    var hh = Math.floor(Math.abs(rest) / 3600000), mm = Math.floor((Math.abs(rest) % 3600000) / 60000);
+    var dh = Math.round((endMs - startMs) / 3600000);
+    var lbl = (endIso === kstToday()) ? '오늘' : (dayLabel(endIso));
+    out.innerHTML = '<div class="hc-cl2-big">' + esc(lbl) + ' <b>' + endTime + '</b> <em>첫 끼 가능</em></div>' +
+      '<div class="hc-cl2-sub">' + dayLabel(date) + ' ' + esc(d.time) + ' 완료 기준 · ' + dh + '시간 공복</div>' +
+      '<div class="hc-cl2-prog"><i style="width:' + pct.toFixed(1) + '%"></i></div>' +
+      '<div class="hc-cl2-rest' + (done ? ' done' : '') + '">' +
+      (done ? '✅ 12시간 공복 완료 — 첫 끼 드셔도 좋아요' : '남은 공복 ' + hh + '시간 ' + mm + '분') + '</div>';
+    if (bd) bd.textContent = done ? '완료' : hh + '시간 ' + mm + '분 남음';
+  }
+
+  function renderCleanChecks() {
+    var box = $('hcClChecks'), cnt = $('hcClCnt');
+    if (!box) return;
+    var today = kstToday();
+    var done = S.clean.checks[today] || {};
+    var h = '', n = 0;
+    for (var i = 0; i < CL_CHECKS.length; i++) {
+      var c = CL_CHECKS[i], on = !!done[c.k];
+      if (on) n++;
+      h += '<label class="hc-check"><input type="checkbox" data-cl-check="' + c.k + '"' + (on ? ' checked' : '') + '>' +
+        '<span class="t' + (on ? ' done' : '') + '">' + esc(c.label) + '</span></label>';
+    }
+    box.innerHTML = h;
+    if (cnt) cnt.textContent = n + '/' + CL_CHECKS.length;
+  }
+
+  function clToggleCheck(key, on) {
+    var today = kstToday();
+    if (!S.clean.checks[today]) S.clean.checks[today] = {};
+    S.clean.checks[today][key] = !!on;
+    /* 40일이 지난 체크는 정리 */
+    var keys = Object.keys(S.clean.checks);
+    if (keys.length > 60) {
+      keys.sort();
+      for (var i = 0; i < keys.length - 60; i++) delete S.clean.checks[keys[i]];
+    }
+    cleanSave();
+    renderCleanChecks();
+  }
+
+  function clSaveDinner(time) {
+    S.clean.dinner = { date: kstToday(), time: time || '' };
+    cleanSave();
+    renderCleanFast();
+  }
+
   /* ------------------------------------------------------------ 뼈대 그리기 */
   /* 상단 서브메뉴는 '버튼'으로만 두고, 고른 메뉴 한 칸만 화면에 남긴다.
      (길게 나열하면 폰에서 스크롤 지옥이 된다 — 초희 요청) */
@@ -3435,6 +3716,7 @@
       menuBtn('home', 'kids', '🎒', '찬우학업') +
       menuBtn('home', 'money', '💰', '재정') +
       menuBtn('home', 'fridge', '🍳', '냉파') +
+      menuBtn('home', 'clean', '🥗', '클린 하루') +
       '<button type="button" class="wide" data-act="sync-jump" aria-label="내 기록 백업 · 기기 옮기기 (전체) — 화면 맨 아래로"><span class="e">⚙️</span>백업/이동 ↓</button>' +
       '</nav>' +
 
@@ -3513,6 +3795,9 @@
       '<button type="button" class="hc-btn primary" data-act="shop-add">추가</button></div>' +
       '<button type="button" class="hc-btn ghost sm" data-act="shop-clear" style="margin-top:8px">산 것 지우기</button>' +
       '</details></div>' +
+
+      /* 🥗 클린 하루일정표 — 초희 요청(12/6): 21일 클린 식단의 하루 리듬·체크·공복 도우미 */
+      cleanHTML() +
 
       /* 🙏 감사일기 — 초희 요청(12/2): 하루 세 줄. 이 폰 저장 + 서버(노션 연동 대기/완료) */
       '<div class="hc-sec" id="hcHSec-gratitude" hidden>' +
@@ -3891,6 +4176,14 @@
       if (act === 'fin-dday-del') { finDelDDay(t.getAttribute('data-fin-dday-del')); return; }
       if (act === 'fin-calc') { S.fin.calc = t.getAttribute('data-fin-calc') || 'saving'; finSave(); finCalc(); return; }
       if (act === 'gr-save') { grSaveToday(); return; }
+      if (act === 'cl-fridge') {
+        /* 🥗 클린 하루일정표 → 🍳 냉파: 클린 모드가 꺼져 있으면 켜고 넘어간다 */
+        if (!FR.clean) { FR.clean = true; rawSet(K.frClean, '1'); FR.cat = ''; FR.shown = FR_PAGE; FR.open = -1; }
+        showHomeSec('fridge');
+        toast('🥗 클린 모드로 열었어요 — 클린 레시피 39개');
+        return;
+      }
+      if (act === 'cl-fast-clear') { clSaveDinner(''); var di = $('hcClDinner'); if (di) di.value = ''; return; }
       if (act === 'gr-sync') {
         SB_READY = true; grPulled = true;
         grBadge(); grFlush(); grPull();
@@ -3929,6 +4222,9 @@
     /* 💰 재정 — 마감일 체크 */
     var fd = cb.getAttribute && cb.getAttribute('data-fin-ddone');
     if (fd) { finToggleDDay(fd, cb.checked); return; }
+    /* 🥗 클린 하루일정표 — 오늘 체크 */
+    var clc = cb.getAttribute && cb.getAttribute('data-cl-check');
+    if (clc) { clToggleCheck(clc, cb.checked); return; }
     var ck = cb.getAttribute && cb.getAttribute('data-check');
     if (ck) {
       var today = kstToday();
@@ -4010,6 +4306,9 @@
       onHomeInput._t = setTimeout(function () { save(K.home, S.home); }, 400);
       return;
     }
+
+    /* 🥗 클린 하루일정표 — 저녁 식사 완료 시각 → 다음 날 첫 끼 12시간 계산 */
+    if (fid === 'hcClDinner') { clSaveDinner(e.target.value || ''); return; }
 
     /* 🙏 감사일기 — 저장 버튼을 누르기 전에 탭을 옮겨도 글이 사라지지 않게 초안을 잡아 둔다 */
     if (fid === 'hcGr1' || fid === 'hcGr2' || fid === 'hcGr3') {

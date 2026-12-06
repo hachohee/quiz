@@ -162,10 +162,16 @@ for act in ['fr-clean', 'fr-showbad', 'fr-rule', 'fr-cat']:
     check("동작 " + act, ("data-act=\\\"" + act + "\\\"") in src or ("data-act=\"" + act + "\"") in src)
 
 html = open(HTML, encoding="utf-8").read()
-check("index.html 이 hotcho_modes.js?v=79", 'hotcho_modes.js?v=79' in html)
-check("APP_VER v79", 'var APP_VER="v79"' in html)
+# 버전 번호를 고정하지 않고 'APP_VER · sw.js CACHE · ?v= 가 서로 같은지'를 본다
+# (한때 v79 로 못 박아 두어 버전을 올릴 때마다 이 검사만 빨갛게 떴음 · 2026-12-06)
+_m = re.search(r'var APP_VER="(v\d+)"', html)
+ver = _m.group(1) if _m else ""
+vnum = ver.lstrip("v")
 sw = open('sw.js', encoding='utf-8').read()
-check("sw.js CACHE v79", "const CACHE = 'toeic-bts-v79';" in sw)
+check("index.html 이 hotcho_modes.js?v=" + vnum + "·css?v=" + vnum,
+      bool(ver) and ('hotcho_modes.js?v=' + vnum) in html and ('hotcho_modes.css?v=' + vnum) in html, ver)
+check("APP_VER 표기", bool(ver), "APP_VER 없음")
+check("sw.js CACHE " + ver, ver and ("const CACHE = 'toeic-bts-" + ver + "';") in sw)
 check("sw.js 가 recipes.json·engine precache", "'./recipes.json'" in sw and "'./fridge_engine.js'" in sw)
 
 print()

@@ -256,8 +256,14 @@
         · facilitate prioritize incorporate oversee uphold / compliance consultant outcome oversight threshold / genuine robust sustainable / reportedly ultimately
         · STAGE_DEFS.words 에 {n:20, Day 26} 카드 추가 · BTS 육성·mp3 는 v70 그대로(오디오 변경 없음)
         (index.html ?v=80 · APP_VER v80 · hotcho_modes.js·css?v=80)
+   v81: 🥗 행복핫초 「클린 하루일정표」 탭 추가 (2026-12-06).
+        · 하루 리듬(기상 공복 → 아침 액상 → 낮 수분 → 점심 고형식 → 식후 산책·요가 → 저녁 액상) 타임테이블
+        · 점심 접시 구성(채소 ½·단백질 ¼·통곡물 ¼ + 착한 오일) + 🍳 냉파 탭(클린 모드) 바로가기 버튼
+        · 12시간 공복 도우미 — 저녁 완료 시각을 넣으면 다음 날 첫 끼 가능 시각 계산(이 폰 저장)
+        · 06장 데일리 체크리스트 6가지(날짜별 저장) · 3단계 로드맵 · 허용/제외 식품·안심 양념 상자 요약
+        (index.html ?v=81 · APP_VER v81 · hotcho_modes.js·css?v=81)
  */
-const CACHE = 'toeic-bts-v80';
+const CACHE = 'toeic-bts-v81';
 const SHELL = [
   './',
   './index.html',
