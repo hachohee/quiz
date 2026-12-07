@@ -3907,7 +3907,7 @@
         key: 'warm', label: (j === 0 ? '시작 전 · 가볍게' : '워밍업 ' + j + '일'),
         lead: '아직 클렌즈 전 — 하루 세 끼 고형식으로 몸을 데우는 구간이에요.',
         meals: d.meals, swap: CLP_WARMUP.length > 1, pos: j + 1, tot: CLP_WARMUP.length, posLabel: '메뉴 ' + (j + 1) + '/' + CLP_WARMUP.length,
-        alt: off ? dayLabel(d.iso) + ' 안으로 돌렸어요' : ''
+        alt: (off && j !== i) ? dayLabel(d.iso) + ' 안으로 돌렸어요' : ''
       };
     }
     /* ⓑ 준비기 3일 (12/10 ~ 12/12) — 고형식 3끼 */
@@ -3919,7 +3919,7 @@
         key: 'prep', label: '준비기 ' + (j + 1) + '일차 (3일 중)',
         lead: '제거식 안에서 하루 세 끼 고형식 — 클렌즈를 맞을 몸 만들기.',
         meals: d.meals, swap: CLP_PREP.length > 1, pos: j + 1, tot: CLP_PREP.length, posLabel: '메뉴 ' + (j + 1) + '/' + CLP_PREP.length,
-        alt: off ? '준비기 ' + (j + 1) + '일차 안으로 돌렸어요' : ''
+        alt: (off && j !== i) ? '준비기 ' + (j + 1) + '일차 안으로 돌렸어요' : ''
       };
     }
     /* ⓒ 클렌즈 21일 (12/13 ~ 1/2) — 아침 액상 · 점심 고형식 · 저녁 액상 */
@@ -3938,7 +3938,7 @@
           ? '오늘만 순서를 바꿔요 — 점심 액상 · 저녁 고형식(약속). 저녁은 12시간 공복 계산에 넣어 두세요.'
           : '아침 · 저녁은 액상 한 잔, 점심은 고형식 한 접시(채소 80%). 저녁을 마치면 12시간 공복.',
         meals: { am: am, noon: noon, pm: pm }, swap: true, pos: ((pick % CLP_LUNCH.length) + 1), tot: CLP_LUNCH.length, posLabel: '점심 레시피 ' + ((pick % CLP_LUNCH.length) + 1) + '/21',
-        alt: off ? '점심 ' + (((pick % CLP_LUNCH.length)) + 1) + '번 레시피로 돌렸어요' : '', party: party
+        alt: (off && (pick % CLP_LUNCH.length) !== ((no - 1) % CLP_LUNCH.length)) ? '점심 ' + (((pick % CLP_LUNCH.length)) + 1) + '번 레시피로 돌렸어요' : '', party: party
       };
     }
     /* ⓓ 재도입기 (1/3 ~ 1/7) — 하루 한 가지 테스트 */
