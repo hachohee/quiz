@@ -202,15 +202,21 @@
     var c = load(K.clean, null) || {};
     if (!c.dinner || typeof c.dinner !== 'object') c.dinner = { date: '', time: '' };
     if (!c.checks || typeof c.checks !== 'object') c.checks = {};
-    /* 🌿 21일 소마토·아로마 케어 일지 — 시작일·날짜별 체크·한 줄 메모 (같은 이 폰 저장) */
+    /* 🌿 21일 소마토·아로마 케어 일지 — 시작일·날짜별 체크·한 줄 메모 (같은 이 폰 저장)
+       v84: 시작일 기본값은 '2026-12-10(목) 준비기 1일차'. v83에서 '처음 연 날'로 박힌 값(12/6~12/7)은
+       그날 안에 옮기고, ⚙️에서 직접 고른 값(startBy='user')은 건드리지 않는다. */
     if (!c.care || typeof c.care !== 'object') c.care = {};
-    if (!c.care.start) c.care.start = kstToday();
+    if (!c.care.start) { c.care.start = '2026-12-10'; c.care.startBy = 'default'; }
+    else if (!c.care.startBy) {
+      if (c.care.start === '2026-12-06' || c.care.start === '2026-12-07') { c.care.start = '2026-12-10'; c.care.startBy = 'default'; }
+      else c.care.startBy = 'user';
+    }
     if (!c.care.days || typeof c.care.days !== 'object') c.care.days = {};
     if (c.sub !== 'plan' && c.sub !== 'diary') c.sub = 'diary';
     return c;
   })();
   function cleanSave() { save(K.clean, S.clean); }
-  /* 🌿 케어 일지 시작일은 '처음 연 날'로 한 번만 굳힌다 — 열 때마다 오늘로 밀리지 않게 */
+  /* 🌿 케어 일지 시작일은 처음 만든 때 한 번만 굳힌다 — 열 때마다 오늘로 밀리지 않게 */
   if (!S.clean.careStartSet) {
     S.clean.careStartSet = 1;
     cleanSave();

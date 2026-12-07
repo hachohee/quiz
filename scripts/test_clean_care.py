@@ -224,6 +224,7 @@ check(js("S.clean.sub") == "diary", "모르는 값은 케어 일지로")
 
 print("[6] 시작일 기본값 · 시작 전 안내")
 check(js("CARE_START_DEF") == "2026-12-10", "기본 시작일은 2026-12-10")
+check("if (!c.care.start) { c.care.start = '2026-12-10';" in src, "앱을 처음 열 때도 12/10이 시작일")
 js("var __keep = S.clean.care; S.clean.care = {}")
 check(js("careStore().start") == "2026-12-10", "처음 열면 12/10이 시작일")
 check(js("careStore().startBy") == "default", "기본값으로 시작")
