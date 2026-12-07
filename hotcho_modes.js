@@ -3924,7 +3924,7 @@
       var am = CLP_SMOOTHIE[pick % CLP_SMOOTHIE.length];
       var noon = party ? CLP_SMOOTHIE[(pick + 1) % CLP_SMOOTHIE.length] : CLP_LUNCH[pick % CLP_LUNCH.length];
       var pm = party
-        ? CLM('sol', '저녁 약속 — 구이 · 채소 위주로 고르기', '술과 밀가루 · 단 양념은 빼고, 고기 구이와 채소 · 쌈 위주로. 밥은 조금만, 마무리는 물이나 무가당 탄산수')
+        ? CLM('sol', '저녁 약속 — 구이 · 채소 위주로 고르기', '술과 밀가루 · 단 양념은 빼고, 고기는 닭 · 오리 · 생선 구이로 골라요. 돼지 · 소고기 구이는 클린 기간엔 쉬고, 채소 · 쌈 위주로. 밥은 조금만, 마무리는 물이나 무가당 탄산수')
         : CLP_SOUP[pick % CLP_SOUP.length];
       return {
         key: 'cleanse', label: '클렌즈 ' + no + '일차 (21일 중)',
