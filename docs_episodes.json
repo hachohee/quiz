@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T06:08:22+09:00",
+ "updated_at": "2026-12-08T06:08:36+09:00",
  "source": "YouTube channel RSS (official channels)",
  "per_program": 8,
  "failed": [],
@@ -163,15 +163,301 @@
  ],
  "episodes": [
   {
-   "v": "qq6iQOWY-5A",
+   "v": "eVd4MJgxT_E",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "캐고, 건지고, 맛보는 '타이완의 가을'?!ㅣ가을엔 타이완, 맛있는 발견ㅣ세계테마기행ㅣTV로 보는 #골라듄다큐",
+   "date": "2026-12-08",
+   "dt": "2026-12-08T02:00:21+09:00",
+   "thumb": "https://i2.ytimg.com/vi/eVd4MJgxT_E/hqdefault.jpg"
+  },
+  {
+   "v": "89aCLopid00",
    "pid": "kbs-docu",
    "b": "kbs",
    "cat": "edu",
    "program": "KBS 다큐",
-   "title": "목표시각까지 남은 43시간! 목표지점 접근, 가상의 적진 인질구출 작전 | KBS 금요기획 20110304 방송",
-   "date": "2026-12-06",
-   "dt": "2026-12-06T23:00:14+09:00",
-   "thumb": "https://i2.ytimg.com/vi/qq6iQOWY-5A/hqdefault.jpg"
+   "title": "초등학교에도 약이 오가는 현실... 코카인·필로폰·대마초가 판치는 범죄 현장 | KBS 수요기획 20120215 방송",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T23:00:22+09:00",
+   "thumb": "https://i1.ytimg.com/vi/89aCLopid00/hqdefault.jpg"
+  },
+  {
+   "v": "cCNQ9MfPPMo",
+   "pid": "kbs-docu",
+   "b": "kbs",
+   "cat": "edu",
+   "program": "KBS 다큐",
+   "title": "막막한 취업준비, 그리고 결국 취업 포기.. 생각보다 심각하다는 청년 취업난의 실태 | KBS 9층 시사국 20230329 방송",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T22:00:37+09:00",
+   "thumb": "https://i4.ytimg.com/vi/cCNQ9MfPPMo/hqdefault.jpg"
+  },
+  {
+   "v": "b_0TTCgxe6k",
+   "pid": "kbs-docu",
+   "b": "kbs",
+   "cat": "edu",
+   "program": "KBS 다큐",
+   "title": "척추 수술 명의로 꼽히던 정형외과 교수... 선택진료 제외와 수술 취소 사연 | KBS 취재파일 4321 20110605 방송",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T21:15:30+09:00",
+   "thumb": "https://i3.ytimg.com/vi/b_0TTCgxe6k/hqdefault.jpg"
+  },
+  {
+   "v": "Ood9O4mMcHg",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "숨이 턱까지 차오르는 깔딱고개를 1시간 넘게 올라야 겨우 도착. 산 밑에서 식재료를 날라 특별한 비법 양념으로 진수성찬을 차려내는 경주 남산 예진 스님｜한국기행｜#골라듄다큐",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T20:15:35+09:00",
+   "thumb": "https://i4.ytimg.com/vi/Ood9O4mMcHg/hqdefault.jpg"
+  },
+  {
+   "v": "ShvC_hu7LCU",
+   "pid": "kbs-docu",
+   "b": "kbs",
+   "cat": "edu",
+   "program": "KBS 다큐",
+   "title": "환자 진료기록에 남은 수정액 자국! 누가 왜 차트 흔적을 지우려 했을까 | KBS 취재파일 4321 20111016 방송",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T20:15:10+09:00",
+   "thumb": "https://i4.ytimg.com/vi/ShvC_hu7LCU/hqdefault.jpg"
+  },
+  {
+   "v": "qQyXr4rqrJ4",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "길게 들고 가봤자 3일 안에 팝니다. 장 시작과 동시에 5억 원어치 매수하는 28년 차 전업 투자자｜주식｜다큐 잇 20201001 방송｜#골라듄다큐",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T20:13:35+09:00",
+   "thumb": "https://i2.ytimg.com/vi/qQyXr4rqrJ4/hqdefault.jpg"
+  },
+  {
+   "v": "Iz_-vaXAPX0",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "하루 어획량만 20톤. 수익 1억 원이라는 초대형 양식장의 정체｜필리핀 국민 생선 방우스 양식장 출하 작업｜동네 사람 모두가 고기잡이 품앗이하는 팍다닥리스｜세계테마기행｜#골라듄다큐",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T20:00:12+09:00",
+   "thumb": "https://i2.ytimg.com/vi/Iz_-vaXAPX0/hqdefault.jpg"
+  },
+  {
+   "v": "j1MY-xPbtuo",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "국내에선 별로 인기 없는데 이게 단가가 그렇게 높을 줄은 몰랐다, 47년 차 죽도에 마지막 남은 삼치 어부｜PD로그｜#골라듄다큐",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T19:45:07+09:00",
+   "thumb": "https://i3.ytimg.com/vi/j1MY-xPbtuo/hqdefault.jpg"
+  },
+  {
+   "v": "tNo8fhiCihQ",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "비가오나 눈이오나 그냥 밥이나 준비해 먹는다｜설산에 사는 사람들 모음｜방구석에서 보는 겨울 세상｜한국기행｜#골라듄다큐",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T19:30:33+09:00",
+   "thumb": "https://i1.ytimg.com/vi/tNo8fhiCihQ/hqdefault.jpg"
+  },
+  {
+   "v": "pqR5c35QuCg",
+   "pid": "mbc-docu",
+   "b": "mbc",
+   "cat": "edu",
+   "program": "MBC 다큐",
+   "title": "MBC 창사특집 3부작 다큐멘터리 '아메리카쇼크'",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T19:30:32+09:00",
+   "thumb": "https://i1.ytimg.com/vi/pqR5c35QuCg/hqdefault.jpg"
+  },
+  {
+   "v": "MK6UANxpd8A",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "수상할 정도로 조청에 진심인 마을. 조청 맛보려 가래떡 기계까지 샀다고｜32년 전통 가마솥 쌀조청 만드는 법｜쌀과 엿기름만으로 이틀 고아낸 파주 겨울 간식｜한국기행｜#골라듄다큐",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T19:30:16+09:00",
+   "thumb": "https://i2.ytimg.com/vi/MK6UANxpd8A/hqdefault.jpg"
+  },
+  {
+   "v": "zA0Fa72BWmE",
+   "pid": "kbs-docu",
+   "b": "kbs",
+   "cat": "edu",
+   "program": "KBS 다큐",
+   "title": "밀정비 100엔과 수만 엔 요구 편지... 임시정부 파괴를 위해 오간 밀정 보고의 실체 | KBS 시사기획 창 20190820 방송",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T19:15:31+09:00",
+   "thumb": "https://i3.ytimg.com/vi/zA0Fa72BWmE/hqdefault.jpg"
+  },
+  {
+   "v": "suQ3KLsXNSs",
+   "pid": "mbc-docu",
+   "b": "mbc",
+   "cat": "edu",
+   "program": "MBC 다큐",
+   "title": "AI가 인간을 대체할까? 고등학생이 꺼낸 뜻밖의 답ㅣ[책책책! 책을 읽읍시다 리턴즈] 선공개",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T19:00:09+09:00",
+   "thumb": "https://i4.ytimg.com/vi/suQ3KLsXNSs/hqdefault.jpg"
+  },
+  {
+   "v": "zCg9jQo_UXY",
+   "pid": "mbc-docu",
+   "b": "mbc",
+   "cat": "edu",
+   "program": "MBC 다큐",
+   "title": "책책책 교무실 기습 인터뷰ㅣ[책책책! 책을 읽읍시다 리턴즈] 선공개",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T18:17:51+09:00",
+   "thumb": "https://i3.ytimg.com/vi/zCg9jQo_UXY/hqdefault.jpg"
+  },
+  {
+   "v": "1CdnfHmhC7U",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "소개받으러 섬까지 찾아 들어온 도시 여자, 섬이 너무 예쁘다는 말 한마디에 붙잡아 결혼까지 성공했다｜관리도｜한국기행｜#골라듄다큐",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T18:15:20+09:00",
+   "thumb": "https://i2.ytimg.com/vi/1CdnfHmhC7U/hqdefault.jpg"
+  },
+  {
+   "v": "3xojhmzwJ6o",
+   "pid": "mbc-docu",
+   "b": "mbc",
+   "cat": "edu",
+   "program": "MBC 다큐",
+   "title": "[타임머신] 단골 손님 싹쓸이 대결부터 여장 식모의 충격 결말까지! 그 시절 사건들",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T17:30:08+09:00",
+   "thumb": "https://i4.ytimg.com/vi/3xojhmzwJ6o/hqdefault.jpg"
+  },
+  {
+   "v": "4FXWtHAxaMs",
+   "pid": "kbs-chu60",
+   "b": "kbs",
+   "cat": "news",
+   "program": "추적 60분",
+   "title": "13억 넘게 들인 아파트 옥상 방수공사… 1년 뒤 방수층을 떼어 재봤다 | 추적60분 KBS 261204 방송",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T17:00:21+09:00",
+   "thumb": "https://i1.ytimg.com/vi/4FXWtHAxaMs/hqdefault.jpg"
+  },
+  {
+   "v": "2EhWdk019Z4",
+   "pid": "mbc-docu",
+   "b": "mbc",
+   "cat": "edu",
+   "program": "MBC 다큐",
+   "title": "☝️김현주 목소리로 듣는, 우리가 몰랐던 미국☝️ | MBC 창사특집 다큐멘터리 아메리카쇼크",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T16:30:14+09:00",
+   "thumb": "https://i3.ytimg.com/vi/2EhWdk019Z4/hqdefault.jpg"
+  },
+  {
+   "v": "ABoD-vLkyxQ",
+   "pid": "kbs-docu",
+   "b": "kbs",
+   "cat": "edu",
+   "program": "KBS 다큐",
+   "title": "'그 나이에 뭐하러 결혼까지 해' 주변의 반대, 환갑의 나이에 난 첫 웨딩 드레스를 입었다 | KBS 인간극장 20261130 방송",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T16:00:26+09:00",
+   "thumb": "https://i2.ytimg.com/vi/ABoD-vLkyxQ/hqdefault.jpg"
+  },
+  {
+   "v": "36aWTvsVopY",
+   "pid": "kbs-docu",
+   "b": "kbs",
+   "cat": "edu",
+   "program": "KBS 다큐",
+   "title": "넓고 긴 파초잎에 돼지고기를 감싸 솥에 삶았더니... | KBS 한국인의 밥상 20261203 방송",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T15:15:20+09:00",
+   "thumb": "https://i4.ytimg.com/vi/36aWTvsVopY/hqdefault.jpg"
+  },
+  {
+   "v": "uKBOJf_WB-I",
+   "pid": "kbs-docu",
+   "b": "kbs",
+   "cat": "edu",
+   "program": "KBS 다큐",
+   "title": "출토된 금관으로 평양 기생을 치장..? 도저히 믿을 수 없는 충격적인 사진 한 장 | KBS 역사스페셜 20060929 방송",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T14:00:08+09:00",
+   "thumb": "https://i2.ytimg.com/vi/uKBOJf_WB-I/hqdefault.jpg"
+  },
+  {
+   "v": "kCZiK_Zx5Dk",
+   "pid": "sbs-dali",
+   "b": "sbs",
+   "cat": "edu",
+   "program": "SBS 교양",
+   "title": "슈바오의 첫 야외방사장 나들이 & 귀여움 MAX! 바위너구리 사남매까지 총출동! #동물농장 #달리",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T12:00:13+09:00",
+   "thumb": "https://i4.ytimg.com/vi/kCZiK_Zx5Dk/hqdefault.jpg"
+  },
+  {
+   "v": "g-jA9nFlpTk",
+   "pid": "mbc-straight",
+   "b": "mbc",
+   "cat": "news",
+   "program": "스트레이트",
+   "title": "[풀버전] 'AI 커닝'을 팝니다 / 김재규는 진짜 내란범인가 | 스트레이트 364회 (26.12.06)",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T09:08:00+09:00",
+   "thumb": "https://i4.ytimg.com/vi/g-jA9nFlpTk/hqdefault.jpg"
+  },
+  {
+   "v": "5VJOWl3cshE",
+   "pid": "sbs-dali",
+   "b": "sbs",
+   "cat": "edu",
+   "program": "SBS 교양",
+   "title": "도로 위에 쓰러진 두 사람… 80대 운전자의 페달 오조작 #모닝와이드 #달리",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T08:00:25+09:00",
+   "thumb": "https://i2.ytimg.com/vi/5VJOWl3cshE/hqdefault.jpg"
+  },
+  {
+   "v": "ADsrXvO_JaQ",
+   "pid": "mbc-docu",
+   "b": "mbc",
+   "cat": "edu",
+   "program": "MBC 다큐",
+   "title": "아빠가 세상을 떠난 뒤 23일, 시민들이 7억 3천만 원을 모았다ㅣ[다큐:너머] 안녕, 피터팬, 20261201 방송",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T07:20:00+09:00",
+   "thumb": "https://i2.ytimg.com/vi/ADsrXvO_JaQ/hqdefault.jpg"
+  },
+  {
+   "v": "gLnDMTCQl30",
+   "pid": "mbc-docu",
+   "b": "mbc",
+   "cat": "edu",
+   "program": "MBC 다큐",
+   "title": "내가 떠나면 아들은 어디서 살까. 아빠는 마을을 만들기로 했다ㅣ[다큐:너머] 안녕, 피터팬, 20261201 방송",
+   "date": "2026-12-07",
+   "dt": "2026-12-07T06:30:04+09:00",
+   "thumb": "https://i4.ytimg.com/vi/gLnDMTCQl30/hqdefault.jpg"
   },
   {
    "v": "s8fPB26ssO8",
@@ -196,105 +482,6 @@
    "thumb": "https://i1.ytimg.com/vi/xed801010zM/hqdefault.jpg"
   },
   {
-   "v": "OW6trZWyBi8",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "\"자기 꿈을 버리고 오는 거죠\" 꿈을 짓밟고 억누르는 취업·진로 구조 | KBS 취재파일 4321 20111016 방송",
-   "date": "2026-12-06",
-   "dt": "2026-12-06T21:15:17+09:00",
-   "thumb": "https://i4.ytimg.com/vi/OW6trZWyBi8/hqdefault.jpg"
-  },
-  {
-   "v": "yb_RXtidf8Q",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "맛과 건강을 모두 챙길 수 있는 우유를 활용한 건강식! [특집 다큐 - 노년을 건강하게, 다시만난 우유] | KBS 261206 방송",
-   "date": "2026-12-06",
-   "dt": "2026-12-06T21:09:23+09:00",
-   "thumb": "https://i2.ytimg.com/vi/yb_RXtidf8Q/hqdefault.jpg"
-  },
-  {
-   "v": "Z_H5M1Vi6jI",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "국내 최초로 성공했다. 참다랑어 치어를 무게 120kg 최고급 참치로 키워냈다! 통영 욕지도 앞바다에서 주문 들어오자마자 바로 잡아주는 양식장｜극한직업｜#골라듄다큐",
-   "date": "2026-12-06",
-   "dt": "2026-12-06T21:00:14+09:00",
-   "thumb": "https://i3.ytimg.com/vi/Z_H5M1Vi6jI/hqdefault.jpg"
-  },
-  {
-   "v": "xswBSW5HP4Y",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "건강한 영양섭취와 발달에 핵심적인 역할을 하는 우유 [특집 다큐 - 노년을 건강하게, 다시만난 우유] | KBS 261206 방송",
-   "date": "2026-12-06",
-   "dt": "2026-12-06T20:57:27+09:00",
-   "thumb": "https://i1.ytimg.com/vi/xswBSW5HP4Y/hqdefault.jpg"
-  },
-  {
-   "v": "fYz9Hj-UfXU",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "나이가 들수록 위험부담이 커지는 고관절 골절 [특집 다큐 - 노년을 건강하게, 다시만난 우유] | KBS 261206 방송",
-   "date": "2026-12-06",
-   "dt": "2026-12-06T20:50:34+09:00",
-   "thumb": "https://i3.ytimg.com/vi/fYz9Hj-UfXU/hqdefault.jpg"
-  },
-  {
-   "v": "WSleEP-1Nl4",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "언젠가 찾아올 노년을 마주할 수 있는 노인 생애 체험 [특집 다큐 - 노년을 건강하게, 다시만난 우유] | KBS 261206 방송",
-   "date": "2026-12-06",
-   "dt": "2026-12-06T20:45:15+09:00",
-   "thumb": "https://i4.ytimg.com/vi/WSleEP-1Nl4/hqdefault.jpg"
-  },
-  {
-   "v": "Yn_k1Trieo0",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "매일의 작은 정성에서부터 시작되는 노년의 행복 [특집 다큐 - 노년을 건강하게, 다시만난 우유] | KBS 261206 방송",
-   "date": "2026-12-06",
-   "dt": "2026-12-06T20:35:55+09:00",
-   "thumb": "https://i2.ytimg.com/vi/Yn_k1Trieo0/hqdefault.jpg"
-  },
-  {
-   "v": "1VPToSRmzxY",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "수전증 올 때까지 쇠꼬챙이로 땅을 팠더니 대박｜10년 넘게 소나무 뿌리 밑에 숨어있던 귀한 한약재 복령 ｜겨울 제철 도루묵으로 차린 어부 밥상｜한국기행｜#골라듄다큐",
-   "date": "2026-12-06",
-   "dt": "2026-12-06T20:30:34+09:00",
-   "thumb": "https://i2.ytimg.com/vi/1VPToSRmzxY/hqdefault.jpg"
-  },
-  {
-   "v": "816AbMXd3MY",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "차만 마시러 왔다가 전화번호 주고 단골이 된다고? 대낮에 이어지는 모텔 영업 | KBS 취재파일 4321 20110626 방송",
-   "date": "2026-12-06",
-   "dt": "2026-12-06T20:15:22+09:00",
-   "thumb": "https://i1.ytimg.com/vi/816AbMXd3MY/hqdefault.jpg"
-  },
-  {
    "v": "jzjsIMZr3fg",
    "pid": "kbs-chu60",
    "b": "kbs",
@@ -306,103 +493,15 @@
    "thumb": "https://i3.ytimg.com/vi/jzjsIMZr3fg/hqdefault.jpg"
   },
   {
-   "v": "bC-oVCLgILs",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "남에겐 건강식이 내 아이에겐 독약이 됐다. 너무 깨끗할수록 음식 알레르기가 느는 충격적인 이유｜아프리카 가나 현지 실험｜다큐프라임｜#골라듄다큐",
-   "date": "2026-12-06",
-   "dt": "2026-12-06T20:00:15+09:00",
-   "thumb": "https://i3.ytimg.com/vi/bC-oVCLgILs/hqdefault.jpg"
-  },
-  {
-   "v": "657uqQSk1H8",
-   "pid": "mbc-docu",
-   "b": "mbc",
-   "cat": "edu",
-   "program": "MBC 다큐",
-   "title": "\"중국이 우리 밥그릇을 빼앗고 있어요\" 위협 받는 왕좌의 자리 | MBC 창사특집 다큐멘터리 아메리카쇼크",
-   "date": "2026-12-06",
-   "dt": "2026-12-06T19:50:14+09:00",
-   "thumb": "https://i3.ytimg.com/vi/657uqQSk1H8/hqdefault.jpg"
-  },
-  {
-   "v": "7EQ3ReH_d6I",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "10평부터 100평 고급 주택까지 고르기만 하면 4시간 만에 로봇이 집을 완공시킨다｜전원 주택 모듈러 주택｜서장훈의 이웃집 백만장자｜#골라듄다큐",
-   "date": "2026-12-06",
-   "dt": "2026-12-06T19:45:34+09:00",
-   "thumb": "https://i4.ytimg.com/vi/7EQ3ReH_d6I/hqdefault.jpg"
-  },
-  {
-   "v": "c1gZRNnYCCE",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "잡히자마자 죽어 현지에서만 먹는다. 직접 잡은 갈치회가 무한 리필되는 횟집｜반찬거리로 잡은 게 무늬오징어. 겨울이면 여수 소호항에 낚시꾼들이 몰려드는 이유｜한국기행｜#골라듄다큐",
-   "date": "2026-12-06",
-   "dt": "2026-12-06T19:30:25+09:00",
-   "thumb": "https://i4.ytimg.com/vi/c1gZRNnYCCE/hqdefault.jpg"
-  },
-  {
-   "v": "2s3Kb0TOv0I",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "대출 없이 딱 2억 원으로 33평 콘크리트 주택을 지었다. 안방과 화장실 1개만 남기고 거실을 넓힌 은퇴 부부의 뺄셈 건축｜건축탐구 집｜#골라듄다큐",
-   "date": "2026-12-06",
-   "dt": "2026-12-06T19:15:02+09:00",
-   "thumb": "https://i3.ytimg.com/vi/2s3Kb0TOv0I/hqdefault.jpg"
-  },
-  {
-   "v": "P9Rahd1EaYw",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "24시간 꼬지 어묵 찍어내는 국내 최대 공장에 가봤더니 세상에｜어묵 만드는 과정｜극한직업｜#골라듄다큐",
-   "date": "2026-12-06",
-   "dt": "2026-12-06T19:00:10+09:00",
-   "thumb": "https://i1.ytimg.com/vi/P9Rahd1EaYw/hqdefault.jpg"
-  },
-  {
    "v": "H5SZvvC4z1s",
    "pid": "mbc-docu",
    "b": "mbc",
    "cat": "edu",
    "program": "MBC 다큐",
-   "title": "배우 김현주, 이번엔 다큐멘터리로 만납니다 | MBC 창사특집 다큐멘터리 아메리카쇼크",
+   "title": "배우 김현주, ☝️이번엔 다큐멘터리로 만납니다☝️ | MBC 창사특집 다큐멘터리 아메리카쇼크",
    "date": "2026-12-06",
    "dt": "2026-12-06T18:45:02+09:00",
    "thumb": "https://i1.ytimg.com/vi/H5SZvvC4z1s/hqdefault.jpg"
-  },
-  {
-   "v": "gYx2tN0swhQ",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "2,400m 밖 표적을 단 한 발로 명중시킨다. 한 치의 오차도 허용 안 되는 육군 항공 사격대회 현장｜공격헬기 코브라 조종사들｜극한직업｜#골라듄다큐",
-   "date": "2026-12-06",
-   "dt": "2026-12-06T18:05:36+09:00",
-   "thumb": "https://i4.ytimg.com/vi/gYx2tN0swhQ/hqdefault.jpg"
-  },
-  {
-   "v": "g-jA9nFlpTk",
-   "pid": "mbc-straight",
-   "b": "mbc",
-   "cat": "news",
-   "program": "스트레이트",
-   "title": "[풀버전] 'AI 커닝'을 팝니다 / 김재규는 진짜 내란범인가 | 스트레이트 364회 (26.12.06)",
-   "date": "2026-12-06",
-   "dt": "2026-12-06T16:34:29+09:00",
-   "thumb": "https://i4.ytimg.com/vi/g-jA9nFlpTk/hqdefault.jpg"
   },
   {
    "v": "EB_A8HfTDT8",
@@ -416,17 +515,6 @@
    "thumb": "https://i2.ytimg.com/vi/EB_A8HfTDT8/hqdefault.jpg"
   },
   {
-   "v": "6HhDWS4gAP4",
-   "pid": "mbc-docu",
-   "b": "mbc",
-   "cat": "edu",
-   "program": "MBC 다큐",
-   "title": "아들을 태운 차가 떠나고, 아빠는 한참 그 자리에 서 있었다ㅣ[다큐:너머] 안녕, 피터팬, 20261201 방송",
-   "date": "2026-12-06",
-   "dt": "2026-12-06T12:30:13+09:00",
-   "thumb": "https://i3.ytimg.com/vi/6HhDWS4gAP4/hqdefault.jpg"
-  },
-  {
    "v": "hJ6ooClTOYA",
    "pid": "mbc-pd",
    "b": "mbc",
@@ -436,17 +524,6 @@
    "date": "2026-12-06",
    "dt": "2026-12-06T12:00:28+09:00",
    "thumb": "https://i1.ytimg.com/vi/hJ6ooClTOYA/hqdefault.jpg"
-  },
-  {
-   "v": "FjstpB0f3cg",
-   "pid": "mbc-docu",
-   "b": "mbc",
-   "cat": "edu",
-   "program": "MBC 다큐",
-   "title": "시한부 아빠가 아들과 처음으로 캠핑을 떠났다ㅣ[다큐:너머] 안녕, 피터팬, 20261201 방송",
-   "date": "2026-12-06",
-   "dt": "2026-12-06T12:00:11+09:00",
-   "thumb": "https://i3.ytimg.com/vi/FjstpB0f3cg/hqdefault.jpg"
   },
   {
    "v": "CLOdtHeYNAY",
@@ -526,39 +603,6 @@
    "thumb": "https://i1.ytimg.com/vi/t1e44a2l1Kw/hqdefault.jpg"
   },
   {
-   "v": "Xd-XaBlkztM",
-   "pid": "mbc-docu",
-   "b": "mbc",
-   "cat": "edu",
-   "program": "MBC 다큐",
-   "title": "남은 시간이 없는 아빠의 마지막 소원ㅣ[다큐:너머] 안녕, 피터팬, 20261124 방송",
-   "date": "2026-12-05",
-   "dt": "2026-12-05T12:39:37+09:00",
-   "thumb": "https://i1.ytimg.com/vi/Xd-XaBlkztM/hqdefault.jpg"
-  },
-  {
-   "v": "llqr45xfzfY",
-   "pid": "mbc-docu",
-   "b": "mbc",
-   "cat": "edu",
-   "program": "MBC 다큐",
-   "title": "제가 할 수 있는 모든 걸 다 하고 있어요ㅣ[다큐:너머] 안녕, 피터팬, 20261124 방송",
-   "date": "2026-12-05",
-   "dt": "2026-12-05T12:39:22+09:00",
-   "thumb": "https://i1.ytimg.com/vi/llqr45xfzfY/hqdefault.jpg"
-  },
-  {
-   "v": "3xtpJoKbqrA",
-   "pid": "mbc-docu",
-   "b": "mbc",
-   "cat": "edu",
-   "program": "MBC 다큐",
-   "title": "아들은 새 방에서, 아빠는 아들이 떠난 집에서ㅣ[다큐:너머] 안녕, 피터팬, 20261124 방송",
-   "date": "2026-12-05",
-   "dt": "2026-12-05T12:36:47+09:00",
-   "thumb": "https://i4.ytimg.com/vi/3xtpJoKbqrA/hqdefault.jpg"
-  },
-  {
    "v": "EVhRm8RHeHA",
    "pid": "mbc-pd",
    "b": "mbc",
@@ -592,23 +636,12 @@
    "thumb": "https://i3.ytimg.com/vi/fiibn_Wb3jY/hqdefault.jpg"
   },
   {
-   "v": "2FkI2vWYSDI",
-   "pid": "mbc-docu",
-   "b": "mbc",
-   "cat": "edu",
-   "program": "MBC 다큐",
-   "title": "시한부 진단 뒤, 아빠는 스물일곱 아들이 살 곳을 찾기 시작했다ㅣ[다큐:너머] 안녕, 피터팬, 20261124 방송",
-   "date": "2026-12-04",
-   "dt": "2026-12-04T20:00:38+09:00",
-   "thumb": "https://i3.ytimg.com/vi/2FkI2vWYSDI/hqdefault.jpg"
-  },
-  {
    "v": "nJ3frQXlYXg",
    "pid": "mbc-pd",
    "b": "mbc",
    "cat": "news",
    "program": "PD수첩",
-   "title": "[스피디(sPeeD)수첩] 법관기피 신청 한번에 재판이 9개월째 멈춰있다?",
+   "title": "[스피디(sPeeD)수첩] 법관기피 신청 한 번에 재판이 9개월째 멈춰있다?",
    "date": "2026-12-04",
    "dt": "2026-12-04T20:00:12+09:00",
    "thumb": "https://i3.ytimg.com/vi/nJ3frQXlYXg/hqdefault.jpg"
@@ -689,28 +722,6 @@
    "date": "2026-12-03",
    "dt": "2026-12-03T17:00:34+09:00",
    "thumb": "https://i1.ytimg.com/vi/tMtqJz2YeVI/hqdefault.jpg"
-  },
-  {
-   "v": "ER6qA2p4zs8",
-   "pid": "sbs-dali",
-   "b": "sbs",
-   "cat": "edu",
-   "program": "SBS 교양",
-   "title": "아찔한 포트홀 사고, 사후 대책과 보상 방법은? #맨인블랙박스 #달리",
-   "date": "2026-12-03",
-   "dt": "2026-12-03T17:00:30+09:00",
-   "thumb": "https://i2.ytimg.com/vi/ER6qA2p4zs8/hqdefault.jpg"
-  },
-  {
-   "v": "chnW3CzcUtI",
-   "pid": "sbs-dali",
-   "b": "sbs",
-   "cat": "edu",
-   "program": "SBS 교양",
-   "title": "옷의 완성은 옷걸이다. #달리 #DALI",
-   "date": "2026-12-03",
-   "dt": "2026-12-03T17:00:28+09:00",
-   "thumb": "https://i4.ytimg.com/vi/chnW3CzcUtI/hqdefault.jpg"
   },
   {
    "v": "uBoowkO1YkY",
@@ -867,17 +878,6 @@
    "thumb": "https://i2.ytimg.com/vi/Ak0MFjU3XoQ/hqdefault.jpg"
   },
   {
-   "v": "uLzKOVDxC_0",
-   "pid": "mbc-pd",
-   "b": "mbc",
-   "cat": "news",
-   "program": "PD수첩",
-   "title": "[스피디(sPeeD)수첩] 불꽃축제 전에 끝내라? 서울시가 택한 충격적인 방법",
-   "date": "2026-11-28",
-   "dt": "2026-11-28T12:00:26+09:00",
-   "thumb": "https://i2.ytimg.com/vi/uLzKOVDxC_0/hqdefault.jpg"
-  },
-  {
    "v": "bXWEq09NFM0",
    "pid": "kbs-chu60",
    "b": "kbs",
@@ -909,17 +909,6 @@
    "date": "2026-11-27",
    "dt": "2026-11-27T01:00:03+09:00",
    "thumb": "https://i1.ytimg.com/vi/TXIaMZ-sMjE/hqdefault.jpg"
-  },
-  {
-   "v": "iTgwjhz5N3I",
-   "pid": "kbs-chu60",
-   "b": "kbs",
-   "cat": "news",
-   "program": "추적 60분",
-   "title": "[금요일밤10시] 놀이가 된 범죄, 촉법소년들의 위험한 장난 | 추적60분 1482회 KBS 방송",
-   "date": "2026-11-26",
-   "dt": "2026-11-26T18:05:14+09:00",
-   "thumb": "https://i2.ytimg.com/vi/iTgwjhz5N3I/hqdefault.jpg"
   },
   {
    "v": "BOa9qJjkWz8",
