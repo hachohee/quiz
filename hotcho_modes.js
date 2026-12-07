@@ -3900,7 +3900,7 @@
       return {
         key: 'warm', label: (j === 0 ? '시작 전 · 가볍게' : '워밍업 ' + j + '일'),
         lead: '아직 클렌즈 전 — 하루 세 끼 고형식으로 몸을 데우는 구간이에요.',
-        meals: d.meals, swap: CLP_WARMUP.length > 1, pos: j + 1, tot: CLP_WARMUP.length,
+        meals: d.meals, swap: CLP_WARMUP.length > 1, pos: j + 1, tot: CLP_WARMUP.length, posLabel: '메뉴 ' + (j + 1) + '/' + CLP_WARMUP.length,
         alt: off ? dayLabel(d.iso) + ' 메뉴로 바꿨어요' : ''
       };
     }
@@ -3912,7 +3912,7 @@
       return {
         key: 'prep', label: '준비기 ' + (j + 1) + '일차 (3일 중)',
         lead: '제거식 안에서 하루 세 끼 고형식 — 클렌즈를 맞을 몸 만들기.',
-        meals: d.meals, swap: CLP_PREP.length > 1, pos: j + 1, tot: CLP_PREP.length,
+        meals: d.meals, swap: CLP_PREP.length > 1, pos: j + 1, tot: CLP_PREP.length, posLabel: '메뉴 ' + (j + 1) + '/' + CLP_PREP.length,
         alt: off ? '준비기 ' + (j + 1) + '일차 메뉴로 바꿨어요' : ''
       };
     }
@@ -3931,7 +3931,7 @@
         lead: party
           ? '오늘만 순서를 바꿔요 — 점심 액상 · 저녁 고형식(약속). 저녁은 12시간 공복 계산에 넣어 두세요.'
           : '아침 · 저녁은 액상 한 잔, 점심은 고형식 한 접시(채소 80%). 저녁을 마치면 12시간 공복.',
-        meals: { am: am, noon: noon, pm: pm }, swap: true, pos: ((pick % CLP_LUNCH.length) + 1), tot: CLP_LUNCH.length,
+        meals: { am: am, noon: noon, pm: pm }, swap: true, pos: ((pick % CLP_LUNCH.length) + 1), tot: CLP_LUNCH.length, posLabel: '점심 레시피 ' + ((pick % CLP_LUNCH.length) + 1) + '/21',
         alt: off ? '점심 ' + (((pick % CLP_LUNCH.length)) + 1) + '번 레시피로 돌렸어요' : '', party: party
       };
     }
@@ -3989,7 +3989,7 @@
     h += '<div class="hc-meal-foot">' +
       (p.swap ? '<button type="button" class="hc-btn ghost sm" data-act="meal-swap">🔄 다른 메뉴</button>' : '') +
       '<button type="button" class="hc-btn ghost sm" data-act="meal-tom">' + (mealNextOpen ? '내일 식단 접기' : '내일 식단 미리보기') + '</button>' +
-      (p.swap && p.tot ? '<span class="hc-meal-pos">' + p.pos + '/' + p.tot + '</span>' : '') +
+      (p.swap && p.posLabel ? '<span class="hc-meal-pos">' + esc(p.posLabel) + '</span>' : '') +
       '</div>';
     if (p.alt) h += '<p class="hc-meal-alt">' + esc(p.alt) + '</p>';
     if (mealNextOpen) h += '<div class="hc-meal-next" id="hcMealNext">' + clpNextHTML(iso) + '</div>';
