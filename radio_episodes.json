@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T06:08:12+09:00",
- "updatedLabel": "12/8 06:08",
+ "updated": "2026-12-08T07:34:45+09:00",
+ "updatedLabel": "12/8 07:34",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "Musk’s Mega-Merger Talks Fall Through",
+     "guid": "5d56c8a2-b04d-11f0-a7a7-d368d3494ea3",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4615456001.mp3",
+     "dateISO": "2026-12-08T07:24:00+09:00",
+     "dateLabel": "12/8(화) 07:24",
+     "dateShort": "12/8(화)",
+     "durationSec": 589,
+     "durationLabel": "9분 49초"
+    },
     {
      "title": "How TikTok is Helping to Pay for Trump’s DC Renovations",
      "guid": "a9e93c54-b04d-11f0-b754-77bad0d27628",
@@ -83,16 +93,6 @@
      "dateShort": "12/4(금)",
      "durationSec": 559,
      "durationLabel": "9분 19초"
-    },
-    {
-     "title": "Longtime NPR Host Diane Rehm Plans Medically Assisted Death",
-     "guid": "603f6880-b04d-11f0-a7a7-6bf498a79373",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2569478181.mp3",
-     "dateISO": "2026-12-04T07:08:00+09:00",
-     "dateLabel": "12/4(금) 07:08",
-     "dateShort": "12/4(금)",
-     "durationSec": 481,
-     "durationLabel": "8분 01초"
     }
    ],
    "ok": true,
@@ -300,6 +300,16 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/I0000-2014-goodmorningpops",
    "episodes": [
     {
+     "title": "12/8(화) Bright Blue Skies - Mitch James",
+     "guid": "gid://kbs-podcast/6b172f9008062234165ba255",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b172f9008062234165ba255.mp3",
+     "dateISO": "2026-12-08T07:13:30+09:00",
+     "dateLabel": "12/8(화) 07:13",
+     "dateShort": "12/8(화)",
+     "durationSec": 628,
+     "durationLabel": "10분 28초"
+    },
+    {
      "title": "12/7(월) GORGEOUS - Olivia Knox",
      "guid": "gid://kbs-podcast/6b15dc3a045adfc305c68906",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b15dc3a045adfc305c68906.mp3",
@@ -368,16 +378,6 @@
      "dateShort": "11/27(금)",
      "durationSec": 756,
      "durationLabel": "12분 36초"
-    },
-    {
-     "title": "11/26(목) CREW - Ju Kaia",
-     "guid": "gid://kbs-podcast/6b075dae13134bfa93ad5337",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b075dae13134bfa93ad5337.mp3",
-     "dateISO": "2026-11-26T07:14:30+09:00",
-     "dateLabel": "11/26(목) 07:14",
-     "dateShort": "11/26(목)",
-     "durationSec": 697,
-     "durationLabel": "11분 37초"
     }
    ],
    "ok": true,
