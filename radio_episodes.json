@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T13:01:54+09:00",
- "updatedLabel": "12/7 13:01",
+ "updated": "2026-12-08T06:08:12+09:00",
+ "updatedLabel": "12/8 06:08",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,26 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "How TikTok is Helping to Pay for Trump’s DC Renovations",
+     "guid": "a9e93c54-b04d-11f0-b754-77bad0d27628",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2204320010.mp3",
+     "dateISO": "2026-12-08T01:45:00+09:00",
+     "dateLabel": "12/8(화) 01:45",
+     "dateShort": "12/8(화)",
+     "durationSec": 496,
+     "durationLabel": "8분 16초"
+    },
+    {
+     "title": "Massive Tornado Rips Through Arkansas",
+     "guid": "04a51686-b04e-11f0-adaa-9706576fef5f",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7029437430.mp3",
+     "dateISO": "2026-12-07T21:13:00+09:00",
+     "dateLabel": "12/7(월) 21:13",
+     "dateShort": "12/7(월)",
+     "durationSec": 482,
+     "durationLabel": "8분 02초"
+    },
     {
      "title": "How Social Media Helped Her Leave ‘America’s Most Hated Family’",
      "guid": "2aef054a-af7c-11f0-9be7-23ee14e02f90",
@@ -73,26 +93,6 @@
      "dateShort": "12/4(금)",
      "durationSec": 481,
      "durationLabel": "8분 01초"
-    },
-    {
-     "title": "Huang Gets Grilled",
-     "guid": "a84ad6fa-b04d-11f0-b754-e315d6aac4a1",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY1520193715.mp3",
-     "dateISO": "2026-12-04T02:04:00+09:00",
-     "dateLabel": "12/4(금) 02:04",
-     "dateShort": "12/4(금)",
-     "durationSec": 544,
-     "durationLabel": "9분 04초"
-    },
-    {
-     "title": "Ft. Hood Shooter Files Emergency Supreme Court Appeal",
-     "guid": "0310214e-b04e-11f0-adaa-0bcaaa72127e",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7006474552.mp3",
-     "dateISO": "2026-12-03T21:15:00+09:00",
-     "dateLabel": "12/3(목) 21:15",
-     "dateShort": "12/3(목)",
-     "durationSec": 554,
-     "durationLabel": "9분 14초"
     }
    ],
    "ok": true,
@@ -109,6 +109,26 @@
    "desc": "하루 두 번, 세계 뉴스를 깊이 있게 (보통 25~30분)",
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
+    {
+     "title": "Global battery giant suffers cyber attack",
+     "guid": "urn:bbc:podcast:p0pryx8k",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pryv8h.mp3",
+     "dateISO": "2026-12-08T01:05:00+09:00",
+     "dateLabel": "12/8(화) 01:05",
+     "dateShort": "12/8(화)",
+     "durationSec": 1471,
+     "durationLabel": "24분 31초"
+    },
+    {
+     "title": "Eisenkot announces new government to oust Netanyahu",
+     "guid": "urn:bbc:podcast:p0prvtxp",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0prvtvt.mp3",
+     "dateISO": "2026-12-07T14:21:00+09:00",
+     "dateLabel": "12/7(월) 14:21",
+     "dateShort": "12/7(월)",
+     "durationSec": 1869,
+     "durationLabel": "31분 09초"
+    },
     {
      "title": "The Global Story: The journalist who took on Rodrigo Duterte",
      "guid": "urn:bbc:podcast:p0prgyxf",
@@ -168,26 +188,6 @@
      "dateShort": "12/4(금)",
      "durationSec": 1631,
      "durationLabel": "27분 11초"
-    },
-    {
-     "title": "This year's El Niño weather pattern strongest ever",
-     "guid": "urn:bbc:podcast:p0pr95bg",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pr9461.mp3",
-     "dateISO": "2026-12-04T01:32:00+09:00",
-     "dateLabel": "12/4(금) 01:32",
-     "dateShort": "12/4(금)",
-     "durationSec": 1740,
-     "durationLabel": "29분 00초"
-    },
-    {
-     "title": "Execution of US Army mass shooter set to proceed",
-     "guid": "urn:bbc:podcast:p0pr5k7w",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pr5jzp.mp3",
-     "dateISO": "2026-12-03T14:37:00+09:00",
-     "dateLabel": "12/3(목) 14:37",
-     "dateShort": "12/3(목)",
-     "durationSec": 1780,
-     "durationLabel": "29분 40초"
     }
    ],
    "ok": true,
@@ -585,6 +585,36 @@
    "rss": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/rss/R2018-0169-mightysuccess",
    "episodes": [
     {
+     "title": "개미스쿨 - 산타 랠리 올까? 연준·관세·AI 변수 속 연말 장세 전망",
+     "guid": "gid://kbs-podcast/6b163439045adfc305c68edb",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b163439045adfc305c68edb.mp3",
+     "dateISO": "2026-12-07T13:21:30+09:00",
+     "dateLabel": "12/7(월) 13:21",
+     "dateShort": "12/7(월)",
+     "durationSec": 2791,
+     "durationLabel": "46분 31초"
+    },
+    {
+     "title": "오늘의 경제 뉴스 - 엔비디아, 분기 보고서 제출 연기…\"체계에 중대한 결함”",
+     "guid": "gid://kbs-podcast/6b16343108062234165b8e78",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b16343108062234165b8e78.mp3",
+     "dateISO": "2026-12-07T13:21:29+09:00",
+     "dateLabel": "12/7(월) 13:21",
+     "dateShort": "12/7(월)",
+     "durationSec": 1052,
+     "durationLabel": "17분 32초"
+    },
+    {
+     "title": "12/7(월) - [개미스쿨] 산타 랠리 올까? 연준·관세·AI 변수 속 연말 장세 전망",
+     "guid": "gid://kbs-podcast/6b16342b08062234165b8e77",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b16342b08062234165b8e77.mp3",
+     "dateISO": "2026-12-07T13:20:30+09:00",
+     "dateLabel": "12/7(월) 13:20",
+     "dateShort": "12/7(월)",
+     "durationSec": 5986,
+     "durationLabel": "1시간 39분"
+    },
+    {
      "title": "원탁의 기자들 - 825조 '슈퍼예산'… 늘어나는 빚 vs 경제 마중물",
      "guid": "gid://kbs-podcast/6b123f9908062234165b5ff9",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b123f9908062234165b5ff9.mp3",
@@ -633,36 +663,6 @@
      "dateShort": "12/2(수)",
      "durationSec": 1154,
      "durationLabel": "19분 14초"
-    },
-    {
-     "title": "12/2(수) - [심층 인터뷰] 유통 시장의 현주소와 생존 전략",
-     "guid": "gid://kbs-podcast/6b0f9c9efaec22a01453741e",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0f9c9efaec22a01453741e.mp3",
-     "dateISO": "2026-12-02T13:20:30+09:00",
-     "dateLabel": "12/2(수) 13:20",
-     "dateShort": "12/2(수)",
-     "durationSec": 5979,
-     "durationLabel": "1시간 39분"
-    },
-    {
-     "title": "원탁의 기자들K - 2037년엔 65세 정년?… 노사 모두 불만",
-     "guid": "gid://kbs-podcast/6b0e4b9d08062234165b1829",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0e4b9d08062234165b1829.mp3",
-     "dateISO": "2026-12-01T13:22:30+09:00",
-     "dateLabel": "12/1(화) 13:22",
-     "dateShort": "12/1(화)",
-     "durationSec": 1972,
-     "durationLabel": "32분 52초"
-    },
-    {
-     "title": "12/1(화) - [심층 인터뷰] 꺾인 서울 집값, 치솟는 전월세… 연말 부동산 시장 전망",
-     "guid": "gid://kbs-podcast/6b0e4b9113134bfa93adbb75",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0e4b9113134bfa93adbb75.mp3",
-     "dateISO": "2026-12-01T13:22:29+09:00",
-     "dateLabel": "12/1(화) 13:22",
-     "dateShort": "12/1(화)",
-     "durationSec": 5974,
-     "durationLabel": "1시간 39분"
     }
    ],
    "ok": true,
@@ -679,6 +679,16 @@
    "desc": "국제 정세를 기자들이 풀어 주는 45분",
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/todayworld",
    "episodes": [
+    {
+     "title": "12/7(월) - [글로벌 이슈] ‘세상에서 가장 쿨한 독재자' 부켈레, 종신집권 노린다?",
+     "guid": "gid://kbs-podcast/6b1632c0045adfc305c68eb1",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b1632c0045adfc305c68eb1.mp3",
+     "dateISO": "2026-12-07T13:14:30+09:00",
+     "dateLabel": "12/7(월) 13:14",
+     "dateShort": "12/7(월)",
+     "durationSec": 2750,
+     "durationLabel": "45분 50초"
+    },
     {
      "title": "12/4(금) - [수상한 GPS] 엇갈린 강대국 셈법… 유엔 사무총장 공석 위기",
      "guid": "gid://kbs-podcast/6b123d9d13134bfa93ae02a2",
@@ -748,16 +758,6 @@
      "dateShort": "11/26(목)",
      "durationSec": 2864,
      "durationLabel": "47분 44초"
-    },
-    {
-     "title": "11/25(수) - [글로벌 이슈] AI 폭락에도 웃은 인도 '돈은 몰리는데 청년은 화났다' 바퀴벌레 운동 재점화",
-     "guid": "gid://kbs-podcast/6b06609008062234165a9b6c",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b06609008062234165a9b6c.mp3",
-     "dateISO": "2026-11-25T13:14:30+09:00",
-     "dateLabel": "11/25(수) 13:14",
-     "dateShort": "11/25(수)",
-     "durationSec": 2870,
-     "durationLabel": "47분 50초"
     }
    ],
    "ok": true,
