@@ -266,8 +266,15 @@
         · abide offset reinforce consult deteriorate / initiative reputation retention workload counterpart / tangible subsequent mutual / readily notably
         · STAGE_DEFS.words 에 {n:21, Day 27} 카드 추가 · BTS 육성·mp3 는 v70 그대로(오디오 변경 없음)
         (index.html ?v=82 · APP_VER v82 · hotcho_modes.js·css?v=82)
+   v83: 🌿 행복핫초 「🥗 클린 하루」 안에 '21일 소마토·아로마 케어 일지' 추가 (2026-12-07).
+        · 클린 탭을 두 칸으로 — 🌿 케어 일지(매일 쓰는 칸) / 🥗 하루일정표(참고용, v81 그대로)
+        · 21칸 도장판(7칸 × 3주 — 🌿 다 채운 날 / 일부 / 오늘 / 남은 날) + Day 1~21 · 오늘 10개 진행 막대
+        · 아로마 롤온 3회(아침 귀 뒤·목 뒤 / 낮 손목·명치 / 밤 발바닥·복부) — 편백·네롤리·베티버 5% 블렌딩
+        · 몸·호흡 4가지(브릿지·고양이-소 척추 롤링·기립성 저혈압 예방·4초/6초 호흡) + 하루 루틴 3가지
+        · 오늘의 몸 감각 한 줄 메모 + 최근 7일 · 시작일 바꾸기 (모두 이 폰 hotcho_clean_v1 · 백업에 포함)
+        (index.html ?v=83 · APP_VER v83 · hotcho_modes.js·css?v=83)
  */
-const CACHE = 'toeic-bts-v82';
+const CACHE = 'toeic-bts-v83';
 const SHELL = [
   './',
   './index.html',

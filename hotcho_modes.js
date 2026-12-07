@@ -202,9 +202,19 @@
     var c = load(K.clean, null) || {};
     if (!c.dinner || typeof c.dinner !== 'object') c.dinner = { date: '', time: '' };
     if (!c.checks || typeof c.checks !== 'object') c.checks = {};
+    /* 🌿 21일 소마토·아로마 케어 일지 — 시작일·날짜별 체크·한 줄 메모 (같은 이 폰 저장) */
+    if (!c.care || typeof c.care !== 'object') c.care = {};
+    if (!c.care.start) c.care.start = kstToday();
+    if (!c.care.days || typeof c.care.days !== 'object') c.care.days = {};
+    if (c.sub !== 'plan' && c.sub !== 'diary') c.sub = 'diary';
     return c;
   })();
   function cleanSave() { save(K.clean, S.clean); }
+  /* 🌿 케어 일지 시작일은 '처음 연 날'로 한 번만 굳힌다 — 열 때마다 오늘로 밀리지 않게 */
+  if (!S.clean.careStartSet) {
+    S.clean.careStartSet = 1;
+    cleanSave();
+  }
 
   /* 💰 재정 — 예산·지출·마감일은 이 폰(localStorage)에만. hotcho_ 로 시작하니
      ⚙️ 백업·기기 옮기기 코드에도 그대로 담긴다. 처음 한 번은 마감일 몇 개를 담아 둔다. */
@@ -3416,6 +3426,13 @@
 
     h += '<div class="hc-sec" id="hcHSec-clean" hidden>';
 
+    /* 🥗 클린 탭 안 두 칸 — ① 🌿 21일 케어 일지(매일 쓰는 칸) ② 🥗 하루일정표(참고용) */
+    h += '<div class="hc-seg hc-cl2-sub" id="hcClSub">' +
+      '<button type="button" data-cl-sub="diary">🌿 21일 케어 일지</button>' +
+      '<button type="button" data-cl-sub="plan">🥗 하루일정표</button></div>';
+    h += '<div class="hc-cl2-pane" id="hcClPane-diary">' + careHTML() + '</div>';
+    h += '<div class="hc-cl2-pane" id="hcClPane-plan" hidden>';
+
     /* ① 머리 — 오늘의 리듬 한 줄 */
     h += '<section class="hc-card hc-cl2-hero">' +
       '<div class="hc-card-head"><h3>🥗 클린 하루일정표</h3><span class="hc-tiny">21일 클렌즈기 기준</span></div>' +
@@ -3497,7 +3514,8 @@
 
     /* ⑦ 안내 */
     h += '<p class="hc-cl2-caution">이 일정표는 「클린 식단 가이드 · 소마토 웰니스 큐레이션」 1~6장과 「클린 점심 고형식 레시피북」의 원칙을 그대로 옮긴 안내예요. 질병의 치료 중이거나 약을 복용 중이라면 담당 전문의와 먼저 상의하고, 발열·몸살 같은 증상이 이어지면 무리하지 말고 진료를 받아 주세요.</p>' +
-      '</div>';
+      '</div>' +   /* 하루일정표 칸 */
+      '</div>';    /* 클린 탭 */
 
     return h;
   }
@@ -3508,6 +3526,7 @@
     renderCleanNow();
     renderCleanFast();
     renderCleanChecks();
+    clSub(S.clean.sub || 'diary');
   }
 
   /* 지금 어느 칸인지 한 줄 */
@@ -3597,6 +3616,276 @@
     S.clean.dinner = { date: kstToday(), time: time || '' };
     cleanSave();
     renderCleanFast();
+  }
+
+  /* ------------------------------------------------------------ 🌿 21일 소마토·아로마 케어 일지 */
+  /* 원천: 1:1 요가·아로마 향 테스트 상담에서 받은 롤온 처방(편백·네롤리·베티버)과
+     운동·호흡 처방 4가지, 일상 팁 3가지. 공개 화면이라 이름·약·병원·진단은 한 줄도 적지 않고
+     매일 손으로 체크하는 칸만 둡니다.
+     저장: hotcho_clean_v1 안의 care(시작일 · 날짜별 체크 · 한 줄 메모) — 클린 체크·감사일기와
+     같은 이 폰 저장(hotcho_ 백업·기기 옮기기에 함께 담김). */
+  var CARE_SPAN = 21;
+  var CARE_AROMA = [
+    { k: 'aroma_am', t: '아침', d: '귀 뒤 · 목 뒤' },
+    { k: 'aroma_noon', t: '낮', d: '손목 · 명치' },
+    { k: 'aroma_night', t: '밤', d: '발바닥 · 복부' }
+  ];
+  var CARE_BODY = [
+    { k: 'bridge', t: '골반 앞뒤 움직임 & 브릿지', d: '허리 힘 빼고 골반으로 버티기' },
+    { k: 'catcow', t: '고양이-소 & 척추 롤링', d: '등·어깨 긴장 풀기' },
+    { k: 'bp', t: '기립성 저혈압 예방', d: '앉았다 천천히 일어나기 + 수분·전해질' },
+    { k: 'breath', t: '내쉬는 호흡 길게', d: '4초 들이마시고 6초 내쉬기' }
+  ];
+  var CARE_ROUTINE = [
+    { k: 'r_warm', t: '아침 따뜻한 물 한 잔', d: '공복에 천천히' },
+    { k: 'r_water', t: '낮 카페인 줄이고 물·차', d: '허브티 · 루이보스 · 녹차' },
+    { k: 'r_foot', t: '밤 족욕 & 발바닥 롤온', d: '따뜻한 물에 10분' }
+  ];
+  var CARE_KEYS = (function () {
+    var out = [];
+    var groups = [CARE_AROMA, CARE_BODY, CARE_ROUTINE];
+    for (var i = 0; i < groups.length; i++) for (var j = 0; j < groups[i].length; j++) out.push(groups[i][j].k);
+    return out;
+  })();
+  var CARE_TOTAL = CARE_KEYS.length;   /* 아로마 3 + 몸·호흡 4 + 루틴 3 = 10 */
+
+  /* 저장 그릇 — 없으면 만들고, 시작일은 처음 연 날로 */
+  function careStore() {
+    if (!S.clean.care || typeof S.clean.care !== 'object') S.clean.care = {};
+    var c = S.clean.care;
+    if (!c.start) c.start = kstToday();
+    if (!c.days || typeof c.days !== 'object') c.days = {};
+    return c;
+  }
+  /* 두 날짜 사이의 날 수 (한국 날짜 기준, 서머타임 상관없이) */
+  function careDiff(a, b) {
+    var p = String(a || '').split('-'), q = String(b || '').split('-');
+    var t1 = Date.UTC(+p[0] || 1970, (+p[1] || 1) - 1, +p[2] || 1);
+    var t2 = Date.UTC(+q[0] || 1970, (+q[1] || 1) - 1, +q[2] || 1);
+    return Math.round((t2 - t1) / 86400000);
+  }
+  /* 시작일 = 1일차 */
+  function careDayNo() { return careDiff(careStore().start, kstToday()) + 1; }
+  function careDayIso(n) { return dayAdd(careStore().start, n - 1); }
+  function careRec(date) {
+    var c = careStore(), r = c.days[date];
+    if (!r || typeof r !== 'object') r = { c: {}, memo: '' };
+    if (!r.c || typeof r.c !== 'object') r.c = {};
+    if (typeof r.memo !== 'string') r.memo = '';
+    return r;
+  }
+  function careCount(date) {
+    var r = careRec(date), n = 0;
+    for (var i = 0; i < CARE_KEYS.length; i++) if (r.c[CARE_KEYS[i]]) n++;
+    return n;
+  }
+  function careGroupCount(list, rec) {
+    var n = 0;
+    for (var i = 0; i < list.length; i++) if (rec.c[list[i].k]) n++;
+    return n;
+  }
+  function careCompleteDays() {
+    var n = 0;
+    for (var i = 1; i <= CARE_SPAN; i++) if (careCount(careDayIso(i)) >= CARE_TOTAL) n++;
+    return n;
+  }
+  function careText(id, s) { var el = $(id); if (el) el.textContent = s; }
+
+  /* 오늘 몇 개 했는지에 따른 한 줄 — 성취 압박 대신 몸 쪽으로 */
+  function careMsg(n, no) {
+    if (no > CARE_SPAN) return '21일을 다 채웠어. 기록은 그대로 두고, 다시 하고 싶으면 시작일만 바꿔.';
+    if (n >= CARE_TOTAL) return '오늘 10개 다 채웠어. 이 정도면 충분해 — 더 잘하려고 애쓰지 않아도 돼.';
+    if (n >= 7) return '거의 다 왔어. 남은 칸은 몸이 편한 만큼만.';
+    if (n >= 4) return '절반을 넘었어. 지금 몸이 어떤지 한 줄만 남겨 봐.';
+    if (n >= 1) return '시작했어. 하나만 해도 그날은 한 거야.';
+    return '아직 비어 있어. 아침 롤온 하나부터 가볍게.';
+  }
+
+  /* 21칸 도장판 — 7칸씩 세 줄(3주) */
+  function careGridHTML() {
+    var today = kstToday(), h = '';
+    for (var d = 1; d <= CARE_SPAN; d++) {
+      var iso = careDayIso(d), n = careCount(iso), cls = 'hc-care-st';
+      if (n >= CARE_TOTAL) cls += ' ok';
+      else if (n > 0) cls += ' part';
+      if (iso === today) cls += ' today';
+      else if (iso > today) cls += ' future';
+      h += '<span class="' + cls + '" title="' + esc(d + '일차 · ' + dayLabel(iso) + ' · ' + n + '/' + CARE_TOTAL) + '">' +
+        '<b>' + d + '</b><i>' + (n >= CARE_TOTAL ? '🌿' : (n ? n : '')) + '</i></span>';
+    }
+    return h;
+  }
+
+  function careGroupHTML(list, rec) {
+    var h = '';
+    for (var i = 0; i < list.length; i++) {
+      var it = list[i], on = !!rec.c[it.k];
+      h += '<label class="hc-check hc-care-chk"><input type="checkbox" data-care-chk="' + it.k + '"' + (on ? ' checked' : '') + '>' +
+        '<span class="t' + (on ? ' done' : '') + '"><b>' + esc(it.t) + '</b><i>' + esc(it.d) + '</i></span></label>';
+    }
+    return h;
+  }
+
+  function careHTML() {
+    var st = careStore();
+    var h = '';
+
+    /* ① 오늘 · 21일 진행률 · 도장판 */
+    h += '<section class="hc-card hc-care-hero">' +
+      '<div class="hc-card-head"><h3>🌿 21일 소마토·아로마 케어 일지</h3><span class="hc-tiny" id="hcCareCnt">0/' + CARE_TOTAL + '</span></div>' +
+      '<div class="hc-care-top"><div class="hc-care-day" id="hcCareDay">Day <b>1</b> / ' + CARE_SPAN + '</div>' +
+      '<div class="hc-care-sub" id="hcCareSub">' + esc(dayLabel(st.start)) + ' 시작</div></div>' +
+      '<div class="hc-cl2-prog"><i id="hcCareBar" style="width:0%"></i></div>' +
+      '<div class="hc-care-grid" id="hcCareGrid"></div>' +
+      '<div class="hc-care-legend"><span class="lg ok">🌿 다 채운 날</span><span class="lg part">일부</span><span class="lg today">오늘</span><span class="lg">남은 날</span></div>' +
+      '<p class="hc-care-msg" id="hcCareMsg"></p>' +
+      '</section>';
+
+    /* ② 아로마 롤온 — 하루 3회 */
+    h += '<section class="hc-card">' +
+      '<div class="hc-card-head"><h3>🧴 아로마 롤온</h3><span class="hc-tiny" id="hcCareAromaCnt">0/3</span></div>' +
+      '<p class="hc-care-blend"><b>편백 · 네롤리 · 베티버</b> 블렌딩(호호바 10ml에 5%)을 하루 2~3회 — 자리만 바꿔서 발라요.</p>' +
+      '<div id="hcCareAroma"></div>' +
+      '<p class="hc-note">눈·점막·상처는 피하고, 개봉 후 3개월 안에 다 써요 · 피부가 붉어지거나 임신·수유 중이면 멈추고 전문가와 상의하세요</p>' +
+      '</section>';
+
+    /* ③ 몸·호흡 4가지 */
+    h += '<section class="hc-card">' +
+      '<div class="hc-card-head"><h3>🧘 몸·호흡 4가지</h3><span class="hc-tiny" id="hcCareBodyCnt">0/4</span></div>' +
+      '<div id="hcCareBody"></div>' +
+      '<p class="hc-note">더 세게 버티기보다 <b>힘을 빼는 쪽</b> — 통증이 생기면 바로 멈춰요</p>' +
+      '</section>';
+
+    /* ④ 하루 루틴 3가지 */
+    h += '<section class="hc-card">' +
+      '<div class="hc-card-head"><h3>🌤 하루 루틴</h3><span class="hc-tiny" id="hcCareRoutineCnt">0/3</span></div>' +
+      '<div id="hcCareRoutine"></div>' +
+      '</section>';
+
+    /* ⑤ 오늘의 몸 감각 한 줄 */
+    h += '<section class="hc-card hc-care-memo">' +
+      '<div class="hc-card-head"><h3>📝 오늘의 몸 감각 한 줄</h3><span class="hc-tiny" id="hcCareMemoAt">이 폰에 저장</span></div>' +
+      '<input class="hc-input" id="hcCareMemo" type="text" maxlength="160" autocomplete="off" placeholder="예: 아침엔 목이 뻣뻣했는데 롤온 뒤 조금 풀렸다">' +
+      '<div class="hc-row" style="margin-top:8px"><button type="button" class="hc-btn primary" data-act="care-memo">📝 오늘 한 줄 저장</button></div>' +
+      '<details class="hc-fold"><summary>📖 최근 한 줄 (7일)</summary><div id="hcCareHist"></div></details>' +
+      '<p class="hc-note">잘했는지 대신 <b>몸이 어땠는지</b>만 — 21일 뒤에 내 몸의 변화가 보여요</p>' +
+      '</section>';
+
+    /* ⑥ 시작일 (Day 계산) */
+    h += '<details class="hc-fold hc-care-set"><summary>⚙️ 시작일 바꾸기 (Day 계산)</summary>' +
+      '<div class="hc-field"><label for="hcCareStart">21일 시작일</label>' +
+      '<input class="hc-input" id="hcCareStart" type="date" value="' + esc(st.start) + '"></div>' +
+      '<p class="hc-note">시작일만 바뀌어요 — 이미 체크한 날짜의 기록은 지워지지 않아요</p>' +
+      '</details>';
+
+    /* ⑦ 안내 */
+    h += '<p class="hc-cl2-caution">이 일지는 요가·아로마 1:1 상담에서 받은 롤온·운동·호흡 처방을 매일 체크하도록 옮긴 <b>자기 관리 기록</b>이에요. 몸 상태·복용 중인 것이 있다면 실제 판단은 담당 전문가와 상의하고, 어지럼·두근거림 같은 증상이 이어지면 무리하지 마세요.</p>';
+
+    return h;
+  }
+
+  function careHistHTML() {
+    var c = careStore(), today = kstToday(), h = '', n = 0;
+    for (var i = careDiff(c.start, today); i >= 0 && n < 7; i--) {
+      if (i >= CARE_SPAN) continue;
+      var iso = dayAdd(c.start, i), rec = careRec(iso);
+      if (!rec.memo) continue;
+      n++;
+      h += '<div class="hc-care-hrow"><span class="d">' + esc(dayLabel(iso)) + '</span>' +
+        '<span class="n">' + careCount(iso) + '/' + CARE_TOTAL + '</span>' +
+        '<span class="m">' + esc(rec.memo) + '</span></div>';
+    }
+    return n ? h : '<p class="hc-note">아직 남긴 한 줄이 없어요 — 오늘부터 한 줄씩 쌓아 보세요</p>';
+  }
+
+  function renderCare() {
+    var today = kstToday(), rec = careRec(today), n = careCount(today), no = careDayNo();
+    var grid = $('hcCareGrid');
+    if (grid) grid.innerHTML = careGridHTML();
+    var day = $('hcCareDay');
+    if (day) {
+      day.innerHTML = no < 1 ? 'Day <b>0</b> / ' + CARE_SPAN + ' · 아직 시작 전'
+        : (no > CARE_SPAN ? 'Day <b>' + CARE_SPAN + '</b> / ' + CARE_SPAN + ' · 완주 🎉'
+          : 'Day <b>' + no + '</b> / ' + CARE_SPAN);
+    }
+    careText('hcCareSub', dayLabel(today) + ' · 시작 ' + dayLabel(careStore().start) + ' · 다 채운 날 ' + careCompleteDays() + '일');
+    var bar = $('hcCareBar');
+    if (bar) bar.style.width = Math.round(n / CARE_TOTAL * 100) + '%';
+    careText('hcCareCnt', n + '/' + CARE_TOTAL);
+    careText('hcCareMsg', careMsg(n, no));
+    var a = $('hcCareAroma');
+    if (a) a.innerHTML = careGroupHTML(CARE_AROMA, rec);
+    var b = $('hcCareBody');
+    if (b) b.innerHTML = careGroupHTML(CARE_BODY, rec);
+    var r = $('hcCareRoutine');
+    if (r) r.innerHTML = careGroupHTML(CARE_ROUTINE, rec);
+    careText('hcCareAromaCnt', careGroupCount(CARE_AROMA, rec) + '/' + CARE_AROMA.length);
+    careText('hcCareBodyCnt', careGroupCount(CARE_BODY, rec) + '/' + CARE_BODY.length);
+    careText('hcCareRoutineCnt', careGroupCount(CARE_ROUTINE, rec) + '/' + CARE_ROUTINE.length);
+    var act = (typeof document !== 'undefined' && document.activeElement) || null;
+    var mi = $('hcCareMemo');
+    if (mi && mi !== act) mi.value = rec.memo || '';
+    careText('hcCareMemoAt', rec.memo ? '저장됨 ✓' : '이 폰에 저장');
+    var hist = $('hcCareHist');
+    if (hist) hist.innerHTML = careHistHTML();
+    var st = $('hcCareStart');
+    if (st && st !== act) st.value = careStore().start;
+  }
+
+  function careToggle(key, on) {
+    var today = kstToday(), rec = careRec(today), c = careStore();
+    rec.c[key] = !!on;
+    c.days[today] = rec;
+    /* 오래된 기록 정리(60일) — 오늘 것은 남긴다 */
+    var keys = Object.keys(c.days);
+    if (keys.length > 60) {
+      keys.sort();
+      for (var i = 0; i < keys.length - 60; i++) if (keys[i] !== today) delete c.days[keys[i]];
+    }
+    cleanSave();
+    renderCare();
+    if (on && careCount(today) >= CARE_TOTAL) toast('오늘 10개 다 채웠어 🌿 이 정도면 충분해');
+  }
+
+  function careMemoSave(silent) {
+    var mi = $('hcCareMemo');
+    if (!mi) return;
+    var today = kstToday(), rec = careRec(today), c = careStore();
+    rec.memo = String(mi.value || '').replace(/\s+/g, ' ').trim().slice(0, 160);
+    c.days[today] = rec;
+    cleanSave();
+    careText('hcCareMemoAt', rec.memo ? '저장됨 ✓' : '이 폰에 저장');
+    var hist = $('hcCareHist');
+    if (hist) hist.innerHTML = careHistHTML();
+    if (!silent) toast(rec.memo ? '오늘 몸 감각 한 줄 저장했어 📝' : '한 줄을 비웠어요');
+  }
+
+  function careSetStart(v) {
+    var val = String(v || '').trim();
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(val)) return;
+    var c = careStore();
+    if (c.start === val) return;
+    c.start = val;
+    cleanSave();
+    renderCare();
+    toast('시작일을 ' + dayLabel(val) + '(으)로 바꿨어 — 체크한 기록은 그대로야');
+  }
+
+  /* 🥗 클린 탭 안 두 칸 — ① 케어 일지(매일 쓰는 칸) ② 하루일정표(참고용) */
+  function clSub(which) {
+    if (which !== 'plan' && which !== 'diary') which = 'diary';
+    S.clean.sub = which;
+    cleanSave();
+    var seg = $('hcClSub');
+    if (seg) {
+      var bs = seg.querySelectorAll('[data-cl-sub]');
+      for (var i = 0; i < bs.length; i++) bs[i].classList.toggle('on', bs[i].getAttribute('data-cl-sub') === which);
+    }
+    var d = $('hcClPane-diary'), p = $('hcClPane-plan');
+    if (d) d.hidden = (which !== 'diary');
+    if (p) p.hidden = (which !== 'plan');
+    if (which === 'diary') renderCare();
+    else { renderCleanNow(); renderCleanFast(); renderCleanChecks(); }
   }
 
   /* ------------------------------------------------------------ 뼈대 그리기 */
@@ -4155,6 +4444,9 @@
   function onHomeClick(e) {
     var hs = e.target.closest ? e.target.closest('[data-home-sec]') : null;
     if (hs) { showHomeSec(hs.getAttribute('data-home-sec')); return; }
+    /* 🥗 클린 탭 안 두 칸 — 🌿 케어 일지 / 🥗 하루일정표 */
+    var cs = e.target.closest ? e.target.closest('[data-cl-sub]') : null;
+    if (cs) { clSub(cs.getAttribute('data-cl-sub')); return; }
     var t = e.target.closest ? e.target.closest('[data-act],[data-memo-del],[data-shop-del]') : null;
     if (t) {
       var act = t.getAttribute('data-act');
@@ -4186,6 +4478,7 @@
         return;
       }
       if (act === 'cl-fast-clear') { clSaveDinner(''); var di = $('hcClDinner'); if (di) di.value = ''; return; }
+      if (act === 'care-memo') { careMemoSave(false); return; }
       if (act === 'gr-sync') {
         SB_READY = true; grPulled = true;
         grBadge(); grFlush(); grPull();
@@ -4227,6 +4520,9 @@
     /* 🥗 클린 하루일정표 — 오늘 체크 */
     var clc = cb.getAttribute && cb.getAttribute('data-cl-check');
     if (clc) { clToggleCheck(clc, cb.checked); return; }
+    /* 🌿 21일 케어 일지 — 롤온·몸·루틴 체크 */
+    var cc = cb.getAttribute && cb.getAttribute('data-care-chk');
+    if (cc) { careToggle(cc, cb.checked); return; }
     var ck = cb.getAttribute && cb.getAttribute('data-check');
     if (ck) {
       var today = kstToday();
@@ -4312,6 +4608,14 @@
     /* 🥗 클린 하루일정표 — 저녁 식사 완료 시각 → 다음 날 첫 끼 12시간 계산 */
     if (fid === 'hcClDinner') { clSaveDinner(e.target.value || ''); return; }
 
+    /* 🌿 21일 케어 일지 — 몸 감각 한 줄은 치는 대로 저장(앱을 닫아도 남게) · 시작일 */
+    if (fid === 'hcCareMemo') {
+      clearTimeout(onHomeInput._care);
+      onHomeInput._care = setTimeout(function () { careMemoSave(true); }, 500);
+      return;
+    }
+    if (fid === 'hcCareStart') { careSetStart(e.target.value || ''); return; }
+
     /* 🙏 감사일기 — 저장 버튼을 누르기 전에 탭을 옮겨도 글이 사라지지 않게 초안을 잡아 둔다 */
     if (fid === 'hcGr1' || fid === 'hcGr2' || fid === 'hcGr3') {
       var gArr = [];
@@ -4326,6 +4630,7 @@
     if (e.key !== 'Enter') return;
     var id = e.target.id;
     if (id === 'hcMemoInput') { e.preventDefault(); addMemo(); }
+    if (id === 'hcCareMemo') { e.preventDefault(); careMemoSave(false); e.target.blur(); }
     if (id === 'hcFinLabel' || id === 'hcFinAmt') { e.preventDefault(); finAddSpend(); }
     if (id === 'hcFinChartPw') { e.preventDefault(); finChartUnlock(); }
     if (id === 'hcFinBudgetIn') { e.preventDefault(); finSetBudget(); try { e.target.blur(); } catch (err) {} }

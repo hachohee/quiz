@@ -821,3 +821,62 @@ body.radio-on.radio-open #hcShared { padding-bottom: calc(var(--rph, 206px) + 16
   padding: 10px 11px; border-radius: 12px; background: rgba(255, 255, 255, .03);
   border: 1px solid rgba(255, 255, 255, .07);
 }
+
+/* =====================================================================
+   v83 — 🌿 21일 소마토·아로마 케어 일지 (행복핫초 > 🥗 클린 하루)
+   원천: 1:1 요가·아로마 상담의 롤온·운동·호흡 처방 → 매일 체크하는 일지
+   ===================================================================== */
+/* 클린 탭 안 두 칸 (케어 일지 / 하루일정표) */
+.hc-cl2-sub { margin-bottom: 10px; }
+.hc-cl2-sub button { flex: 1; font-size: 12px; }
+.hc-cl2-pane[hidden] { display: none !important; }
+
+.hc-care-hero { background: linear-gradient(160deg, rgba(52, 211, 153, .13), rgba(139, 92, 246, .13)); border-color: rgba(110, 231, 183, .28); }
+.hc-care-top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.hc-care-day { font-size: 13px; font-weight: 700; color: #ddd6fe; font-variant-numeric: tabular-nums; }
+.hc-care-day b { font-size: 20px; color: #6ee7b7; letter-spacing: -.4px; }
+.hc-care-sub { font-size: 10.8px; color: #b9afe0; text-align: right; line-height: 1.4; }
+
+.hc-care-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin-top: 10px; }
+.hc-care-st {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
+  min-height: 38px; padding: 4px 0 3px; border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, .08); background: rgba(255, 255, 255, .04);
+  font-variant-numeric: tabular-nums;
+}
+.hc-care-st b { font-size: 11px; font-weight: 800; color: #cfc6f0; line-height: 1; }
+.hc-care-st i { font-style: normal; font-size: 9px; font-weight: 800; color: #9f94c8; line-height: 1; min-height: 9px; }
+.hc-care-st.future { opacity: .42; }
+.hc-care-st.part { background: rgba(252, 211, 77, .13); border-color: rgba(252, 211, 77, .36); }
+.hc-care-st.part b { color: #fcd34d; }
+.hc-care-st.part i { color: #fcd34d; }
+.hc-care-st.ok { background: linear-gradient(135deg, #6ee7b7, #34d399); border-color: transparent; box-shadow: 0 4px 12px rgba(52, 211, 153, .22); }
+.hc-care-st.ok b { color: #0b241a; }
+.hc-care-st.ok i { color: #0b241a; font-size: 11px; }
+.hc-care-st.today { outline: 2px solid #f472b6; outline-offset: 1px; }
+
+.hc-care-legend { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+.hc-care-legend .lg {
+  font-size: 9.8px; font-weight: 700; color: #a79dcb; padding: 2px 7px; border-radius: 999px;
+  background: rgba(255, 255, 255, .05); border: 1px solid rgba(255, 255, 255, .08);
+}
+.hc-care-legend .lg.ok { color: #6ee7b7; border-color: rgba(110, 231, 183, .34); }
+.hc-care-legend .lg.part { color: #fcd34d; border-color: rgba(252, 211, 77, .32); }
+.hc-care-legend .lg.today { color: #f9a8d4; border-color: rgba(244, 114, 182, .42); }
+.hc-care-msg { margin: 9px 0 0; font-size: 11.6px; line-height: 1.5; color: #e6e0ff; word-break: keep-all; }
+
+.hc-care-blend { margin: 0 0 8px; font-size: 11.6px; line-height: 1.55; color: #c9c0ea; word-break: keep-all; }
+.hc-care-blend b { color: #6ee7b7; }
+
+.hc-care-chk .t b { display: block; font-size: 12.6px; font-weight: 700; color: #f4efff; letter-spacing: -.2px; }
+.hc-care-chk .t i { display: block; font-style: normal; font-size: 10.6px; color: #a79dcb; margin-top: 1px; }
+.hc-care-chk .t.done b { color: var(--muted2, #7f74b3); }
+.hc-care-chk .t.done i { color: #6f65a0; }
+
+.hc-care-memo .hc-input { width: 100%; }
+.hc-care-hrow { display: flex; gap: 6px; align-items: baseline; padding: 5px 2px; border-top: 1px solid rgba(255, 255, 255, .06); }
+.hc-care-hrow:first-child { border-top: 0; }
+.hc-care-hrow .d { flex: 0 0 auto; font-size: 10.8px; font-weight: 700; color: #c2b3f2; font-variant-numeric: tabular-nums; }
+.hc-care-hrow .n { flex: 0 0 auto; font-size: 10px; font-weight: 800; color: #6ee7b7; }
+.hc-care-hrow .m { flex: 1 1 auto; min-width: 0; font-size: 11.8px; line-height: 1.45; color: #e6e0ff; word-break: keep-all; }
+.hc-care-set { margin-top: 12px; }
