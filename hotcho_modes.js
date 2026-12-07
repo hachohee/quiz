@@ -3808,7 +3808,7 @@
         : (no > CARE_SPAN ? 'Day <b>' + CARE_SPAN + '</b> / ' + CARE_SPAN + ' · 완주 🎉'
           : 'Day <b>' + no + '</b> / ' + CARE_SPAN);
     }
-    careText('hcCareSub', dayLabel(today) + ' · 시작 ' + dayLabel(careStore().start) + ' · 다 채운 날 ' + careCompleteDays() + '일');
+    careText('hcCareSub', dayLabel(today) + ' · 다 채운 날 ' + careCompleteDays() + '일');
     var bar = $('hcCareBar');
     if (bar) bar.style.width = Math.round(n / CARE_TOTAL * 100) + '%';
     careText('hcCareCnt', n + '/' + CARE_TOTAL);
