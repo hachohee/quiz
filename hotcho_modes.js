@@ -3649,12 +3649,21 @@
   })();
   var CARE_TOTAL = CARE_KEYS.length;   /* 아로마 3 + 몸·호흡 4 + 루틴 3 = 10 */
 
-  /* 저장 그릇 — 없으면 만들고, 시작일은 처음 연 날로 */
+  /* 저장 그릇 — 없으면 만들고, 시작일은 정해 둔 시작일(2026-12-10)로 */
+  /* v84: 기본 시작일을 '처음 연 날'에서 '2026-12-10(목) 준비기 1일차'로 변경.
+     ⚙️에서 직접 골라 둔 값(startBy='user')은 건드리지 않습니다. */
+  var CARE_START_DEF = '2026-12-10';
   function careStore() {
     if (!S.clean.care || typeof S.clean.care !== 'object') S.clean.care = {};
     var c = S.clean.care;
-    if (!c.start) c.start = kstToday();
     if (!c.days || typeof c.days !== 'object') c.days = {};
+    if (!c.start) { c.start = CARE_START_DEF; c.startBy = 'default'; }
+    else if (!c.startBy) {
+      /* v83은 처음 연 날(12/6~12/7)을 시작일로 박아 두었어요 — 그 값이면 새 기준일로 옮기고,
+         그 밖의 날짜가 들어 있으면 사용자가 ⚙️에서 직접 고른 것으로 보고 그대로 둡니다. */
+      if (c.start === '2026-12-06' || c.start === '2026-12-07') { c.start = CARE_START_DEF; c.startBy = 'default'; }
+      else c.startBy = 'user';
+    }
     return c;
   }
   /* 두 날짜 사이의 날 수 (한국 날짜 기준, 서머타임 상관없이) */
@@ -3671,6 +3680,7 @@
     var c = careStore(), r = c.days[date];
     if (!r || typeof r !== 'object') r = { c: {}, memo: '' };
     if (!r.c || typeof r.c !== 'object') r.c = {};
+    if (!r.meal || typeof r.meal !== 'object') r.meal = {};
     if (typeof r.memo !== 'string') r.memo = '';
     return r;
   }
@@ -3694,11 +3704,331 @@
   /* 오늘 몇 개 했는지에 따른 한 줄 — 성취 압박 대신 몸 쪽으로 */
   function careMsg(n, no) {
     if (no > CARE_SPAN) return '21일을 다 채웠어. 기록은 그대로 두고, 다시 하고 싶으면 시작일만 바꿔.';
+    if (no < 1) return dayLabel(careStore().start) + '부터 1일차야 — 그전까지는 미온수부터 가볍게, 오늘은 아래 식단 보고 몸만 데워 둬.';
     if (n >= CARE_TOTAL) return '오늘 10개 다 채웠어. 이 정도면 충분해 — 더 잘하려고 애쓰지 않아도 돼.';
     if (n >= 7) return '거의 다 왔어. 남은 칸은 몸이 편한 만큼만.';
     if (n >= 4) return '절반을 넘었어. 지금 몸이 어떤지 한 줄만 남겨 봐.';
     if (n >= 1) return '시작했어. 하나만 해도 그날은 한 거야.';
     return '아직 비어 있어. 아침 롤온 하나부터 가볍게.';
+  }
+
+  /* ------------------------------------------------------------ 🍽️ 오늘의 추천 식단 */
+  /* 원천: work/clean_diet_21days/guide_and_recipes.md (PART 1 허용·제외 식품 / PART 2 점심 고형식 39레시피)
+     + scheduled-actions/🥗-일요일-밤-클린-장보기-리스트/notes.md (12/8~12/12 확정 메뉴).
+     리듬: 12/7~9 워밍업(고형식 3끼) → 12/10~12 준비기 3일(고형식 3끼) → 12/13~1/2 클렌즈 21일
+     (아침·저녁 액상 · 점심 고형식) → 1/3~1/7 재도입(하루 한 가지 테스트).
+     12/15(화)만 저녁 약속이 있어 점심 액상 · 저녁 고형식으로 순서를 바꿔 안내합니다.
+     저장: hotcho_clean_v1 · care.days[날짜].meal(끼니 체크) · care.days[날짜].off(다른 메뉴로 돌린 횟수) */
+  var CLP_START = '2026-12-10';           /* 준비기 1일차 */
+  var CLP_CLEANSE_FROM = '2026-12-13';    /* 클렌즈 1일차 */
+  var CLP_CLEANSE_TO = '2027-01-02';      /* 클렌즈 21일차 */
+  var CLP_REINTRO_FROM = '2027-01-03';
+  var CLP_REINTRO_TO = '2027-01-07';
+  var CLP_PARTY = '2026-12-15';           /* 저녁 약속 — 이 날만 점심 액상 · 저녁 고형식 */
+
+  function CLM(k, t, d) { return { k: k, t: t, d: d }; }   /* k: liq 액상 / sol 고형식 */
+
+  /* 클렌즈기 아침 — 액상(스무디) 7가지 */
+  var CLP_SMOOTHIE = [
+    CLM('liq', '블루베리 · 아보카도 스무디', '냉동 블루베리 한 줌 · 아보카도 반쪽 · 무가당 아몬드밀크 300ml · 호박씨 한 숟갈을 한 번에 갈아요'),
+    CLM('liq', '사과 · 시금치 그린 스무디', '사과 1개 · 시금치 한 줌 · 오이 반쪽 · 레몬즙 · 물 200ml — 껍질째 갈아도 좋아요'),
+    CLM('liq', '배 · 키위 스무디', '배 반쪽 · 키위 1개 · 무가당 아몬드밀크 250ml · 아마씨 한 숟갈'),
+    CLM('liq', '라즈베리 · 코코넛 스무디', '냉동 라즈베리 한 줌 · 무가당 코코넛밀크 250ml · 캐슈넛 10알'),
+    CLM('liq', '사과 · 당근 · 생강 스무디', '사과 1개 · 당근 반쪽 · 생강 톡 · 레몬즙 · 물 200ml'),
+    CLM('liq', '블루베리 · 오이 스무디', '냉동 블루베리 한 줌 · 오이 반쪽 · 시금치 조금 · 물 250ml'),
+    CLM('liq', '아보카도 · 키위 스무디', '아보카도 반쪽 · 키위 1개 · 시금치 한 줌 · 무가당 아몬드밀크 250ml')
+  ];
+
+  /* 클렌즈기 저녁 — 액상(수프) 8가지 */
+  var CLP_SOUP = [
+    CLM('liq', '단호박 스프', '찐 단호박 · 볶은 양파 · 물 2컵을 갈아 아몬드밀크로 농도를 맞추고 소금만'),
+    CLM('liq', '야채 스프', '양파 · 당근 · 양배추 · 브로콜리 · 애호박을 볶아 20분 끓이고 곱게 갈아요'),
+    CLM('liq', '브로콜리 · 애호박 스프', '브로콜리 한 송이와 애호박을 푹 익혀 갈고 통후추로 마무리'),
+    CLM('liq', '미역 · 무 수프', '불린 미역을 들기름에 볶아 무와 함께 20분 끓이고 국간장으로만 간해요'),
+    CLM('liq', '양배추 · 양파 스프', '양배추 4분의 1통 · 양파 2개를 약불에서 달게 볶아 물 붓고 20분'),
+    CLM('liq', '버섯 · 양파 스프', '표고 · 양송이 · 양파를 볶아 15분 끓여 갈고 소금 · 후추로'),
+    CLM('liq', '당근 · 생강 스프', '당근 2개 · 생강 조금 · 양파를 볶아 20분 끓여 갈아요'),
+    CLM('liq', '시금치 · 완두콩 스프', '시금치 한 줌과 불린 완두콩을 익혀 갈고 레몬즙 몇 방울')
+  ];
+
+  /* 점심 고형식 21접시 — 레시피북 39개 중 21일 순환 */
+  var CLP_LUNCH = [
+    CLM('sol', '닭가슴살 알배추 쌈 샐러드', '삶은 닭가슴살을 결대로 찢어 알배추 · 깻잎 · 오이 · 당근에 올리고 만능 드레싱 2큰술'),
+    CLM('sol', '연어 구이 아보카도 덮밥', '연어는 앞뒤 4분씩 속까지 익혀 현미밥 위에 — 아보카도 · 김 · 레몬즙 · 들기름 몇 방울'),
+    CLM('sol', '클린식 야채 멸치 볶음밥 & 미역국', '당근 · 양파 · 애호박 · 잔멸치를 볶아 현미 · 기장밥과 섞고 마지막에 들기름'),
+    CLM('sol', '오리 양파 · 야채 볶음 + 쌈채소', '오리 기름으로 양파 · 양배추 · 브로콜리를 볶아 소금 · 후추, 국간장 몇 방울'),
+    CLM('sol', '병아리콩 후무스 + 야채 스틱', '삶은 병아리콩 · 간 참깨 · 레몬즙 · 올리브유를 갈아 오이 · 당근 · 양배추 스틱에'),
+    CLM('sol', '나물 비빔밥 (현미)', '시금치 · 숙주 · 애호박 · 당근 나물에 국간장 · 들기름 양념장, 김 부셔서'),
+    CLM('sol', '클린식 로스트 치킨 + 방울양배추', '닭다리살을 껍질 위로 먼저 익히고 마지막에 뚜껑 열어 껍질 아래로 바삭하게'),
+    CLM('sol', '틸라피아 구이 + 구운 단호박', '에어프라이어 190도 10분 + 뒤집어 10분, 단호박은 전자레인지 5분 뒤 함께 구워요'),
+    CLM('sol', '참치 구이 + 구운 야채 · 레몬', '두께 2cm 기준 앞뒤 3~4분, 속까지 익혀서 — 날것은 쉬어요'),
+    CLM('sol', '김 · 깻잎 메밀국수', '메밀 100% 면에 국간장 · 들기름 · 레몬 양념, 김 · 깻잎 · 오이 채'),
+    CLM('sol', '아몬드 크림 메밀면 파스타', '불린 아몬드 · 아몬드밀크 · 볶은 양파마늘을 갈아 브로콜리 · 닭가슴살과 버무려요'),
+    CLM('sol', '닭 사브사브', '다시마 · 무 · 표고 육수에 알배추 · 청경채 · 버섯 · 닭고기를 익혀 레몬간장 소스로'),
+    CLM('sol', '고등어 · 연어 생선구이 + 무구이', '소금 아주 약간만 뿌려 200도 12~15분, 무 · 애호박 구이 곁들임'),
+    CLM('sol', '야채 김밥', '현미밥에 참기름 · 소금 약간, 클린식 피클 · 당근볶음 · 시금치 · 깻잎 · 아보카도'),
+    CLM('sol', '깍둑 퀴노아 샐러드', '삶은 퀴노아 · 병아리콩에 오이 · 당근 · 브로콜리 · 아보카도를 깍둑 썰어 드레싱 넉넉히'),
+    CLM('sol', '오리 수육 + 부추무침', '향채 넣은 물에 40~50분 삶아 썰고 부추 · 식초 · 들기름 무침과 쌈채소'),
+    CLM('sol', '양고기 야채 꼬치', '한입 크기 양고기를 애호박 · 양파 · 버섯과 번갈아 꽂아 200도 15분 — 양고기는 소량만'),
+    CLM('sol', '클린식 삼계탕 (야채 육수)', '현미 불려 닭과 대추 · 인삼을 1시간 푹, 간은 천일염으로만'),
+    CLM('sol', '애호박 · 당근 채소국수 볶음 + 닭가슴살', '채칼로 길게 썰어 소금에 살짝 절였다 물기 짜고 센 불에 1~2분만'),
+    CLM('sol', '씻은 김치 · 잔멸치 볶음밥 + 쌈밥', '김치는 물에 헹궈 물기 짜고 들기름에 볶아 현미밥 · 멸치와, 깻잎에 싸서'),
+    CLM('sol', '단호박 · 브로콜리 샐러드 볼 + 닭가슴살', '구운 단호박 · 데친 브로콜리 · 아보카도에 찢은 닭가슴살, 드레싱은 따로 곁들여요')
+  ];
+
+  /* 워밍업 3일 — 12/8 · 12/9는 notes.md 확정 메뉴, 12/7은 시작 전 가벼운 하루 */
+  var CLP_WARMUP = [
+    {
+      iso: '2026-12-07',
+      meals: {
+        am: CLM('sol', '따뜻한 물 한 잔 + 사과 반쪽 · 호두', '공복에 미온수부터 — 사과는 껍질째 씻어 썰고 호두는 한 줌만'),
+        noon: CLM('sol', '닭가슴살 샐러드 볼', '알배추 · 오이 · 당근 · 깻잎에 삶은 닭가슴살, 만능 드레싱 2큰술'),
+        pm: CLM('sol', '단호박 · 브로콜리 찜 + 아보카도', '단호박은 전자레인지 5분 뒤 에어프라이어 10분이면 단맛이 살아요')
+      }
+    },
+    {
+      iso: '2026-12-08',
+      meals: {
+        am: CLM('sol', '사과 반쪽 + 무가당 아몬드밀크 · 호두 한 줌', '사과는 껍질째, 아몬드밀크는 무가당으로'),
+        noon: CLM('sol', '연어 · 아보카도 현미덮밥', '연어를 앞뒤로 익혀 현미밥 위에 아보카도 · 김 · 레몬즙 · 들기름 몇 방울'),
+        pm: CLM('sol', '미역국 + 현미밥 반 공기 · 김', '미역을 들기름에 볶아 국간장으로만 간한 미역국 — 고기는 넣지 않아요')
+      }
+    },
+    {
+      iso: '2026-12-09',
+      meals: {
+        am: CLM('sol', '따뜻한 물 + 블루베리 · 무가당 아몬드밀크', '블루베리 한 줌에 아몬드밀크 250ml — 달게 익은 베리만으로 충분해요'),
+        noon: CLM('sol', '오리 양파 · 부추 볶음 + 쌈채소', '오리고기를 먼저 볶아 기름을 내고 양파 · 부추를 더해 소금 · 후추로'),
+        pm: CLM('sol', '찐 단호박 · 데친 브로콜리 + 아보카도 반쪽', '저녁은 가볍게 — 익힌 채소와 좋은 지방만')
+      }
+    }
+  ];
+
+  /* 준비기 3일 — 제거식 안에서 하루 세 끼 고형식 (notes.md 확정 메뉴) */
+  var CLP_PREP = [
+    {
+      iso: '2026-12-10',
+      meals: {
+        am: CLM('sol', '현미밥 반 공기 + 들기름 구운 김 + 시금치 나물', '시금치는 데쳐 물기 짜고 들기름 · 국간장 · 통깨로만 무쳐요'),
+        noon: CLM('sol', '닭가슴살 알배추 쌈 샐러드', '알배추에 깻잎 · 오이 · 당근 · 찢은 닭가슴살을 올리고 만능 드레싱'),
+        pm: CLM('sol', '찐 고구마 1개 + 오이 · 당근 스틱 + 병아리콩 후무스', '고구마는 껍질째 쪄서 그대로 — 아무것도 더하지 않고 먹어요')
+      }
+    },
+    {
+      iso: '2026-12-11',
+      meals: {
+        am: CLM('sol', '블루베리 · 아보카도 스무디볼', '아몬드밀크로 갈아 그릇에 담고 호박씨 · 코코넛칩을 올려요 (바쁘면 현미밥 + 미역국으로)'),
+        noon: CLM('sol', '연어 구이 아보카도 현미덮밥', '연어는 속까지 익혀서 — 김 · 레몬즙 · 들기름으로 마무리'),
+        pm: CLM('sol', '오리 · 양배추 찜 + 들기름 · 국간장 양념장', '오리 기름에 양배추가 달큰해져요 — 양념장은 국간장 · 들기름 · 통깨')
+      }
+    },
+    {
+      iso: '2026-12-12',
+      meals: {
+        am: CLM('sol', '사과 · 키위 + 호두 · 아몬드 한 줌', '잘 씹어 천천히 — 오늘 저녁은 7시 전에 마무리'),
+        noon: CLM('sol', '클린식 야채 멸치 볶음밥 & 미역국', '잔멸치가 들어간 날은 닭 · 생선을 쉬어요 — 들기름은 마지막에'),
+        pm: CLM('sol', '병아리콩 후무스 + 데친 브로콜리 · 알배추 찜', '가볍게 마무리하고 내일부터 클렌즈 1일차 — 아침은 액상으로')
+      }
+    }
+  ];
+
+  /* 재도입기 5일 — 하루에 한 가지씩만 다시 먹어 보고 몸 반응을 살펴요 */
+  var CLP_REINTRO = [
+    {
+      iso: '2027-01-03', test: '달걀',
+      meals: {
+        am: CLM('liq', '사과 · 블루베리 스무디', '클렌즈 때처럼 액상으로 하루를 열어요'),
+        noon: CLM('sol', '현미밥 + 미역국 + 삶은 달걀 1개', '오늘의 테스트는 달걀 하나 — 다른 새 재료는 넣지 않아요'),
+        pm: CLM('liq', '단호박 스프', '저녁은 여전히 가볍게, 12시간 공복은 그대로')
+      }
+    },
+    {
+      iso: '2027-01-04', test: '유제품',
+      meals: {
+        am: CLM('sol', '무가당 플레인 요거트 + 블루베리 · 호두', '오늘의 테스트는 유제품 — 설탕 든 제품은 고르지 않아요'),
+        noon: CLM('sol', '닭가슴살 샐러드 + 현미밥 반 공기', '채소를 먼저, 단백질 다음, 밥은 조금'),
+        pm: CLM('liq', '야채 스프', '속이 편한지 저녁에 한 줄 남겨 봐요')
+      }
+    },
+    {
+      iso: '2027-01-05', test: '귀리',
+      meals: {
+        am: CLM('sol', '귀리 오트밀 죽 + 사과', '오늘의 테스트는 귀리 — 물이나 아몬드밀크로 묽게 끓여요'),
+        noon: CLM('sol', '생선구이 + 현미밥 + 나물', '익힌 생선과 데친 나물로 담백하게'),
+        pm: CLM('liq', '단호박 스프', '복부 팽만 · 피부 · 수면을 살펴보는 날')
+      }
+    },
+    {
+      iso: '2027-01-06', test: '두부',
+      meals: {
+        am: CLM('liq', '블루베리 · 아보카도 스무디', '액상으로 시작해 위를 편하게'),
+        noon: CLM('sol', '두부구이 + 나물 + 현미밥', '오늘의 테스트는 두부 — 한 끼에 한 가지만 새로'),
+        pm: CLM('liq', '야채 스프', '내일 마지막 테스트, 모레는 출국이에요')
+      }
+    },
+    {
+      iso: '2027-01-07', test: '카페인',
+      meals: {
+        am: CLM('sol', '커피 한 잔 + 사과 · 아몬드', '오늘의 테스트는 카페인 — 한 잔만, 두근거리면 저녁에 적어 둬요'),
+        noon: CLM('sol', '나물 비빔밥 (현미)', '국간장 · 들기름 양념장으로 가볍게'),
+        pm: CLM('liq', '야채 스프', '내일 아침 출국 — 짐은 오늘 밤에 싸 두기')
+      }
+    }
+  ];
+
+  /* 목록에서 날짜 찾기 — 없으면 -1 */
+  function clpIdx(list, iso) {
+    for (var i = 0; i < list.length; i++) if (list[i].iso === iso) return i;
+    return -1;
+  }
+  /* 🔄 다른 메뉴로 돌린 횟수 (날짜별) */
+  function clpOffset(iso) {
+    var r = careStore().days[iso];
+    return (r && r.off) ? (r.off | 0) : 0;
+  }
+
+  /* 그날의 단계·메뉴 — off 만큼 같은 단계 안에서 돌려서 돌려줍니다 */
+  function clpPlan(iso, off) {
+    var i, j, d, no, party, pick;
+    if (typeof off !== 'number') off = clpOffset(iso);
+
+    /* ⓐ 워밍업 (12/7 ~ 12/9) — 고형식 3끼 */
+    i = clpIdx(CLP_WARMUP, iso);
+    if (i >= 0) {
+      j = (i + off) % CLP_WARMUP.length;
+      d = CLP_WARMUP[j];
+      return {
+        key: 'warm', label: (j === 0 ? '시작 전 · 가볍게' : '워밍업 ' + j + '일'),
+        lead: '아직 클렌즈 전 — 하루 세 끼 고형식으로 몸을 데우는 구간이에요.',
+        meals: d.meals, swap: CLP_WARMUP.length > 1, pos: j + 1, tot: CLP_WARMUP.length,
+        alt: off ? dayLabel(d.iso) + ' 메뉴로 바꿨어요' : ''
+      };
+    }
+    /* ⓑ 준비기 3일 (12/10 ~ 12/12) — 고형식 3끼 */
+    i = clpIdx(CLP_PREP, iso);
+    if (i >= 0) {
+      j = (i + off) % CLP_PREP.length;
+      d = CLP_PREP[j];
+      return {
+        key: 'prep', label: '준비기 ' + (j + 1) + '일차 (3일 중)',
+        lead: '제거식 안에서 하루 세 끼 고형식 — 클렌즈를 맞을 몸 만들기.',
+        meals: d.meals, swap: CLP_PREP.length > 1, pos: j + 1, tot: CLP_PREP.length,
+        alt: off ? '준비기 ' + (j + 1) + '일차 메뉴로 바꿨어요' : ''
+      };
+    }
+    /* ⓒ 클렌즈 21일 (12/13 ~ 1/2) — 아침 액상 · 점심 고형식 · 저녁 액상 */
+    if (iso >= CLP_CLEANSE_FROM && iso <= CLP_CLEANSE_TO) {
+      no = careDiff(CLP_CLEANSE_FROM, iso) + 1;
+      party = (iso === CLP_PARTY);
+      pick = (no - 1 + off);
+      var am = CLP_SMOOTHIE[pick % CLP_SMOOTHIE.length];
+      var noon = party ? CLP_SMOOTHIE[(pick + 1) % CLP_SMOOTHIE.length] : CLP_LUNCH[pick % CLP_LUNCH.length];
+      var pm = party
+        ? CLM('sol', '저녁 약속 — 구이 · 채소 위주로 고르기', '술과 밀가루 · 단 양념은 빼고, 고기 구이와 채소 · 쌈 위주로. 밥은 조금만, 마무리는 물이나 무가당 탄산수')
+        : CLP_SOUP[pick % CLP_SOUP.length];
+      return {
+        key: 'cleanse', label: '클렌즈 ' + no + '일차 (21일 중)',
+        lead: party
+          ? '오늘만 순서를 바꿔요 — 점심 액상 · 저녁 고형식(약속). 저녁은 12시간 공복 계산에 넣어 두세요.'
+          : '아침 · 저녁은 액상 한 잔, 점심은 고형식 한 접시(채소 80%). 저녁을 마치면 12시간 공복.',
+        meals: { am: am, noon: noon, pm: pm }, swap: true, pos: ((pick % CLP_LUNCH.length) + 1), tot: CLP_LUNCH.length,
+        alt: off ? '점심 ' + (((pick % CLP_LUNCH.length)) + 1) + '번 레시피로 돌렸어요' : '', party: party
+      };
+    }
+    /* ⓓ 재도입기 (1/3 ~ 1/7) — 하루 한 가지 테스트 */
+    i = clpIdx(CLP_REINTRO, iso);
+    if (i >= 0) {
+      d = CLP_REINTRO[i];
+      return {
+        key: 'reintro', label: '재도입 ' + (i + 1) + '일차 · 오늘의 테스트: ' + d.test,
+        lead: '쉬었던 재료를 하루에 하나씩만 — 속 쓰림 · 팽만 · 피부 · 수면을 저녁에 한 줄로 남겨요.',
+        meals: d.meals, swap: false, pos: i + 1, tot: CLP_REINTRO.length, alt: ''
+      };
+    }
+    /* ⓔ 그 밖 — 시작 전이거나 재도입까지 끝난 날 */
+    if (iso > CLP_REINTRO_TO) {
+      return { key: 'done', label: '클린 여정 마침', lead: '준비 3일 · 클렌즈 21일 · 재도입까지 다 지났어. 기록은 그대로 두고 몸에 맞는 재료로 골라 먹으면 돼.', meals: null, swap: false, alt: '' };
+    }
+    return { key: 'pre', label: '시작 전', lead: '12/10(목) 준비기 1일차부터 시작 — 그전까지는 가볍게.', meals: CLP_WARMUP[0].meals, swap: false, alt: '' };
+  }
+
+  function clpRowHTML(k, it, on) {
+    var em = k === 'am' ? '🌅 아침' : (k === 'noon' ? '☀️ 점심' : '🌙 저녁');
+    return '<label class="hc-meal-row' + (on ? ' done' : '') + '">' +
+      '<input type="checkbox" data-meal-chk="' + k + '"' + (on ? ' checked' : '') + '>' +
+      '<span class="hc-meal-t"><b>' + em + ' <em class="' + (it.k === 'liq' ? 'liq' : 'sol') + '">' +
+      (it.k === 'liq' ? '액상' : '고형식') + '</em></b>' +
+      '<span class="hc-meal-n">' + esc(it.t) + '</span>' +
+      '<span class="hc-meal-d">' + esc(it.d) + '</span></span></label>';
+  }
+
+  function clpNextHTML(iso) {
+    var nx = dayAdd(iso, 1), p = clpPlan(nx, 0), h = '';
+    if (!p.meals) return '<p class="hc-note">' + esc(p.lead) + '</p>';
+    h += '<p class="hc-meal-next-h">' + esc(dayLabel(nx)) + ' · ' + esc(p.label) + '</p>';
+    var ks = ['am', 'noon', 'pm'];
+    for (var i = 0; i < ks.length; i++) {
+      var it = p.meals[ks[i]];
+      if (!it) continue;
+      h += '<div class="hc-meal-nrow"><b>' + (ks[i] === 'am' ? '아침' : ks[i] === 'noon' ? '점심' : '저녁') + '</b>' +
+        '<span>' + esc(it.t) + '</span></div>';
+    }
+    return h;
+  }
+
+  /* 카드 한 장 — 오늘 무엇을 먹는지 맨 위에서 끝내기 */
+  function mealHTML(iso) {
+    var p = clpPlan(iso), rec = careRec(iso), n = 0, k, ks = ['am', 'noon', 'pm'], h = '';
+    for (k = 0; k < ks.length; k++) if (rec.meal[ks[k]]) n++;
+    h += '<section class="hc-card hc-meal">' +
+      '<div class="hc-card-head"><h3>🍽️ 오늘의 추천 식단</h3><span class="hc-tiny" id="hcMealCnt">' + n + '/3</span></div>' +
+      '<p class="hc-meal-top"><b>' + esc(p.label) + '</b><span>' + esc(dayLabel(iso)) + (iso === kstToday() ? ' · 오늘' : '') + '</span></p>' +
+      '<p class="hc-meal-lead">' + esc(p.lead) + '</p>';
+    if (!p.meals) { h += '</section>'; return h; }
+    for (k = 0; k < ks.length; k++) h += clpRowHTML(ks[k], p.meals[ks[k]], !!rec.meal[ks[k]]);
+    h += '<div class="hc-meal-foot">' +
+      (p.swap ? '<button type="button" class="hc-btn ghost sm" data-act="meal-swap">🔄 다른 메뉴</button>' : '') +
+      '<button type="button" class="hc-btn ghost sm" data-act="meal-tom">' + (mealNextOpen ? '내일 식단 접기' : '내일 식단 미리보기') + '</button>' +
+      (p.swap && p.tot ? '<span class="hc-meal-pos">' + p.pos + '/' + p.tot + '</span>' : '') +
+      '</div>';
+    if (p.alt) h += '<p class="hc-meal-alt">' + esc(p.alt) + '</p>';
+    if (mealNextOpen) h += '<div class="hc-meal-next" id="hcMealNext">' + clpNextHTML(iso) + '</div>';
+    h += '<p class="hc-note">설탕 · 시판 소스 · 밀 · 유제품 · 가지과 · 갑각류는 빼고, 간은 국간장 · 천일염 · 들기름으로. 성분표는 한 번씩 확인해요.</p>' +
+      '</section>';
+    return h;
+  }
+
+  function renderMeal() {
+    var wrap = $('hcMealWrap');
+    if (wrap) wrap.innerHTML = mealHTML(kstToday());
+  }
+
+  /* 끼니 체크 — 날짜별로 이 폰에 저장 */
+  function careMealToggle(key, on) {
+    if (key !== 'am' && key !== 'noon' && key !== 'pm') return;
+    var today = kstToday(), rec = careRec(today), c = careStore(), n = 0, ks = ['am', 'noon', 'pm'];
+    rec.meal[key] = !!on;
+    c.days[today] = rec;
+    cleanSave();
+    renderMeal();
+    for (var i = 0; i < ks.length; i++) if (rec.meal[ks[i]]) n++;
+    if (n >= 3) toast('오늘 세 끼 다 챙겼어 🍽️ 이 정도면 충분해');
+  }
+
+  /* 🔄 다른 메뉴 — 같은 단계 안에서 한 칸 돌리기 */
+  function careMealSwap() {
+    var today = kstToday(), c = careStore(), rec = careRec(today);
+    rec.off = ((rec.off | 0) + 1) % 60;
+    c.days[today] = rec;
+    cleanSave();
+    renderMeal();
+    toast('다른 메뉴로 돌렸어 🔄 마음에 들면 그대로, 아니면 한 번 더');
+  }
+
+  var mealNextOpen = false;
+  function careMealNext() {
+    mealNextOpen = !mealNextOpen;
+    renderMeal();
   }
 
   /* 21칸 도장판 — 7칸씩 세 줄(3주) */
@@ -3729,6 +4059,9 @@
   function careHTML() {
     var st = careStore();
     var h = '';
+
+    /* ⓪ 🍽️ 오늘의 추천 식단 — 앱을 열자마자 오늘 뭘 먹는지 (2026-12-07 초희 요청) */
+    h += '<div id="hcMealWrap">' + mealHTML(kstToday()) + '</div>';
 
     /* ① 오늘 · 21일 진행률 · 도장판 */
     h += '<section class="hc-card hc-care-hero">' +
@@ -3802,9 +4135,11 @@
     var today = kstToday(), rec = careRec(today), n = careCount(today), no = careDayNo();
     var grid = $('hcCareGrid');
     if (grid) grid.innerHTML = careGridHTML();
+    renderMeal();
     var day = $('hcCareDay');
     if (day) {
-      day.innerHTML = no < 1 ? 'Day <b>0</b> / ' + CARE_SPAN + ' · 아직 시작 전'
+      day.innerHTML = no < 1
+        ? '<b>' + esc(dayLabel(careStore().start)) + '</b> 시작 · D-' + (1 - no)
         : (no > CARE_SPAN ? 'Day <b>' + CARE_SPAN + '</b> / ' + CARE_SPAN + ' · 완주 🎉'
           : 'Day <b>' + no + '</b> / ' + CARE_SPAN);
     }
@@ -3864,8 +4199,9 @@
     var val = String(v || '').trim();
     if (!/^\d{4}-\d{2}-\d{2}$/.test(val)) return;
     var c = careStore();
-    if (c.start === val) return;
+    if (c.start === val && c.startBy === 'user') return;
     c.start = val;
+    c.startBy = 'user';
     cleanSave();
     renderCare();
     toast('시작일을 ' + dayLabel(val) + '(으)로 바꿨어 — 체크한 기록은 그대로야');
@@ -4479,6 +4815,8 @@
       }
       if (act === 'cl-fast-clear') { clSaveDinner(''); var di = $('hcClDinner'); if (di) di.value = ''; return; }
       if (act === 'care-memo') { careMemoSave(false); return; }
+      if (act === 'meal-swap') { careMealSwap(); return; }
+      if (act === 'meal-tom') { careMealNext(); return; }
       if (act === 'gr-sync') {
         SB_READY = true; grPulled = true;
         grBadge(); grFlush(); grPull();
@@ -4523,6 +4861,9 @@
     /* 🌿 21일 케어 일지 — 롤온·몸·루틴 체크 */
     var cc = cb.getAttribute && cb.getAttribute('data-care-chk');
     if (cc) { careToggle(cc, cb.checked); return; }
+    /* 🍽️ 오늘의 추천 식단 — 끼니 체크 */
+    var mc = cb.getAttribute && cb.getAttribute('data-meal-chk');
+    if (mc) { careMealToggle(mc, cb.checked); return; }
     var ck = cb.getAttribute && cb.getAttribute('data-check');
     if (ck) {
       var today = kstToday();
