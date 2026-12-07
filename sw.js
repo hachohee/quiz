@@ -262,8 +262,12 @@
         · 12시간 공복 도우미 — 저녁 완료 시각을 넣으면 다음 날 첫 끼 가능 시각 계산(이 폰 저장)
         · 06장 데일리 체크리스트 6가지(날짜별 저장) · 3단계 로드맵 · 허용/제외 식품·안심 양념 상자 요약
         (index.html ?v=81 · APP_VER v81 · hotcho_modes.js·css?v=81)
+   v82: 📚 Day 27 (2026-12-07 월) 새 단어 15개 + Part 5 2문제 + 상식 '네트워크 효과' 반영.
+        · abide offset reinforce consult deteriorate / initiative reputation retention workload counterpart / tangible subsequent mutual / readily notably
+        · STAGE_DEFS.words 에 {n:21, Day 27} 카드 추가 · BTS 육성·mp3 는 v70 그대로(오디오 변경 없음)
+        (index.html ?v=82 · APP_VER v82 · hotcho_modes.js·css?v=82)
  */
-const CACHE = 'toeic-bts-v81';
+const CACHE = 'toeic-bts-v82';
 const SHELL = [
   './',
   './index.html',
