@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 06:09",
+ "updated": "2026-12-08 06:10",
  "window_days": 10,
  "keywords": [
   "교육",
@@ -838,11 +838,11 @@
    "time": "04:30"
   },
   {
-   "id": "5199e4f2ebf7",
+   "id": "8c5d006ba39c",
    "kind": "nation",
    "source": "조선일보",
-   "title": "무게 초과 수하물 ‘overweight’와 ‘excess’의 차이는",
-   "url": "https://www.chosun.com/premium/2026/12/08/S4K7OEK3LFED7CDTNVTEDBRC7U/",
+   "title": "[굿모닝 멤버십] 온라인 매출 20%가 AI 비서… 아마존은 왜 거부할까",
+   "url": "https://www.chosun.com/national/2026/12/08/HNG7ABQLNNHW3PLB7BQVM6FQRI/",
    "date": "2026-12-08",
    "org": "조선일보",
    "field": "",
@@ -852,11 +852,11 @@
    "time": "03:00"
   },
   {
-   "id": "8c5d006ba39c",
+   "id": "5199e4f2ebf7",
    "kind": "nation",
    "source": "조선일보",
-   "title": "[굿모닝 멤버십] 온라인 매출 20%가 AI 비서… 아마존은 왜 거부할까",
-   "url": "https://www.chosun.com/national/2026/12/08/HNG7ABQLNNHW3PLB7BQVM6FQRI/",
+   "title": "무게 초과 수하물 ‘overweight’와 ‘excess’의 차이는",
+   "url": "https://www.chosun.com/premium/2026/12/08/S4K7OEK3LFED7CDTNVTEDBRC7U/",
    "date": "2026-12-08",
    "org": "조선일보",
    "field": "",
@@ -1034,20 +1034,6 @@
    "time": "00:40"
   },
   {
-   "id": "e475d20f9ada",
-   "kind": "nation",
-   "source": "조선일보",
-   "title": "랭킹은 숫자일 뿐… “누구든 이길 수 있다”",
-   "url": "https://www.chosun.com/national/national_general/2026/12/08/SQPWUYFOHVC3HIKDLLZKQG6EWE/",
-   "date": "2026-12-08",
-   "org": "조선일보",
-   "field": "",
-   "status": "",
-   "summary": "",
-   "tags": [],
-   "time": "00:40"
-  },
-  {
    "id": "8d635114e7d9",
    "kind": "nation",
    "source": "조선일보",
@@ -1067,6 +1053,20 @@
    "source": "조선일보",
    "title": "[신문은 선생님] [재미있는 과학] 사람 목소리 똑 닮은 AI 노래… 자신만의 ‘지문’ 남긴대요",
    "url": "https://www.chosun.com/national/nie/2026/12/08/XVBQ2J4RONGPXJQZOZY4QNDD5Y/",
+   "date": "2026-12-08",
+   "org": "조선일보",
+   "field": "",
+   "status": "",
+   "summary": "",
+   "tags": [],
+   "time": "00:40"
+  },
+  {
+   "id": "e475d20f9ada",
+   "kind": "nation",
+   "source": "조선일보",
+   "title": "랭킹은 숫자일 뿐… “누구든 이길 수 있다”",
+   "url": "https://www.chosun.com/national/national_general/2026/12/08/SQPWUYFOHVC3HIKDLLZKQG6EWE/",
    "date": "2026-12-08",
    "org": "조선일보",
    "field": "",
