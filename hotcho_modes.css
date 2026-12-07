@@ -846,7 +846,8 @@ body.radio-on.radio-open #hcShared { padding-bottom: calc(var(--rph, 206px) + 16
 }
 .hc-care-st b { font-size: 11px; font-weight: 800; color: #cfc6f0; line-height: 1; }
 .hc-care-st i { font-style: normal; font-size: 9px; font-weight: 800; color: #9f94c8; line-height: 1; min-height: 9px; }
-.hc-care-st.future { opacity: .42; }
+.hc-care-st.future { opacity: .55; }
+.hc-care-st.future b { color: #b9afe0; }
 .hc-care-st.part { background: rgba(252, 211, 77, .13); border-color: rgba(252, 211, 77, .36); }
 .hc-care-st.part b { color: #fcd34d; }
 .hc-care-st.part i { color: #fcd34d; }
