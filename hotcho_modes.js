@@ -3901,7 +3901,7 @@
         key: 'warm', label: (j === 0 ? '시작 전 · 가볍게' : '워밍업 ' + j + '일'),
         lead: '아직 클렌즈 전 — 하루 세 끼 고형식으로 몸을 데우는 구간이에요.',
         meals: d.meals, swap: CLP_WARMUP.length > 1, pos: j + 1, tot: CLP_WARMUP.length, posLabel: '메뉴 ' + (j + 1) + '/' + CLP_WARMUP.length,
-        alt: off ? dayLabel(d.iso) + ' 메뉴로 바꿨어요' : ''
+        alt: off ? dayLabel(d.iso) + ' 안으로 돌렸어요' : ''
       };
     }
     /* ⓑ 준비기 3일 (12/10 ~ 12/12) — 고형식 3끼 */
@@ -3913,7 +3913,7 @@
         key: 'prep', label: '준비기 ' + (j + 1) + '일차 (3일 중)',
         lead: '제거식 안에서 하루 세 끼 고형식 — 클렌즈를 맞을 몸 만들기.',
         meals: d.meals, swap: CLP_PREP.length > 1, pos: j + 1, tot: CLP_PREP.length, posLabel: '메뉴 ' + (j + 1) + '/' + CLP_PREP.length,
-        alt: off ? '준비기 ' + (j + 1) + '일차 메뉴로 바꿨어요' : ''
+        alt: off ? '준비기 ' + (j + 1) + '일차 안으로 돌렸어요' : ''
       };
     }
     /* ⓒ 클렌즈 21일 (12/13 ~ 1/2) — 아침 액상 · 점심 고형식 · 저녁 액상 */
