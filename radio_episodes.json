@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T07:34:45+09:00",
- "updatedLabel": "12/8 07:34",
+ "updated": "2026-12-08T13:04:42+09:00",
+ "updatedLabel": "12/8 13:04",
  "perProgram": 8,
  "programs": [
   {
@@ -395,6 +395,46 @@
    "rss": "https://minicast.imbc.com/PodCast/pod.aspx?code=1000674100000100000",
    "episodes": [
     {
+     "title": "12/8(화) [안보어때] 전작권 전환 병렬형이 뭐길래? (노규덕 한라대 교수, 조용근 한국군사문제연구원 군사전략연구실장)",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261208_11.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261208_11.mp3",
+     "dateISO": "2026-12-08T08:30:00+09:00",
+     "dateLabel": "12/8(화) 08:30",
+     "dateShort": "12/8(화)",
+     "durationSec": 1600,
+     "durationLabel": "26분 40초"
+    },
+    {
+     "title": "12/8(화) 3부 정청래, 깃발을 내려라! (이광희 더불어민주당 의원) | AI?양자 공포, 비트코인 시대 끝나나 (김승주 고려대 정보보호대학원 교수)",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_3/LOOK_20261208_3.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_3/LOOK_20261208_3.mp3",
+     "dateISO": "2026-12-08T08:00:00+09:00",
+     "dateLabel": "12/8(화) 08:00",
+     "dateShort": "12/8(화)",
+     "durationSec": 1440,
+     "durationLabel": "24분 00초"
+    },
+    {
+     "title": "12/8(화) 2부 [레드캠프] 한동훈, 내년 전당대회 노린다? (박정하 국민의힘 의원) | [6분집중] 중학생에게 뚫린 지하철 기관실 (유승민 작가)",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_2/LOOK_20261208_2.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_2/LOOK_20261208_2.mp3",
+     "dateISO": "2026-12-08T07:30:00+09:00",
+     "dateLabel": "12/8(화) 07:30",
+     "dateShort": "12/8(화)",
+     "durationSec": 1336,
+     "durationLabel": "22분 16초"
+    },
+    {
+     "title": "12/8(화) 1부 [JB TIMES] 한준호 “국민께 실망감 안겨드려 죄송…경솔한 발언 사과” | 李대통령·김민석·정청래, 80분간 3자 회동 | 올해의 사자성어 '무치지치' | 배터리 세계 3위 LG엔솔, 초유의 글로벌 셧다운 | 최은옥 \"학교 출입 관리·보안 체계 강화\"(더 막내작가)",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261208_1.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261208_1.mp3",
+     "dateISO": "2026-12-08T07:05:00+09:00",
+     "dateLabel": "12/8(화) 07:05",
+     "dateShort": "12/8(화)",
+     "durationSec": 1242,
+     "durationLabel": "20분 42초"
+    },
+    {
      "title": "12/7(월) [사회어때] 흉악해지는 스토킹 범죄 이유가 뭘까? (오찬호 작가, MC장원)",
      "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261207_11.mp3",
      "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261207_11.mp3",
@@ -433,46 +473,6 @@
      "dateShort": "12/7(월)",
      "durationSec": 1241,
      "durationLabel": "20분 41초"
-    },
-    {
-     "title": "12/06(일) 인문학으로 읽는 세계 인.문.계. | 역사 속 선동가들 - 호레이쇼 보텀리",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261206.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261206.mp3",
-     "dateISO": "2026-12-06T07:05:00+09:00",
-     "dateLabel": "12/6(일) 07:05",
-     "dateShort": "12/6(일)",
-     "durationSec": 2625,
-     "durationLabel": "43분 45초"
-    },
-    {
-     "title": "12/05(토) [GB TIMES] 중국인 유학생 범죄와 일본 내 반중 정서 | 세계는 AI 부작용에 어떻게 대응하고 있나 (김영미, 송현서, 장휘)",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261205.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261205.mp3",
-     "dateISO": "2026-12-05T07:05:00+09:00",
-     "dateLabel": "12/5(토) 07:05",
-     "dateShort": "12/5(토)",
-     "durationSec": 2616,
-     "durationLabel": "43분 36초"
-    },
-    {
-     "title": "12/4(금) [언론어때] '법관들 탄핵 반대' 보도에서 언론이 놓친 것들 (구교형 경향TV 기자, 노지민 미디어오늘 기자)",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261204_11.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261204_11.mp3",
-     "dateISO": "2026-12-04T08:30:00+09:00",
-     "dateLabel": "12/4(금) 08:30",
-     "dateShort": "12/4(금)",
-     "durationSec": 1950,
-     "durationLabel": "32분 30초"
-    },
-    {
-     "title": "12/4(금) 3부 일상에 스며든 극단주의의 위협 (신진욱 교수)",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_3/LOOK_20261204_3.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_3/LOOK_20261204_3.mp3",
-     "dateISO": "2026-12-04T08:00:00+09:00",
-     "dateLabel": "12/4(금) 08:00",
-     "dateShort": "12/4(금)",
-     "durationSec": 1430,
-     "durationLabel": "23분 50초"
     }
    ],
    "ok": true,
@@ -489,6 +489,56 @@
    "desc": "아침 7시 30분, 뉴스 뒤 이야기",
    "rss": "https://www.omnycontent.com/d/playlist/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/b28168e2-c100-4ce4-92b3-af56000e0f7a/podcast.rss",
    "episodes": [
+    {
+     "title": "[2026/12/08] [뉴스쇼 방송 전체듣기]",
+     "guid": "7ec327ac-12e9-489f-bb5a-b51a00258dd5",
+     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/7ec327ac-12e9-489f-bb5a-b51a00258dd5/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
+     "dateISO": "2026-12-08T11:29:45+09:00",
+     "dateLabel": "12/8(화) 11:29",
+     "dateShort": "12/8(화)",
+     "durationSec": 6926,
+     "durationLabel": "1시간 55분"
+    },
+    {
+     "title": "[2026/12/08] 서지현 전 검사 \"관계성범죄 가해자, 전자발찌도 못 채웁니다\" | 서지현 더불어민주당 관계성범죄특위 공동위원장",
+     "guid": "46ef914b-a32d-4729-a0c4-b51a000acf7b",
+     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/46ef914b-a32d-4729-a0c4-b51a000acf7b/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
+     "dateISO": "2026-12-08T10:42:46+09:00",
+     "dateLabel": "12/8(화) 10:42",
+     "dateShort": "12/8(화)",
+     "durationSec": 2096,
+     "durationLabel": "34분 56초"
+    },
+    {
+     "title": "[2026/12/08] [고란과 허준영의 금융치료] 테슬라 스페이스X 합병 결렬! 머스크의 꿈은 왜 무산됐나? | 고란 경제전문기자, 허준영 서강대 경제학부 교수",
+     "guid": "d2f24c38-6e11-4ee7-af69-b51a000acf83",
+     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/d2f24c38-6e11-4ee7-af69-b51a000acf83/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
+     "dateISO": "2026-12-08T10:22:10+09:00",
+     "dateLabel": "12/8(화) 10:22",
+     "dateShort": "12/8(화)",
+     "durationSec": 1654,
+     "durationLabel": "27분 34초"
+    },
+    {
+     "title": "[2026/12/08] [뉴스 연구소 1부] \"한준호 영원히 속일줄 알았나?\" 서용주와 한판 붙은 정광재! | 서용주 정광재 김준일 조태임",
+     "guid": "bc715220-b419-46b9-9518-b5190181d0e6",
+     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/bc715220-b419-46b9-9518-b5190181d0e6/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
+     "dateISO": "2026-12-08T09:03:02+09:00",
+     "dateLabel": "12/8(화) 09:03",
+     "dateShort": "12/8(화)",
+     "durationSec": 1761,
+     "durationLabel": "29분 21초"
+    },
+    {
+     "title": "[2026/12/08] [뉴스 연구소 2부] \"저런 항의는 처음 봤어요!\" 김준일도 황당한 정청래 뒤끝! | 서용주 정광재 김준일 조태임",
+     "guid": "36b73420-fd60-41e5-9073-b5190181d0e3",
+     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/36b73420-fd60-41e5-9073-b5190181d0e3/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
+     "dateISO": "2026-12-08T08:33:07+09:00",
+     "dateLabel": "12/8(화) 08:33",
+     "dateShort": "12/8(화)",
+     "durationSec": 1314,
+     "durationLabel": "21분 54초"
+    },
     {
      "title": "[2026/12/07] [뉴스쇼 방송 전체듣기]",
      "guid": "05b0dad2-b304-487f-8814-b519000a5181",
@@ -518,56 +568,6 @@
      "dateShort": "12/7(월)",
      "durationSec": 1398,
      "durationLabel": "23분 18초"
-    },
-    {
-     "title": "[2026/12/07] [뉴스 연구소 1부] “한준호 논란, 학력이 끝일까?” 청문회 돌파에 회의적인 박원석 | 박원석 윤희석 김준일 조태임",
-     "guid": "6707f43e-ca25-4860-b341-b51900060652",
-     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/6707f43e-ca25-4860-b341-b51900060652/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
-     "dateISO": "2026-12-07T10:17:44+09:00",
-     "dateLabel": "12/7(월) 10:17",
-     "dateShort": "12/7(월)",
-     "durationSec": 1815,
-     "durationLabel": "30분 15초"
-    },
-    {
-     "title": "[2026/12/07] [뉴스 연구소 2부] “李 대통령 뜻 따르지 않겠다는 것” 정청래 회견 분석한 박원석 | 박원석 윤희석 김준일 조태임",
-     "guid": "e2d63c53-5a1e-4461-ad8b-b51900060652",
-     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/e2d63c53-5a1e-4461-ad8b-b51900060652/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
-     "dateISO": "2026-12-07T09:25:24+09:00",
-     "dateLabel": "12/7(월) 09:25",
-     "dateShort": "12/7(월)",
-     "durationSec": 1270,
-     "durationLabel": "21분 10초"
-    },
-    {
-     "title": "[2026/12/04] [뉴스쇼 방송 전체듣기]",
-     "guid": "1314c4bd-5c19-46d8-9e61-b51600285349",
-     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/1314c4bd-5c19-46d8-9e61-b51600285349/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
-     "dateISO": "2026-12-04T11:37:07+09:00",
-     "dateLabel": "12/4(금) 11:37",
-     "dateShort": "12/4(금)",
-     "durationSec": 7460,
-     "durationLabel": "2시간 04분"
-    },
-    {
-     "title": "[2026/12/04] '문무'가 숨긴 삼국 찐역사 \"연개소문은 진짜 미친X일까?\" | 안정준 서울시립대 국사학과 교수",
-     "guid": "2d9026e6-8033-4270-b807-b516001285ee",
-     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/2d9026e6-8033-4270-b807-b516001285ee/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
-     "dateISO": "2026-12-04T11:27:22+09:00",
-     "dateLabel": "12/4(금) 11:27",
-     "dateShort": "12/4(금)",
-     "durationSec": 2784,
-     "durationLabel": "46분 24초"
-    },
-    {
-     "title": "[2026/12/04] [뉴스 연구소] 김민석 옆자리 거부한 정청래? '투항 거부 신호' 분석한 김준일 | 김준일 평론가, 박순봉 경향신문 기자",
-     "guid": "1b2a2804-96da-4604-be55-b5150180b17b",
-     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/1b2a2804-96da-4604-be55-b5150180b17b/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
-     "dateISO": "2026-12-04T10:08:07+09:00",
-     "dateLabel": "12/4(금) 10:08",
-     "dateShort": "12/4(금)",
-     "durationSec": 1751,
-     "durationLabel": "29분 11초"
     }
    ],
    "ok": true,
