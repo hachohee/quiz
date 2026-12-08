@@ -280,8 +280,13 @@
         · 12/15만 점심 액상 · 저녁 고형식(약속)으로 순서 바꿔 안내
         · 끼니별 체크(날짜별 저장) · 🔄 다른 메뉴 · 내일 식단 미리보기 (모두 hotcho_clean_v1 · 백업 포함)
         (index.html ?v=84 · APP_VER v84 · hotcho_modes.js·css?v=84)
+   v85: 📚 Day 28 (2026-12-08 화) 새 단어 15개 + Part 5 1문제 + 상식 '깨진 유리창 이론' 반영.
+        · alleviate fluctuate deprive exempt deploy / morale alliance controversy recession credentials / vulnerable preliminary transparent / increasingly respectively
+        · 화요일은 가볍게 Part 5 1문제(plans to + deploy) · STAGE_DEFS.words 에 {n:22, Day 28} 카드 추가
+        · BTS 육성·mp3 는 v70 그대로(오디오 변경 없음)
+        (index.html ?v=85 · APP_VER v85 · hotcho_modes.js·css?v=85)
  */
-const CACHE = 'toeic-bts-v84';
+const CACHE = 'toeic-bts-v85';
 const SHELL = [
   './',
   './index.html',
