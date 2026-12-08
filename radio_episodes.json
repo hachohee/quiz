@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T13:04:42+09:00",
- "updatedLabel": "12/8 13:04",
+ "updated": "2026-12-09T06:10:40+09:00",
+ "updatedLabel": "12/9 06:10",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,26 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "AOC Sets Her Sights on the Senate",
+     "guid": "a9a4a544-b04d-11f0-b754-b7fecb0c22da",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY5536284173.mp3",
+     "dateISO": "2026-12-09T01:44:00+09:00",
+     "dateLabel": "12/9(수) 01:44",
+     "dateShort": "12/9(수)",
+     "durationSec": 519,
+     "durationLabel": "8분 39초"
+    },
+    {
+     "title": "President Calls For Retribution in Fatal Subway Attack",
+     "guid": "045f5cb8-b04e-11f0-adaa-c7ee9af6485b",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7489362674.mp3",
+     "dateISO": "2026-12-08T22:06:00+09:00",
+     "dateLabel": "12/8(화) 22:06",
+     "dateShort": "12/8(화)",
+     "durationSec": 577,
+     "durationLabel": "9분 37초"
+    },
     {
      "title": "Musk’s Mega-Merger Talks Fall Through",
      "guid": "5d56c8a2-b04d-11f0-a7a7-d368d3494ea3",
@@ -73,26 +93,6 @@
      "dateShort": "12/5(토)",
      "durationSec": 1065,
      "durationLabel": "17분 45초"
-    },
-    {
-     "title": "The US Lost 6,000 Jobs in November. What Happened?",
-     "guid": "a88e6a32-b04d-11f0-b754-b7a1a78b6b2c",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY6003992776.mp3",
-     "dateISO": "2026-12-05T02:07:00+09:00",
-     "dateLabel": "12/5(토) 02:07",
-     "dateShort": "12/5(토)",
-     "durationSec": 469,
-     "durationLabel": "7분 49초"
-    },
-    {
-     "title": "CNN Visits Site of Deadly Missile Strike on Iranian School",
-     "guid": "034e4e1a-b04e-11f0-adaa-9b6ca19e2137",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7130606724.mp3",
-     "dateISO": "2026-12-04T21:10:00+09:00",
-     "dateLabel": "12/4(금) 21:10",
-     "dateShort": "12/4(금)",
-     "durationSec": 559,
-     "durationLabel": "9분 19초"
     }
    ],
    "ok": true,
@@ -109,6 +109,26 @@
    "desc": "하루 두 번, 세계 뉴스를 깊이 있게 (보통 25~30분)",
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
+    {
+     "title": "Germany gets first far-right state premier since WW2",
+     "guid": "urn:bbc:podcast:p0ps52pp",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0ps4xnt.mp3",
+     "dateISO": "2026-12-09T01:30:00+09:00",
+     "dateLabel": "12/9(수) 01:30",
+     "dateShort": "12/9(수)",
+     "durationSec": 1550,
+     "durationLabel": "25분 50초"
+    },
+    {
+     "title": "NASA publishes 'magical' first images from new telescope",
+     "guid": "urn:bbc:podcast:p0ps164l",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0ps15m2.mp3",
+     "dateISO": "2026-12-08T14:53:00+09:00",
+     "dateLabel": "12/8(화) 14:53",
+     "dateShort": "12/8(화)",
+     "durationSec": 1720,
+     "durationLabel": "28분 40초"
+    },
     {
      "title": "Global battery giant suffers cyber attack",
      "guid": "urn:bbc:podcast:p0pryx8k",
@@ -168,26 +188,6 @@
      "dateShort": "12/5(토)",
      "durationSec": 1681,
      "durationLabel": "28분 01초"
-    },
-    {
-     "title": "Five killed in explosion at Russian nuclear facility",
-     "guid": "urn:bbc:podcast:p0prjdxx",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0prj8wk.mp3",
-     "dateISO": "2026-12-05T01:08:00+09:00",
-     "dateLabel": "12/5(토) 01:08",
-     "dateShort": "12/5(토)",
-     "durationSec": 1781,
-     "durationLabel": "29분 41초"
-    },
-    {
-     "title": "Jensen Huang gets fierce public grilling in Congress",
-     "guid": "urn:bbc:podcast:p0prdwhz",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0prdw9n.mp3",
-     "dateISO": "2026-12-04T14:15:00+09:00",
-     "dateLabel": "12/4(금) 14:15",
-     "dateShort": "12/4(금)",
-     "durationSec": 1631,
-     "durationLabel": "27분 11초"
     }
    ],
    "ok": true,
@@ -510,7 +510,7 @@
      "durationLabel": "34분 56초"
     },
     {
-     "title": "[2026/12/08] [고란과 허준영의 금융치료] 테슬라 스페이스X 합병 결렬! 머스크의 꿈은 왜 무산됐나? | 고란 경제전문기자, 허준영 서강대 경제학부 교수",
+     "title": "[2026/12/08] [고란과 허준영의 금융치료] 비트코인, 폭망했나요? 암호화폐 덮친 AI 해킹 공포! | 고란 경제전문기자, 허준영 서강대 경제학부 교수",
      "guid": "d2f24c38-6e11-4ee7-af69-b51a000acf83",
      "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/d2f24c38-6e11-4ee7-af69-b51a000acf83/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
      "dateISO": "2026-12-08T10:22:10+09:00",
@@ -585,6 +585,26 @@
    "rss": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/rss/R2018-0169-mightysuccess",
    "episodes": [
     {
+     "title": "원탁의 기자들K - 양자 공포에 흔들... 비트코인 반토막",
+     "guid": "gid://kbs-podcast/6b178839faec22a01453ebc2",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b178839faec22a01453ebc2.mp3",
+     "dateISO": "2026-12-08T13:31:30+09:00",
+     "dateLabel": "12/8(화) 13:31",
+     "dateShort": "12/8(화)",
+     "durationSec": 1959,
+     "durationLabel": "32분 39초"
+    },
+    {
+     "title": "12/8(화) - [심층 인터뷰] AI 노래가 음악방송 1위, 엔터산업은 어디로?",
+     "guid": "gid://kbs-podcast/6b178820faec22a01453ebbd",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b178820faec22a01453ebbd.mp3",
+     "dateISO": "2026-12-08T13:31:29+09:00",
+     "dateLabel": "12/8(화) 13:31",
+     "dateShort": "12/8(화)",
+     "durationSec": 5973,
+     "durationLabel": "1시간 39분"
+    },
+    {
      "title": "개미스쿨 - 산타 랠리 올까? 연준·관세·AI 변수 속 연말 장세 전망",
      "guid": "gid://kbs-podcast/6b163439045adfc305c68edb",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b163439045adfc305c68edb.mp3",
@@ -643,26 +663,6 @@
      "dateShort": "12/3(목)",
      "durationSec": 1114,
      "durationLabel": "18분 34초"
-    },
-    {
-     "title": "12/3(목) - [돈쭐상담소] \"분양받은 상가가 안 팔려요” 은퇴 앞둔 50대의 사연",
-     "guid": "gid://kbs-podcast/6b10ef5b13134bfa93adecb3",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b10ef5b13134bfa93adecb3.mp3",
-     "dateISO": "2026-12-03T13:26:29+09:00",
-     "dateLabel": "12/3(목) 13:26",
-     "dateShort": "12/3(목)",
-     "durationSec": 5982,
-     "durationLabel": "1시간 39분"
-    },
-    {
-     "title": "오늘의 경제 뉴스 - 전설적 투자가, 워런 버핏, 96세로 사망",
-     "guid": "gid://kbs-podcast/6b0f9cbb08062234165b30b6",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0f9cbb08062234165b30b6.mp3",
-     "dateISO": "2026-12-02T13:21:30+09:00",
-     "dateLabel": "12/2(수) 13:21",
-     "dateShort": "12/2(수)",
-     "durationSec": 1154,
-     "durationLabel": "19분 14초"
     }
    ],
    "ok": true,
@@ -679,6 +679,16 @@
    "desc": "국제 정세를 기자들이 풀어 주는 45분",
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/todayworld",
    "episodes": [
+    {
+     "title": "12/8(화) - [글로벌 이슈] 네타냐후 장기집권 종식… 아이젠코트의 이스라엘은 어디로?",
+     "guid": "gid://kbs-podcast/6b1785cbfaec22a01453eb91",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b1785cbfaec22a01453eb91.mp3",
+     "dateISO": "2026-12-08T13:21:30+09:00",
+     "dateLabel": "12/8(화) 13:21",
+     "dateShort": "12/8(화)",
+     "durationSec": 2763,
+     "durationLabel": "46분 03초"
+    },
     {
      "title": "12/7(월) - [글로벌 이슈] ‘세상에서 가장 쿨한 독재자' 부켈레, 종신집권 노린다?",
      "guid": "gid://kbs-podcast/6b1632c0045adfc305c68eb1",
@@ -748,16 +758,6 @@
      "dateShort": "11/27(금)",
      "durationSec": 2846,
      "durationLabel": "47분 26초"
-    },
-    {
-     "title": "11/26(목) - [글로벌 경제] AI 버블 논쟁 따져보니… \"버블 이미 터졌다\" vs \"아직 바닥 아니다\"",
-     "guid": "gid://kbs-podcast/6b07b2fd045adfc305c5b7d9",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b07b2fd045adfc305c5b7d9.mp3",
-     "dateISO": "2026-11-26T13:18:30+09:00",
-     "dateLabel": "11/26(목) 13:18",
-     "dateShort": "11/26(목)",
-     "durationSec": 2864,
-     "durationLabel": "47분 44초"
     }
    ],
    "ok": true,
