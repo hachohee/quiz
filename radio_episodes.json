@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T06:10:40+09:00",
- "updatedLabel": "12/9 06:10",
+ "updated": "2026-12-09T07:31:59+09:00",
+ "updatedLabel": "12/9 07:31",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "DOJ Indicts Three Over Smuggled Nvidia Chips",
+     "guid": "5d1563a8-b04d-11f0-a7a7-7fc19db17602",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY6408329330.mp3",
+     "dateISO": "2026-12-09T06:57:00+09:00",
+     "dateLabel": "12/9(수) 06:57",
+     "dateShort": "12/9(수)",
+     "durationSec": 442,
+     "durationLabel": "7분 22초"
+    },
     {
      "title": "AOC Sets Her Sights on the Senate",
      "guid": "a9a4a544-b04d-11f0-b754-b7fecb0c22da",
@@ -83,16 +93,6 @@
      "dateShort": "12/6(일)",
      "durationSec": 490,
      "durationLabel": "8분 10초"
-    },
-    {
-     "title": "Was This Mom in Iceland Responsible for the Uncrustables Shortage?",
-     "guid": "08c5dd36-af72-11f0-8a77-2f40cbc637f5",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2580257832.mp3",
-     "dateISO": "2026-12-05T18:30:00+09:00",
-     "dateLabel": "12/5(토) 18:30",
-     "dateShort": "12/5(토)",
-     "durationSec": 1065,
-     "durationLabel": "17분 45초"
     }
    ],
    "ok": true,
@@ -300,6 +300,16 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/I0000-2014-goodmorningpops",
    "episodes": [
     {
+     "title": "12/9(수) Changes - Charlie Puth",
+     "guid": "gid://kbs-podcast/6b188032045adfc305c6b8fd",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b188032045adfc305c6b8fd.mp3",
+     "dateISO": "2026-12-09T07:09:30+09:00",
+     "dateLabel": "12/9(수) 07:09",
+     "dateShort": "12/9(수)",
+     "durationSec": 585,
+     "durationLabel": "9분 45초"
+    },
+    {
      "title": "12/8(화) Bright Blue Skies - Mitch James",
      "guid": "gid://kbs-podcast/6b172f9008062234165ba255",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b172f9008062234165ba255.mp3",
@@ -368,16 +378,6 @@
      "dateShort": "11/30(월)",
      "durationSec": 609,
      "durationLabel": "10분 09초"
-    },
-    {
-     "title": "11/27(금) Crazy - Gnarls Barkley",
-     "guid": "gid://kbs-podcast/6b08b7af08062234165ac6f5",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b08b7af08062234165ac6f5.mp3",
-     "dateISO": "2026-11-27T07:50:30+09:00",
-     "dateLabel": "11/27(금) 07:50",
-     "dateShort": "11/27(금)",
-     "durationSec": 756,
-     "durationLabel": "12분 36초"
     }
    ],
    "ok": true,
