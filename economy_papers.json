@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 23:47",
+ "updated": "2026-12-09 23:52",
  "source": "매일경제 오늘의매경 · 한국경제 지면(plus.hankyung.com) · 각 사 경제 RSS",
  "days": [
   {
@@ -263,12 +263,12 @@
         {
          "t": "사이버 공격 한방에 멈춘 ‘배터리 심장’",
          "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261208&face=A001&orgId=YJA0000003581985&gnb=no&appinfo=",
-         "s": "LG에너지솔루션이 외부 사이버 공격으로 지난 6일부터 이틀째 세계 15개 공장을 일시 셧다운(가동 중단)했다. 국내 대기업 제조공장이 해킹 공격으로 모두 문을 닫은 첫 사례다.",
          "d": [
           "LG엔솔, 대기업 초유 글로벌 15개 공장 올스톱",
           "랜섬웨어 침입 확인 2시간30분 뒤 ‘셧다운’ 선제 조치",
           "보안 점검후 10곳 가동 재개…전자·CNS도 업무 차질"
          ],
+         "s": "LG에너지솔루션이 외부 사이버 공격으로 지난 6일부터 이틀째 세계 15개 공장을 일시 셧다운(가동 중단)했다. 국내 대기업 제조공장이 해킹 공격으로 모두 문을 닫은 첫 사례다.",
          "u2": "https://www.hankyung.com/article/2026120748971"
         },
         {
@@ -283,11 +283,11 @@
         {
          "t": "테슬라-스페이스X 합병 무산 4700兆 ‘머스크 제국’ 좌절",
          "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261208&face=A001&orgId=YJA0000003582672&gnb=no&appinfo=",
-         "s": "일론 머스크가 이끄는 전기차 업체 테슬라와 항공우주 기업 스페이스X 간 합병이 사실상 무산됐다. 기업가치 산정 등을 둘러싼 양사 이견을 좁히지 못하면서 협상을 종료했다.",
          "d": [
           "기업가치 합의 못해 논의 종료",
           "테슬라, 증시 개장하자 12% 하락"
          ],
+         "s": "일론 머스크가 이끄는 전기차 업체 테슬라와 항공우주 기업 스페이스X 간 합병이 사실상 무산됐다. 기업가치 산정 등을 둘러싼 양사 이견을 좁히지 못하면서 협상을 종료했다.",
          "u2": "https://www.hankyung.com/article/2026120752061"
         },
         {
@@ -502,8 +502,50 @@
     "ts": "17:19"
    }
   ],
-  "hk": [],
-  "updated": "23:47",
+  "hk": [
+   {
+    "t": "스타벅스 문 열자마자 우르르…또 '오픈런' 벌어진 이유",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtOXZVcnE1U0tabXBDMHJmOHFDSnRMXzJzVFZLMTk5cnRTQXY0d3VCeVo0Qms3OUFvRE5SeEpJM3Q4MmY5UjhCLXdVZjNYMlZ6NG1CRjNFU3k3dw?oc=5",
+    "ts": "17:31"
+   },
+   {
+    "t": "예탁결제원까지 뚫렸다…증권업계서도 '연쇄 AI해킹'",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6dkhRdDZNWHFURmdrNUtxcTBiXzFWOHoyRExqTWdHcy1sVGRDRWpjbXNkN0djalI0UWRQQ1ZnczVwZEFreWZ3MVpfallEMFpYVUc2VGdOQUxEZw?oc=5",
+    "ts": "16:38"
+   },
+   {
+    "t": "\"반차 썼는데 왜 30분 더 있어요?\"…내일부터 달라진다",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkNE1YWFh6TnJDQlphT2VITXdBSXBFZk00dGFidkdock81NXpldWdWdTk1UXR3UUw4eGZqOWd0eU1ycVVTX0ExMWItSWYzM0dNZmNodG9wZlMxUQ?oc=5",
+    "ts": "12:00"
+   },
+   {
+    "t": "\"다 같은 '삼성' 아니야?\"…아침부터 상한가 찍은 '이 회사' [종목+]",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PSzB1QmhoR3MxYjFoU0I3ODg2YTRGR0NNWnZIVmkxVnF1N3h5VkZvdHhKaEpZV0tadk91a2FTaFBKWjFtZ3A0N1M2Qk9Sak5qc2lzWnhibzd1UQ?oc=5",
+    "ts": "09:57"
+   },
+   {
+    "t": "[단독] 삼성 휴머노이드 참전에...로봇 협력사 쟁탈전 가열",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BWXFxN0pmaDlzVWlwYjRuYkhpcklsdkFGVDBhLWNMTy1uZGpYdFB2eHNzVjg5bXAzZDl2TmE5R0d5Mi1LN0JGblhPZVhJOGRhMDd1SDhDNEI0Zw?oc=5",
+    "ts": "15:28"
+   },
+   {
+    "t": "'이젠 고속철도 안 타요'…장거리 버스의 기막힌 대역전 [차이나 워치]",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wNlpMRFlZY2dTR0pKa1pGYzRiWkNHeHY5OUlTbjRSZHZkblVuV1hkY2l1X09sNjFySUtsX2wwbXlsTlZORmZ1UVdZV29Hb3dINnNqWUVjZW9qZw?oc=5",
+    "ts": "16:34"
+   },
+   {
+    "t": "[단독] 삼성 휴머노이드 참전에…로봇 협력사 쟁탈전 가열",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KSmU2UkVWMnFkd0F1MFRXMS10RXk1VVN3N0JUUmpFQTFKY3MtNlZBd05kbE1VTU9MamlCUWo0dGljdXJfTlMtblFfZ1JlQ2lTZmRWN1dmaXpCQQ?oc=5",
+    "ts": "18:03"
+   },
+   {
+    "t": "주식으로 돈 벌어 '샤넬백' 사려고 했더니…지갑 닫은 개미들",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzdVBhS0pxSThCd3VDMGFSUG5hY1NsR184ZmZGZjdnVWNWYUNrdlFfTmZVeWFibnBNLXVyRDVqNnVDSFJPRTVub2l3LXdhRUNlemMzaUQtU05Xdw?oc=5",
+    "ts": "15:39"
+   }
+  ],
+  "hk_src": "구글뉴스 경유",
+  "updated": "23:52",
   "links": {
    "mk_live": "https://www.mk.co.kr/news/economy/",
    "hk_live": "https://www.hankyung.com/economy",

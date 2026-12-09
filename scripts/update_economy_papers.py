@@ -290,7 +290,7 @@ def hk_day(date):
 
 
 # ---------------------------------------------------------------- 실시간
-def rss_items(url, skip=()):
+def rss_items(url, skip=(), strip_suffix=""):
     h = fetch(url)
     out = []
     for it in re.findall(r"<item>(.*?)</item>", h, re.S):
@@ -298,6 +298,8 @@ def rss_items(url, skip=()):
             m = re.search(r"<%s>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</%s>" % (tag, tag), it, re.S)
             return one_line(html.unescape(m.group(1))) if m else ""
         t, u, p = g("title"), g("link"), g("pubDate")
+        if strip_suffix and t.endswith(strip_suffix):
+            t = t[: -len(strip_suffix)].strip()
         if not t or not u.startswith("http"):
             continue
         if any(t.startswith(s) for s in skip):
@@ -305,9 +307,19 @@ def rss_items(url, skip=()):
         ts = ""
         m = re.search(r"(\d{1,2}):(\d{2})", p)
         if m:
-            ts = "%02d:%s" % (int(m.group(1)), m.group(2))
+            hh, mm = int(m.group(1)), m.group(2)
+            if "+0000" in p or "GMT" in p:      # 구글뉴스는 GMT — KST 로
+                hh = (hh + 9) % 24
+            ts = "%02d:%s" % (hh, mm)
         out.append({"t": t, "u": u, "ts": ts})
     return out
+
+
+def google_hk_live():
+    """한경 홈페이지가 Cloudflare 로 막을 때 쓰는 우회로 — 구글뉴스 RSS(한국경제 기사만)."""
+    items = rss_items("https://news.google.com/rss/search?q=site:hankyung.com&hl=ko&gl=KR&ceid=KR:ko",
+                      strip_suffix="- 한국경제")
+    return [x for x in items if x.get("t")][:8]
 
 
 def live_block():
@@ -317,17 +329,27 @@ def live_block():
     except Exception as e:                                # noqa: BLE001
         print("[warn] 매경 RSS — %s" % e, file=sys.stderr)
     hk = []
+    hk_src = ""
     for feed in ("https://www.hankyung.com/feed/economy?output=rss", "https://www.hankyung.com/feed/all-news?output=rss"):
         try:
             hk = rss_items(feed)
             if hk:
+                hk_src = "한경 RSS"
                 break
         except Exception as e:                            # noqa: BLE001
             print("[warn] 한경 feed %s — %s" % (feed, e), file=sys.stderr)
         time.sleep(1.5)
+    if not hk:
+        try:
+            hk = google_hk_live()
+            if hk:
+                hk_src = "구글뉴스 경유"
+        except Exception as e:                            # noqa: BLE001
+            print("[warn] 구글뉴스 대체 — %s" % e, file=sys.stderr)
     return {
         "mk": mk[:8],
         "hk": hk[:8],
+        "hk_src": hk_src,
         "updated": dt.datetime.now(KST).strftime("%H:%M"),
         "links": {
             "mk_live": "https://www.mk.co.kr/news/economy/",

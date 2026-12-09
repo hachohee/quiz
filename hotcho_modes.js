@@ -3243,7 +3243,7 @@
       return s;
     }
     h += group(L.mk, '매일경제');
-    h += group(L.hk, '한국경제');
+    h += group(L.hk, '한국경제' + (L.hk_src === '구글뉴스 경유' ? ' · 구글뉴스 경유' : ''));
     if (!(L.mk || []).length && !(L.hk || []).length) {
       h += '<div class="hc-empty" style="padding:8px 2px">지금은 헤드라인을 못 받았어 — 아래 바로가기로 봐 줘</div>';
     }
