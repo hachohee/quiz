@@ -203,12 +203,13 @@
     if (!c.dinner || typeof c.dinner !== 'object') c.dinner = { date: '', time: '' };
     if (!c.checks || typeof c.checks !== 'object') c.checks = {};
     /* 🌿 21일 소마토·아로마 케어 일지 — 시작일·날짜별 체크·한 줄 메모 (같은 이 폰 저장)
-       v84: 시작일 기본값은 '2026-12-10(목) 준비기 1일차'. v83에서 '처음 연 날'로 박힌 값(12/6~12/7)은
-       그날 안에 옮기고, ⚙️에서 직접 고른 값(startBy='user')은 건드리지 않는다. */
+       v87: 시작일 기본값은 '2026-12-11(금) 준비기 1일차'(12/10 쿠우쿠우 예외로 하루 밀림).
+       v83에서 '처음 연 날'로 박힌 값(12/6~12/7)과 v84 기본값(12/10)은 그날 안에 옮기고,
+       ⚙️에서 직접 고른 값(startBy='user')은 건드리지 않는다. */
     if (!c.care || typeof c.care !== 'object') c.care = {};
-    if (!c.care.start) { c.care.start = '2026-12-10'; c.care.startBy = 'default'; }
+    if (!c.care.start) { c.care.start = '2026-12-11'; c.care.startBy = 'default'; }
     else if (!c.care.startBy) {
-      if (c.care.start === '2026-12-06' || c.care.start === '2026-12-07') { c.care.start = '2026-12-10'; c.care.startBy = 'default'; }
+      if (c.care.start === '2026-12-06' || c.care.start === '2026-12-07' || c.care.start === '2026-12-10') { c.care.start = '2026-12-11'; c.care.startBy = 'default'; }
       else c.care.startBy = 'user';
     }
     if (!c.care.days || typeof c.care.days !== 'object') c.care.days = {};
@@ -3655,10 +3656,11 @@
   })();
   var CARE_TOTAL = CARE_KEYS.length;   /* 아로마 3 + 몸·호흡 4 + 루틴 3 = 10 */
 
-  /* 저장 그릇 — 없으면 만들고, 시작일은 정해 둔 시작일(2026-12-10)로 */
+  /* 저장 그릇 — 없으면 만들고, 시작일은 정해 둔 시작일(2026-12-11)로 */
   /* v84: 기본 시작일을 '처음 연 날'에서 '2026-12-10(목) 준비기 1일차'로 변경.
+     v87: 12/10(목) 점심 쿠우쿠우 예외로 준비기가 12/11(금)~12(토) 2일로 밀려 기본값도 12/11(금).
      ⚙️에서 직접 골라 둔 값(startBy='user')은 건드리지 않습니다. */
-  var CARE_START_DEF = '2026-12-10';
+  var CARE_START_DEF = '2026-12-11';
   function careStore() {
     if (!S.clean.care || typeof S.clean.care !== 'object') S.clean.care = {};
     var c = S.clean.care;
@@ -3670,6 +3672,8 @@
       if (c.start === '2026-12-06' || c.start === '2026-12-07') { c.start = CARE_START_DEF; c.startBy = 'default'; }
       else c.startBy = 'user';
     }
+    /* v87: v84가 기본값으로 박아 둔 12/10(준비기 1일차)은 12/11(금)로 옮깁니다 — 사람이 고친 값은 그대로 */
+    else if (c.startBy === 'default' && c.start === '2026-12-10') { c.start = CARE_START_DEF; }
     return c;
   }
   /* 두 날짜 사이의 날 수 (한국 날짜 기준, 서머타임 상관없이) */
@@ -3721,11 +3725,11 @@
   /* ------------------------------------------------------------ 🍽️ 오늘의 추천 식단 */
   /* 원천: work/clean_diet_21days/guide_and_recipes.md (PART 1 허용·제외 식품 / PART 2 점심 고형식 39레시피)
      + scheduled-actions/🥗-일요일-밤-클린-장보기-리스트/notes.md (12/8~12/12 확정 메뉴).
-     리듬: 12/7~9 워밍업(고형식 3끼) → 12/10~12 준비기 3일(고형식 3끼) → 12/13~1/2 클렌즈 21일
-     (아침·저녁 액상 · 점심 고형식) → 1/3~1/7 재도입(하루 한 가지 테스트).
+     리듬: 12/7~9 워밍업(고형식 3끼) → 12/10 쿠우쿠우 예외(점심만 자유식) → 12/11~12 준비기 2일(고형식 3끼)
+     → 12/13~1/2 클렌즈 21일(아침·저녁 액상 · 점심 고형식) → 1/3~1/7 재도입(하루 한 가지 테스트).
      12/15(화)만 저녁 약속이 있어 점심 액상 · 저녁 고형식으로 순서를 바꿔 안내합니다.
      저장: hotcho_clean_v1 · care.days[날짜].meal(끼니 체크) · care.days[날짜].off(다른 메뉴로 돌린 횟수) */
-  var CLP_START = '2026-12-10';           /* 준비기 1일차 */
+  var CLP_START = '2026-12-11';           /* 준비기 1일차 (12/10 점심 쿠우쿠우 예외 뒤) */
   var CLP_CLEANSE_FROM = '2026-12-13';    /* 클렌즈 1일차 */
   var CLP_CLEANSE_TO = '2027-01-02';      /* 클렌즈 21일차 */
   var CLP_REINTRO_FROM = '2027-01-03';
@@ -3810,16 +3814,19 @@
     }
   ];
 
-  /* 준비기 3일 — 제거식 안에서 하루 세 끼 고형식 (notes.md 확정 메뉴) */
+  /* 12/10(목) — 점심 쿠우쿠우 예외 (워밍업 마무리)
+     아침·저녁은 클린식 그대로, 점심만 자유식. 저녁을 가볍게 마치면 12시간 공복 → 다음 날 준비기 1일차. */
+  var CLP_EXCEPT = {
+    iso: '2026-12-10',
+    meals: {
+      am: CLM('sol', '현미밥 반 공기 + 들기름 구운 김 + 시금치 나물', '시금치는 데쳐 물기 짜고 들기름 · 국간장 · 통깨로만 무쳐요'),
+      noon: CLM('sol', '쿠우쿠우 자유식 — 구운 생선 · 샐러드 · 과일 위주', '초밥 · 튀김 · 단 디저트는 조금만, 구운 생선 · 오리 · 샐러드 · 과일로 골라요'),
+      pm: CLM('sol', '찐 고구마(소) 1개 + 오이 · 당근 스틱 + 병아리콩 후무스', '저녁은 가볍게 마치고 12시간 공복 — 내일부터 준비기 1일차')
+    }
+  };
+
+  /* 준비기 2일 (12/11~12/12) — 제거식 안에서 하루 세 끼 고형식 (notes.md 확정 메뉴) */
   var CLP_PREP = [
-    {
-      iso: '2026-12-10',
-      meals: {
-        am: CLM('sol', '현미밥 반 공기 + 들기름 구운 김 + 시금치 나물', '시금치는 데쳐 물기 짜고 들기름 · 국간장 · 통깨로만 무쳐요'),
-        noon: CLM('sol', '닭가슴살 알배추 쌈 샐러드', '알배추에 깻잎 · 오이 · 당근 · 찢은 닭가슴살을 올리고 만능 드레싱'),
-        pm: CLM('sol', '찐 고구마 1개 + 오이 · 당근 스틱 + 병아리콩 후무스', '고구마는 껍질째 쪄서 그대로 — 아무것도 더하지 않고 먹어요')
-      }
-    },
     {
       iso: '2026-12-11',
       meals: {
@@ -3832,7 +3839,7 @@
       iso: '2026-12-12',
       meals: {
         am: CLM('sol', '사과 · 키위 + 호두 · 아몬드 한 줌', '잘 씹어 천천히 — 오늘 저녁은 7시 전에 마무리'),
-        noon: CLM('sol', '클린식 야채 멸치 볶음밥 & 미역국', '잔멸치가 들어간 날은 닭 · 생선을 쉬어요 — 들기름은 마지막에'),
+        noon: CLM('sol', '닭가슴살 알배추 쌈 샐러드', '알배추에 깻잎 · 오이 · 당근 · 찢은 닭가슴살을 올리고 만능 드레싱'),
         pm: CLM('sol', '병아리콩 후무스 + 데친 브로콜리 · 알배추 찜', '가볍게 마무리하고 내일부터 클렌즈 1일차 — 아침은 액상으로')
       }
     }
@@ -3910,19 +3917,27 @@
         alt: (off && j !== i) ? dayLabel(d.iso) + ' 안으로 돌렸어요' : ''
       };
     }
-    /* ⓑ 준비기 3일 (12/10 ~ 12/12) — 고형식 3끼 */
+    /* ⓑ 12/10(목) — 점심 쿠우쿠우 예외 (워밍업 마무리) — 고형식 3끼, 점심만 자유식 */
+    if (iso === CLP_EXCEPT.iso) {
+      return {
+        key: 'except', label: '쿠우쿠우 예외 · 워밍업 마무리',
+        lead: '점심만 자유식이에요 — 구운 생선 · 오리 · 샐러드 · 과일 위주로 고르고, 저녁은 가볍게 마쳐 12시간 공복. 내일부터 준비기 1일차.',
+        meals: CLP_EXCEPT.meals, swap: false, alt: ''
+      };
+    }
+    /* ⓒ 준비기 2일 (12/11 ~ 12/12) — 고형식 3끼 */
     i = clpIdx(CLP_PREP, iso);
     if (i >= 0) {
       j = (i + off) % CLP_PREP.length;
       d = CLP_PREP[j];
       return {
-        key: 'prep', label: '준비기 ' + (j + 1) + '일차 (3일 중)',
+        key: 'prep', label: '준비기 ' + (j + 1) + '일차 (' + CLP_PREP.length + '일 중)',
         lead: '제거식 안에서 하루 세 끼 고형식 — 클렌즈를 맞을 몸 만들기.',
         meals: d.meals, swap: CLP_PREP.length > 1, pos: j + 1, tot: CLP_PREP.length, posLabel: '메뉴 ' + (j + 1) + '/' + CLP_PREP.length,
         alt: (off && j !== i) ? '준비기 ' + (j + 1) + '일차 안으로 돌렸어요' : ''
       };
     }
-    /* ⓒ 클렌즈 21일 (12/13 ~ 1/2) — 아침 액상 · 점심 고형식 · 저녁 액상 */
+    /* ⓓ 클렌즈 21일 (12/13 ~ 1/2) — 아침 액상 · 점심 고형식 · 저녁 액상 */
     if (iso >= CLP_CLEANSE_FROM && iso <= CLP_CLEANSE_TO) {
       no = careDiff(CLP_CLEANSE_FROM, iso) + 1;
       party = (iso === CLP_PARTY);
@@ -3941,7 +3956,7 @@
         alt: (off && (pick % CLP_LUNCH.length) !== ((no - 1) % CLP_LUNCH.length)) ? '점심 ' + (((pick % CLP_LUNCH.length)) + 1) + '번 레시피로 돌렸어요' : '', party: party
       };
     }
-    /* ⓓ 재도입기 (1/3 ~ 1/7) — 하루 한 가지 테스트 */
+    /* ⓔ 재도입기 (1/3 ~ 1/7) — 하루 한 가지 테스트 */
     i = clpIdx(CLP_REINTRO, iso);
     if (i >= 0) {
       d = CLP_REINTRO[i];
@@ -3951,11 +3966,11 @@
         meals: d.meals, swap: false, pos: i + 1, tot: CLP_REINTRO.length, alt: ''
       };
     }
-    /* ⓔ 그 밖 — 시작 전이거나 재도입까지 끝난 날 */
+    /* ⓕ 그 밖 — 시작 전이거나 재도입까지 끝난 날 */
     if (iso > CLP_REINTRO_TO) {
-      return { key: 'done', label: '클린 여정 마침', lead: '준비 3일 · 클렌즈 21일 · 재도입까지 다 지났어. 기록은 그대로 두고 몸에 맞는 재료로 골라 먹으면 돼.', meals: null, swap: false, alt: '' };
+      return { key: 'done', label: '클린 여정 마침', lead: '준비 2일 · 클렌즈 21일 · 재도입까지 다 지났어. 기록은 그대로 두고 몸에 맞는 재료로 골라 먹으면 돼.', meals: null, swap: false, alt: '' };
     }
-    return { key: 'pre', label: '시작 전', lead: '12/10(목) 준비기 1일차부터 시작 — 그전까지는 가볍게.', meals: CLP_WARMUP[0].meals, swap: false, alt: '' };
+    return { key: 'pre', label: '시작 전', lead: '12/11(금) 준비기 1일차부터 시작 — 그전까지는 가볍게.', meals: CLP_WARMUP[0].meals, swap: false, alt: '' };
   }
 
   function clpRowHTML(k, it, on) {

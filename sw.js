@@ -289,8 +289,15 @@
         · diversify restore convert replenish outsource / premise portfolio venture bulletin deposit / versatile diligent rigorous / shortly primarily
         · STAGE_DEFS.words 에 {n:23, Day 29} 카드 추가 · BTS 육성·mp3 는 v70 그대로(오디오 변경 없음)
         (index.html ?v=86 · APP_VER v86 · hotcho_modes.js·css?v=86)
+   v87: 🥗 12/10(목) 점심 쿠우쿠우 예외로 클린 일정 조정 (2026-12-09 결정).
+        · 12/10(목) = '쿠우쿠우 예외 · 워밍업 마무리' — 아침(현미밥·구운 김·시금치 나물)·저녁(고구마·
+          야채 스틱·후무스)은 클린식, 점심만 자유식(구운 생선·샐러드·과일 위주) · 이 날은 다른 메뉴 없음
+        · 준비기를 12/11(금)~12(토) 2일로 — 12/11 연어 구이 아보카도 덮밥, 12/12 닭가슴살 알배추 쌈 샐러드
+        · 클렌즈 21일(12/13~1/2) · 재도입(1/3~1/7)은 그대로
+        · 케어 일지 기본 시작일 12/10 → 12/11(준비기 1일차), 12/10으로 박힌 기본값은 12/11로 한 번만 옮김
+        (index.html ?v=87 · APP_VER v87 · hotcho_modes.js·css?v=87)
  */
-const CACHE = 'toeic-bts-v86';
+const CACHE = 'toeic-bts-v87';
 const SHELL = [
   './',
   './index.html',
