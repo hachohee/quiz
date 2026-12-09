@@ -590,7 +590,7 @@ def main():
     ap.add_argument("--out", default=ROOT)
     ap.add_argument("--no-live", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
-    ap.add_argument("--no-imgs", action="store_true", help="지면 이미지는 받지 않고 글자 데이터만")
+    ap.add_argument("--no-imgs", action="store_true", help="지면 이미지는 받지 않고 글자 데이터만(빠른 점검용 — 기존 이미지 연결도 빠짐)")
     ap.add_argument("--refresh-imgs", action="store_true", help="이미 저장된 지면 이미지도 다시 받기")
     args = ap.parse_args()
 
