@@ -1342,7 +1342,11 @@ TD.c7 = [
     switch (act) {
       case "corner":
         if (["c1","c2","c3","c4","c5","c6","c7"].indexOf(v) < 0) return;
-        ST.corner = v; save(); paint(false); try { window.scrollTo(0, 0); } catch(e){}
+        ST.corner = v;
+        /* 꼬리표를 누를 때는 그 코너의 첫 화면(목록)부터 — 열어 둔 레슨은 닫는다 */
+        ST.c1.open = ""; ST.c3.open = ""; ST.c5.open = ""; ST.c6.open = ""; ST.c7.open = "";
+        TMP.c1 = { ans: {} }; TMP.c3 = {}; TMP.c5 = { ans: {} }; TMP.c6 = { ans: {} }; TMP.c7 = {};
+        save(); paint(false); try { window.scrollTo(0, 0); } catch(e){}
         return;
       /* 1:1 */
       case "c1open": ST.c1.open = v; TMP.c1 = { ans: {} }; save(); paint(false); try { window.scrollTo(0,0); } catch(e){} return;
