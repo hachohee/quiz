@@ -26,6 +26,7 @@
   7) 자산(서비스워커 SHELL·멤버 사진·오디오) 존재
   8) HTML 중복 id·깨진 로컬 링크
   9) 링크 주소 형식(http/https)
+ 10) 📰 신문보기 지면 이미지 파일·썸네일(3일 밖 폴더가 쌓이지 않았는지)
 """
 import argparse
 import datetime as dt
@@ -176,8 +177,28 @@ def check_economy_papers():
                     u = a.get("u") or a.get("u2") or ""
                     if not re.match(r"^https?://[^\s/]+", u):
                         add(WARN, sec, "%s %s 기사 주소 이상: %s" % (d, pname, (a.get("t") or "")[:20]))
+                # v93: 지면 이미지 — 파일이 실제로 있는지(저장소에 빠지면 화면이 빈 칸이 됨)
+                img = pg.get("img")
+                if img:
+                    fp = os.path.join(ROOT, img)
+                    if not os.path.isfile(fp):
+                        add(FAIL, sec, "%s %s %s면 지면 이미지 파일 없음: %s" % (d, pname, pg.get("page"), img))
+                    elif os.path.getsize(fp) < 5000:
+                        add(WARN, sec, "%s %s %s면 지면 이미지가 너무 작음(%d바이트)" % (d, pname, pg.get("page"), os.path.getsize(fp)))
+                    th = pg.get("thumb")
+                    if not th or not os.path.isfile(os.path.join(ROOT, th)):
+                        add(WARN, sec, "%s %s %s면 썸네일 없음: %s" % (d, pname, pg.get("page"), th or "(경로 없음)"))
+                elif not p.get("missing"):
+                    add(WARN, sec, "%s %s %s면 지면 이미지 없음 — 글자만 나옴" % (d, pname, pg.get("page")))
     if len(set(dates)) != len(dates):
         add(FAIL, sec, "같은 날짜가 두 번 들어 있음")
+    # v93: papers/ 폴더에 3일 밖 날짜가 쌓여 있으면 저장소만 무거워진다(스크립트가 지우도록 되어 있음)
+    base = os.path.join(ROOT, "papers")
+    if os.path.isdir(base):
+        stray = sorted(n for n in os.listdir(base)
+                       if re.fullmatch(r"\d{4}-\d{2}-\d{2}", n) and n not in set(dates))
+        if stray:
+            add(WARN, sec, "papers/ 에 3일 밖 지면 이미지 폴더가 남음: %s" % ", ".join(stray))
     if dates:
         newest = max(dates)
         lag = (NOW.date() - dt.date.fromisoformat(newest)).days

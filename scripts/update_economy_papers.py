@@ -6,10 +6,19 @@
 `economy_papers.json` 으로 저장합니다. 지어내는 값은 하나도 없습니다 —
 못 받은 면은 `missing` 에 적고 화면에서 '확인 불가'로 표시합니다.
 
+v93(초희 요청 12/10 "1,2면 이미지도 화면에 보여줘"): 지면 **이미지**까지 함께 저장합니다.
+  · 매경  https://wimg.mk.co.kr/mkde/YYYY/MM/DD/page/01_0N_ORG.jpg   (A1·A2면 · 로그인 없이 공개)
+  · 한경  https://plusimg.hankyung.com/apps/image.load?date=YYYYMMDD&ftype=A&sz=myun2400&face=A00N
+  · 원본을 그대로 걸지 않고 1000px WebP(q72)+썸네일(300px)로 줄여 `papers/날짜/`에 저장
+    (한경 원본은 2300×3348 · 1.9MB라 폰에서 그대로 열면 느립니다)
+  · 두 신문사 모두 '지면 PDF'는 로그인·유료(매경 24시간 결제 / 한경 인쇄 팝업)라 쓰지 않습니다.
+
     python3 scripts/update_economy_papers.py                 # 오늘 포함 3일치
     python3 scripts/update_economy_papers.py --days 3
     python3 scripts/update_economy_papers.py --today 2026-12-07   # 테스트: 그날을 기준으로
     python3 scripts/update_economy_papers.py --dry-run           # 파일 쓰지 않고 결과만
+    python3 scripts/update_economy_papers.py --no-imgs           # 지면 이미지는 건드리지 않고 글자만
+    python3 scripts/update_economy_papers.py --refresh-imgs      # 이미 받아 둔 지면 이미지도 다시 받기
 
 쓰는 곳(공개 페이지·무료로 보이는 지면 목록):
   · 매경  오늘의매경   https://www.mk.co.kr/today-paper?date=YYYYMMDD
@@ -17,8 +26,8 @@
           지면 기사     /apps/newsinside.view?...  (A1·A2는 무료 열람 · 본문 첫 문단을 요약으로)
   · 실시간 헤드라인    매경 경제 RSS 30100041 · 한경 경제 feed/economy
 
-지난 3일 밖의 날짜는 지웁니다(파일이 계속 커지지 않게). 오늘 새로 못 받은 면이
-있으면 예전 파일에 있던 그 날짜 데이터를 그대로 살려 둡니다.
+지난 3일 밖의 날짜는 지웁니다(파일·`papers/` 폴더 모두 — 계속 커지지 않게). 오늘 새로
+못 받은 면이 있으면 예전 파일에 있던 그 날짜 데이터를 그대로 살려 둡니다.
 """
 
 import argparse
@@ -43,6 +52,13 @@ WEEKDAY = ["월", "화", "수", "목", "금", "토", "일"]
 
 MK_PAGES = (1, 2)          # 1면·2면
 HK_FACES = ("A001", "A002")  # A1면·A2면
+
+IMG_DIR = "papers"         # work/toeic-bts-quiz/papers/YYYY-MM-DD/mk-1.webp
+IMG_PAGES = (1, 2)         # 지면 이미지를 담는 면
+IMG_MAX_W = 1000           # 폰에서 확대해도 활자가 버티는 선(원본 매경 1150 · 한경 2300)
+IMG_Q = 72
+THUMB_W = 300              # 카드에 붙는 작은 미리보기
+THUMB_Q = 62
 
 
 # ---------------------------------------------------------------- HTTP
@@ -105,6 +121,21 @@ def fetch(url, tries=3, timeout=25):
     raise RuntimeError("%s — %s" % (url, last))
 
 
+def fetch_bytes(url, timeout=60):
+    """지면 이미지는 **바이트 그대로** 받습니다(한경은 Content-Disposition: attachment 라 글자로 읽으면 깨짐)."""
+    exe = shutil.which("curl")
+    if not exe:
+        raise RuntimeError("curl 없음")
+    p = subprocess.run(
+        [exe, "-sSL", "--compressed", "-m", str(timeout), "-A", UA,
+         "-H", "Accept-Language: ko-KR,ko;q=0.9",
+         "-H", "Referer: https://hachohee.github.io/", url],
+        capture_output=True, timeout=timeout + 10)
+    if p.returncode != 0 or not p.stdout:
+        raise RuntimeError("curl %s — %s" % (p.returncode, p.stderr.decode("utf-8", "replace")[:120]))
+    return p.stdout
+
+
 def clean(s):
     s = re.sub(r"<br\s*/?>", "\n", s or "")
     s = re.sub(r"<[^>]+>", "", s)
@@ -136,6 +167,98 @@ def first_sentences(text, limit=120):
     if len(cut) > limit:
         cut = cut[:limit].rstrip() + "…"
     return cut
+
+
+# ---------------------------------------------------------------- 지면 이미지
+# 왜 저장해서 쓰나: 원본 URL 을 그대로 <img> 에 걸면 ① 한경은 1.9MB·no-store 라 볼 때마다
+# 다시 받고 ② 두 신문사 모두 언젠가 주소 규칙이 바뀌면 화면이 깨집니다. 그래서 1000px WebP 로
+# 줄여 저장소에 넣고, 못 받은 면은 이미지 없이(글자만) 보여 줍니다 — 추정·합성은 하지 않습니다.
+def page_img_url(pid, date, page):
+    if pid == "mk":
+        return "https://wimg.mk.co.kr/mkde/%s/page/01_%02d_ORG.jpg" % (date.strftime("%Y/%m/%d"), page)
+    return ("https://plusimg.hankyung.com/apps/image.load?date=%s&ftype=A&sz=myun2400&face=A%03d"
+            % (date.strftime("%Y%m%d"), page))
+
+
+def _img_size(path):
+    try:
+        from PIL import Image
+        with Image.open(path) as im:
+            return int(im.width), int(im.height)
+    except Exception:                                     # noqa: BLE001
+        return 0, 0
+
+
+def _to_webp(raw, dest, max_w, quality):
+    """JPEG 바이트 → WebP(가로 max_w 이하). 실패하면 예외를 올려 보내고 반쪽 파일은 남기지 않는다."""
+    from PIL import Image
+    import io
+    im = Image.open(io.BytesIO(raw))
+    im.load()
+    im = im.convert("RGB")
+    if max_w and im.width > max_w:
+        im = im.resize((max_w, max(1, round(im.height * max_w / im.width))), Image.LANCZOS)
+    tmp = dest + ".part"
+    try:
+        im.save(tmp, "WEBP", quality=quality, method=6)
+        os.replace(tmp, dest)
+    finally:
+        if os.path.exists(tmp):
+            os.remove(tmp)
+    return im.size
+
+
+def save_page_img(pid, date, root, page, force=False):
+    """지면 한 면을 papers/날짜/pid-N.webp + .t.webp 로. 이미 있으면 다시 안 받는다."""
+    isod = date.isoformat()
+    rel = "%s/%s/%s-%d.webp" % (IMG_DIR, isod, pid, page)
+    thumb = "%s/%s/%s-%d.t.webp" % (IMG_DIR, isod, pid, page)
+    dest = os.path.join(root, rel)
+    tdest = os.path.join(root, thumb)
+    os.makedirs(os.path.dirname(dest), exist_ok=True)
+    if force or not (os.path.exists(dest) and os.path.getsize(dest) > 5000):
+        raw = fetch_bytes(page_img_url(pid, date, page))
+        if not raw.startswith(b"\xff\xd8\xff"):
+            raise RuntimeError("JPEG 가 아님(%d바이트)" % len(raw))
+        _to_webp(raw, dest, IMG_MAX_W, IMG_Q)
+        _to_webp(raw, tdest, THUMB_W, THUMB_Q)
+    elif not os.path.exists(tdest):
+        with open(dest, "rb") as f:
+            _to_webp(f.read(), tdest, THUMB_W, THUMB_Q)
+    w, h = _img_size(dest)
+    if not (w and h):
+        raise RuntimeError("저장한 이미지를 다시 못 읽음")
+    return {"img": rel, "thumb": thumb, "iw": w, "ih": h, "isrc": page_img_url(pid, date, page)}
+
+
+def attach_images(p, date, root, force=False):
+    """그 신문의 1·2면에 지면 이미지 경로를 붙인다. 못 받은 면은 그대로 두고 경고만."""
+    got = []
+    for pg in p.get("pages") or []:
+        n = pg.get("page")
+        if n not in IMG_PAGES:
+            continue
+        try:
+            pg.update(save_page_img(p["id"], date, root, n, force=force))
+            got.append(n)
+        except Exception as e:                            # noqa: BLE001
+            print("[warn] 지면 이미지 %s %s %s면 — %s" % (p["id"], date.isoformat(), n, e), file=sys.stderr)
+    return got
+
+
+def clean_img_dirs(root, keep):
+    """papers/ 안에서 이번 3일 밖 날짜 폴더를 지운다(저장소가 계속 커지지 않게)."""
+    base = os.path.join(root, IMG_DIR)
+    gone = []
+    if not os.path.isdir(base):
+        return gone
+    for name in sorted(os.listdir(base)):
+        p = os.path.join(base, name)
+        if not os.path.isdir(p) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", name) or name in keep:
+            continue
+        shutil.rmtree(p, ignore_errors=True)
+        gone.append(name)
+    return gone
 
 
 # ---------------------------------------------------------------- 매일경제
@@ -397,8 +520,9 @@ def merge_paper(new, old):
     return new
 
 
-def build(today, days=3, prev=None, live=True):
+def build(today, days=3, prev=None, live=True, root=None, imgs=True, force_imgs=False):
     prev = prev or {}
+    root = root or ROOT
     out_days = []
     for i in range(days):
         d = today - dt.timedelta(days=i)
@@ -427,6 +551,10 @@ def build(today, days=3, prev=None, live=True):
                         "pages": [],
                         "missing": True,
                     })
+        if imgs:
+            for p in papers:
+                if p.get("pages"):
+                    attach_images(p, d, root, force=force_imgs)
         day = {
             "date": iso,
             "label": "%d/%d(%s)" % (d.month, d.day, WEEKDAY[d.weekday()]),
@@ -438,7 +566,8 @@ def build(today, days=3, prev=None, live=True):
         time.sleep(0.3)
     data = {
         "updated": dt.datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
-        "source": "매일경제 오늘의매경 · 한국경제 지면(plus.hankyung.com) · 각 사 경제 RSS",
+        "source": ("매일경제 오늘의매경 · 한국경제 지면(plus.hankyung.com) · 각 사 경제 RSS"
+                   " · 지면 이미지: 매경 wimg.mk.co.kr(A1·A2) · 한경 plusimg.hankyung.com(A001·A002)를 1000px WebP 로 저장"),
         "days": out_days,
     }
     if live:
@@ -461,12 +590,16 @@ def main():
     ap.add_argument("--out", default=ROOT)
     ap.add_argument("--no-live", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--no-imgs", action="store_true", help="지면 이미지는 받지 않고 글자 데이터만")
+    ap.add_argument("--refresh-imgs", action="store_true", help="이미 저장된 지면 이미지도 다시 받기")
     args = ap.parse_args()
 
     today = dt.date.fromisoformat(args.today) if args.today else dt.datetime.now(KST).date()
-    path = os.path.join(os.path.abspath(args.out), OUT_NAME)
+    root = os.path.abspath(args.out)
+    path = os.path.join(root, OUT_NAME)
     prev = load_prev(path)
-    data = build(today, days=max(1, args.days), prev=prev, live=not args.no_live)
+    data = build(today, days=max(1, args.days), prev=prev, live=not args.no_live,
+                 root=root, imgs=not args.no_imgs, force_imgs=args.refresh_imgs)
 
     if args.dry_run:
         print(json.dumps(data, ensure_ascii=False, indent=1)[:4000])
@@ -475,6 +608,12 @@ def main():
         json.dump(data, f, ensure_ascii=False, indent=1)
         f.write("\n")
     print("저장: %s · %s" % (path, counts(data)))
+    n_img = sum(1 for d in data["days"] for p in d.get("papers") or []
+                for pg in p.get("pages") or [] if pg.get("img"))
+    print("지면 이미지 %d장 (papers/ · 1·2면 × 신문 2곳 × %d일)" % (n_img, len(data["days"])))
+    gone = clean_img_dirs(root, {d["date"] for d in data["days"]})
+    if gone:
+        print("지난 지면 이미지 폴더 정리: %s" % ", ".join(gone))
     miss = [(d["date"], d["missing"]) for d in data["days"] if d.get("missing")]
     if miss:
         print("확인 불가: " + " / ".join("%s %s" % (d, ",".join(m)) for d, m in miss))

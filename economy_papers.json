@@ -1,7 +1,201 @@
 {
- "updated": "2026-12-09 23:52",
- "source": "매일경제 오늘의매경 · 한국경제 지면(plus.hankyung.com) · 각 사 경제 RSS",
+ "updated": "2026-12-10 00:17",
+ "source": "매일경제 오늘의매경 · 한국경제 지면(plus.hankyung.com) · 각 사 경제 RSS · 지면 이미지: 매경 wimg.mk.co.kr(A1·A2) · 한경 plusimg.hankyung.com(A001·A002)를 1000px WebP 로 저장",
  "days": [
+  {
+   "date": "2026-12-10",
+   "label": "12/10(목)",
+   "papers": [
+    {
+     "id": "mk",
+     "name": "매일경제",
+     "short": "매경",
+     "url": "https://www.mk.co.kr/today-paper?date=20261210",
+     "pages": [
+      {
+       "page": 1,
+       "sec": "종합",
+       "arts": [
+        {
+         "t": "41년만에 대법원장 탄핵안 발의…與 표결 속도전",
+         "u": "https://www.mk.co.kr/news/society/12230249",
+         "d": [
+          "민주당 등 범여 5당 공동발의",
+          "10~12일 본회의서 처리 방침"
+         ],
+         "w": "채종원,박홍주 기자"
+        },
+        {
+         "t": "AI해킹 대란에 '사이버차르' 조기가동",
+         "u": "https://www.mk.co.kr/news/it/12230246",
+         "d": [
+          "국가 사이버 안보체계 대수술",
+          "정부 보안총괄 내년초 출범할 듯…해킹공격 4년새 3.7배",
+          "양자암호 전환도 1년 앞당겨, 국방·금융·통신 우선 논의"
+         ],
+         "w": "김대기 기자"
+        },
+        {
+         "t": "삼성, AIDC 냉각시장 공략 … 美모덱서스 19조원에 인수",
+         "u": "https://www.mk.co.kr/news/business/12230247",
+         "d": [
+          "지분 100% 전액 현금 지급",
+          "美 빅테크 고객·생산망 확보"
+         ],
+         "w": "이덕주,이승윤 기자"
+        },
+        {
+         "t": "공공기관 2차이전 내주 발표 … 먼저 옮기면 이주비용 지원",
+         "u": "https://www.mk.co.kr/news/realestate/12230248",
+         "d": [
+          "금감원·국책은행 서울 남을듯"
+         ],
+         "w": "위지혜,박소은 기자"
+        }
+       ],
+       "img": "papers/2026-12-10/mk-1.webp",
+       "thumb": "papers/2026-12-10/mk-1.t.webp",
+       "iw": 1000,
+       "ih": 1371,
+       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/10/page/01_01_ORG.jpg"
+      },
+      {
+       "page": 2,
+       "sec": "종합",
+       "arts": [
+        {
+         "t": "\"아직도 AI비서 안쓰니?\"… 피클 이어 부이·키링 돌풍",
+         "u": "https://www.mk.co.kr/news/it/12230129",
+         "d": [
+          "스타트업 AI비서 춘추전국시대",
+          "식당예약 척척 생활밀착 비서",
+          "무료 서비스로 고객 끌어모아",
+          "키링 다운로드 6일새 7배 쑥",
+          "막대한 AI 토큰 비용은 부담",
+          "진입장벽 낮아 수익성도 숙제"
+         ],
+         "w": "최근도 기자"
+        },
+        {
+         "t": "먹는 임신중지약 내년 1분기 도입 … 미성년자도 처방 가능",
+         "u": "https://www.mk.co.kr/news/it/12230128",
+         "d": [
+          "9주 이내 임신부에 복용 허가",
+          "초기 2년은 병원서 처방·조제",
+          "의료계 \"구체적 기준 마련을\""
+         ],
+         "w": "김효혜,왕해나 기자"
+        }
+       ],
+       "img": "papers/2026-12-10/mk-2.webp",
+       "thumb": "papers/2026-12-10/mk-2.t.webp",
+       "iw": 1000,
+       "ih": 1371,
+       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/10/page/01_02_ORG.jpg"
+      }
+     ]
+    },
+    {
+     "id": "hk",
+     "name": "한국경제",
+     "short": "한경",
+     "url": "https://plus.hankyung.com/apps/newspaper.index?date=20261210",
+     "pages": [
+      {
+       "page": 1,
+       "sec": "종합",
+       "arts": [
+        {
+         "t": "엔화의 추락 … 같은 길 걷는 日경제",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261210&face=A001&orgId=YJA0000003584035&gnb=no&appinfo=",
+         "d": [
+          "원·엔 환율 19년來 최저…엔·달러 160엔 넘어",
+          "금리 올리고 27조엔 투입한 美·日 환율공조 안통해",
+          "장기 저성장·국가 부채에 짓눌려 기초체력 '쇠약'"
+         ],
+         "s": "기준금리를 31년 만에 최고 수준으로 올렸다. 27조엔(약 220조원)을 쏟아부어 외환시장에 개입했다. 하지만 ‘백약이 무효’다. 엔화 이야기다. 일본 정부가 엔화 가치를 끌어올리기 위해 쓸 수 있는 카드를 모조리…",
+         "u2": "https://www.hankyung.com/article/2026120901351",
+         "pl": "2026년 12월 10일 A1면"
+        },
+        {
+         "t": "AI 그림자금융 5000兆 내년 세계경제 뇌관으로",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261210&face=A001&orgId=YJA0000003583977&gnb=no&appinfo=",
+         "d": [
+          "내년 세계경제 뇌관으로",
+          "빅테크 번돈으로 투자 감당 못해",
+          "순환금융 터지면 채권·증시 위태"
+         ],
+         "s": "이른바 ‘순환금융’으로 불리는 미국 테크기업의 ‘장부 밖 약정’이 세계 금융시장의 위험 요인으로 떠올랐다. 아직 지어지지 않은 데이터센터의 미래 임대료, 반도체와 전력 구매 약정, 협력사에 제공한 보증 등이다.",
+         "u2": "https://www.hankyung.com/article/2026120901331",
+         "pl": "2026년 12월 10일 A1면"
+        },
+        {
+         "t": "하만의 2배 … 삼성전자 19조 초대형 M&A",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261210&face=A001&orgId=YJA0000003583882&gnb=no&appinfo=",
+         "d": [
+          "데이터센터 공조기업만 두 번째"
+         ],
+         "s": "삼성전자가 미국 인공지능(AI) 데이터센터 냉각·공조 기업 모덱서스솔루션스를 인수한다. 인수 금액은 19조원에 달한다. 2017년 미국 전자장치·오디오 기업 하만 인수 규모(9조4000억원)를 뛰어넘는 삼성전자 역대…",
+         "u2": "https://www.hankyung.com/article/2026120901371",
+         "pl": "2026년 12월 10일 A1면"
+        },
+        {
+         "t": "국책銀 보험 자회사 IBK연금·KDB생명 합친다",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261210&face=A001&orgId=YJA0000003583884&gnb=no&appinfo=",
+         "u2": "https://www.hankyung.com/article/2026120901381",
+         "pl": "2026년 12월 10일 A1면"
+        }
+       ],
+       "img": "papers/2026-12-10/hk-1.webp",
+       "thumb": "papers/2026-12-10/hk-1.t.webp",
+       "iw": 1000,
+       "ih": 1456,
+       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261210&ftype=A&sz=myun2400&face=A001"
+      },
+      {
+       "page": 2,
+       "sec": "종합",
+       "arts": [
+        {
+         "t": "수십년 추억 쌓인 우리 동네 명물 식당이 사라졌다",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261210&face=A002&orgId=YJA0000003583716&gnb=no&appinfo=",
+         "d": [
+          "논현동 취영루·서촌 청하식당 …",
+          "외환위기·코로나도 버텼지만",
+          "불황에 재료·인건비 부담 겹쳐",
+          "업주는 고령화 … 승계도 어려워"
+         ],
+         "s": "서울 논현동 중식당 ‘취영루’는 지난 9월 23일 마지막 손님을 받았다. 1945년 서울 소공동에서 시작해 1988년 논현동으로 이전한 취영루는 영업 기간만 80년이 넘었다. 경영 주체는 몇 차례 바뀌었어도 오랜 세…",
+         "pl": "2026년 12월 10일 A2면"
+        },
+        {
+         "t": "K컬처의 힘 … 韓 출입국자 사상 첫 1억명",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261210&face=A002&orgId=YJA0000003583767&gnb=no&appinfo=",
+         "d": [
+          "지방공항 출입국 2000만명 육박"
+         ],
+         "s": "올해 국내 출입국자가 사상 처음으로 1억 명을 돌파했다. K컬처가 인기를 끌면서 외국인의 방한 수요가 증가한 영향으로 풀이된다. 법무부는 국민과 외국인, 승무원을 포함한 올해 총출입국자가 대한민국 정부 수립 이후 처…",
+         "u2": "https://www.hankyung.com/article/2026120999631",
+         "pl": "2026년 12월 10일 A2면"
+        },
+        {
+         "t": "투자 땐 삼전닉스 먹을 땐 두쫀쿠 물을 땐 제미나이",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261210&face=A002&orgId=YJA0000003583820&gnb=no&appinfo=",
+         "s": "반도체주 투자 열풍에 ‘삼전닉스’라는 신조어가 등장하고 고물가로 각종 민생지원금에 대한 관심이 높아진 한 해였다. 두바이 쫀득 쿠키(두쫀쿠)와 버터떡 등 이색 디저트도 한국인의 검색창을 달궜다.",
+         "u2": "https://www.hankyung.com/article/2026120999641",
+         "pl": "2026년 12월 10일 A2면"
+        }
+       ],
+       "img": "papers/2026-12-10/hk-2.webp",
+       "thumb": "papers/2026-12-10/hk-2.t.webp",
+       "iw": 1000,
+       "ih": 1456,
+       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261210&ftype=A&sz=myun2400&face=A002"
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-09",
    "label": "12/9(수)",
@@ -58,7 +252,12 @@
          ],
          "w": "김민소 기자"
         }
-       ]
+       ],
+       "img": "papers/2026-12-09/mk-1.webp",
+       "thumb": "papers/2026-12-09/mk-1.t.webp",
+       "iw": 1000,
+       "ih": 1371,
+       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/09/page/01_01_ORG.jpg"
       },
       {
        "page": 2,
@@ -88,7 +287,12 @@
          "t": "[알립니다] AI 창업 경진대회",
          "u": "https://www.mk.co.kr/news/notice/12229119"
         }
-       ]
+       ],
+       "img": "papers/2026-12-09/mk-2.webp",
+       "thumb": "papers/2026-12-09/mk-2.t.webp",
+       "iw": 1000,
+       "ih": 1371,
+       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/09/page/01_02_ORG.jpg"
       }
      ]
     },
@@ -105,24 +309,51 @@
         {
          "t": "SKY 나와도 최저임금 … 다시 군대 간다",
          "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261209&face=A001&orgId=YJA0000003583126&gnb=no&appinfo=",
-         "s": "생성형 인공지능(AI) 확산과 경기 양극화로 청년 고용 한파가 거세지고 있다. 기업이 신규 채용을 줄이고 경력직을 선호하면서 서울대 연세대 고려대 등 명문대 졸업생조차 취업난을 겪고 있다."
+         "d": [
+          "SKY 취업률 70% 붕괴",
+          "AI에 밀려 취업 더 바늘구멍",
+          "명문대 학벌도 통하지 않아",
+          "軍 재입대 상반기만 378명"
+         ],
+         "s": "생성형 인공지능(AI) 확산과 경기 양극화로 청년 고용 한파가 거세지고 있다. 기업이 신규 채용을 줄이고 경력직을 선호하면서 서울대 연세대 고려대 등 명문대 졸업생조차 취업난을 겪고 있다.",
+         "u2": "https://www.hankyung.com/article/2026120874821",
+         "pl": "2026년 12월 09일 A1면"
         },
         {
          "t": "“협력사 이익 높일 묘안 없나” 정부가 내준 ‘기업 상생 숙제’",
          "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261209&face=A001&orgId=YJA0000003583174&gnb=no&appinfo=",
-         "s": "정부가 새해 주요 그룹 기업인과의 공개 간담회를 검토하고 있다. 주제는 ‘대·중소기업 상생’. 반도체기업 등 이익이 크게 개선되는 대기업이 팍팍한 살림에 허덕이는 협력사와 상생할 묘안을 내놓을 수 있을지 주목된다."
+         "d": [
+          "기업인과 상생 간담회 검토"
+         ],
+         "s": "정부가 새해 주요 그룹 기업인과의 공개 간담회를 검토하고 있다. 주제는 ‘대·중소기업 상생’. 반도체기업 등 이익이 크게 개선되는 대기업이 팍팍한 살림에 허덕이는 중소기업을 적극 지원하도록 판을 깔아주겠다는 것이다.",
+         "u2": "https://www.hankyung.com/article/2026120874831",
+         "pl": "2026년 12월 09일 A1면"
         },
         {
          "t": "수도권 ‘출퇴근 60분’ … 환승센터 9곳 늘린다",
          "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261209&face=A001&orgId=YJA0000003583105&gnb=no&appinfo=",
-         "s": "정부가 광역교통사업 180개를 추진해 2040년까지 주요 대도시권을 ‘60분 생활권’으로 조성한다."
+         "d": [
+          "환승센터 9곳 늘린다",
+          "광역교통사업에 150조 투입",
+          "서울 노원~남양주 도로 신설"
+         ],
+         "s": "정부가 광역교통사업 180개를 추진해 2040년까지 주요 대도시권을 ‘60분 생활권’으로 조성한다.",
+         "u2": "https://www.hankyung.com/article/2026120874901",
+         "pl": "2026년 12월 09일 A1면"
         },
         {
          "t": "자율주행 트레일러 첫 상업 운행",
          "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261209&face=A001&orgId=YJA0000003583075&gnb=no&appinfo=",
-         "s": "국내에서 대형 트레일러를 활용한 자율주행 상업 운송이 처음으로 시작된다. 공장과 항만, 해외 생산 거점을 잇는 수출 물류망의 자율주행 시대가 본격 열렸다는 의미다."
+         "s": "국내에서 대형 트레일러를 활용한 자율주행 상업 운송이 처음으로 시작된다. 공장과 항만, 해외 생산 거점을 잇는 수출 물류망의 자율주행 시대가 본격 열렸다는 의미다. 롯데글로벌로지스와 마스오토는 9일부터 울산 물류센터…",
+         "u2": "https://www.hankyung.com/article/2026120874911",
+         "pl": "2026년 12월 09일 A1면"
         }
-       ]
+       ],
+       "img": "papers/2026-12-09/hk-1.webp",
+       "thumb": "papers/2026-12-09/hk-1.t.webp",
+       "iw": 1000,
+       "ih": 1456,
+       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261209&ftype=A&sz=myun2400&face=A001"
       },
       {
        "page": 2,
@@ -131,24 +362,48 @@
         {
          "t": "동네병원·소규모 공장도 ‘랜섬웨어 표적’ … 일상이 뚫렸다",
          "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261209&face=A002&orgId=YJA0000003583167&gnb=no&appinfo=",
-         "s": "환자의 민감한 의료정보를 보유한 중소 병·의원이 잇달아 랜섬웨어 공격을 당한 것으로 나타났다. 생성형 인공지능(AI)으로 해킹 장벽이 낮아져 공격이 급증하고 있다."
+         "d": [
+          "상반기 피해 신고 77% 급증",
+          "보안투자 역부족",
+          "병·의원 침투해 환자정보 암호화",
+          "강제 휴진시킨 뒤 매출 10% 요구",
+          "제조업 핵심기술도 해킹에 노출",
+          "5년간 범죄 329건, 검거 19건뿐"
+         ],
+         "s": "환자의 민감한 의료정보를 보유한 중소 병·의원이 잇달아 랜섬웨어 공격을 당한 것으로 나타났다. 생성형 인공지능(AI)으로 해킹 장벽이 낮아져 공격이 급증하고 있지만 중소·중견기업의 보안 투자는 위협이 커지는 속도를…",
+         "u2": "https://www.hankyung.com/article/2026120874381",
+         "pl": "2026년 12월 09일 A2면"
         },
         {
          "t": "기업 자금조달까지 덮친 해킹 … 日 최대 IPO 무산",
          "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261209&face=A002&orgId=YJA0000003582862&gnb=no&appinfo=",
+         "d": [
+          "라쿠텐도 회사채 발행 계획 철회"
+         ],
+         "u2": "https://www.hankyung.com/article/2026120874401",
+         "pl": "2026년 12월 09일 A2면",
          "s": "올해 일본 최대 규모로 예정됐던 기업공개(IPO)가 해킹 피해로 무산됐다. 인공지능(AI) 발전으로 사이버 공격이 급증하면서 기업 자금 조달까지 차질을 빚고 있다."
         },
         {
          "t": "하워드 막스가 말하는 AI시대 투자",
          "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261209&face=A002&orgId=YJA0000003582986&gnb=no&appinfo=",
-         "s": "하워드 막스 오크트리캐피털 회장은 인공지능(AI) 기술의 막대한 잠재력과 이에 수반되는 극심한 불확실성을 지적했다."
+         "s": "하워드 막스가 말하는 AI시대 투자하워드 막스 오크트리캐피털 회장은 인공지능(AI) 기술의 막대한 잠재력과 이에 수반되는 극심한 불확실성을 지적했다. 그렇다면 투자자는 어떻게 대응해야 할까. 막스 회장이 한경 독자를…",
+         "u2": "https://www.hankyung.com/article/2026120874411",
+         "pl": "2026년 12월 09일 A2면"
         },
         {
          "t": "LG엔솔 공장 15곳 중 13곳 재가동",
          "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261209&face=A002&orgId=YJA0000003583071&gnb=no&appinfo=",
-         "s": "LG에너지솔루션이 외부 사이버 공격으로 멈춘 국내외 공장 15곳 중 13곳의 가동을 재개했다. 이르면 9일 오전 전체 생산시설을 정상화할 것으로 예상된다."
+         "s": "LG에너지솔루션이 외부 사이버 공격으로 멈춘 국내외 공장 15곳 중 13곳의 가동을 재개했다. 이르면 9일 오전 전체 생산시설을 정상화할 것으로 예상된다. LG에너지솔루션은 8일 오전 8시 기준 공장 13곳이 시스템…",
+         "u2": "https://www.hankyung.com/article/2026120874391",
+         "pl": "2026년 12월 09일 A2면"
         }
-       ]
+       ],
+       "img": "papers/2026-12-09/hk-2.webp",
+       "thumb": "papers/2026-12-09/hk-2.t.webp",
+       "iw": 1000,
+       "ih": 1456,
+       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261209&ftype=A&sz=myun2400&face=A002"
       }
      ]
     }
@@ -216,7 +471,12 @@
          ],
          "w": "박나은,박홍주 기자"
         }
-       ]
+       ],
+       "img": "papers/2026-12-08/mk-1.webp",
+       "thumb": "papers/2026-12-08/mk-1.t.webp",
+       "iw": 1000,
+       "ih": 1371,
+       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/08/page/01_01_ORG.jpg"
       },
       {
        "page": 2,
@@ -246,7 +506,12 @@
          ],
          "w": "고민서 기자"
         }
-       ]
+       ],
+       "img": "papers/2026-12-08/mk-2.webp",
+       "thumb": "papers/2026-12-08/mk-2.t.webp",
+       "iw": 1000,
+       "ih": 1371,
+       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/08/page/01_02_ORG.jpg"
       }
      ]
     },
@@ -264,12 +529,12 @@
          "t": "사이버 공격 한방에 멈춘 ‘배터리 심장’",
          "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261208&face=A001&orgId=YJA0000003581985&gnb=no&appinfo=",
          "d": [
-          "LG엔솔, 대기업 초유 글로벌 15개 공장 올스톱",
-          "랜섬웨어 침입 확인 2시간30분 뒤 ‘셧다운’ 선제 조치",
+          "랜섬웨어 침입 확인 2시간30분 뒤 '셧다운' 선제 조치",
           "보안 점검후 10곳 가동 재개…전자·CNS도 업무 차질"
          ],
-         "s": "LG에너지솔루션이 외부 사이버 공격으로 지난 6일부터 이틀째 세계 15개 공장을 일시 셧다운(가동 중단)했다. 국내 대기업 제조공장이 해킹 공격으로 모두 문을 닫은 첫 사례다.",
-         "u2": "https://www.hankyung.com/article/2026120748971"
+         "s": "LG에너지솔루션이 외부 사이버 공격으로 지난 6일부터 이틀째 세계 15개 공장을 일시 셧다운(가동 중단)했다. 국내 대기업 제조공장이 해킹 공격으로 모두 문을 닫은 첫 사례다. 하루 매출 손실액만 1100억원에 달할…",
+         "u2": "https://www.hankyung.com/article/2026120748971",
+         "pl": "2026년 12월 08일 A1면"
         },
         {
          "t": "4만弗도 체감 못하는데, 국민소득 5만弗?",
@@ -284,17 +549,28 @@
          "t": "테슬라-스페이스X 합병 무산 4700兆 ‘머스크 제국’ 좌절",
          "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261208&face=A001&orgId=YJA0000003582672&gnb=no&appinfo=",
          "d": [
-          "기업가치 합의 못해 논의 종료",
           "테슬라, 증시 개장하자 12% 하락"
          ],
-         "s": "일론 머스크가 이끄는 전기차 업체 테슬라와 항공우주 기업 스페이스X 간 합병이 사실상 무산됐다. 기업가치 산정 등을 둘러싼 양사 이견을 좁히지 못하면서 협상을 종료했다.",
-         "u2": "https://www.hankyung.com/article/2026120752061"
+         "s": "일론 머스크가 이끄는 전기차 업체 테슬라와 항공우주 기업 스페이스X 간 합병이 사실상 무산됐다. 기업가치 산정 등을 둘러싼 양사 이견을 좁히지 못하면서 협상을 종료했다. 합병이 성사됐다면 기업가치 3조6000억달러(…",
+         "u2": "https://www.hankyung.com/article/2026120752061",
+         "pl": "2026년 12월 08일 A1면"
         },
         {
          "t": "자본위 “50%+1주 공개매수, 일반주주 보호 못해”",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261208&face=A001&orgId=YJA0000003582157&gnb=no&appinfo="
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261208&face=A001&orgId=YJA0000003582157&gnb=no&appinfo=",
+         "d": [
+          "여야 합의안 사실상 제동"
+         ],
+         "s": "자본시장대전환위원회가 유진투자증권의 다올투자증권 인수를 정면으로 비판했다. 여야 합의로 국회에 올라간 ‘50%+1주’ 의무공개매수로는 일반주주를 보호할 수 없다며 ‘100% 공개매수’에 힘을 실었다.",
+         "u2": "https://www.hankyung.com/article/2026120749001",
+         "pl": "2026년 12월 08일 A1면"
         }
-       ]
+       ],
+       "img": "papers/2026-12-08/hk-1.webp",
+       "thumb": "papers/2026-12-08/hk-1.t.webp",
+       "iw": 1000,
+       "ih": 1456,
+       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261208&ftype=A&sz=myun2400&face=A001"
       },
       {
        "page": 2,
@@ -302,157 +578,35 @@
        "arts": [
         {
          "t": "美 ‘암호 전쟁’ 돌입하나 … 민간 기초 연구까지 통제",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261208&face=A002&orgId=YJA0000003582106&gnb=no&appinfo="
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261208&face=A002&orgId=YJA0000003582106&gnb=no&appinfo=",
+         "d": [
+          "민간 기초 연구까지 통제",
+          "NSA 압박에 앤트로픽·구글 등 암호학 연구 중단",
+          "정부 보안인가·사전 검토 등",
+          "국가 안보로 간주해 규제 강화",
+          "기술 유출 땐 정보전 타격 우려",
+          "업계 \"경쟁국 추격 시간만 줄 것\""
+         ],
+         "s": "인공지능(AI)이 기존 암호체계를 위협하자 암호학 연구가 국가안보 영역으로 들어섰다. 오픈AI와 앤트로픽에 이어 구글도 미국 정보당국의 요청으로 관련 연구를 중단하기로 했다.",
+         "u2": "https://www.hankyung.com/article/2026120749011",
+         "pl": "2026년 12월 08일 A2면"
         },
         {
          "t": "다이먼, 빅테크 작심 비판 … “AI로 보안 문제 일으켜 놓고 솔루션 판매”",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261208&face=A002&orgId=YJA0000003581961&gnb=no&appinfo="
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261208&face=A002&orgId=YJA0000003581961&gnb=no&appinfo=",
+         "d": [
+          "\"방화범에게서 소화기 사는 꼴\""
+         ],
+         "s": "제이미 다이먼 JP모간체이스 최고경영자(CEO·사진)가 사이버 보안 위협을 방어하기 위해 최첨단 인공지능(AI) 모델을 사용하는 것을 두고 “방화범에게서 소화기를 사는 것”이라고 비판했다.",
+         "u2": "https://www.hankyung.com/article/2026120749031",
+         "pl": "2026년 12월 08일 A2면"
         }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-07",
-   "label": "12/7(월)",
-   "papers": [
-    {
-     "id": "mk",
-     "name": "매일경제",
-     "short": "매경",
-     "url": "https://www.mk.co.kr/today-paper?date=20261207",
-     "pages": [
-      {
-       "page": 1,
-       "sec": "종합",
-       "arts": [
-        {
-         "t": "[포토] 1672일 만에…대통령 관저 청와대로 '완전한 복귀'",
-         "u": "https://www.mk.co.kr/news/politics/12227310"
-        },
-        {
-         "t": "美 또 '관세협박' … 난감한 K반도체",
-         "u": "https://www.mk.co.kr/news/business/12227309",
-         "d": [
-          "트럼프 \"최대 300% 때릴 것\"",
-          "삼전닉스 투자확대 진퇴양난",
-          "국내 팹 늘리는 와중 美 압박"
-         ],
-         "w": "한지연,임성현 기자"
-        },
-        {
-         "t": "[단독] 골프장 아래 유적지…태릉 6800가구 공급 복병",
-         "u": "https://www.mk.co.kr/news/politics/12227311",
-         "d": [
-          "닥공 장애물 치우자",
-          "태릉CC 46%가 유적조사 대상",
-          "4년간 손놔…2029년 착공 난항"
-         ],
-         "w": "박소은,임영신 기자"
-        },
-        {
-         "t": "비트코인 한달새 반토막…4만弗도 위태",
-         "u": "https://www.mk.co.kr/news/world/12227312",
-         "d": [
-          "\"양자컴에 암호 풀리나\"",
-          "코인시장 패닉 장세로",
-          "11조원어치 강제청산"
-         ],
-         "w": "임성현 기자"
-        },
-        {
-         "t": "\"韓에 군함 유지보수 맡기고파\"",
-         "u": "https://www.mk.co.kr/news/world/12227313",
-         "d": [
-          "필리핀 국방장관 단독 인터뷰",
-          "\"FA-50용 공중급유기도 필요\""
-         ],
-         "w": "김덕식,강정현 기자"
-        },
-        {
-         "t": "매경 올해의 금융인상 박상진 산업은행 회장",
-         "u": "https://www.mk.co.kr/news/economy/12227314",
-         "w": "진영태 기자"
-        }
-       ]
-      },
-      {
-       "page": 2,
-       "sec": "종합",
-       "arts": [
-        {
-         "t": "\"가상화폐 종말 오나\"… 잠자던 비트코인 2.8만개 피난",
-         "u": "https://www.mk.co.kr/news/world/12227298",
-         "d": [
-          "비트코인 4만달러선 위태",
-          "거래소 \"위협 없다\" 진화에도",
-          "시장 '극도의 공포' 구간 진입",
-          "7년 휴면 코인까지 대거 이동",
-          "오픈AI·앤트로픽 \"보안 취약해",
-          "내년초 양자내성암호로 전환\""
-         ],
-         "w": "임성현,김덕식 기자"
-        },
-        {
-         "t": "나스닥 23시간 문 연다 … 오전 11시부터 거래",
-         "u": "https://www.mk.co.kr/news/stock/12227299",
-         "d": [
-          "美 5개 거래소 야간 거래 개시",
-          "증권사들 24시간 서비스 확대"
-         ],
-         "w": "김덕식,정석환 기자"
-        },
-        {
-         "t": "[알립니다] 매경AX클럽 CEO 회원 모집합니다",
-         "u": "https://www.mk.co.kr/news/notice/12227300"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "hk",
-     "name": "한국경제",
-     "short": "한경",
-     "url": "https://plus.hankyung.com/apps/newspaper.index?date=20261207",
-     "pages": [
-      {
-       "page": 1,
-       "sec": "종합",
-       "arts": [
-        {
-         "t": "‘강남 불패’ 꼬마빌딩, 13년 만에 꺾였다",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261207&face=A001&orgId=YJA0000003581293&gnb=no&appinfo="
-        },
-        {
-         "t": "오픈AI·앤트로픽 ‘양자컴도 못뚫는 암호’ 6개월내 구축",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261207&face=A001&orgId=YJA0000003581387&gnb=no&appinfo="
-        },
-        {
-         "t": "삼양식품·KT&G·메리츠 주목받는 ‘한국판 버핏株’",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261207&face=A001&orgId=YJA0000003581299&gnb=no&appinfo="
-        },
-        {
-         "t": "‘고향사랑기부’ 한경과 함께 나눠요",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261207&face=A001&orgId=YJA0000003581269&gnb=no&appinfo="
-        }
-       ]
-      },
-      {
-       "page": 2,
-       "sec": "종합",
-       "arts": [
-        {
-         "t": "틱톡숍, 내년 한국 진출 … 네이버·쿠팡과 전면전",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261207&face=A002&orgId=YJA0000003581358&gnb=no&appinfo="
-        },
-        {
-         "t": "고향 아니어도, 환급받아도, 다른 기부 했어도 … 혜택은 그대로",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261207&face=A002&orgId=YJA0000003581296&gnb=no&appinfo="
-        }
-       ]
+       ],
+       "img": "papers/2026-12-08/hk-2.webp",
+       "thumb": "papers/2026-12-08/hk-2.t.webp",
+       "iw": 1000,
+       "ih": 1456,
+       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261208&ftype=A&sz=myun2400&face=A002"
       }
      ]
     }
@@ -514,11 +668,6 @@
     "ts": "16:38"
    },
    {
-    "t": "\"반차 썼는데 왜 30분 더 있어요?\"…내일부터 달라진다",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkNE1YWFh6TnJDQlphT2VITXdBSXBFZk00dGFidkdock81NXpldWdWdTk1UXR3UUw4eGZqOWd0eU1ycVVTX0ExMWItSWYzM0dNZmNodG9wZlMxUQ?oc=5",
-    "ts": "12:00"
-   },
-   {
     "t": "\"다 같은 '삼성' 아니야?\"…아침부터 상한가 찍은 '이 회사' [종목+]",
     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PSzB1QmhoR3MxYjFoU0I3ODg2YTRGR0NNWnZIVmkxVnF1N3h5VkZvdHhKaEpZV0tadk91a2FTaFBKWjFtZ3A0N1M2Qk9Sak5qc2lzWnhibzd1UQ?oc=5",
     "ts": "09:57"
@@ -542,10 +691,15 @@
     "t": "주식으로 돈 벌어 '샤넬백' 사려고 했더니…지갑 닫은 개미들",
     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzdVBhS0pxSThCd3VDMGFSUG5hY1NsR184ZmZGZjdnVWNWYUNrdlFfTmZVeWFibnBNLXVyRDVqNnVDSFJPRTVub2l3LXdhRUNlemMzaUQtU05Xdw?oc=5",
     "ts": "15:39"
+   },
+   {
+    "t": "[단독] 동네 헬스트레이너서 시의원으로…한준호와 어떤 인연?",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEMndYb0lhdzY5czVRQ2NNRnFEcWlaeU1DVWI5YnpPaUU2ZFI4a2h6UWFoRXFOOVJNYTFlZ0NmbDFpUk9pQjMyV2oySWUzWUwtQTZYNG5mX3BfZw?oc=5",
+    "ts": "16:30"
    }
   ],
   "hk_src": "구글뉴스 경유",
-  "updated": "23:52",
+  "updated": "00:18",
   "links": {
    "mk_live": "https://www.mk.co.kr/news/economy/",
    "hk_live": "https://www.hankyung.com/economy",
