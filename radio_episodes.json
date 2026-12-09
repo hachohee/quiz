@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T06:09:39+09:00",
- "updatedLabel": "12/10 06:09",
+ "updated": "2026-12-10T07:32:13+09:00",
+ "updatedLabel": "12/10 07:32",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "Fed’s 2027 Forecast Rattles Wall Street",
+     "guid": "2c4a799c-af7c-11f0-9be7-9335ba6920cb",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY1055537901.mp3",
+     "dateISO": "2026-12-10T07:04:00+09:00",
+     "dateLabel": "12/10(목) 07:04",
+     "dateShort": "12/10(목)",
+     "durationSec": 454,
+     "durationLabel": "7분 34초"
+    },
     {
      "title": "Trump Turns Up His Fed Pressure Campaign",
      "guid": "a95bb514-b04d-11f0-b754-2bd800709688",
@@ -83,16 +93,6 @@
      "dateShort": "12/8(화)",
      "durationSec": 496,
      "durationLabel": "8분 16초"
-    },
-    {
-     "title": "Massive Tornado Rips Through Arkansas",
-     "guid": "04a51686-b04e-11f0-adaa-9706576fef5f",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7029437430.mp3",
-     "dateISO": "2026-12-07T21:13:00+09:00",
-     "dateLabel": "12/7(월) 21:13",
-     "dateShort": "12/7(월)",
-     "durationSec": 482,
-     "durationLabel": "8분 02초"
     }
    ],
    "ok": true,
@@ -300,6 +300,16 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/I0000-2014-goodmorningpops",
    "episodes": [
     {
+     "title": "12/10(목) Cayman Islands - Kings of Convenience",
+     "guid": "gid://kbs-podcast/6b19d042faec22a01454159d",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b19d042faec22a01454159d.mp3",
+     "dateISO": "2026-12-10T07:03:30+09:00",
+     "dateLabel": "12/10(목) 07:03",
+     "dateShort": "12/10(목)",
+     "durationSec": 751,
+     "durationLabel": "12분 31초"
+    },
+    {
      "title": "12/9(수) Changes - Charlie Puth",
      "guid": "gid://kbs-podcast/6b188032045adfc305c6b8fd",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b188032045adfc305c6b8fd.mp3",
@@ -368,16 +378,6 @@
      "dateShort": "12/1(화)",
      "durationSec": 617,
      "durationLabel": "10분 17초"
-    },
-    {
-     "title": "11/30(월) Be My Baby - Bea Miller",
-     "guid": "gid://kbs-podcast/6b0ca14808062234165af9cc",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0ca14808062234165af9cc.mp3",
-     "dateISO": "2026-11-30T07:03:30+09:00",
-     "dateLabel": "11/30(월) 07:03",
-     "dateShort": "11/30(월)",
-     "durationSec": 609,
-     "durationLabel": "10분 09초"
     }
    ],
    "ok": true,
