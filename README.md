@@ -8,7 +8,7 @@
 - 구조: `index.html` (앱 전체), `members/` (BTS 7인 대표 사진), `manifest.webmanifest`, `sw.js`, 아이콘
 - 원본: `work/toeic_monster_quiz.html` (이 저장소의 `index.html`과 동일하게 유지 — **배포되지 않는 사본**이라 앱 수정은 `index.html`만 합니다)
 
-## 🇬🇧 똑똑핫초 '영어' 통합 허브 + 🦉 핫초링고(다낭·생활영어 퀘스트) (v98, 2026-12-10)
+## 🇬🇧 똑똑핫초 '영어' 통합 허브 + 🦉 핫초링고(다낭·생활영어 퀘스트) (v98 → v99, 2026-12-10)
 
 초희 요청: *"이거두 똑똑핫초에 넣어"*(듀오링고 감성 퀘스트) · *"똑똑핫초에 영어관련은 다 모아서 한 탭으로 넣으면 어떨까"*.
 
@@ -46,7 +46,8 @@
 - `python3 scripts/test_lingo.py` — 화면·DOM·색·저장 키·버전·SHELL 88항목 (+ node 가 있으면 문제 내용 검사까지)
 - `node scripts/test_lingo_content.js` — 유닛 4 · 레슨 16 · 문제 96, 유형 분포·정답 표시·방해 조각 중복 확인
 - `python3 scripts/test_local_papers.py`(456항목) · `python3 scripts/daily_health_check.py` — **FAIL 0**
-- `APP_VER="v98"` · `sw.js` 캐시 `toeic-bts-v98`(SHELL 에 `lingo.js`·`lingo.css`) · `hotcho_modes.js·css?v=98` · `lingo.js·css?v=98`
+- `APP_VER="v99"` · `sw.js` 캐시 `toeic-bts-v99`(SHELL 에 `lingo.js`·`lingo.css`) · `hotcho_modes.js·css?v=99` · `lingo.js·css?v=99`
+  (v98 첫 배포 뒤 다듬기 커밋이 폰 캐시에 남지 않도록 버전을 한 칸 올렸습니다 — 같은 주소로 두 번 배포하면 GitHub Pages 캐시(10분)에 옛 파일이 남을 수 있어요.)
 
 ## 📞 똑똑핫초: '행복이랑 전화영어' — 영어 튜터를 빼고 통화 전 워밍업 화면으로 (v97, 2026-12-10)
 
