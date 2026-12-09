@@ -988,7 +988,7 @@ TD.c7 = [
       var on = !!chk[String(i)];
       h += '<button class="tu-task' + (on ? " done" : "") + '" type="button" data-a="c2chk" data-v="' + sel + ":" + i + '" style="width:100%;background:none;border:0;text-align:left;font-family:inherit;cursor:pointer">'
         + '<span style="flex:0 0 18px">' + (on ? "☑️" : "☐") + "</span>"
-        + '<span><em>' + esc(D.tasks[i].s) + " " + D.tasks[i].m + "분</em>" + esc(D.tasks[i].t) + "</span></button>";
+        + '<span><em>' + esc(D.tasks[i].s) + " " + D.tasks[i].m + "분</em> · " + esc(D.tasks[i].t) + "</span></button>";
     }
     h += "</div>";
     if (sel !== today) h += '<div class="tu-row" style="margin-top:8px"><button class="tu-btn ghost mini" type="button" data-a="c2today">오늘로 돌아가기</button></div>';
