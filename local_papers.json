@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 01:23",
+ "updated": "2026-12-10 06:13",
  "source": "강원일보 지면 서비스(kwnews.co.kr/pdfList) — 면 이름표·jpg/pdf 주소를 그대로 읽고, 확대용 HD jpg·원본 PDF 는 네이버 클라우드 공개 주소를 그대로 씀 · 썸네일만 300px WebP 로 저장 · 강원도민일보는 위고뷰 로그인 필요라 안내 페이지 바로가기만",
  "papers": [
   {
@@ -285,13 +285,13 @@
        "label": "01판 20면",
        "ed": 1,
        "page": 20,
-       "img": "https://kr.object.ncloudstorage.com/srv-kwnews/data2/content/pdf/2026/12/10/20261210_0101_01020.jpg",
+       "img": "https://kr.object.ncloudstorage.com/srv-kwnews/data2/content/pdf/2026/12/10/20261210_0101_01020_hd.jpg",
        "jpg": "https://kr.object.ncloudstorage.com/srv-kwnews/data2/content/pdf/2026/12/10/20261210_0101_01020.jpg",
        "pdf": "https://kr.object.ncloudstorage.com/srv-kwnews/data2/content/pdf/2026/12/10/20261210_0101_01020.pdf",
        "thumb": "papers_kw/2026-12-10/kw-20.t.webp",
        "tw": 300,
        "th": 403,
-       "hd_ok": false,
+       "hd_ok": true,
        "pdf_ok": true
       },
       {
@@ -341,13 +341,13 @@
        "label": "01판 24면",
        "ed": 1,
        "page": 24,
-       "img": "https://kr.object.ncloudstorage.com/srv-kwnews/data2/content/pdf/2026/12/10/20261210_0101_01024.jpg",
+       "img": "https://kr.object.ncloudstorage.com/srv-kwnews/data2/content/pdf/2026/12/10/20261210_0101_01024_hd.jpg",
        "jpg": "https://kr.object.ncloudstorage.com/srv-kwnews/data2/content/pdf/2026/12/10/20261210_0101_01024.jpg",
        "pdf": "https://kr.object.ncloudstorage.com/srv-kwnews/data2/content/pdf/2026/12/10/20261210_0101_01024.pdf",
        "thumb": "papers_kw/2026-12-10/kw-24.t.webp",
        "tw": 300,
        "th": 403,
-       "hd_ok": false,
+       "hd_ok": true,
        "pdf_ok": true
       }
      ],

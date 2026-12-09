@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 00:23",
+ "updated": "2026-12-10 06:12",
  "source": "매일경제 오늘의매경 · 한국경제 지면(plus.hankyung.com) · 각 사 경제 RSS · 지면 이미지: 매경 wimg.mk.co.kr(A1·A2) · 한경 plusimg.hankyung.com(A001·A002)를 1000px WebP 로 저장",
  "days": [
   {
@@ -160,12 +160,15 @@
          "t": "수십년 추억 쌓인 우리 동네 명물 식당이 사라졌다",
          "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261210&face=A002&orgId=YJA0000003583716&gnb=no&appinfo=",
          "d": [
-          "논현동 취영루·서촌 청하식당 …",
+          "50년 넘은 장수식당, 올해 67곳 폐업",
+          "5년 새 3.5배",
+          "논현동 취영루·서촌 청하식당…",
           "외환위기·코로나도 버텼지만",
           "불황에 재료·인건비 부담 겹쳐",
-          "업주는 고령화 … 승계도 어려워"
+          "업주는 고령화…승계도 어려워"
          ],
          "s": "서울 논현동 중식당 ‘취영루’는 지난 9월 23일 마지막 손님을 받았다. 1945년 서울 소공동에서 시작해 1988년 논현동으로 이전한 취영루는 영업 기간만 80년이 넘었다. 경영 주체는 몇 차례 바뀌었어도 오랜 세…",
+         "u2": "https://www.hankyung.com/article/2026120999621",
          "pl": "2026년 12월 10일 A2면"
         },
         {
@@ -174,7 +177,7 @@
          "d": [
           "지방공항 출입국 2000만명 육박"
          ],
-         "s": "올해 국내 출입국자가 사상 처음으로 1억 명을 돌파했다. K컬처가 인기를 끌면서 외국인의 방한 수요가 증가한 영향으로 풀이된다. 법무부는 국민과 외국인, 승무원을 포함한 올해 총출입국자가 대한민국 정부 수립 이후 처…",
+         "s": "올해 국내 출입국자가 사상 처음으로 1억 명을 돌파했다. K컬처가 인기를 끌면서 외국인의 방한이 증가한 영향으로 풀이된다. 법무부는 국민과 외국인, 승무원을 포함한 올해 총출입국자가 대한민국 정부 수립 이후 처음으로…",
          "u2": "https://www.hankyung.com/article/2026120999631",
          "pl": "2026년 12월 10일 A2면"
         },
@@ -616,6 +619,21 @@
  "live": {
   "mk": [
    {
+    "t": "워시 “트럼프 메일 아무도 중요하게 생각안해...난 못받았다”",
+    "u": "https://www.mk.co.kr/news/economy/12230486",
+    "ts": "06:07"
+   },
+   {
+    "t": "한살배기 우리 아기, 2109년까지 산대요…기대수명 가장 높다",
+    "u": "https://www.mk.co.kr/news/economy/12230478",
+    "ts": "05:37"
+   },
+   {
+    "t": "“꺼내드는 순간 주변 눈빛 달라집니다”…검은 ‘이것’의 정체",
+    "u": "https://www.mk.co.kr/news/economy/12230473",
+    "ts": "05:14"
+   },
+   {
     "t": "4시간 근무시 바로 퇴근 가능...근로기준법 시행",
     "u": "https://www.mk.co.kr/news/economy/12230273",
     "ts": "18:43"
@@ -639,21 +657,6 @@
     "t": "온누리상품권 200만원 사면 17만원 아껴요",
     "u": "https://www.mk.co.kr/news/economy/12230217",
     "ts": "17:38"
-   },
-   {
-    "t": "\"예보기금 55조는 돼야 보험료율 협의후 산정\"",
-    "u": "https://www.mk.co.kr/news/economy/12230215",
-    "ts": "17:38"
-   },
-   {
-    "t": "GDP 증가율 47년만에 최고 … 국민 살림은 되레 팍팍해져",
-    "u": "https://www.mk.co.kr/news/economy/12230214",
-    "ts": "17:38"
-   },
-   {
-    "t": "\"16조 기업투자\" … 충청·영남 메가프로젝트도 속도",
-    "u": "https://www.mk.co.kr/news/economy/12230120",
-    "ts": "17:19"
    }
   ],
   "hk": [
@@ -683,11 +686,6 @@
     "ts": "16:34"
    },
    {
-    "t": "[단독] 삼성 휴머노이드 참전에…로봇 협력사 쟁탈전 가열",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KSmU2UkVWMnFkd0F1MFRXMS10RXk1VVN3N0JUUmpFQTFKY3MtNlZBd05kbE1VTU9MamlCUWo0dGljdXJfTlMtblFfZ1JlQ2lTZmRWN1dmaXpCQQ?oc=5",
-    "ts": "18:03"
-   },
-   {
     "t": "주식으로 돈 벌어 '샤넬백' 사려고 했더니…지갑 닫은 개미들",
     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzdVBhS0pxSThCd3VDMGFSUG5hY1NsR184ZmZGZjdnVWNWYUNrdlFfTmZVeWFibnBNLXVyRDVqNnVDSFJPRTVub2l3LXdhRUNlemMzaUQtU05Xdw?oc=5",
     "ts": "15:39"
@@ -696,10 +694,15 @@
     "t": "[단독] 동네 헬스트레이너서 시의원으로…한준호와 어떤 인연?",
     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEMndYb0lhdzY5czVRQ2NNRnFEcWlaeU1DVWI5YnpPaUU2ZFI4a2h6UWFoRXFOOVJNYTFlZ0NmbDFpUk9pQjMyV2oySWUzWUwtQTZYNG5mX3BfZw?oc=5",
     "ts": "16:30"
+   },
+   {
+    "t": "희토류 안쓰는 전기차 모터, 디아이씨·인천대 공동 개발",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NcmlGTXpqbEt6TENnbll2MHpJTDJPd05oajBUak1vMTRlbkE4RE5MV1ZJS084RUJWdlZVMkRYRGpKVmt1c3QyUnY0b1RRMEtueWNBMUZaeTNnUQ?oc=5",
+    "ts": "18:18"
    }
   ],
   "hk_src": "구글뉴스 경유",
-  "updated": "00:23",
+  "updated": "06:12",
   "links": {
    "mk_live": "https://www.mk.co.kr/news/economy/",
    "hk_live": "https://www.hankyung.com/economy",
