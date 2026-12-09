@@ -142,6 +142,9 @@ for day, targets in (
     (28, ["alleviate", "fluctuate", "deprive", "exempt", "deploy",
           "morale", "alliance", "controversy", "recession", "credentials",
           "vulnerable", "preliminary", "transparent", "increasingly", "respectively"]),
+    (29, ["diversify", "restore", "convert", "replenish", "outsource",
+          "premise", "portfolio", "venture", "bulletin", "deposit",
+          "versatile", "diligent", "rigorous", "shortly", "primarily"]),
 ):
     names = [w["w"] for w in words if w.get("d") == day]
     for target in targets:

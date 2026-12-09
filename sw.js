@@ -285,8 +285,12 @@
         · 화요일은 가볍게 Part 5 1문제(plans to + deploy) · STAGE_DEFS.words 에 {n:22, Day 28} 카드 추가
         · BTS 육성·mp3 는 v70 그대로(오디오 변경 없음)
         (index.html ?v=85 · APP_VER v85 · hotcho_modes.js·css?v=85)
+   v86: 📚 Day 29 (2026-12-09 수) 새 단어 15개 + Part 5 2문제 + 상식 '파킨슨 법칙' 반영.
+        · diversify restore convert replenish outsource / premise portfolio venture bulletin deposit / versatile diligent rigorous / shortly primarily
+        · STAGE_DEFS.words 에 {n:23, Day 29} 카드 추가 · BTS 육성·mp3 는 v70 그대로(오디오 변경 없음)
+        (index.html ?v=86 · APP_VER v86 · hotcho_modes.js·css?v=86)
  */
-const CACHE = 'toeic-bts-v85';
+const CACHE = 'toeic-bts-v86';
 const SHELL = [
   './',
   './index.html',
