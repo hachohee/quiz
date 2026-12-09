@@ -304,6 +304,8 @@
         · 금액은 새 코드가 아니라 finance_charts.enc.json 암호문 안(payload.ins)에만 있음 — 같은 4자리로 열림
         · 예전에 저장된 그래프 숫자(localStorage, v1)는 보험 항목이 없어 자동으로 버리고 다시 풀게 함
         (index.html ?v=88 · APP_VER v88 · hotcho_modes.js·css?v=88)
+   v95: 🧑‍🏫 영어 튜터 다듬기 — 코너 꼬리표를 누르면 그 코너 목록부터 열림 · 꼬리표 폭 · 부제·안내 문구 · 90일 분량 표기(어휘 7분 · 단어 14개)
+        (index.html ?v=95 · APP_VER v95 · hotcho_modes.js·css?v=95 · tutor.js?v=95)
    v94: 🧑‍🏫 똑똑핫초 → '영어 튜터 — 원어민처럼 배우는 7개 코너' (초희 요청 12/10, 인스타 릴스 7선을 진짜 학습으로)
         · 1:1 전담 튜터 — 기초 6과 단계 레슨(설명·예문·발음 듣기·확인 문제 → 통과해야 다음 과 해금)
         · 90일 완성 플랜 — 하루 15/30/60분 선택 → 90일 분량·13주 목표·오늘 체크리스트·진행률 저장
@@ -339,7 +341,7 @@
         · hotcho_family.json 최신 캘린더 반영 (🧹 집 청소 12/10 → 12/11 금 09:00~12:00)
         (index.html ?v=89 · APP_VER v89 · hotcho_modes.js·css?v=89)
  */
-const CACHE = 'toeic-bts-v94';
+const CACHE = 'toeic-bts-v95';
 const SHELL = [
   './',
   './index.html',
