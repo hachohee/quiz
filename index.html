@@ -1023,7 +1023,68 @@ body{padding-top:calc(54px + env(safe-area-inset-top))}
 .hc-tab:active{transform:scale(.98)}
 @media(min-width:640px){#hcBar .hc-bar-in{max-width:600px}}
 </style>
-<link rel="stylesheet" href="hotcho_modes.css?v=97">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
+<link rel="stylesheet" href="hotcho_modes.css?v=98">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
+<link rel="stylesheet" href="lingo.css?v=98">
+<style>
+/* ============ 🇬🇧 영어 허브 (v98) — 흩어져 있던 영어를 한 칸에 ============ */
+.eng-entry{
+  position:relative;overflow:hidden;display:flex;align-items:center;gap:11px;width:100%;text-align:left;
+  cursor:pointer;font-family:inherit;color:var(--ink);margin:0 0 12px;padding:13px 14px;
+  border:1px solid rgba(88,204,2,.45);border-radius:18px;
+  background:linear-gradient(140deg,rgba(88,204,2,.20),rgba(28,176,246,.16) 58%,rgba(30,20,63,.92));
+  box-shadow:0 10px 24px -18px rgba(0,0,0,.9);
+}
+.eng-entry:before{content:"";position:absolute;right:-30px;top:-46px;width:120px;height:120px;border-radius:50%;
+  background:radial-gradient(circle,rgba(88,204,2,.35),transparent 68%);pointer-events:none}
+.eng-entry:active{transform:scale(.985)}
+.ee-em{font-size:26px;line-height:1;flex:0 0 auto;filter:drop-shadow(0 3px 8px rgba(0,0,0,.5))}
+.ee-tx{display:flex;flex-direction:column;gap:3px;flex:1 1 auto;min-width:0}
+.ee-tx b{font-size:14px;font-weight:900;color:#e9ffd0;letter-spacing:-.01em}
+.ee-tx span{font-size:10.5px;font-weight:700;color:#b9d8a8;line-height:1.4}
+.ee-right{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.ee-badge{font-size:9.5px;font-weight:900;color:#c8ffa3;background:rgba(88,204,2,.20);
+  border:1px solid rgba(88,204,2,.45);border-radius:999px;padding:3px 7px;white-space:nowrap}
+.ee-go{font-size:20px;font-weight:900;color:#a8e06a;line-height:1}
+
+.eng-hero{border:1px solid rgba(88,204,2,.35);border-radius:18px;padding:13px 14px;margin-bottom:12px;
+  background:linear-gradient(150deg,rgba(88,204,2,.18),rgba(28,176,246,.10) 70%,rgba(30,20,63,.9))}
+.eh-top{display:flex;align-items:center;gap:7px;font-size:10.5px;font-weight:900;color:#b9d8a8}
+.eh-badge{background:#58cc02;color:#0d2400;border-radius:999px;padding:2px 8px;font-size:9.5px;letter-spacing:.06em;font-weight:900}
+.eh-main{margin-top:7px;font-size:15px;font-weight:900;color:#f2ffe6;letter-spacing:-.01em;line-height:1.4}
+.eh-main b{color:#c8ffa3}
+.eh-note{margin:5px 0 0;font-size:11px;color:#b9c9d8;line-height:1.5}
+
+.eng-corner{display:flex;align-items:center;gap:11px;width:100%;text-align:left;cursor:pointer;
+  font-family:inherit;color:var(--ink);border:1px solid var(--line);border-radius:16px;
+  padding:12px 14px;margin:0 0 10px;background:rgba(255,255,255,.04)}
+.eng-corner:active{transform:scale(.985)}
+.eng-corner .ec-em{font-size:23px;line-height:1;flex:0 0 auto}
+.eng-corner .ec-tx{display:flex;flex-direction:column;gap:2px;flex:1 1 auto;min-width:0}
+.eng-corner .ec-tx b{font-size:13px;font-weight:800;letter-spacing:-.01em;line-height:1.35;color:#ede9fe}
+.eng-corner .ec-tx span{font-size:10.5px;color:var(--muted);line-height:1.4}
+.eng-corner .ec-go{font-size:20px;font-weight:900;color:#c4b5fd;line-height:1}
+.eng-corner.lingo{border-color:rgba(88,204,2,.5);
+  background:linear-gradient(150deg,rgba(88,204,2,.20),rgba(28,176,246,.10) 75%)}
+.eng-corner.lingo .ec-tx b{color:#d9ffb8}
+.eng-corner.lingo .ec-go{color:#a8e06a}
+.eng-corner.radio{border-color:rgba(34,211,238,.38);
+  background:linear-gradient(150deg,rgba(34,211,238,.16),rgba(30,20,63,.9) 80%)}
+.eng-corner.radio .ec-tx b{color:#a5f3fc}
+.eng-corner.phone{border-color:rgba(167,139,250,.42);
+  background:linear-gradient(150deg,rgba(139,92,246,.20),rgba(30,20,63,.9) 80%)}
+.eng-block{border:1px solid var(--line);border-radius:18px;padding:12px 12px 4px;margin:0 0 10px;
+  background:linear-gradient(155deg,rgba(255,255,255,.05),rgba(30,20,63,.86))}
+.eb-h{display:flex;align-items:baseline;gap:7px;margin:0 1px 10px}
+.eb-h b{font-size:14px;font-weight:900;color:#e9d5ff}
+.eb-h span{font-size:10.5px;font-weight:700;color:var(--muted2)}
+.eng-cats{gap:9px;margin-bottom:10px}
+.eng-cats .cat{min-height:122px;padding:11px 11px 10px}
+.eng-cats .cat .c-emoji{font-size:23px}
+.eng-cats .cat .c-name{font-size:13.5px}
+.eng-cats .cat .c-stat{padding-top:7px;font-size:8.6px}
+@media(max-width:639px){.eng-cats .cat:last-child{grid-column:auto;min-height:122px}}
+.eng-block .wrong-btn{margin-bottom:8px}
+</style>
 </head>
 <body>
 <nav id="hcBar" aria-label="핫초 모드 전환">
@@ -1079,8 +1140,14 @@ body{padding-top:calc(54px + env(safe-area-inset-top))}
       <div class="deck-hint">🔊 잡은 멤버를 누르면 그 멤버 인사가 나와요 — 7명 모두 실제 육성</div>
     </div>
 
-    <button id="btnWrong" class="wrong-btn empty" type="button">
-      <span>📝 오답 복습</span><span id="wrongCount">(0문제)</span>
+    <!-- ============ 🇬🇧 영어 허브 (v98) — 흩어져 있던 영어를 한 칸에 ============ -->
+    <button id="btnEnglish" class="eng-entry" type="button" data-eng="open">
+      <span class="ee-em">🇬🇧</span>
+      <span class="ee-tx">
+        <b>영어 한 칸에 모아</b>
+        <span id="engHomeSub">핫초링고 · 토익 · 영어 라디오 · 전화영어</span>
+      </span>
+      <span class="ee-right"><span class="ee-badge" id="engLingoBadge">🦉 새 퀘스트</span><span class="ee-go">›</span></span>
     </button>
 
     <button id="btnRoom" class="room-entry" type="button" data-room="open">
@@ -1097,13 +1164,7 @@ body{padding-top:calc(54px + env(safe-area-inset-top))}
 
     <button id="btnRadio" class="radio-entry" type="button" data-radio="open">
       <span class="re-emoji">📻</span>
-      <span class="re-t"><b>매일 라디오 다시듣기 (CNN · BBC · 굿모닝팝스 · 시사)</b><span>8개 프로그램 최신 회차 · 앱에서 바로 재생 · 0.8~1.5배속 · 15초 넘기기</span></span>
-      <span class="re-go">›</span>
-    </button>
-
-    <button id="btnPhone" class="room-entry phone-entry" type="button" data-phone="open">
-      <span class="re-emoji">📞</span>
-      <span class="re-t"><b>행복이랑 전화영어 — 통화 전 5분 워밍업</b><span>바로 전화 걸기 · 주제별 핵심 문장·발음 듣기 · 통화 뒤 오답노트(노션)</span></span>
+      <span class="re-t"><b>매일 라디오 다시듣기 (영어 뉴스 · 굿모닝팝스 · 시사)</b><span>8개 프로그램 최신 회차 · 앱에서 바로 재생 · 0.8~1.5배속 · 15초 넘기기</span></span>
       <span class="re-go">›</span>
     </button>
 
@@ -1114,6 +1175,107 @@ body{padding-top:calc(54px + env(safe-area-inset-top))}
 
     <p class="foot">찬우 몰래 몰컴은 안 되고, 같이 하면 두 배 😆<br>인터넷 없어도 · 폰에서도 그대로 돌아가요</p>
     <p class="credit">사진: Dispatch · 티비텐 / Wikimedia Commons · CC BY 3.0</p>
+  </section>
+
+  <!-- ================= 🇬🇧 영어 허브 (v98) =================
+       초희 요청(12/10): "똑똑핫초에 영어관련은 다 모아서 한 탭으로 넣으면 어떨까"
+       핫초링고 · 토익(단어/문법/해석/LC) · 영어 라디오 · 전화영어를 한 화면에 모읍니다.
+       기존 화면(#screen-radio·#screen-phone·퀴즈 CATS)은 손대지 않고 그대로 불러 씁니다. -->
+  <section id="screen-english" class="screen">
+    <div class="subhead">
+      <button class="back" type="button" data-go="home" aria-label="뒤로">←</button>
+      <div class="t">
+        <h2>🇬🇧 영어</h2>
+        <p>핫초링고 · 토익 · 영어 라디오 · 전화영어 — 한 칸에</p>
+      </div>
+    </div>
+
+    <div class="eng-hero" id="engHero" role="button" tabindex="0" data-cat="words">
+      <div class="eh-top"><span class="eh-badge">TODAY</span><span id="engTodaySub">오늘의 단어</span></div>
+      <div class="eh-main" id="engTodayWord">—</div>
+      <p class="eh-note" id="engTodayNote">매일 18시에 새 단어 15개가 붙어요</p>
+    </div>
+
+    <button class="eng-corner lingo" type="button" data-lingo="open" aria-label="핫초링고 열기">
+      <span class="ec-em">🦉</span>
+      <span class="ec-tx">
+        <b>핫초링고 — 다낭 · 생활영어 퀘스트</b>
+        <span id="engLingoSub">4유닛 · 레슨 16개 · 하루 5분</span>
+      </span>
+      <span class="ec-go">›</span>
+    </button>
+
+    <section class="eng-block">
+      <div class="eb-h"><b>📚 토익</b><span>단어 · 3초 문법 · 한 줄 해석 · 실전 LC</span></div>
+      <div class="cats eng-cats" id="engCats"></div>
+      <button id="btnWrong" class="wrong-btn empty" type="button">
+        <span>📝 오답 복습</span><span id="wrongCount">(0문제)</span>
+      </button>
+    </section>
+
+    <button class="eng-corner radio" type="button" data-radio="en" aria-label="영어 라디오 열기">
+      <span class="ec-em">🎧</span>
+      <span class="ec-tx">
+        <b>영어 라디오 — CNN · BBC · 6 Minute · 굿모닝팝스</b>
+        <span id="engRadioSub">최신 회차를 불러오는 중…</span>
+      </span>
+      <span class="ec-go">›</span>
+    </button>
+
+    <button id="btnPhone" class="eng-corner phone" type="button" data-phone="open" aria-label="행복이랑 전화영어 열기">
+      <span class="ec-em">📞</span>
+      <span class="ec-tx">
+        <b>행복이랑 전화영어 — 통화 전 5분 워밍업</b>
+        <span>바로 전화 걸기 · 주제별 핵심 문장·발음 듣기 · 통화 뒤 오답노트(노션)</span>
+      </span>
+      <span class="ec-go">›</span>
+    </button>
+
+    <p class="foot">영어는 여기 한 칸에 다 있어요 · 핫초링고 진도는 이 폰에 저장되고 ⚙️ 내 기록 백업에도 함께 담겨요</p>
+  </section>
+
+  <!-- ================= 🦉 핫초링고 (v98) — lingo.js 가 그립니다 ================= -->
+  <section id="screen-lingo" class="screen">
+    <div class="lg" id="lgRoot">
+      <div class="lg-top" id="lgTopMap">
+        <button class="lg-x" type="button" data-lg="close" aria-label="영어로 돌아가기">✕</button>
+        <div class="lg-lang">🇺🇸 영어 <span>다낭 생활영어</span></div>
+        <div class="lg-vitals">
+          <span class="lg-v lg-fire" id="lgFire">🔥 <b>0</b></span>
+          <span class="lg-v lg-gem" id="lgGem">💎 <b>0</b></span>
+          <span class="lg-v lg-hearts" id="lgHearts">❤️❤️❤️❤️❤️</span>
+        </div>
+      </div>
+
+      <div class="lg-ltop" id="lgTopLesson" style="display:none">
+        <button class="lg-x" type="button" data-lg="close" aria-label="레슨 그만두기">✕</button>
+        <div class="lg-track"><i id="lgTrackIn"></i></div>
+        <div class="lg-hearts-l" id="lgHeartsL">❤️ <span class="n">5</span></div>
+      </div>
+      <div class="lg-streak-tag" id="lgStreakTag" style="display:none"></div>
+
+      <div class="lg-map-view lg-view on" id="lgMapView">
+        <div class="lg-hero">
+          <h3>다낭 4주, 말이 통하는 영어</h3>
+          <p>공항 · 호텔 · 카페 · 병원까지 유닛 4개 · 레슨 16개. 한 레슨 5분이면 끝나요.</p>
+          <div class="lg-hero-row">
+            <span class="lg-chip hot">🔥 연속 <b id="lgStreakChip">0</b>일</span>
+            <span class="lg-chip" id="lgXpChip">⭐ XP <b>0</b></span>
+            <span class="lg-chip" id="lgDoneChip">✅ 레슨 <b>0/16</b></span>
+          </div>
+        </div>
+        <div id="lgMap"></div>
+      </div>
+
+      <div class="lg-lesson lg-view" id="lgLessonView">
+        <div id="lgQBody"></div>
+        <div id="lgFb" class="lg-fb" style="display:none"></div>
+      </div>
+
+      <div class="lg-done lg-view" id="lgDoneView"></div>
+      <div class="lg-out lg-view" id="lgOutView"></div>
+    </div>
+    <div class="lg-sheet" id="lgSheet" hidden></div>
   </section>
 
   <!-- ================= STAGE PICK ================= -->
@@ -4128,7 +4290,7 @@ try{
 }catch(e){}
 
 /* ---------------- 화면 ---------------- */
-var SCREENS=["home","stages","study","battle","result","studyroom","docs","radio","phone"];
+var SCREENS=["home","english","lingo","stages","study","battle","result","studyroom","docs","radio","phone"];
 function show(name){
   stopLcAudio();
   for(var i=0;i<SCREENS.length;i++){
@@ -4451,17 +4613,16 @@ function startSubjQuiz(id){
 /* ---------------- 홈 ---------------- */
 function renderHome(){
   $("homeKills").textContent = totalKills();
-  var wc=0; for(var k in wrong){ if(wrong[k]) wc++; }
-  $("wrongCount").textContent="("+wc+"문제)";
-  var wb=$("btnWrong");
-  if(wc>0) wb.classList.remove("empty"); else wb.classList.add("empty");
   $("btnSound").textContent = soundOn?"🔊":"🔇";
   syncBattleSound();
   renderDeck();
 
+  /* v98: 영어(단어·문법·해석·LC)는 🇬🇧 영어 허브로 모였으니 홈에는 한국사·세계사만 남깁니다 */
   var html="";
   for(var i=0;i<CATS.length;i++){
-    var c=CATS[i], st=catStat(c.id);
+    var c=CATS[i];
+    if(EN_CAT_IDS.indexOf(c.id)>=0) continue;
+    var st=catStat(c.id);
     html+='<button class="cat" type="button" data-cat="'+c.id+'" style="--c1:'+c.c1+';--c2:'+c.c2+'">'
       +'<span class="c-go">›</span>'
       +'<div class="c-emoji">'+c.emoji+'</div>'
@@ -4472,7 +4633,62 @@ function renderHome(){
   }
   $("catList").innerHTML=html;
   renderSubjReport();
+  renderEnglishHub();
 }
+
+/* ================= 🇬🇧 영어 허브 (v98) =================
+   초희 요청(12/10): "똑똑핫초에 영어관련은 다 모아서 한 탭으로 넣으면 어떨까"
+   · 홈에는 '영어 한 칸에 모아' 카드 하나만 두고, 그 안에서 4코너(핫초링고·토익·라디오·전화영어)로 들어갑니다.
+   · 기존 화면·데이터·저장 키는 하나도 건드리지 않습니다(토익 CATS · 라디오 · 전화영어 그대로). */
+var EN_CAT_IDS=["words","grammar","reading","listening"];
+function engCatCard(c){
+  var st=catStat(c.id);
+  return '<button class="cat" type="button" data-cat="'+c.id+'" style="--c1:'+c.c1+';--c2:'+c.c2+'">'
+    +'<span class="c-go">›</span>'
+    +'<div class="c-emoji">'+c.emoji+'</div>'
+    +'<div class="c-name">'+esc(c.name)+'</div>'
+    +'<div class="c-desc">'+esc(c.desc)+'</div>'
+    +'<div class="c-stat">지금까지 <b>'+st.total+'명</b><span class="dot"></span>최고 <b>'+st.best+'명</b></div>'
+    +'</button>';
+}
+function renderEnglishHub(){
+  var wc=0; for(var k in wrong){ if(wrong[k]) wc++; }
+  var wcEl=$("wrongCount"); if(wcEl) wcEl.textContent="("+wc+"문제)";
+  var wb=$("btnWrong"); if(wb){ if(wc>0) wb.classList.remove("empty"); else wb.classList.add("empty"); }
+
+  var box=$("engCats");
+  if(box){
+    var html="", i;
+    for(i=0;i<CATS.length;i++){ if(EN_CAT_IDS.indexOf(CATS[i].id)>=0) html+=engCatCard(CATS[i]); }
+    box.innerHTML=html;
+  }
+
+  /* 오늘의 단어 — 매일 18시에 붙는 최신 회차를 그대로 미리 보여 줍니다 */
+  var tw=$("engTodayWord"), ts=$("engTodaySub"), tn=$("engTodayNote");
+  if(tw && typeof TODAY_WORD_DEF!=="undefined" && TODAY_WORD_DEF && typeof WORDS!=="undefined"){
+    var d=TODAY_WORD_DEF.day, seen={}, ws=[];
+    for(var j=0;j<WORDS.length && ws.length<3;j++){
+      if(WORDS[j].d!==d || seen[WORDS[j].w]) continue;
+      seen[WORDS[j].w]=1; ws.push(WORDS[j]);
+    }
+    if(ts) ts.textContent=TODAY_WORD_DEF.name+" · "+(TODAY_WORD_DEF.count||ws.length)+"개";
+    tw.innerHTML=ws.length
+      ? ws.map(function(x){ return '<b>'+esc(x.w)+'</b> '+esc(x.m); }).join(' <span style="color:#6b8f5a">·</span> ')
+      : '<b>오늘의 단어</b>를 불러오는 중'; 
+    if(tn) tn.textContent=TODAY_WORD_DEF.sub+" · 탭하면 단어 퀴즈로 바로 가요";
+  }
+
+  var rs=$("engRadioSub");
+  if(rs){
+    if(typeof radioData!=="undefined" && radioData) rs.textContent="최신 회차 "+(radioData.updatedLabel||"")+" · 하루 4번 자동 갱신";
+    else if(typeof radioLoading!=="undefined" && radioLoading) rs.textContent="최신 회차를 불러오는 중…";
+    else rs.textContent="CNN 5 Things · BBC · 6 Minute · 굿모닝팝스 — 탭하면 최신 회차를 불러와요";
+  }
+
+  if(typeof window.LingoRefresh==="function") window.LingoRefresh();
+}
+function openEnglish(){ renderEnglishHub(); show("english"); }
+function openLingo(){ show("lingo"); if(typeof window.LingoEnter==="function") window.LingoEnter(); }
 
 /* ---------------- 단계 목록 ---------------- */
 function stagePool(catId, st){
@@ -5697,7 +5913,7 @@ function openPhone(){ renderPhone(); show("phone"); }
 /* ---------------- 이벤트 ---------------- */
 document.addEventListener("click", function(ev){
   var t=ev.target;
-  while(t && t!==document && !(t.getAttribute && (t.getAttribute("data-cat")||t.getAttribute("data-quiz")||t.getAttribute("data-study")||t.getAttribute("data-go")||t.getAttribute("data-opt")||t.getAttribute("data-say")||t.getAttribute("data-phone")||t.getAttribute("data-ptopic")||t.getAttribute("data-room")||t.getAttribute("data-rseg")||t.getAttribute("data-rsub")||t.getAttribute("data-done")||t.getAttribute("data-doc")||t.getAttribute("data-docseg")||t.getAttribute("data-docmode")||t.getAttribute("data-docmore")||t.getAttribute("data-docreload")||t.getAttribute("data-lecq")||t.getAttribute("data-lecqnext")||t.getAttribute("data-qzstage")||t.getAttribute("data-qzstagecat")||t.getAttribute("data-roundnext")||t.getAttribute("data-spd")||t.getAttribute("data-roomgo")||t.getAttribute("data-subj-quiz")||t.hasAttribute("data-subj-review")))){
+  while(t && t!==document && !(t.getAttribute && (t.getAttribute("data-cat")||t.getAttribute("data-quiz")||t.getAttribute("data-study")||t.getAttribute("data-go")||t.getAttribute("data-opt")||t.getAttribute("data-say")||t.getAttribute("data-phone")||t.getAttribute("data-ptopic")||t.getAttribute("data-room")||t.getAttribute("data-rseg")||t.getAttribute("data-rsub")||t.getAttribute("data-done")||t.getAttribute("data-doc")||t.getAttribute("data-docseg")||t.getAttribute("data-docmode")||t.getAttribute("data-docmore")||t.getAttribute("data-docreload")||t.getAttribute("data-lecq")||t.getAttribute("data-lecqnext")||t.getAttribute("data-qzstage")||t.getAttribute("data-qzstagecat")||t.getAttribute("data-roundnext")||t.getAttribute("data-spd")||t.getAttribute("data-roomgo")||t.getAttribute("data-subj-quiz")||t.hasAttribute("data-subj-review") || t.hasAttribute("data-eng") || t.hasAttribute("data-lingo")))){
     t=t.parentNode;
   }
   if(!t || t===document) return;
@@ -5749,6 +5965,8 @@ document.addEventListener("click", function(ev){
   if(t.hasAttribute && t.hasAttribute("data-subj-quiz")){ startSubjQuiz(t.getAttribute("data-subj-quiz")); return; }
   if(t.hasAttribute && t.hasAttribute("data-subj-review")){ startReview(); return; }
 
+  if(t.hasAttribute && t.hasAttribute("data-lingo")){ openLingo(); return; }
+  if(t.hasAttribute && t.hasAttribute("data-eng")){ openEnglish(); return; }
   if(t.hasAttribute && t.hasAttribute("data-phone")){ openPhone(); return; }
   if(t.hasAttribute && t.hasAttribute("data-ptopic")){
     phoneState.t=parseInt(t.getAttribute("data-ptopic"),10)||0; renderPhone(); return;
@@ -6164,7 +6382,15 @@ function radioLoad(){
     });
 }
 
-function openRadio(){
+function openRadio(enOnly){
+  if(enOnly && radioData){
+    var cur=radioProg(radioPi);
+    if(!cur || (cur.group||"kr")!=="en"){
+      for(var i=0;i<radioData.programs.length;i++){
+        if((radioData.programs[i].group||"kr")==="en"){ radioPi=i; break; }
+      }
+    }
+  }
   show("radio");
   if(!radioData && !radioLoading) radioLoad();
   else renderRadio();
@@ -6206,7 +6432,7 @@ var rsRafId=0, rsLineEls=[], rsBarIdx=-2;
     직접 움직이면 '내가 옮긴 위치'를 정확히 알 수 있어 오판이 없습니다.) */
 var rsScrollRAF=0, rsScrollFrom=0, rsScrollTo=-1, rsScrollT0=0, rsScrollDur=0, rsScrollCheck=0;
 var rsTouchY=0, rsTouchTop=0;
-var APP_VER="v97";
+var APP_VER="v98";
 
 function rsBodyEl(){ return $("rsBody"); }
 function rsOpenState(){ return document.body.classList.contains("script-on"); }
@@ -6760,7 +6986,7 @@ document.addEventListener("click", function(ev){
 
   if(t.id==="radioRetry"){ radioData=null; radioErr=""; radioLoad(); return; }
   if(t.id==="radioReload"){ radioLoad(); toast("최신 회차를 다시 확인해요"); return; }
-  if(t.hasAttribute("data-radio")){ openRadio(); return; }
+  if(t.hasAttribute("data-radio")){ openRadio(t.getAttribute("data-radio")==="en"); return; }
   if(t.hasAttribute("data-rprog")){
     radioPi=parseInt(t.getAttribute("data-rprog"),10)||0;
     save(LS_RADIO_LAST, radioProg(radioPi)?radioProg(radioPi).id:"");
@@ -6840,13 +7066,18 @@ window.addEventListener("pageshow", function(){ rsResume(true); });
 
 /* v97: 📞 행복이랑 전화영어 — 화면은 index.html, 클릭은 아래 data-phone 처리로 */
 
+/* v98: 🇬🇧 영어 허브 ↔ 🦉 핫초링고(lingo.js) — 다른 파일에서 화면을 바꿀 수 있게 열어 둡니다 */
+window.HCShowEnglish=function(){ renderEnglishHub(); show("english"); };
+window.HCOpenLingo=openLingo;
+
 /* 시작 */
 renderHome();
 show("home");
 })();
 </script>
 <script src="fridge_engine.js"></script>
-<script src="hotcho_modes.js?v=97"></script>
+<script src="hotcho_modes.js?v=98"></script>
+<script src="lingo.js?v=98"></script>
 <script>
 /* ================= 📅 주간 공부 스케줄 (2026-11-25 시작) =================
    초희 지시(11/24): "똑똑핫초에는 낼부터 공부 시작으로 잡고 상단에 스케쥴 주간으로 넣어줘 공부하면 체크할게."

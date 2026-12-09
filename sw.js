@@ -304,6 +304,14 @@
         · 금액은 새 코드가 아니라 finance_charts.enc.json 암호문 안(payload.ins)에만 있음 — 같은 4자리로 열림
         · 예전에 저장된 그래프 숫자(localStorage, v1)는 보험 항목이 없어 자동으로 버리고 다시 풀게 함
         (index.html ?v=88 · APP_VER v88 · hotcho_modes.js·css?v=88)
+   v98: 🇬🇧 똑똑핫초 '영어' 통합 허브 + 🦉 핫초링고(다낭·생활영어 퀘스트) (초희 요청 12/10).
+        · 홈에 흩어져 있던 영어(토익 4코너·영어 라디오·전화영어)를 `🇬🇧 영어 한 칸에 모아` 카드 하나로,
+          그 안에 핫초링고까지 4코너를 모음. 홈에는 한국사·세계사·상식만 남김.
+        · 🦉 핫초링고(lingo.js · lingo.css): 유닛 4개(공항·호텔·카페/쇼핑·이동/병원) × 레슨 4 + 복습·보물상자·트로피
+          · 지그재그 레슨 길 · 하트 5개 · 연속 학습 불꽃 · XP/보석 · 레슨당 6문제(그림 고르기·단어 조각·듣고 쓰기·말하기)
+          · 진도는 localStorage hotcho_lingo_v1 (내 기록 백업·기기 옮기기에 자동 포함)
+        · 듀오링고의 이미지·음원·캐릭터·상표는 쓰지 않음 — 색·손맛만 오리지널 CSS/이모지로 새로 제작
+        (index.html ?v=98 · APP_VER v98 · hotcho_modes.js·css?v=98 · lingo.js·css?v=98)
    v97: 📞 똑똑핫초 '행복이랑 전화영어' — 영어 튜터(7코너) 자리를 대신함 (초희 요청 12/10).
         · 통화 전 5분 워밍업: 주제 칩 5갈래(다낭 공항·호텔 / 오늘 하루 수다 / 병원·약국 / 카페·쇼핑 / 취재·인터뷰)
           → 주제마다 핵심 문장 3~4개(영·한) + 🔊 발음 듣기
@@ -357,7 +365,7 @@
         · hotcho_family.json 최신 캘린더 반영 (🧹 집 청소 12/10 → 12/11 금 09:00~12:00)
         (index.html ?v=89 · APP_VER v89 · hotcho_modes.js·css?v=89)
  */
-const CACHE = 'toeic-bts-v97';
+const CACHE = 'toeic-bts-v98';
 const SHELL = [
   './',
   './index.html',
@@ -373,6 +381,8 @@ const SHELL = [
   './members/jungkook.jpg',
   './hotcho_modes.css',
   './hotcho_modes.js',
+  './lingo.css',
+  './lingo.js',
   './my_articles.json',
   './fridge_engine.js',
   './recipes.json'

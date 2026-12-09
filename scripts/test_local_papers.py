@@ -114,11 +114,11 @@ for sel in (".hc-lp-grid", ".hc-lp-th", ".hc-lp-notice", ".hc-lp-pdfs"):
     check(sel in css, "CSS 없음: %s" % sel)
 
 html = read("index.html")
-check('var APP_VER="v97"' in html, "APP_VER 가 v97 이 아님")
-check("hotcho_modes.js?v=97" in html, "hotcho_modes.js ?v=97 아님")
-check("hotcho_modes.css?v=97" in html, "hotcho_modes.css ?v=97 아님")
+check('var APP_VER="v98"' in html, "APP_VER 가 v98 이 아님")
+check("hotcho_modes.js?v=98" in html, "hotcho_modes.js ?v=98 아님")
+check("hotcho_modes.css?v=98" in html, "hotcho_modes.css ?v=98 아님")
 sw = read("sw.js")
-check("toeic-bts-v97" in sw, "sw.js 캐시가 v97 이 아님")
+check("toeic-bts-v98" in sw, "sw.js 캐시가 v98 이 아님")
 check("local_papers.json" in sw, "sw.js 가 local_papers.json 을 처리하지 않음")
 
 # 📞 행복이랑 전화영어(v97) — 영어 튜터 자리를 대신함
