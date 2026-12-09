@@ -432,6 +432,7 @@
       nodePos[nd.k] = { x: p[0], y: p[1], w: w, u: u.id };
 
       var cls = "lg-node";
+      if (nd.t === "lesson") cls += " lesson";
       if (nd.t === "chest") cls += " chest";
       if (nd.t === "trophy") cls += " trophy";
       if (nd.t === "review") cls += " review";
@@ -480,6 +481,8 @@
     }
     var xp = $("lgXpChip");
     if (xp) xp.innerHTML = "⭐ XP <b>" + (Number(S.xp) || 0) + "</b>";
+    var sc = $("lgStreakChip");
+    if (sc) sc.textContent = String(Number(S.streak) || 0);
     var dn = $("lgDoneChip");
     if (dn) {
       var d = 0;
@@ -542,7 +545,7 @@
       btn = '<button class="lg-btn pop gray" type="button" data-lgclosepop="1">닫기</button>';
     }
 
-    var left = Math.max(4, Math.min(pos.x + 34 - 98, pos.w - 200));
+    var left = Math.max(4, Math.min(pos.x - 98, pos.w - 200));
     holder.insertAdjacentHTML("beforeend",
       '<div class="lg-pop" style="left:' + left.toFixed(1) + 'px;top:' + (pos.y + 42).toFixed(1) + 'px">' +
       '<div class="k">' + esc(k) + "</div>" +

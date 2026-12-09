@@ -92,6 +92,8 @@
 .lg-node.chest.got{background:#fff;box-shadow:0 6px 0 #dcdcdc;filter:grayscale(1);opacity:.75}
 .lg-node.trophy{width:56px;height:56px;font-size:25px;background:#fff;box-shadow:0 6px 0 #dcdcdc}
 .lg-node.trophy.on{background:linear-gradient(160deg,#ffe680,#ffc800);box-shadow:0 6px 0 #d9a600}
+.lg-node.lesson:not(.done):not(.current){border:3px solid var(--nc,#58cc02);background:#fff;box-shadow:0 6px 0 #dcdcdc}
+.lg-node.lesson:not(.done):not(.current) .em{opacity:.55}
 .lg-node.current{background:var(--nc,#58cc02);box-shadow:0 6px 0 var(--nsh,#58a700);color:#fff;font-size:26px}
 .lg-node.current .em{filter:drop-shadow(0 2px 3px rgba(0,0,0,.25))}
 .lg-node.current:before{content:"";position:absolute;inset:-7px;border-radius:50%;
@@ -128,7 +130,11 @@
 .lg-btn.pop{margin-top:8px;padding:8px 12px;font-size:12px}
 
 /* ---------------------------------------------------------------- 레슨 */
-.lg-lesson{padding:0 0 132px}
+.lg-lesson{padding:0 0 104px}
+.lg-lesson.on{display:flex;flex-direction:column;min-height:calc(100dvh - 168px)}
+.lg-lesson #lgQBody{flex:1 1 auto;display:flex;flex-direction:column}
+.lg-lesson #lgQBody .lg-q{flex:1 1 auto}
+.lg-lesson #lgQBody .lg-dock{margin-top:auto}
 .lg-ltop{
   position:sticky;top:calc(54px + env(safe-area-inset-top));z-index:22;
   display:flex;align-items:center;gap:9px;padding:10px 12px;background:#fff;
