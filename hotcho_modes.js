@@ -3104,7 +3104,8 @@
     finSave();
     if (li) li.value = '';
     finDDayList();
-    toast('마감일 담았어 · D-' + Math.max(0, finDiffDays(kstToday(), d)));
+    var dleft = finDiffDays(kstToday(), d);
+    toast('마감일 담았어 · ' + (dleft >= 0 ? 'D-' + dleft : 'D+' + Math.abs(dleft)));
   }
 
   function finToggleDDay(id, done) {

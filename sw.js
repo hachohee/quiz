@@ -304,6 +304,8 @@
         · 금액은 새 코드가 아니라 finance_charts.enc.json 암호문 안(payload.ins)에만 있음 — 같은 4자리로 열림
         · 예전에 저장된 그래프 숫자(localStorage, v1)는 보험 항목이 없어 자동으로 버리고 다시 풀게 함
         (index.html ?v=88 · APP_VER v88 · hotcho_modes.js·css?v=88)
+   v92: 마감일을 지난 날짜로 담을 때 안내 문구 D-0 → D+n 로 바로잡음.
+        (index.html ?v=92 · APP_VER v92 · hotcho_modes.js·css?v=92)
    v91: 한경 홈페이지가 Cloudflare 로 막힌 날 — 실시간 헤드라인을 구글뉴스 RSS(site:hankyung.com)로 대신 채움
         (헤더에 '구글뉴스 경유' 표시).
         (index.html ?v=91 · APP_VER v91 · hotcho_modes.js·css?v=91)
@@ -321,7 +323,7 @@
         · hotcho_family.json 최신 캘린더 반영 (🧹 집 청소 12/10 → 12/11 금 09:00~12:00)
         (index.html ?v=89 · APP_VER v89 · hotcho_modes.js·css?v=89)
  */
-const CACHE = 'toeic-bts-v91';
+const CACHE = 'toeic-bts-v92';
 const SHELL = [
   './',
   './index.html',
