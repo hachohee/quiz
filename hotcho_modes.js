@@ -3468,13 +3468,15 @@
   }
 
   function lpKdHtml(p) {
+    var ds = (p && p.days) || [], labels = [], i;
+    for (i = 0; i < ds.length; i++) if (ds[i].label) labels.push(ds[i].label);
+    var guide = p.guide || p.home || (ds[0] && ds[0].url) || '';
     var h = '<div class="hc-lp-notice">🔒 ' + esc(p.note || '로그인이 있어야 지면이 열립니다.') + '</div>';
     h += '<div class="hc-row" style="margin-top:9px">';
-    var ds = (p && p.days) || [];
-    for (var i = 0; i < ds.length; i++) {
-      h += '<a class="hc-btn ghost sm" href="' + esc(ds[i].url) + '" target="_blank" rel="noopener">🗞 ' + esc(ds[i].label) + ' 지면 ↗</a>';
-    }
-    return h + '</div>';
+    if (guide) h += '<a class="hc-btn ghost sm" href="' + esc(guide) + '" target="_blank" rel="noopener">🗞 강원도민일보 지면보기 ↗</a>';
+    h += '</div>';
+    if (labels.length) h += '<p class="hc-note">' + esc(labels.join(' · ')) + ' 지면이 여기서 열려요</p>';
+    return h;
   }
 
   function lpHtml() {

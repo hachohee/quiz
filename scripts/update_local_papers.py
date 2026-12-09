@@ -50,7 +50,7 @@ WEEKDAY = ["월", "화", "수", "목", "금", "토", "일"]
 
 KW_HOST = "https://www.kwnews.co.kr"
 KW_CDN = "https://kr.object.ncloudstorage.com/srv-kwnews/data2/content/pdf"
-KD_VIEW = "https://kado.wigoview.com/?view_date=%s"
+KD_GUIDE = "https://www.kado.net/com/com-27.html"   # 위고뷰 직링크(?view_date=)는 'provider 필수' 오류가 나서 안내 페이지로
 
 IMG_DIR = "papers_kw"        # work/toeic-bts-quiz/papers_kw/YYYY-MM-DD/kw-01.t.webp
 THUMB_W = 300
@@ -277,7 +277,10 @@ def kd_probe(today):
 
 
 def kd_block(today, days=2):
-    """강원도민일보 — 지면 데이터 대신 오늘·어제 지면 바로가기(로그인 후 열림)."""
+    """강원도민일보 — 지면 데이터 대신 안내 페이지로 가는 바로가기.
+    위고뷰 직주소(kado.wigoview.com/?view_date=…)는 provider 파라미터가 없어
+    '현재 서비스 이용이 원활하지 않습니다(provider는 필수 파라미터입니다)' 화면이 뜽니다(v97 확인).
+    강원도민일보 지면보기 안내 페이지를 거쳐 카카오 로그인 후 '지면보러가기'를 눌러야 열립니다."""
     probe = kd_probe(today)
     links = []
     for i in range(days):
@@ -285,18 +288,19 @@ def kd_block(today, days=2):
         links.append({
             "date": d.isoformat(),
             "label": "%d/%d(%s)" % (d.month, d.day, WEEKDAY[d.weekday()]),
-            "url": KD_VIEW % d.isoformat(),
+            "url": KD_GUIDE,
         })
     return {
         "id": "kd",
         "name": "강원도민일보",
         "short": "도민일보",
-        "home": "https://www.kado.net/com/com-27.html",
+        "home": KD_GUIDE,
+        "guide": KD_GUIDE,
         "ok": probe.get("status") == "ok",
         "login": probe.get("status") == "login",
         "status": probe.get("status"),
-        "note": ("지면 뷰어(위고뷰)가 로그인해야 열려서 자동으로 담지 못했어 — 아래 날짜를 누르면 "
-                 "카카오 로그인 상태로 그 날 지면이 열립니다."),
+        "note": ("강원도민일보 지면보기 페이지(kado.net)에서 카카오 로그인 후 '지면보러가기'를 누르면 "
+                 "오늘·어제 지면이 열립니다."),
         "days": links,
     }
 
@@ -349,7 +353,7 @@ def build(today, days=2, lookback=8, root=None, imgs=True, force=False, prev=Non
         "updated": dt.datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
         "source": ("강원일보 지면 서비스(kwnews.co.kr/pdfList) — 면 이름표·jpg/pdf 주소를 그대로 읽고, "
                    "확대용 HD jpg·원본 PDF 는 네이버 클라우드 공개 주소를 그대로 씀 · 썸네일만 300px WebP 로 저장"
-                   " · 강원도민일보는 위고뷰 로그인 필요라 날짜 바로가기만"),
+                   " · 강원도민일보는 위고뷰 로그인 필요라 안내 페이지 바로가기만"),
         "papers": [kw, kd_block(today, days=days)],
     }
 

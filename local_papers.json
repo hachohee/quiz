@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10 01:08",
- "source": "강원일보 지면 서비스(kwnews.co.kr/pdfList) — 면 이름표·jpg/pdf 주소를 그대로 읽고, 확대용 HD jpg·원본 PDF 는 네이버 클라우드 공개 주소를 그대로 씀 · 썸네일만 300px WebP 로 저장 · 강원도민일보는 위고뷰 로그인 필요라 날짜 바로가기만",
+ "updated": "2026-12-10 01:23",
+ "source": "강원일보 지면 서비스(kwnews.co.kr/pdfList) — 면 이름표·jpg/pdf 주소를 그대로 읽고, 확대용 HD jpg·원본 PDF 는 네이버 클라우드 공개 주소를 그대로 씀 · 썸네일만 300px WebP 로 저장 · 강원도민일보는 위고뷰 로그인 필요라 안내 페이지 바로가기만",
  "papers": [
   {
    "id": "kw",
@@ -351,7 +351,7 @@
        "pdf_ok": true
       }
      ],
-     "via": "cdn"
+     "via": "list"
     },
     {
      "date": "2026-12-09",
@@ -695,7 +695,7 @@
        "pdf_ok": true
       }
      ],
-     "via": "cdn"
+     "via": "list"
     }
    ]
   },
@@ -704,20 +704,21 @@
    "name": "강원도민일보",
    "short": "도민일보",
    "home": "https://www.kado.net/com/com-27.html",
+   "guide": "https://www.kado.net/com/com-27.html",
    "ok": false,
    "login": true,
    "status": "login",
-   "note": "지면 뷰어(위고뷰)가 로그인해야 열려서 자동으로 담지 못했어 — 아래 날짜를 누르면 카카오 로그인 상태로 그 날 지면이 열립니다.",
+   "note": "강원도민일보 지면보기 페이지(kado.net)에서 카카오 로그인 후 '지면보러가기'를 누르면 오늘·어제 지면이 열립니다.",
    "days": [
     {
      "date": "2026-12-10",
      "label": "12/10(목)",
-     "url": "https://kado.wigoview.com/?view_date=2026-12-10"
+     "url": "https://www.kado.net/com/com-27.html"
     },
     {
      "date": "2026-12-09",
      "label": "12/9(수)",
-     "url": "https://kado.wigoview.com/?view_date=2026-12-09"
+     "url": "https://www.kado.net/com/com-27.html"
     }
    ]
   }

@@ -304,6 +304,14 @@
         · 금액은 새 코드가 아니라 finance_charts.enc.json 암호문 안(payload.ins)에만 있음 — 같은 4자리로 열림
         · 예전에 저장된 그래프 숫자(localStorage, v1)는 보험 항목이 없어 자동으로 버리고 다시 풀게 함
         (index.html ?v=88 · APP_VER v88 · hotcho_modes.js·css?v=88)
+   v97: 📞 똑똑핫초 '행복이랑 전화영어' — 영어 튜터(7코너) 자리를 대신함 (초희 요청 12/10).
+        · 통화 전 5분 워밍업: 주제 칩 5갈래(다낭 공항·호텔 / 오늘 하루 수다 / 병원·약국 / 카페·쇼핑 / 취재·인터뷰)
+          → 주제마다 핵심 문장 3~4개(영·한) + 🔊 발음 듣기
+        · `📞 행복에게 바로 전화 걸기`(pickle://call) · 안내 문구 · 📓 오답노트(노션) 카드
+        · 🧑‍🏫 영어 튜터 화면·tutor.js·진도 저장(hotcho_tutor_v1)은 완전히 제거 (기록은 백업에 남아 있음)
+        · 🗞 강원도민일보 바로가기를 위고뷰 직링크 → 지면보기 안내 페이지(kado.net/com/com-27.html)로
+          (위고뷰 직링크는 'provider는 필수 파라미터입니다' 오류)
+        (index.html ?v=97 · APP_VER v97 · hotcho_modes.js·css?v=97)
    v96: 🗞 뿌듯핫초 → 📰 뉴스·언론모니터 '실시간 뉴스' 바로 뒤에 '강원일보 · 강원도민일보 지면' 카드 (초희 요청 12/10).
         · 강원일보 — 최근 발행 2일치 전 지면(1면~끝면)을 3칸 썸네일로 펼치고, 누르면 화면 가득 지면 뷰어
           (－/＋ 확대 · 톡 치면 200% · ‹ › 앞뒤 면 이동 · 가볍게/원본 화질 전환 · 그 면 원본 PDF 열기)
@@ -349,7 +357,7 @@
         · hotcho_family.json 최신 캘린더 반영 (🧹 집 청소 12/10 → 12/11 금 09:00~12:00)
         (index.html ?v=89 · APP_VER v89 · hotcho_modes.js·css?v=89)
  */
-const CACHE = 'toeic-bts-v96';
+const CACHE = 'toeic-bts-v97';
 const SHELL = [
   './',
   './index.html',
@@ -365,7 +373,6 @@ const SHELL = [
   './members/jungkook.jpg',
   './hotcho_modes.css',
   './hotcho_modes.js',
-  './tutor.js',
   './my_articles.json',
   './fridge_engine.js',
   './recipes.json'

@@ -33,6 +33,11 @@ def read(p):
         return f.read()
 
 
+html = read("index.html")
+sw = read("sw.js")
+js = read("hotcho_modes.js")
+
+
 # ---------------------------------------------------------------- 1) 데이터
 data = json.loads(read("local_papers.json"))
 check(isinstance(data.get("papers"), list) and data["papers"], "papers 목록 없음")
@@ -75,16 +80,22 @@ if os.path.isdir(base):
              if re.fullmatch(r"\d{4}-\d{2}-\d{2}", n) and n not in {d["date"] for d in days}]
     check(not stray, "papers_kw/ 에 지난 날짜 폴더가 남음: %s" % ", ".join(stray))
 
-# 강원도민일보 — 로그인 필요 표시 + 오늘·어제 바로가기
+# 강원도민일보 — 로그인 필요 표시 + 지면보기 안내 페이지 바로가기(위고뷰 직링크는 provider 오류)
+KD_GUIDE = "https://www.kado.net/com/com-27.html"
 check(kd and kd.get("ok") is False, "강원도민일보가 ok=true (자동 수집 경로가 열렸다면 이 검사를 고칠 것)")
 check(kd and kd.get("login") is True, "강원도민일보 login 표시 없음")
-check(len(kd.get("days") or []) == 2, "강원도민일보 날짜 바로가기가 2개가 아님")
+check((kd or {}).get("guide") == KD_GUIDE, "도민일보 guide 가 kado.net 안내 페이지가 아님: %r" % ((kd or {}).get("guide"),))
+check((kd or {}).get("home") == KD_GUIDE, "도민일보 home 이 kado.net 안내 페이지가 아님")
+check(len(kd.get("days") or []) == 2, "강원도민일보 날짜 표시가 2개가 아님")
 for d in kd.get("days") or []:
-    check("kado.wigoview.com" in (d.get("url") or ""), "도민일보 바로가기 주소: %r" % (d.get("url"),))
-    check(d.get("date","") in (d.get("url") or ""), "도민일보 바로가기에 날짜가 안 들어감: %r" % (d.get("url"),))
+    check(d.get("url") == KD_GUIDE, "도민일보 바로가기가 kado.net 이 아님: %r" % (d.get("url"),))
+    check("wigoview.com/?view_date" not in (d.get("url") or ""), "도민일보 직링크가 남아 있음")
+    check(bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", d.get("date", ""))), "도민일보 날짜 형식: %r" % (d.get("date"),))
+check("wigoview.com/?view_date" not in js, "화면 코드에 위고뷰 직링크가 남아 있음")
+check("p.guide || p.home" in js, "화면이 도민일보 안내 페이지 주소를 데이터에서 읽지 않음")
+check("kado.net/com/com-27.html" in (kd or {}).get("guide", ""), "데이터의 도민일보 안내 주소")
 
 # ---------------------------------------------------------------- 2) 화면
-js = read("hotcho_modes.js")
 live = js[js.find("'<div id=\"hcNewsPane-live\">'"):]
 live = live[:live.find("hcNewsPane-daily")]
 check("hcLocalPaper" in live, "실시간 뉴스 패널(hcNewsPane-live) 안에 #hcLocalPaper 없음")
@@ -103,20 +114,32 @@ for sel in (".hc-lp-grid", ".hc-lp-th", ".hc-lp-notice", ".hc-lp-pdfs"):
     check(sel in css, "CSS 없음: %s" % sel)
 
 html = read("index.html")
-check('var APP_VER="v96"' in html, "APP_VER 가 v96 이 아님")
-check("hotcho_modes.js?v=96" in html, "hotcho_modes.js ?v=96 아님")
-check("hotcho_modes.css?v=96" in html, "hotcho_modes.css ?v=96 아님")
+check('var APP_VER="v97"' in html, "APP_VER 가 v97 이 아님")
+check("hotcho_modes.js?v=97" in html, "hotcho_modes.js ?v=97 아님")
+check("hotcho_modes.css?v=97" in html, "hotcho_modes.css ?v=97 아님")
 sw = read("sw.js")
-check("toeic-bts-v96" in sw, "sw.js 캐시가 v96 이 아님")
+check("toeic-bts-v97" in sw, "sw.js 캐시가 v97 이 아님")
 check("local_papers.json" in sw, "sw.js 가 local_papers.json 을 처리하지 않음")
 
-# 🧑‍🏫 영어 튜터 성씨(하) — Han 이 남아 있으면 안 됨
-tutor = read("tutor.js")
-check("Chohee Ha" in tutor, "tutor.js 에 'Chohee Ha' 없음")
-check("Chohee Han" not in tutor, "tutor.js 에 'Chohee Han' 이 남아 있음")
-check("하초희" in tutor, "tutor.js 에 '하초희' 없음")
-check("한초희" not in tutor, "tutor.js 에 '한초희' 가 남아 있음")
-check(not re.search(r"\bHan\b", tutor), "tutor.js 에 성씨 Han 이 남아 있음")
+# 📞 행복이랑 전화영어(v97) — 영어 튜터 자리를 대신함
+check("screen-phone" in html, "index.html 에 전화영어 화면(screen-phone) 없음")
+check('id="btnPhone"' in html, "똑똑핫초 홈에 전화영어 진입 버튼 없음")
+check('href="pickle://call"' in html, "pickle://call 전화 버튼 없음")
+check("브라우저에서 바로 연결되지 않으면 피클 앱 채팅방 위" in html, "전화 버튼 아래 안내 문구 없음")
+check("PHONE_TOPICS" in html and "data-ptopic" in html, "주제 칩(PHONE_TOPICS·data-ptopic) 없음")
+check("data-say=" in html, "발음 듣기(data-say) 없음")
+check("app.notion.com/p/431c701f951a81f18ecdc5e58cf8cfa4" in html, "노션 오답노트 링크 없음")
+check("통화가 끝나면 행복이 내가 쓴 문장" in html, "오답노트 안내 문구 없음")
+for t in ("다낭", "오늘 하루", "병원", "카페", "취재"):
+    check(t in html, "주제 없음: %s" % t)
+# 영어 튜터는 완전히 빠졌다
+check("screen-tutor" not in html, "index.html 에 영어 튜터 화면이 남아 있음")
+check("btnTutor" not in html, "index.html 에 영어 튜터 진입 버튼이 남아 있음")
+check("tutor.js" not in html, "index.html 이 tutor.js 를 아직 부름")
+check("'./tutor.js'" not in sw, "sw.js 캐시 목록(SHELL)에 tutor.js 가 남아 있음")
+check(not os.path.exists(os.path.join(ROOT, "tutor.js")), "tutor.js 파일이 남아 있음")
+health = read("scripts/daily_health_check.py")
+check("tutor.js" not in health, "daily_health_check.py 가 tutor.js 를 참조함")
 
 # ---------------------------------------------------------------- 결과
 print("검사 %d개 통과" % ok)

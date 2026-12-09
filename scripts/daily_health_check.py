@@ -780,8 +780,8 @@ def check_html():
         add(FAIL, sec, "id 중복: %s" % ", ".join(dup[:8]))
     refs = set(re.findall(r'(?:src|href)="([^"#?]+)"', html))
     for r in refs:
-        if r.startswith(("http", "#", "mailto", "data:", "tel:", "javascript")):
-            continue
+        if r.startswith(("http", "#", "mailto", "data:", "tel:", "javascript", "pickle:")):
+            continue        # pickle://call (v97 전화영어) 처럼 앱이 직접 받는 주소는 파일이 아니다
         if "'" in r or "+" in r:               # 스크립트로 만드는 문자열
             continue
         if not os.path.exists(os.path.join(ROOT, r.lstrip("./"))):
