@@ -41,6 +41,7 @@
     myart: 'hotcho_my_articles_v1',
     clean: 'hotcho_clean_v1',     /* 🥗 클린 하루일정표 — 저녁 완료 시각·오늘 체크(이 폰) */
     fin: 'hotcho_finance_v1',     /* 💰 재정 — 예산·지출·마감일(이 폰에만) */
+    paper: 'hotcho_paper_v1',     /* 📰 매경·한경 신문보기 — 날짜별 읽음 체크·한줄 메모 */
     finCharts: 'hotcho_fin_charts_v1',  /* 📊 가계부 그래프 — 복호화된 숫자만(비밀번호는 저장 안 함) */
     gratitude: 'hotcho_gratitude_v1'    /* 🙏 감사일기 — 날짜별 세 줄(이 폰 + 서버) */
   };
@@ -69,10 +70,9 @@
     hcFinLoAmt: '3000', hcFinLoRate: '4.5', hcFinLoMon: '60',
     hcFinTxSal: '5000', hcFinTxPen: '600', hcFinTxIrp: '300', hcFinTxIsa: '300', hcFinTxIsaType: 'normal'
   };
+  /* 처음 열 때 담아 두는 마감일 — 날짜와 이름만. 이미 지난 날짜는 넣지 않는다
+     (v89: 11월 말 항목은 사흘 지나 자동 정리 대상이라 기본 목록에서도 뺐다). */
   var FIN_SEED_DDAY = [
-    { d: '2026-11-29', label: '편의점 할인권(CU) 마감' },
-    { d: '2026-11-30', label: '스타벅스 1+1 종료' },
-    { d: '2026-11-30', label: '춘천 입학축하금 신청 마감' },
     { d: '2026-12-12', label: '컴포즈 1+1 종료' },
     { d: '2026-12-20', label: '네이버페이 고객확인(KYC)' },
     { d: '2026-12-24', label: '이마트 상품권' }
@@ -242,9 +242,34 @@
       f.seeded = 1;
       try { localStorage.setItem(K.fin, JSON.stringify(f)); } catch (e) {}
     }
+    /* v89: 사흘 넘게 지난 마감일(diff ≤ -4)은 화면에서만 숨기는 게 아니라 저장 데이터에서도 지운다.
+       1~3일 지난 것은 회색(D+1~D+3)으로 남겨 두고, 나흘째부터 조용히 정리한다. */
+    (function () {
+      var today0 = kstToday(), kept = [], changed = false;
+      for (var j = 0; j < f.ddays.length; j++) {
+        var d0 = String(f.ddays[j].d || '');
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(d0) || !(finDiffDays(today0, d0) <= -4)) kept.push(f.ddays[j]);
+        else changed = true;
+      }
+      if (changed) {
+        f.ddays = kept;
+        try { localStorage.setItem(K.fin, JSON.stringify(f)); } catch (e) {}
+      }
+    })();
     return f;
   })();
   function finSave() { save(K.fin, S.fin); }
+
+  /* 📰 매경·한경 신문보기 (v89) — 날짜별 읽음 체크와 한 줄 메모는 이 폰(localStorage)에만.
+     hotcho_ 로 시작하는 키라 ⚙️ 백업·기기 옮기기에도 함께 담긴다. */
+  S.paper = (function () {
+    var p = load(K.paper, null) || {};
+    if (!p.checks || typeof p.checks !== 'object') p.checks = {};
+    if (!p.memos || typeof p.memos !== 'object') p.memos = {};
+    if (typeof p.day !== 'string') p.day = '';
+    return p;
+  })();
+  function paperSave() { save(K.paper, S.paper); }
 
   /* 🙏 감사일기 — 이 폰(localStorage)에 먼저 100% 저장하고, 서버(Supabase hotcho_gratitude)에도
      upsert 해서 밤 11:50 노션 1분 일지가 scripts/fetch_gratitude.py 로 받아 갈 수 있게 한다.
@@ -1497,12 +1522,19 @@
     for (var i = 0; i < evs.length; i++) {
       var ev = evs[i];
       var dd = dday(ev.date);
+      /* v89: 지난 일정 — 1~3일 지난 것은 회색(D+1~D+3), 나흘째부터는 아예 숨긴다 */
+      if (dd <= -4) continue;
       var today = dd === 0;
-      html += '<div class="hc-ev">' +
-        '<div class="hc-dd' + (today ? ' today' : '') + '"><b>' + esc(ddayLabel(ev.date)) + '</b><span>' + esc(dayLabel(ev.date)) + '</span></div>' +
+      var fade = dd < 0;
+      html += '<div class="hc-ev' + (fade ? ' fade' : '') + '">' +
+        '<div class="hc-dd' + (today ? ' today' : (fade ? ' past' : '')) + '"><b>' + esc(ddayLabel(ev.date)) + '</b><span>' + esc(dayLabel(ev.date)) + '</span></div>' +
         '<div class="hc-ev-b"><div class="hc-ev-t">' + esc(ev.title) + '</div>' +
         '<div class="hc-ev-m">' + (ev.allday ? '하루 종일' : esc(ev.time || '') + (ev.end ? '~' + esc(ev.end) : '')) +
         (ev.place ? ' · ' + esc(ev.place) : '') + '</div></div></div>';
+    }
+    if (!html) {
+      el.innerHTML = '<div class="hc-empty">앞으로 2주 일정이 비어 있어요.<br>캘린더에 일정이 생기면 아침에 자동으로 채워져요.</div>';
+      return;
     }
     el.innerHTML = html;
   }
@@ -2913,7 +2945,7 @@
     var mEl = $('hcFinMonth'); if (mEl) mEl.textContent = finMonthName(mk) + ' 기준';
     var bi = $('hcFinBudgetIn'); if (bi) bi.value = finBudget(mk) ? String(finBudget(mk)) : '';
     var dd = $('hcFinDDate'); if (dd && !dd.value) dd.value = kstToday();
-    finGauge(); finSpendList(); finDDayList(); finCalc(); renderFinCharts();
+    finGauge(); finSpendList(); finDDayList(); finCalc(); renderFinCharts(); renderPaper();
   }
 
   /* ② 이번 달 누적 · 남은 예산 게이지 */
@@ -3007,13 +3039,28 @@
     finSave(); finGauge(); finSpendList();
   }
 
-  /* ③ 마감일 D-day */
+  /* ③ 마감일 D-day
+     v89: 지난 항목 규칙 — 1~3일 지난 것은 회색(D+1·D+2·D+3)으로 남기고,
+     나흘째부터는 목록에서 숨기고 저장 데이터(S.fin.ddays)에서도 지운다. */
   function finDDayList() {
     var el = $('hcFinDDayList'); if (!el) return;
     var today = kstToday();
-    var list = (S.fin.ddays || []).slice().sort(function (a, b) {
+    var all = S.fin.ddays || [];
+    /* 나흘 이상 지난 것은 저장 데이터에서도 정리 — 화면을 안 열어도 다음 열람 때 반영된다 */
+    var kept = [], purged = 0;
+    for (var q = 0; q < all.length; q++) {
+      if (finDiffDays(today, all[q].d) <= -4) purged++;
+      else kept.push(all[q]);
+    }
+    if (purged) { S.fin.ddays = kept; finSave(); }
+    var list = kept.slice().sort(function (a, b) {
       if (!!a.done !== !!b.done) return a.done ? 1 : -1;
-      return a.d < b.d ? -1 : (a.d > b.d ? 1 : 0);
+      var da = finDiffDays(today, a.d), db = finDiffDays(today, b.d);
+      /* 다가오는 것 먼저(오늘부터), 그다음 지난 1~3일, 맨 끝 완료 */
+      var ga = (da < 0 ? 1 : 0), gb = (db < 0 ? 1 : 0);
+      if (ga !== gb) return ga - gb;
+      if (ga === 0) return a.d < b.d ? -1 : (a.d > b.d ? 1 : 0);
+      return a.d > b.d ? -1 : (a.d < b.d ? 1 : 0);   /* 최근 지난 날짜부터 */
     });
     var cnt = $('hcFinDDayCnt');
     if (cnt) {
@@ -3032,12 +3079,12 @@
     for (var i = 0; i < list.length; i++) {
       var it = list[i];
       var diff = finDiffDays(today, it.d);
-      var badge, bcls;
-      if (it.done) { badge = '완료'; bcls = 'past'; }
+      var badge, bcls, rowcls = '';
+      if (it.done) { badge = '완료'; bcls = 'past'; rowcls = ' done'; }
       else if (diff === 0) { badge = 'D-day'; bcls = 'today'; }
       else if (diff > 0) { badge = 'D-' + diff; bcls = diff <= 7 ? 'soon' : ''; }
-      else { badge = (diff === -1 ? '어제' : Math.abs(diff) + '일 지남'); bcls = 'past'; }
-      h += '<div class="hc-dday">' +
+      else { badge = 'D+' + Math.abs(diff); bcls = 'past'; rowcls = ' fade'; }   /* 1~3일 지난 것 — 회색 */
+      h += '<div class="hc-dday' + rowcls + '">' +
         '<input type="checkbox" data-fin-ddone="' + it.id + '"' + (it.done ? ' checked' : '') + ' aria-label="마감 챙김">' +
         '<span class="b"><span class="t' + (it.done ? ' done' : '') + '">' + esc(it.label) + '</span>' +
         '<span class="m" style="display:block">' + esc(it.d) + '</span></span>' +
@@ -3069,6 +3116,197 @@
   function finDelDDay(id) {
     S.fin.ddays = (S.fin.ddays || []).filter(function (x) { return x.id !== id; });
     finSave(); finDDayList();
+  }
+
+  /* ============================================================ 📰 매경·한경 신문보기 (v89)
+     초희 요청(12/9): 💰 재정 탭에 「📰 매일경제 · 한국경제 신문보기」.
+       · 최근 3일 지면 — 매경 1·2면 / 한경 A1·A2면 제목·부제·원문 링크
+       · 기사마다 읽음 체크(날짜별 3/14 같은 진행률) · 날짜별 한 줄 메모 — 이 폰에만 저장
+       · 실시간 경제 헤드라인(매경·한경 경제 RSS) + 각 사 지면·섹션 직행 링크
+     데이터: economy_papers.json — scripts/update_economy_papers.py 가 매일 아침 갱신. */
+  var PAPER_SRC = './economy_papers.json';
+  var PAPER_BUSY = false;
+
+  function paperFetch() {
+    if (PAPER_BUSY) return;
+    PAPER_BUSY = true;
+    var el = $('hcPaperBody');
+    if (el && !S.paperData) el.innerHTML = '<div class="hc-empty">신문 지면을 받아 오는 중…</div>';
+    fetch(PAPER_SRC + '?v=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (d) { S.paperData = d; PAPER_BUSY = false; renderPaper(); })
+      .catch(function () {
+        PAPER_BUSY = false;
+        var box = $('hcPaperBody');
+        if (!box) return;
+        box.innerHTML = '<div class="hc-empty">신문 데이터를 못 받았어요.<br>인터넷을 확인하고 다시 눌러 주세요.</div>' +
+          '<div class="hc-row"><button type="button" class="hc-btn primary" data-act="paper-reload">↻ 다시 받기</button></div>';
+      });
+  }
+
+  function paperSelDay(d) {
+    if (S.paper.day) return S.paper.day;
+    return (d && d.days && d.days[0]) ? d.days[0].date : '';
+  }
+
+  function paperDayObj(d) {
+    d = d || S.paperData;
+    if (!d || !d.days || !d.days.length) return null;
+    var sel = paperSelDay(d), hit = null;
+    for (var i = 0; i < d.days.length; i++) if (d.days[i].date === sel) hit = d.days[i];
+    if (!hit) { hit = d.days[0]; S.paper.day = hit.date; }
+    return hit;
+  }
+
+  function paperKey(a) { return (a && a.u) ? a.u : ''; }
+
+  function paperDayCount(day) {
+    var n = 0, done = 0, ps = (day && day.papers) || [];
+    for (var i = 0; i < ps.length; i++) {
+      var pgs = ps[i].pages || [];
+      for (var j = 0; j < pgs.length; j++) {
+        var as = pgs[j].arts || [];
+        for (var k = 0; k < as.length; k++) {
+          n++;
+          if (S.paper.checks[paperKey(as[k])]) done++;
+        }
+      }
+    }
+    return { n: n, done: done };
+  }
+
+  function paperTabsHtml(d) {
+    var h = '<div class="hc-seg hc-paper-tabs">', today = kstToday(), sel = paperSelDay(d);
+    for (var i = 0; i < d.days.length; i++) {
+      var day = d.days[i];
+      h += '<button type="button" data-paper-day="' + esc(day.date) + '"' + (day.date === sel ? ' class="on"' : '') + '>' +
+        esc(day.label) + (day.date === today ? '<span class="n">오늘</span>' : '') + '</button>';
+    }
+    return h + '</div>';
+  }
+
+  function paperArtHtml(a) {
+    var key = paperKey(a), on = !!S.paper.checks[key];
+    var h = '<div class="hc-paper-art' + (on ? ' on' : '') + '">' +
+      '<label class="hc-paper-lb"><input type="checkbox" data-paper-chk="' + esc(key) + '"' + (on ? ' checked' : '') +
+      ' aria-label="읽음 표시"><span class="t">' + esc(a.t) + '</span></label>';
+    if (a.d && a.d.length) h += '<p class="d">' + esc(a.d.join(' · ')) + '</p>';
+    if (a.s) h += '<p class="d sum">' + esc(a.s) + '</p>';
+    var u = a.u2 || a.u;
+    if (u) h += '<a class="go" href="' + esc(u) + '" target="_blank" rel="noopener">기사 보기 ↗</a>';
+    return h + '</div>';
+  }
+
+  function paperBlockHtml(p) {
+    var h = '<div class="hc-paper-p"><div class="hc-paper-ph"><b>' + esc(p.name) + '</b>' +
+      (p.url ? '<a href="' + esc(p.url) + '" target="_blank" rel="noopener">지면 보기 ↗</a>' : '') + '</div>';
+    if (p.missing || !(p.pages || []).length) {
+      return h + '<div class="hc-paper-miss">이 날 지면 정보를 확인하지 못했어 — 위 ‘지면 보기’에서 직접 확인해 줘</div></div>';
+    }
+    var pgs = p.pages || [];
+    for (var i = 0; i < pgs.length; i++) {
+      h += '<div class="hc-paper-pg">' + esc(pgs[i].page) + '면' +
+        (pgs[i].sec ? ' <em>' + esc(pgs[i].sec) + '</em>' : '') + '</div>';
+      var as = pgs[i].arts || [];
+      for (var j = 0; j < as.length; j++) h += paperArtHtml(as[j]);
+    }
+    if (p.stale) h += '<p class="hc-note" style="margin:6px 2px 0">오늘 새로 받지 못해 지난번 수집분을 보여 줘요</p>';
+    return h + '</div>';
+  }
+
+  function paperMemoHtml(date) {
+    var list = (S.paper.memos[date] || []).slice().sort(function (a, b) { return (b.ts || 0) - (a.ts || 0); });
+    if (!list.length) return '<div class="hc-empty" style="padding:8px 2px">아직 메모가 없어 — 읽은 기사 감상이나 아이디어를 한 줄 남겨 봐</div>';
+    var h = '';
+    for (var i = 0; i < list.length; i++) {
+      h += '<div class="hc-paper-mrow"><span>' + esc(list[i].text) + '</span>' +
+        '<button type="button" class="x" data-paper-memodel="' + esc(list[i].id) + '" aria-label="메모 지우기">✕</button></div>';
+    }
+    return h;
+  }
+
+  function paperLiveHtml(L) {
+    if (!L) return '';
+    var h = '<div class="hc-paper-live"><div class="hc-paper-mt">⚡ 실시간 경제 헤드라인' +
+      (L.updated ? ' <em>' + esc(L.updated) + ' 기준</em>' : '') + '</div>';
+    function group(arr, tag) {
+      if (!arr || !arr.length) return '';
+      var s = '<div class="hc-paper-lgh">' + esc(tag) + '</div>';
+      for (var i = 0; i < arr.length && i < 6; i++) {
+        s += '<a class="hc-paper-lrow" href="' + esc(arr[i].u) + '" target="_blank" rel="noopener">' +
+          '<span>' + esc(arr[i].t) + '</span>' + (arr[i].ts ? '<b>' + esc(arr[i].ts) + '</b>' : '') + '</a>';
+      }
+      return s;
+    }
+    h += group(L.mk, '매일경제');
+    h += group(L.hk, '한국경제');
+    if (!(L.mk || []).length && !(L.hk || []).length) {
+      h += '<div class="hc-empty" style="padding:8px 2px">지금은 헤드라인을 못 받았어 — 아래 바로가기로 봐 줘</div>';
+    }
+    var lk = L.links || {};
+    h += '<div class="hc-row" style="margin-top:8px">';
+    if (lk.mk_live) h += '<a class="hc-btn ghost sm" href="' + esc(lk.mk_live) + '" target="_blank" rel="noopener">매경 경제 ↗</a>';
+    if (lk.hk_live) h += '<a class="hc-btn ghost sm" href="' + esc(lk.hk_live) + '" target="_blank" rel="noopener">한경 경제 ↗</a>';
+    if (lk.mk_paper) h += '<a class="hc-btn ghost sm" href="' + esc(lk.mk_paper) + '" target="_blank" rel="noopener">매경 지면 ↗</a>';
+    if (lk.hk_paper) h += '<a class="hc-btn ghost sm" href="' + esc(lk.hk_paper) + '" target="_blank" rel="noopener">한경 지면 ↗</a>';
+    return h + '</div></div>';
+  }
+
+  function renderPaper() {
+    var el = $('hcPaperBody');
+    if (!el) return;
+    var meta = $('hcPaperMeta');
+    var d = S.paperData;
+    if (!d) { if (meta) meta.textContent = ''; paperFetch(); return; }
+    var day = paperDayObj(d);
+    if (meta) meta.textContent = (d.updated ? d.updated + ' 갱신' : '');
+    var keep = '';
+    var old = $('hcPaperMemo');
+    if (old) keep = old.value || '';
+    var h = paperTabsHtml(d);
+    if (!day) { el.innerHTML = h + '<div class="hc-empty">지면 데이터가 비어 있어</div>'; return; }
+    var c = paperDayCount(day);
+    var pct = c.n ? Math.round(c.done / c.n * 100) : 0;
+    h += '<div class="hc-paper-prog"><div class="bar"><i style="width:' + pct + '%"></i></div>' +
+      '<span><b>' + c.done + '</b>/' + c.n + ' 읽음</span></div>';
+    var ps = day.papers || [];
+    for (var i = 0; i < ps.length; i++) h += paperBlockHtml(ps[i]);
+    h += '<div class="hc-paper-memo"><div class="hc-paper-mt">✍️ ' + esc(day.label) + ' 한 줄 메모</div>' +
+      '<div id="hcPaperMemoList">' + paperMemoHtml(day.date) + '</div>' +
+      '<div class="hc-add-row"><input class="hc-input" id="hcPaperMemo" placeholder="예: 원전 기사 — 2040년 발주, 나중에 취재 메모" autocomplete="off" maxlength="120" enterkeyhint="done">' +
+      '<button type="button" class="hc-btn primary" data-act="paper-memo" style="flex:0 0 auto">저장</button></div></div>';
+    h += paperLiveHtml(d.live);
+    h += '<p class="hc-note">지면 1·2면의 제목과 부제만 담았어 · 원문은 각 사 링크로 열려 · 읽음 체크와 메모는 이 폰에만 저장돼요</p>';
+    el.innerHTML = h;
+    var inp = $('hcPaperMemo');
+    if (inp && keep) inp.value = keep;
+  }
+
+  function paperToggle(key, on) {
+    if (!key) return;
+    if (on) S.paper.checks[key] = 1; else delete S.paper.checks[key];
+    paperSave();
+    renderPaper();
+  }
+
+  function paperAddMemo() {
+    var inp = $('hcPaperMemo'), d = paperDayObj();
+    var t = ((inp && inp.value) || '').replace(/^\s+|\s+$/g, '');
+    if (!d) return;
+    if (!t) { if (inp) inp.focus(); return; }
+    if (!S.paper.memos[d.date]) S.paper.memos[d.date] = [];
+    S.paper.memos[d.date].push({ id: uid(), text: t, ts: Date.now() });
+    paperSave();
+    renderPaper();
+    toast('메모 저장했어 · 이 폰에만');
+  }
+
+  function paperDelMemo(id) {
+    var d = paperDayObj();
+    if (!d || !S.paper.memos[d.date]) return;
+    S.paper.memos[d.date] = S.paper.memos[d.date].filter(function (m) { return m.id !== id; });
+    paperSave();
+    renderPaper();
   }
 
   /* ④ 계산기 — 2026년 현행 세율만 쓴다(바뀌면 이 화면 문구부터 고친다) */
@@ -4555,6 +4793,12 @@
       '<div id="hcFinChartBody"></div>' +
       '</section>' +
 
+      /* 📰 매일경제 · 한국경제 신문보기 — v89 */
+      '<section class="hc-card hc-paper-card">' +
+      '<div class="hc-card-head"><h3>📰 매일경제 · 한국경제 신문보기</h3><span class="hc-tiny" id="hcPaperMeta"></span></div>' +
+      '<div id="hcPaperBody"></div>' +
+      '</section>' +
+
       /* ① 노션 가계부 바로가기 */
       '<section class="hc-card">' +
       '<div class="hc-card-head"><h3>📒 노션 가계부 · 소비 분석</h3><span class="hc-tiny">내 계정 전용</span></div>' +
@@ -4592,7 +4836,7 @@
       '<input class="hc-input" id="hcFinDLabel" placeholder="예: 스타벅스 1+1" autocomplete="off" style="flex:1 1 120px">' +
       '<input class="hc-input" id="hcFinDDate" type="date" style="flex:0 0 auto;width:auto">' +
       '<button type="button" class="hc-btn primary" data-act="fin-dday-add" style="flex:0 0 auto">＋</button></div>' +
-      '<p class="hc-note">7일 안에 닥친 마감은 노란 빛으로 떠요 · 바코드·금액은 넣지 않고 날짜와 이름만 적어 두세요</p>' +
+      '<p class="hc-note">7일 안에 닥친 마감은 노란 빛으로 떠요 · 지난 것은 3일까지 회색(D+1~D+3)으로 남고 나흘째부터는 자동으로 정리돼요 · 바코드·금액은 넣지 않고 날짜와 이름만 적어 두세요</p>' +
       '</section>' +
 
       /* ④ 이자 · 대출 · 절세 계산기 */
@@ -4883,9 +5127,13 @@
     /* 🥗 클린 탭 안 두 칸 — 🌿 케어 일지 / 🥗 하루일정표 */
     var cs = e.target.closest ? e.target.closest('[data-cl-sub]') : null;
     if (cs) { clSub(cs.getAttribute('data-cl-sub')); return; }
-    var t = e.target.closest ? e.target.closest('[data-act],[data-memo-del],[data-shop-del]') : null;
+    var t = e.target.closest ? e.target.closest('[data-act],[data-memo-del],[data-shop-del],[data-paper-day],[data-paper-memodel]') : null;
     if (t) {
       var act = t.getAttribute('data-act');
+      var pday = t.getAttribute('data-paper-day');
+      if (pday) { S.paper.day = pday; paperSave(); renderPaper(); return; }
+      var pmd = t.getAttribute('data-paper-memodel');
+      if (pmd) { paperDelMemo(pmd); return; }
       if (act && act.indexOf('fr-') === 0) { frAct(act, t); return; }
       if (act === 'refresh') { refreshData(false, t); return; }
       if (act === 'memo-add') { addMemo(); return; }
@@ -4905,6 +5153,8 @@
       if (act === 'fin-dday-add') { finAddDDay(); return; }
       if (act === 'fin-dday-del') { finDelDDay(t.getAttribute('data-fin-dday-del')); return; }
       if (act === 'fin-calc') { S.fin.calc = t.getAttribute('data-fin-calc') || 'saving'; finSave(); finCalc(); return; }
+      if (act === 'paper-memo') { paperAddMemo(); return; }
+      if (act === 'paper-reload') { S.paperData = null; paperFetch(); return; }
       if (act === 'gr-save') { grSaveToday(); return; }
       if (act === 'cl-fridge') {
         /* 🥗 클린 하루일정표 → 🍳 냉파: 클린 모드가 꺼져 있으면 켜고 넘어간다 */
@@ -4955,6 +5205,9 @@
     /* 💰 재정 — 마감일 체크 */
     var fd = cb.getAttribute && cb.getAttribute('data-fin-ddone');
     if (fd) { finToggleDDay(fd, cb.checked); return; }
+    /* 📰 신문보기 — 읽음 체크 */
+    var pk = cb.getAttribute && cb.getAttribute('data-paper-chk');
+    if (pk) { paperToggle(pk, cb.checked); return; }
     /* 🥗 클린 하루일정표 — 오늘 체크 */
     var clc = cb.getAttribute && cb.getAttribute('data-cl-check');
     if (clc) { clToggleCheck(clc, cb.checked); return; }

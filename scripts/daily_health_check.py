@@ -132,7 +132,7 @@ def find_node():
 JSON_FILES = [
     "hotcho_briefings.json", "hotcho_news.json", "hotcho_monitor.json", "hotcho_hub.json",
     "hotcho_family.json", "radio_episodes.json", "radio_transcripts.json", "docs_episodes.json",
-    "my_articles.json", "recipes.json", "finance_charts.enc.json",
+    "my_articles.json", "recipes.json", "finance_charts.enc.json", "economy_papers.json",
 ]
 
 
@@ -141,6 +141,48 @@ def check_json_syntax():
         data, err = load_json(name)
         if err:
             add(FAIL, "JSON", err)
+
+
+# ---------------------------------------------------------------- 2-1) 📰 신문보기 지면
+def check_economy_papers():
+    sec = "신문보기"
+    data, err = load_json("economy_papers.json")
+    if err:
+        return
+    if not isinstance(data, dict) or not isinstance(data.get("days"), list) or not data["days"]:
+        add(FAIL, sec, "days 목록이 없습니다")
+        return
+    dates = []
+    for day in data["days"]:
+        d = day.get("date")
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", d or ""):
+            add(FAIL, sec, "날짜 형식이 이상함: %r" % (d,))
+            continue
+        dates.append(d)
+        papers = {p.get("id"): p for p in day.get("papers") or []}
+        for pid, pname in (("mk", "매일경제"), ("hk", "한국경제")):
+            p = papers.get(pid)
+            if not p:
+                add(FAIL, sec, "%s 에 %s 없음" % (d, pname))
+                continue
+            pgs = p.get("pages") or []
+            nums = [pg.get("page") for pg in pgs]
+            if not p.get("missing") and 1 not in nums and 2 not in nums:
+                add(WARN, sec, "%s %s 1·2면이 비어 있음" % (d, pname))
+            for pg in pgs:
+                for a in pg.get("arts") or []:
+                    if not (a.get("t") or "").strip():
+                        add(FAIL, sec, "%s %s %s면 제목 없는 기사" % (d, pname, pg.get("page")))
+                    u = a.get("u") or a.get("u2") or ""
+                    if not re.match(r"^https?://[^\s/]+", u):
+                        add(WARN, sec, "%s %s 기사 주소 이상: %s" % (d, pname, (a.get("t") or "")[:20]))
+    if len(set(dates)) != len(dates):
+        add(FAIL, sec, "같은 날짜가 두 번 들어 있음")
+    if dates:
+        newest = max(dates)
+        lag = (NOW.date() - dt.date.fromisoformat(newest)).days
+        if lag >= 2:
+            add(WARN, sec, "최신 지면이 %s — %d일째 새 날짜가 없습니다(아침 갱신 중단 의심)" % (newest, lag))
 
 
 # ---------------------------------------------------------------- 2) 일일브리핑
@@ -784,6 +826,7 @@ def main():
 
     try:
         check_json_syntax()
+        check_economy_papers()
         check_briefings(fix=args.fix)
         check_monitor()
         check_news()

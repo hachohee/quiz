@@ -304,8 +304,18 @@
         · 금액은 새 코드가 아니라 finance_charts.enc.json 암호문 안(payload.ins)에만 있음 — 같은 4자리로 열림
         · 예전에 저장된 그래프 숫자(localStorage, v1)는 보험 항목이 없어 자동으로 버리고 다시 풀게 함
         (index.html ?v=88 · APP_VER v88 · hotcho_modes.js·css?v=88)
+   v89: 📰 💰 재정 → '매일경제 · 한국경제 신문보기' (초희 요청 12/9).
+        · 최근 3일 지면 — 매경 1·2면 · 한경 A1·A2면 제목·부제·원문 링크 (economy_papers.json)
+        · 기사마다 읽음 체크(날짜별 3/14 진행률) · 날짜별 한 줄 메모 — 이 폰 저장(hotcho_paper_v1)
+        · 실시간 경제 헤드라인(매경·한경 RSS) + 각 사 지면·섹션 직진 링크
+        · scripts/update_economy_papers.py 가 매일 아침 최근 3일치를 갱신
+        · ⏰ 마감일 챙기기: 1~3일 지난 것은 회색 D+1~D+3, 나흘째(diff ≤ -4)부터는
+          화면에서 숨기고 localStorage ddays 에서도 자동 삭제(기본 마감일 11월 말 항목 제거)
+        · 📅 가족일정도 같은 규칙(지난 1~3일 회색, 나흘째부터 숨김)
+        · hotcho_family.json 최신 캘린더 반영 (🧹 집 청소 12/10 → 12/11 금 09:00~12:00)
+        (index.html ?v=89 · APP_VER v89 · hotcho_modes.js·css?v=89)
  */
-const CACHE = 'toeic-bts-v88';
+const CACHE = 'toeic-bts-v89';
 const SHELL = [
   './',
   './index.html',
@@ -395,6 +405,11 @@ self.addEventListener('fetch', (event) => {
   /* 📰 시사·교양 최신 회차 목록: 온라인일 때만 새 JSON, 오프라인일 때만 캐시 */
   if (path.endsWith('/docs_episodes.json')) {
     event.respondWith(networkFirst(req, '{"episodes":[]}'));
+    return;
+  }
+  /* 📰 매경·한경 신문보기(지면+실시간): 온라인일 때 항상 새 JSON */
+  if (path.endsWith('/economy_papers.json')) {
+    event.respondWith(networkFirst(req, '{"days":[]}'));
     return;
   }
   /* 💼🏠 뿌듯·행복핫초 데이터: 온라인일 때 항상 새 JSON, 오프라인일 때만 캐시 */
