@@ -2603,13 +2603,19 @@
        · '이 폰에 기억하기'를 켜면 비밀번호가 아니라 **복호화된 숫자만** localStorage에 남는다.
          (비밀번호를 저장하지 않는 이유: 다른 곳과 같은 번호를 쓸 수 있어서) */
   var FIN_CHARTS_SRC = './finance_charts.enc.json';
+  var CHART_PAYLOAD_V = 2;      /* v2 = 보험 8건(ins) 포함 — v1 저장분은 새로 풀게 한다 */
   var CHART_DATA = null;        /* 복호화된 가계부 숫자 — 메모리에만 */
   var CHART_BUSY = false;
   var CHART_PIE_COLORS = ['#8b5cf6', '#f472b6', '#fbbf24', '#34d399', '#60a5fa', '#fb923c',
     '#a3e635', '#22d3ee', '#c084fc', '#f87171', '#fde047', '#38bdf8', '#94a3b8'];
 
   function finChartLoad() {
-    try { return JSON.parse(localStorage.getItem(K.finCharts) || 'null'); } catch (e) { return null; }
+    try {
+      var d = JSON.parse(localStorage.getItem(K.finCharts) || 'null');
+      /* 보험 8건이 없던 옛 저장분(v1)은 버리고 다시 풀게 한다 */
+      if (d && +d.v < CHART_PAYLOAD_V) return null;
+      return d;
+    } catch (e) { return null; }
   }
   function finChartSave(data) {
     try { localStorage.setItem(K.finCharts, JSON.stringify(data)); } catch (e) {}
@@ -2682,7 +2688,7 @@
       var rem = $('hcFinChartRemember');
       if (!rem || rem.checked) finChartSave(data); else finChartForget();
       renderFinCharts();
-      toast('가계부 그래프를 열었어 · 이 폰에서만 보여');
+      toast('가계부 그래프·보험 8건을 열었어 · 이 폰에서만 보여');
     }).catch(function (e) {
       CHART_BUSY = false; finChartBusy(false);
       finChartErr((e && e.message) ? e.message : '열리지 않았어 — 비밀번호를 확인해줘');
@@ -2768,6 +2774,77 @@
     return s;
   }
 
+  /* ③ 내 보험 8건 · 종신 2건 전략 (v88, 2026-12-09 확정)
+     · 같은 암호문(payload.ins) 안에 들어 있어 🔒 잠금을 풀어야만 화면에 닿는다.
+     · 금액은 초희 확인값(ABL 12/8 · DB 12/9). 공개 저장소에는 암호문만 있고 여기 숫자는 코드에 없다. */
+  function finInsHtml(ins) {
+    if (!ins || !ins.items || !ins.items.length) return '';
+    var total = +ins.total_month || 0;
+    var gs = ins.groups || [], items = ins.items, i, j;
+    var h = '<div class="hc-chart-block"><div class="hc-chart-title">③ 내 보험 8건 <span>' +
+      esc(ins.updated || '') + ' 확정 · 월 ' + num(total) + '원</span></div>';
+    h += '<div class="hc-ins-hero"><div><b>' + num(total) + '</b><span>원 / 달</span></div>' +
+      '<div><b>' + (ins.total_n || items.length) + '건</b><span>보장 5 · 연금 1 · 종신 2</span></div></div>';
+    if (gs.length && total) {
+      h += '<div class="hc-ins-bar">';
+      for (i = 0; i < gs.length; i++) {
+        var w = Math.max(3, (+gs[i].v || 0) / total * 100);
+        h += '<i style="width:' + w.toFixed(1) + '%;background:' + (gs[i].color || '#a78bfa') + '"></i>';
+      }
+      h += '</div><div class="hc-ins-leg">';
+      for (i = 0; i < gs.length; i++) {
+        h += '<span><i style="background:' + (gs[i].color || '#a78bfa') + '"></i>' + esc(gs[i].k) +
+          ' <b>' + num(gs[i].v) + '원</b> · ' + (((+gs[i].v || 0) / total) * 100).toFixed(1) + '%</span>';
+      }
+      h += '</div>';
+    }
+    if (ins.headline) h += '<p class="hc-chart-cap">' + esc(ins.headline) + '</p>';
+    for (i = 0; i < gs.length; i++) {
+      var gk = gs[i].k, rows = [];
+      for (j = 0; j < items.length; j++) if (items[j].g === gk) rows.push(items[j]);
+      if (!rows.length) continue;
+      h += '<div class="hc-ins-grp"><span>' + esc(gk) + '</span><em>' + rows.length + '건 · ' + num(gs[i].v) + '원</em>' +
+        (gs[i].note ? '<u>' + esc(gs[i].note) + '</u>' : '') + '</div>';
+      for (j = 0; j < rows.length; j++) {
+        var it = rows[j];
+        h += '<div class="hc-ins-row"><span class="nm"><b>' + esc(it.co) + '</b> ' + esc(it.name) +
+          (it.memo ? '<em>' + esc(it.memo) + '</em>' : '') + '</span>' +
+          '<span class="v">' + num(it.v) + '</span>' +
+          '<span class="st' + (it.st === '유지' ? '' : ' alt') + '">' + esc(it.st) + '</span></div>';
+      }
+    }
+    var wh = ins.whole || [];
+    for (i = 0; i < wh.length; i++) {
+      var c = wh[i];
+      h += '<div class="hc-ins-card"><div class="hc-ins-ch"><b>' + esc(c.k) + '</b><span>월 ' + num(c.month) + '원</span></div>' +
+        '<p class="hc-ins-full">' + esc(c.full || '') + '</p>' +
+        '<div class="hc-ins-kv">' +
+        '<div><span>지금까지 납입</span><b>' + num(c.paid) + '원</b></div>' +
+        '<div><span>지금 해지하면</span><b>' + num(c.refund) + '원 <em>' + c.rate + '%</em></b></div>' +
+        (c.sched ? '<div><span>납입</span><b>' + esc(c.sched) + '</b></div>' : '') +
+        (c.loss ? '<div><span>중도 해지 손실</span><b class="warn">-' + num(c.loss) + '원</b></div>' : '') +
+        (c.loan ? '<div><span>계약대출 가능</span><b>' + num(c.loan) + '원</b></div>' : '') +
+        '</div>';
+      if (c.cover && c.cover.length) {
+        h += '<div class="hc-ins-cover">';
+        for (j = 0; j < c.cover.length; j++) h += '<span>' + esc(c.cover[j]) + '</span>';
+        h += '</div>';
+      }
+      if (c.public && c.public.length) {
+        h += '<div class="hc-ins-pub"><div class="hd">공시 환급률</div>';
+        for (j = 0; j < c.public.length; j++) {
+          h += '<div><span>' + esc(c.public[j].k) + '</span><b>' + esc(c.public[j].v) + '</b></div>';
+        }
+        h += '</div>';
+      }
+      h += '<div class="hc-ins-plan">' + (i ? '💰 ' : '✅ ') + esc(c.verdict) + '</div>' +
+        '<p class="hc-ins-why">' + esc(c.why) + '</p></div>';
+    }
+    h += '<p class="hc-chart-cap">보험료·환급금은 초희 확인값(ABL 12/8 · DB 12/9)이야. 해지는 초희 결정이고, 실제 해약환급금은 해지하는 날 회사 조회값으로 한 번 더 확인해야 해.</p>';
+    h += '</div>';
+    return h;
+  }
+
   function finChartOpenHtml(d) {
     var nov = d.nov || {};
     var cats = nov.cats || [];
@@ -2804,6 +2881,8 @@
     h += '</div>';
     if (nov.reclass) h += '<p class="hc-chart-cap">※ ' + esc(nov.reclass) + '</p>';
     h += '</div>';
+    /* ③ 보험 8건 · 종신 2건 전략 — 같은 암호문 안의 ins */
+    h += finInsHtml(d.ins);
     h += '<p class="hc-note">이 숫자는 이 폰에서만 풀립니다 · 서버로는 아무것도 보내지 않아요 · 🔒 잠그기를 누르면 이 폰에 남긴 숫자도 지워요</p>';
     return h;
   }
@@ -2820,7 +2899,7 @@
     }
     if (meta) meta.textContent = '암호화 · 이 폰에서만';
     el.innerHTML =
-      '<p class="hc-chart-lead">뱅크샐러드 1년 원장을 그래프로 담아 뒀어. 공개 저장소라 숫자는 <b>AES 암호</b>로 잠가 두고, 이 폰에서만 풀려.</p>' +
+      '<p class="hc-chart-lead">뱅크샐러드 1년 원장과 11월 토스 결산을 그래프로, <b>보험 8건·종신 2건 전략</b>까지 같은 열쇠로 담아 뒀어. 공개 저장소라 <b>AES 암호</b>로 잠가 두고, 이 폰에서만 풀려.</p>' +
       '<div class="hc-add-row" style="margin-top:0">' +
       '<input class="hc-input" id="hcFinChartPw" type="password" inputmode="numeric" autocomplete="off" maxlength="14" placeholder="뱅샐 비밀번호 4자리">' +
       '<button type="button" class="hc-btn primary" id="hcFinChartOpenBtn" data-act="fin-charts-open" style="flex:0 0 auto">열기</button></div>' +
@@ -4472,7 +4551,7 @@
 
       /* 📊 내 가계부 그래프(잠금) — v44 */
       '<section class="hc-card">' +
-      '<div class="hc-card-head"><h3>📊 내 가계부 그래프</h3><span class="hc-tiny" id="hcFinChartMeta">암호화 · 이 폰에서만</span></div>' +
+      '<div class="hc-card-head"><h3>📊 내 가계부 그래프 · 보험 8건</h3><span class="hc-tiny" id="hcFinChartMeta">암호화 · 이 폰에서만</span></div>' +
       '<div id="hcFinChartBody"></div>' +
       '</section>' +
 

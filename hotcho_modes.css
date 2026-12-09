@@ -674,6 +674,51 @@ body.radio-on.radio-open #hcShared { padding-bottom: calc(var(--rph, 206px) + 16
 .hc-chart-pie-row .a { color: #b9b0e0; font-variant-numeric: tabular-nums; }
 .hc-chart-pie-row .p { width: 42px; text-align: right; color: #f3f0ff; font-weight: 700; font-variant-numeric: tabular-nums; }
 
+/* ------------------------------------------------ ③ 내 보험 8건 (v88)
+   같은 잠금 카드 안, 가계부 그래프 아래. 한 화면 폭에 요약 → 8건 목록 → 종신 2건 카드 순. */
+.hc-ins-hero { display: flex; align-items: flex-end; gap: 16px; margin: 2px 2px 9px; }
+.hc-ins-hero > div { display: flex; flex-direction: column; gap: 1px; }
+.hc-ins-hero b { font-size: 22px; font-weight: 800; color: #f3f0ff; line-height: 1.1; font-variant-numeric: tabular-nums; letter-spacing: -.5px; }
+.hc-ins-hero span { font-size: 10.5px; color: #8f85bd; }
+.hc-ins-bar { display: flex; gap: 2px; height: 9px; border-radius: 5px; overflow: hidden; margin: 0 2px; }
+.hc-ins-bar i { display: block; height: 100%; }
+.hc-ins-leg { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 7px 2px 0; }
+.hc-ins-leg span { display: inline-flex; align-items: center; gap: 5px; font-size: 10.5px; color: #b9b0e0; }
+.hc-ins-leg i { width: 8px; height: 8px; border-radius: 2px; flex: 0 0 auto; }
+.hc-ins-leg b { color: #e6e1f7; font-weight: 600; font-variant-numeric: tabular-nums; }
+.hc-ins-grp { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 7px; margin: 13px 2px 3px; padding-bottom: 4px; border-bottom: 1px solid rgba(255,255,255,.1); }
+.hc-ins-grp span { font-size: 12px; font-weight: 700; color: #f3f0ff; }
+.hc-ins-grp em { font-style: normal; font-size: 10.5px; color: #8f85bd; font-variant-numeric: tabular-nums; }
+.hc-ins-grp u { margin-left: auto; text-decoration: none; font-size: 10px; font-weight: 600; color: #c4b5fd; background: rgba(139,92,246,.16); border-radius: 999px; padding: 2px 7px; white-space: nowrap; }
+.hc-ins-row { display: flex; align-items: center; gap: 8px; padding: 7px 2px; border-bottom: 1px solid rgba(255,255,255,.045); }
+.hc-ins-row:last-child { border-bottom: 0; }
+.hc-ins-row .nm { flex: 1 1 auto; min-width: 0; font-size: 12px; color: #e6e1f7; line-height: 1.35; }
+.hc-ins-row .nm b { font-weight: 700; color: #f3f0ff; }
+.hc-ins-row .nm em { display: block; font-style: normal; font-size: 10px; color: #8f85bd; margin-top: 1px; }
+.hc-ins-row .v { flex: 0 0 auto; font-size: 12.5px; font-weight: 700; color: #f3f0ff; font-variant-numeric: tabular-nums; }
+.hc-ins-row .st { flex: 0 0 auto; font-size: 9.5px; font-weight: 700; color: #6ee7b7; background: rgba(52,211,153,.14); border-radius: 999px; padding: 2.5px 7px; white-space: nowrap; }
+.hc-ins-row .st.alt { color: #fcd34d; background: rgba(251,191,36,.16); }
+.hc-ins-card { margin: 13px 0 0; padding: 12px 12px 11px; border-radius: 13px; background: rgba(139,92,246,.09); border: 1px solid rgba(167,139,250,.28); }
+.hc-ins-ch { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.hc-ins-ch b { font-size: 13px; font-weight: 800; color: #f3f0ff; }
+.hc-ins-ch span { font-size: 11px; font-weight: 700; color: #c4b5fd; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.hc-ins-full { margin: 3px 0 8px; font-size: 10px; line-height: 1.45; color: #8f85bd; }
+.hc-ins-kv div { display: flex; align-items: baseline; gap: 8px; padding: 3px 0; font-size: 11px; border-bottom: 1px dashed rgba(255,255,255,.07); }
+.hc-ins-kv div:last-child { border-bottom: 0; }
+.hc-ins-kv span { flex: 0 0 auto; width: 82px; color: #8f85bd; }
+.hc-ins-kv b { flex: 1 1 auto; color: #e6e1f7; font-weight: 600; text-align: right; line-height: 1.4; }
+.hc-ins-kv b em { font-style: normal; color: #fcd34d; font-weight: 700; }
+.hc-ins-kv b.warn { color: #fb7185; }
+.hc-ins-cover { display: flex; flex-wrap: wrap; gap: 4px; margin: 8px 0 2px; }
+.hc-ins-cover span { font-size: 10px; color: #cfc8ee; background: rgba(255,255,255,.06); border-radius: 6px; padding: 3px 6px; }
+.hc-ins-pub { margin: 8px 0 2px; padding: 7px 9px; border-radius: 9px; background: rgba(0,0,0,.18); }
+.hc-ins-pub .hd { font-size: 9.5px; font-weight: 700; color: #8f85bd; margin-bottom: 3px; }
+.hc-ins-pub div { display: flex; justify-content: space-between; gap: 8px; font-size: 10.5px; color: #b9b0e0; padding: 1.5px 0; }
+.hc-ins-pub div b { color: #e6e1f7; font-weight: 700; font-variant-numeric: tabular-nums; }
+.hc-ins-plan { margin: 9px 0 0; padding: 8px 10px; border-radius: 9px; font-size: 12px; font-weight: 700; line-height: 1.4; color: #f3f0ff; background: rgba(52,211,153,.16); border: 1px solid rgba(52,211,153,.3); }
+.hc-ins-card + .hc-ins-card .hc-ins-plan { background: rgba(251,191,36,.14); border-color: rgba(251,191,36,.32); }
+.hc-ins-why { margin: 6px 0 0; font-size: 10.5px; line-height: 1.5; color: #a9a0cf; }
+
 /* ============================================================ 🙏 감사일기 (v61)
    🏠 행복핫초 → 감사일기. 하루 세 줄 입력 + 연속/누적 배지 + 최근 기록. */
 .hc-gr-sync { font-size: 10.5px; font-weight: 700; padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
