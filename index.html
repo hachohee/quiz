@@ -5642,13 +5642,13 @@ function openDocs(){
 var PHONE_TOPICS=[
   {e:"🌴",l:"다낭 공항·호텔",hint:"4주 체류 — 체크인·조식·체크아웃을 한 문장씩",
    lines:[
-    ["I'm here for a four-week stay with my family.","가족과 4주 동안 지낼 거요."],
+    ["I'm here for a four-week stay with my family.","가족과 4주 동안 지낼 거예요."],
     ["I have a reservation under Ha.","하 이름으로 예약했어요."],
     ["Is breakfast included?","조식이 포함돼 있나요?"],
     ["What time is checkout?","체크아웃은 몇 시예요?"]]},
   {e:"☕",l:"오늘 하루 수다",hint:"제일 먼저 꺼내는 일상 이야기",
    lines:[
-    ["Today was pretty quiet, actually.","오늘은 사실 꼬 괜찮았어요."],
+    ["Today was pretty quiet, actually.","오늘은 사실 좀 잔잔했어요."],
     ["I took my son to school this morning.","아침에 아들을 학교에 데려다줬어요."],
     ["I'm trying to eat clean these days.","요즘은 클린 식단을 해 보고 있어요."],
     ["What did you have for lunch?","점심은 뭐 먹었어요?"]]},
@@ -5666,7 +5666,7 @@ var PHONE_TOPICS=[
     ["Can I pay by card?","카드로 계산할 수 있나요?"]]},
   {e:"💼",l:"취재·인터뷰",hint:"질문 던지고 되묻기",
    lines:[
-    ["May I ask you a few questions?","몇 가지만 여까봐도 될까요?"],
+    ["May I ask you a few questions?","몇 가지만 여쫤봐도 될까요?"],
     ["Could you say that again more slowly?","조금 더 친천히 다시 말씀해 주시겠어요?"],
     ["How do you feel about this decision?","이 결정에 대해 어떻게 느끼세요?"],
     ["Is there anything you'd like to add?","더 하시고 싶은 말씀이 있나요?"]]}
@@ -5689,7 +5689,7 @@ function renderPhone(){
     h+='<div class="ph-line"><div class="tx"><span class="en">'+esc(en)+'</span><span class="ko">'+esc(ko)+'</span></div>'+
       '<button class="say" type="button" data-say="'+esc(en)+'" aria-label="발음 듣기">🔊</button></div>';
   }
-  h+='<p class="ph-tip">'+esc(tp.hint)+' · 통화에서 이 문장들을 그대로 써 보고, 막히면 행복이 바로 고쳐 좌요.</p></div>';
+  h+='<p class="ph-tip">'+esc(tp.hint)+' · 통화에서 이 문장들을 그대로 써 보고, 말문이 막히면 행복이 바로 고쳐 줘요.</p></div>';
   box.innerHTML=h;
 }
 function openPhone(){ renderPhone(); show("phone"); }
