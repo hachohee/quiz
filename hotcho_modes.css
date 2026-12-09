@@ -1009,3 +1009,4 @@ body.radio-on.radio-open #hcShared { padding-bottom: calc(var(--rph, 206px) + 16
 .hc-dd.past { background: rgba(255, 255, 255, .05); border-color: rgba(255, 255, 255, .12); }
 .hc-dd.past b { color: #a79fd0; }
 .hc-dd.past span { color: #7f74b3; }
+.hc-paper-lnone { font-size: 11.3px; color: #7f74b3; padding: 3px 0 5px; line-height: 1.45; }

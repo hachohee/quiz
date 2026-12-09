@@ -3230,7 +3230,11 @@
     var h = '<div class="hc-paper-live"><div class="hc-paper-mt">⚡ 실시간 경제 헤드라인' +
       (L.updated ? ' <em>' + esc(L.updated) + ' 기준</em>' : '') + '</div>';
     function group(arr, tag) {
-      if (!arr || !arr.length) return '';
+      if (!arr || !arr.length) {
+        return (L.mk && L.mk.length) || (L.hk && L.hk.length)
+          ? '<div class="hc-paper-lgh">' + esc(tag) + '</div><div class="hc-paper-lnone">지금은 헤드라인을 못 받았어 — 아래 바로가기로 봐 줘</div>'
+          : '';
+      }
       var s = '<div class="hc-paper-lgh">' + esc(tag) + '</div>';
       for (var i = 0; i < arr.length && i < 6; i++) {
         s += '<a class="hc-paper-lrow" href="' + esc(arr[i].u) + '" target="_blank" rel="noopener">' +
@@ -3298,6 +3302,8 @@
     S.paper.memos[d.date].push({ id: uid(), text: t, ts: Date.now() });
     paperSave();
     renderPaper();
+    var box = $('hcPaperMemo');
+    if (box) box.value = '';
     toast('메모 저장했어 · 이 폰에만');
   }
 
