@@ -33,8 +33,9 @@
   background:#f1f1f1;color:#8a8a8a;font-size:15px;font-weight:900;line-height:1;
 }
 .lg-x:active{transform:translateY(2px)}
-.lg-lang{flex:1 1 auto;min-width:0;display:flex;align-items:baseline;gap:5px;font-size:13.5px;font-weight:900;letter-spacing:-.02em}
-.lg-lang span{font-size:10.5px;font-weight:800;color:var(--mut);letter-spacing:0}
+.lg-lang{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:1px;line-height:1.15}
+.lg-lang b{font-size:13px;font-weight:900;letter-spacing:-.02em;white-space:nowrap}
+.lg-lang span{font-size:9.5px;font-weight:800;color:var(--mut);white-space:nowrap}
 .lg-vitals{display:flex;align-items:center;gap:8px;flex:0 0 auto}
 .lg-v{display:inline-flex;align-items:center;gap:3px;font-size:13px;font-weight:900;font-variant-numeric:tabular-nums}
 .lg-v b{font-size:12.5px}
