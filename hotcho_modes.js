@@ -475,6 +475,7 @@
     var listEl = $('hcNewsList');
     var updEl = $('hcNewsUpd');
     renderDailyBrief();
+    lpRender();
     if (!listEl) return;
     if (updEl) updEl.textContent = S.news && S.news.updated ? S.news.updated + ' 기준' : '불러오는 중…';
     renderNewsTabs();
@@ -3383,6 +3384,280 @@
     }
   }
 
+  /* ============================================================ 🗞 지역 신문 지면 (v96)
+     초희 요청(12/10): 📰 실시간 뉴스 바로 뒤에 강원일보·강원도민일보 지면을 **최근 발행 2일치 전 면**으로.
+       · 강원일보 — 면마다 지면 이미지(3,227px HD)를 화면 가득 열어 확대해 읽고, 그 면 원본 PDF 바로 열기
+       · 강원도민일보 — 위고뷰가 로그인(카카오)을 요구해 자동 수집이 막혀, 날짜를 누르면 그 날 지면이 열리게
+     데이터: local_papers.json — scripts/update_local_papers.py 가 매일 아침 갱신.
+     썸네일만 저장소(papers_kw/)에 있고 큰 지면·PDF 는 신문사 CDN 주소를 그대로 씁니다. */
+  var LP_SRC = './local_papers.json';
+  var LP_BUSY = false;
+  var LPS = { pid: 'kw', day: '' };   /* 지금 고른 신문 · 날짜 */
+  var LV = null;                      /* 지면 크게 보기 상태 */
+  var LV_STEPS = [1, 1.5, 2, 2.5, 3, 4, 5];
+
+  function lpFetch() {
+    if (LP_BUSY) return;
+    LP_BUSY = true;
+    var el = $('hcLpBody');
+    if (el && !S.lpData) el.innerHTML = '<div class="hc-empty">지면을 받아 오는 중…</div>';
+    fetch(LP_SRC + '?v=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (d) { S.lpData = d; LP_BUSY = false; lpRender(); })
+      .catch(function () {
+        LP_BUSY = false;
+        var box = $('hcLpBody');
+        if (!box) return;
+        box.innerHTML = '<div class="hc-empty">지면 데이터를 못 받았어.<br>인터넷을 확인하고 다시 눌러 줘.</div>' +
+          '<div class="hc-row"><button type="button" class="hc-btn primary" data-lp="reload">↻ 다시 받기</button></div>';
+      });
+  }
+
+  function lpPaper() {
+    var ps = (S.lpData && S.lpData.papers) || [], i;
+    for (i = 0; i < ps.length; i++) if (ps[i].id === LPS.pid) return ps[i];
+    return ps[0] || null;
+  }
+
+  function lpDay() {
+    var p = lpPaper(), ds = (p && p.days) || [], i;
+    for (i = 0; i < ds.length; i++) if (ds[i].date === LPS.day) return ds[i];
+    return ds[0] || null;
+  }
+
+  function lpGridHtml(p, day) {
+    var pgs = (day && day.pages) || [], h = '', i;
+    if (!pgs.length) {
+      return '<div class="hc-empty" style="padding:8px 2px">이 날 지면을 확인하지 못했어 — 위 ‘지면 보기’에서 직접 봐 줘</div>';
+    }
+    h = '<div class="hc-lp-grid">';
+    for (i = 0; i < pgs.length; i++) {
+      var pg = pgs[i];
+      h += '<button type="button" class="hc-lp-th" data-lp-page="' + pg.n + '" aria-label="' + esc(p.name + ' ' + day.label + ' ' + pg.label + ' 크게 보기') + '">' +
+        (pg.thumb
+          ? '<img src="' + esc(pg.thumb) + '" alt="' + esc(p.name + ' ' + pg.label) + '"' +
+            (pg.tw && pg.th ? ' width="' + pg.tw + '" height="' + pg.th + '"' : '') + ' loading="lazy" decoding="async">'
+          : '<i class="noimg">지면 이미지<br>없음</i>') +
+        '<b class="pg">' + (pg.page ? pg.page + '면' : esc(pg.label)) + '</b></button>';
+    }
+    return h + '</div>';
+  }
+
+  function lpPdfHtml(p, day) {
+    var pgs = (day && day.pages) || [], h = '', i, n = 0;
+    for (i = 0; i < pgs.length; i++) if (pgs[i].pdf_ok !== false) n++;
+    if (!n) return '';
+    h = '<details class="hc-fold hc-lp-pdf"><summary>📄 면별 PDF 열기 · 저장 (' + n + '면)</summary><div class="hc-lp-pdfs">';
+    for (i = 0; i < pgs.length; i++) {
+      if (pgs[i].pdf_ok === false) continue;
+      h += '<a href="' + esc(pgs[i].pdf) + '" target="_blank" rel="noopener">' +
+        (pgs[i].page ? pgs[i].page + '면' : esc(pgs[i].label)) + '</a>';
+    }
+    return h + '</div><p class="hc-note">PDF 를 누르면 원본 PDF 가 열려 — 열린 화면의 저장(⬇)을 누르면 폰에 내려받아.</p></details>';
+  }
+
+  function lpDayTabsHtml(p, day) {
+    var ds = (p && p.days) || [], h = '', i, today = kstToday();
+    if (ds.length < 2) return '';
+    h = '<div class="hc-seg hc-paper-tabs">';
+    for (i = 0; i < ds.length; i++) {
+      h += '<button type="button" data-lp-day="' + esc(ds[i].date) + '"' + (day && ds[i].date === day.date ? ' class="on"' : '') + '>' +
+        esc(ds[i].label) + (ds[i].date === today ? '<span class="n">오늘</span>' : '') + '</button>';
+    }
+    return h + '</div>';
+  }
+
+  function lpKdHtml(p) {
+    var h = '<div class="hc-lp-notice">🔒 ' + esc(p.note || '로그인이 있어야 지면이 열립니다.') + '</div>';
+    h += '<div class="hc-row" style="margin-top:9px">';
+    var ds = (p && p.days) || [];
+    for (var i = 0; i < ds.length; i++) {
+      h += '<a class="hc-btn ghost sm" href="' + esc(ds[i].url) + '" target="_blank" rel="noopener">🗞 ' + esc(ds[i].label) + ' 지면 ↗</a>';
+    }
+    return h + '</div>';
+  }
+
+  function lpHtml() {
+    var d = S.lpData;
+    if (!d) return '<div class="hc-empty">지면을 받아 오는 중…</div>';
+    var ps = d.papers || [], p = lpPaper(), h = '', i;
+    if (!ps.length) return '<div class="hc-empty">지면 데이터가 비어 있어</div>';
+    h += '<div class="hc-seg hc-paper-tabs">';
+    for (i = 0; i < ps.length; i++) {
+      h += '<button type="button" data-lp-paper="' + esc(ps[i].id) + '"' + (p && ps[i].id === p.id ? ' class="on"' : '') + '>' +
+        esc(ps[i].name) + '</button>';
+    }
+    h += '</div>';
+    if (p && p.id === 'kw') {
+      var day = lpDay();
+      h += lpDayTabsHtml(p, day);
+      if (day) {
+        h += '<div class="hc-paper-ph"><b>' + esc(p.name) + ' ' + esc(day.label) + '</b>' +
+          (day.list_url ? '<a href="' + esc(day.list_url) + '" target="_blank" rel="noopener">신문사 지면 보기 ↗</a>' : '') + '</div>';
+        h += lpGridHtml(p, day);
+        h += lpPdfHtml(p, day);
+        h += '<p class="hc-note">면을 누르면 화면 가득 지면이 열려요 — ＋로 더 크게, ‹ ›로 앞뒤 면 · 원본 PDF 도 바로 열려</p>';
+        if (day.via === 'cdn') h += '<p class="hc-note">신문사 목록 페이지가 잠시 막혀 지면 주소로 면 수를 세어 담았어(면 이름표는 파일 이름 그대로)</p>';
+      }
+    } else if (p) {
+      h += lpKdHtml(p);
+    }
+    return h;
+  }
+
+  function lpRender() {
+    var el = $('hcLpBody'), meta = $('hcLpUpd');
+    if (!el) return;
+    if (!S.lpData) { if (meta) meta.textContent = ''; lpFetch(); return; }
+    if (meta) meta.textContent = (S.lpData.updated ? S.lpData.updated + ' 갱신' : '');
+    el.innerHTML = lpHtml();
+  }
+
+  /* ---------- 🗞 지면 크게 보기 ---------- */
+  function lpPageHit() {
+    if (!LV) return null;
+    var p = lpPaper(), day = lpDay(), pgs = (day && day.pages) || [], i;
+    if (!p || !day) return null;
+    for (i = 0; i < pgs.length; i++) if (pgs[i].n === LV.n) return { paper: p, day: day, pg: pgs[i], idx: i };
+    return null;
+  }
+
+  function lpViewClose() {
+    LV = null;
+    var box = $('hcLpViewer');
+    if (box) { box.className = 'hc-pv'; box.innerHTML = ''; }
+    if (document.body) document.body.classList.remove('hc-pv-lock');
+  }
+
+  function lpOpen(n) {
+    LV = { pid: LPS.pid, day: LPS.day, n: Number(n) || 1, step: 0, q: 'hd', keep: null };
+    if (!lpPageHit()) { LV = null; return; }
+    lpViewRender();
+    if (document.body) document.body.classList.add('hc-pv-lock');
+  }
+
+  function lpScrollRatio() {
+    var sc = $('hcLpScroll');
+    if (!sc) return null;
+    var h = sc.scrollHeight - sc.clientHeight, w = sc.scrollWidth - sc.clientWidth;
+    return { y: h > 0 ? sc.scrollTop / h : 0, x: w > 0 ? sc.scrollLeft / w : 0 };
+  }
+
+  function lpStep(dir) {
+    if (!LV) return;
+    var n = LV.step + dir;
+    if (n < 0) n = 0;
+    if (n > LV_STEPS.length - 1) n = LV_STEPS.length - 1;
+    if (n === LV.step) return;
+    LV.keep = lpScrollRatio();
+    LV.step = n;
+    lpViewRender();
+  }
+
+  function lpFlip(dir) {
+    var hit = lpPageHit();
+    if (!hit) return;
+    var pgs = hit.day.pages || [], next = pgs[hit.idx + dir];
+    if (!next) return;
+    LV.n = next.n; LV.step = 0; LV.keep = null;
+    lpViewRender();
+  }
+
+  function lpQuality() {
+    if (!LV) return;
+    LV.q = (LV.q === 'hd') ? 'low' : 'hd';
+    LV.step = 0; LV.keep = null;
+    lpViewRender();
+  }
+
+  function lpViewRender() {
+    var hit = lpPageHit();
+    if (!hit) { lpViewClose(); return; }
+    var box = $('hcLpViewer');
+    if (!box) {
+      box = document.createElement('div');
+      box.id = 'hcLpViewer';
+      box.className = 'hc-pv';
+      document.body.appendChild(box);
+      box.addEventListener('click', function (e) {
+        var t = e.target.closest ? e.target.closest('[data-lv]') : null;
+        if (!t) return;
+        var act = t.getAttribute('data-lv');
+        if (act === 'close') { lpViewClose(); return; }
+        if (act === 'in') { lpStep(1); return; }
+        if (act === 'out') { lpStep(-1); return; }
+        if (act === 'fit') { LV.keep = lpScrollRatio(); LV.step = 0; lpViewRender(); return; }
+        if (act === 'flip') { lpFlip(Number(t.getAttribute('data-lv-dir')) || 0); return; }
+        if (act === 'q') { lpQuality(); return; }
+      });
+      box.addEventListener('click', function (e) {
+        if (e.target && e.target.id === 'hcLpImg') {
+          LV.step = LV.step ? 0 : 2;
+          LV.keep = lpScrollRatio();
+          lpViewRender();
+        }
+      });
+    }
+    box.className = 'hc-pv on';
+    var p = hit.paper, day = hit.day, pg = hit.pg, pgs = day.pages || [];
+    var prev = hit.idx > 0 ? pgs[hit.idx - 1] : null;
+    var next = hit.idx < pgs.length - 1 ? pgs[hit.idx + 1] : null;
+    var scale = LV_STEPS[LV.step] || 1;
+    var src = (LV.q === 'hd' && pg.img) ? pg.img : (pg.jpg || pg.img);
+    var pgName = pg.page ? pg.page + '면' : pg.label;
+    var h = '<div class="hc-pv-top"><div class="t"><b>' + esc(p.name) + '</b> <span>' + esc(day.label) + ' · ' + esc(pgName) +
+      (pg.label && pg.page ? ' <em>' + esc(pg.label) + '</em>' : '') + '</span></div>' +
+      '<button type="button" class="x" data-lv="close" aria-label="닫기">✕</button></div>' +
+      '<div class="hc-pv-bar">' +
+      '<button type="button" class="hc-btn ghost sm" data-lv="flip" data-lv-dir="-1"' + (prev ? '' : ' disabled') + '>‹ ' + (prev ? esc(prev.page ? prev.page + '면' : prev.label) : '이전') + '</button>' +
+      '<button type="button" class="hc-btn ghost sm zbtn" data-lv="out" aria-label="축소"' + (LV.step ? '' : ' disabled') + '>－</button>' +
+      '<button type="button" class="hc-btn ghost sm zfit" data-lv="fit">' + Math.round(scale * 100) + '%</button>' +
+      '<button type="button" class="hc-btn ghost sm zbtn" data-lv="in" aria-label="확대"' + (LV.step < LV_STEPS.length - 1 ? '' : ' disabled') + '>＋</button>' +
+      '<button type="button" class="hc-btn ghost sm" data-lv="flip" data-lv-dir="1"' + (next ? '' : ' disabled') + '>' + (next ? esc(next.page ? next.page + '면' : next.label) : '다음') + ' ›</button></div>' +
+      '<div class="hc-pv-scroll" id="hcLpScroll"' + (pg.thumb ? ' style="background-image:url(' + esc(pg.thumb) + ')"' : '') + '>' +
+      '<img class="hc-pv-img" id="hcLpImg" src="' + esc(src) + '" alt="' + esc(p.name + ' ' + day.label + ' ' + pgName) + '"' +
+      ' style="width:' + Math.round(scale * 100) + '%" decoding="async">' +
+      '<div class="hc-pv-load" id="hcLpLoad">지면을 불러오는 중… (원본 화질은 조금 걸려)</div></div>' +
+      '<div class="hc-pv-foot">' +
+      (pg.pdf_ok !== false && pg.pdf ? '<a href="' + esc(pg.pdf) + '" target="_blank" rel="noopener">📄 이 면 PDF ↗</a>' : '') +
+      '<button type="button" class="hc-btn ghost sm" data-lv="q">' + (LV.q === 'hd' ? '가볍게 보기' : '원본 화질') + '</button>' +
+      '<span>톡 치면 200% · ＋로 더 크게</span></div>';
+    box.innerHTML = h;
+    var img = $('hcLpImg'), ld = $('hcLpLoad');
+    function done() { if (ld && ld.parentNode) ld.style.display = 'none'; }
+    if (img) {
+      if (img.complete && img.naturalWidth) done();
+      img.addEventListener('load', done);
+      img.addEventListener('error', function () {
+        if (LV && LV.q === 'hd' && pg.jpg) { LV.q = 'low'; lpViewRender(); return; }
+        var sc = $('hcLpScroll');
+        if (sc) sc.innerHTML = '<div class="hc-pv-err">지면 이미지를 못 불러왔어.<br>인터넷을 확인하거나 아래 ‘PDF’로 열어 봐.</div>';
+      });
+    }
+    var sc2 = $('hcLpScroll');
+    if (sc2) {
+      if (LV.keep) {
+        sc2.scrollTop = LV.keep.y * Math.max(0, sc2.scrollHeight - sc2.clientHeight);
+        sc2.scrollLeft = LV.keep.x * Math.max(0, sc2.scrollWidth - sc2.clientWidth);
+      } else {
+        sc2.scrollTop = 0; sc2.scrollLeft = 0;
+      }
+      LV.keep = null;
+    }
+  }
+
+  function onLpClick(e) {
+    var t = e.target.closest ? e.target.closest('[data-lp-paper],[data-lp-day],[data-lp-page],[data-lp]') : null;
+    if (!t) return;
+    var pap = t.getAttribute('data-lp-paper');
+    if (pap) { LPS.pid = pap; LPS.day = ''; lpRender(); return; }
+    var day = t.getAttribute('data-lp-day');
+    if (day) { LPS.day = day; lpRender(); return; }
+    var page = t.getAttribute('data-lp-page');
+    if (page) { lpOpen(page); return; }
+    if (t.getAttribute('data-lp') === 'reload') { S.lpData = null; lpFetch(); return; }
+  }
+
   function paperMemoHtml(date) {
     var list = (S.paper.memos[date] || []).slice().sort(function (a, b) { return (b.ts || 0) - (a.ts || 0); });
     if (!list.length) return '<div class="hc-empty" style="padding:8px 2px">아직 메모가 없어 — 읽은 기사 감상이나 아이디어를 한 줄 남겨 봐</div>';
@@ -4770,6 +5045,10 @@
       '<div class="hc-seg" id="hcNewsTabs"></div>' +
       '<div class="hc-news-list" id="hcNewsList"></div>' +
       '<p class="hc-note">기사 제목을 누르면 원문이 열려요 · 💡를 누르면 아이템 구상에 그대로 담겨요</p>' +
+      '</section>' +
+      '<section class="hc-card" id="hcLocalPaper">' +
+      '<div class="hc-card-head"><h3>🗞 강원일보 · 강원도민일보 지면</h3><span class="hc-tiny" id="hcLpUpd"></span></div>' +
+      '<div id="hcLpBody"><div class="hc-empty">지면을 받아 오는 중…</div></div>' +
       '</section></div>' +
       '<div id="hcNewsPane-daily" hidden></div>' +
       '<div id="hcNewsPane-acc" hidden></div>' +
@@ -5073,7 +5352,8 @@
       fetchJSON('hotcho_family.json').then(function (d) { S.family = d; }, function () { return null; }),
       fetchJSON('hotcho_monitor.json').then(function (d) { S.mon = d; }, function () { return null; }),
       fetchJSON('hotcho_briefings.json').then(function (d) { S.brief = d; }, function () { return null; }),
-      fetchJSON('my_articles.json').then(function (d) { S.myart = d; }, function () { return null; })
+      fetchJSON('my_articles.json').then(function (d) { S.myart = d; }, function () { return null; }),
+      fetchJSON('local_papers.json').then(function (d) { S.lpData = d; }, function () { return null; })
     ]).then(function () {
         if (btn) btn.textContent = '↻ 새로고침';
       renderNews(); renderMonitor(); renderCartel(); renderEvents(); renderKids(); renderMyArt();
@@ -5499,6 +5779,7 @@
 
   function onKey(e) {
     /* 📄 지면 크게 보기 — Esc 로 닫기 */
+    if (e.key === 'Escape' && LV) { lpViewClose(); return; }
     if (e.key === 'Escape' && PV) { paperViewClose(); return; }
     if (e.key !== 'Enter') return;
     var id = e.target.id;
@@ -5553,6 +5834,9 @@
     }
     work.addEventListener('click', onWorkClick);
     work.addEventListener('input', onWorkInput);
+    /* 🗞 지역 신문 지면 카드 — 이 카드 안에서만 도는 클릭(신문 탭·날짜·면·다시 받기) */
+    var lpSec = $('hcLocalPaper');
+    if (lpSec) lpSec.addEventListener('click', onLpClick);
     home.addEventListener('click', onHomeClick);
     home.addEventListener('input', onHomeInput);
     document.addEventListener('keydown', onKey);

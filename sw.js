@@ -304,6 +304,14 @@
         · 금액은 새 코드가 아니라 finance_charts.enc.json 암호문 안(payload.ins)에만 있음 — 같은 4자리로 열림
         · 예전에 저장된 그래프 숫자(localStorage, v1)는 보험 항목이 없어 자동으로 버리고 다시 풀게 함
         (index.html ?v=88 · APP_VER v88 · hotcho_modes.js·css?v=88)
+   v96: 🗞 뿌듯핫초 → 📰 뉴스·언론모니터 '실시간 뉴스' 바로 뒤에 '강원일보 · 강원도민일보 지면' 카드 (초희 요청 12/10).
+        · 강원일보 — 최근 발행 2일치 전 지면(1면~끝면)을 3칸 썸네일로 펼치고, 누르면 화면 가득 지면 뷰어
+          (－/＋ 확대 · 톡 치면 200% · ‹ › 앞뒤 면 이동 · 가볍게/원본 화질 전환 · 그 면 원본 PDF 열기)
+        · 면별 PDF 바로 열기 목록(24면) · 썸네일만 papers_kw/날짜/ 에 300px WebP 로 저장(큰 지면·PDF 는 신문사 CDN 주소)
+        · 강원도민일보 — 위고뷰가 카카오 로그인을 요구해 자동 수집 불가 → 오늘·어제 지면 바로가기 버튼으로
+        · scripts/update_local_papers.py (새 파일 · 아침 갱신은 📰 매경·한경 신문 지면 액션에 함께) · sw.js: local_papers.json·/papers_kw/ 처리
+        · 🧑‍🏫 영어 튜터 — 성씨 예문 Han → Ha (제 이름은 하초희입니다 / 하 이름으로 예약했어요)
+        (index.html ?v=96 · APP_VER v96 · hotcho_modes.js·css?v=96 · tutor.js?v=96)
    v95: 🧑‍🏫 영어 튜터 다듬기 — 코너 꼬리표를 누르면 그 코너 목록부터 열림 · 꼬리표 폭 · 부제·안내 문구 · 90일 분량 표기(어휘 7분 · 단어 14개)
         (index.html ?v=95 · APP_VER v95 · hotcho_modes.js·css?v=95 · tutor.js?v=95)
    v94: 🧑‍🏫 똑똑핫초 → '영어 튜터 — 원어민처럼 배우는 7개 코너' (초희 요청 12/10, 인스타 릴스 7선을 진짜 학습으로)
@@ -341,7 +349,7 @@
         · hotcho_family.json 최신 캘린더 반영 (🧹 집 청소 12/10 → 12/11 금 09:00~12:00)
         (index.html ?v=89 · APP_VER v89 · hotcho_modes.js·css?v=89)
  */
-const CACHE = 'toeic-bts-v95';
+const CACHE = 'toeic-bts-v96';
 const SHELL = [
   './',
   './index.html',
@@ -439,6 +447,11 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(networkFirst(req, '{"days":[]}'));
     return;
   }
+  /* 🗞 강원일보·강원도민일보 지면(v96): 온라인일 때 항상 새 JSON */
+  if (path.endsWith('/local_papers.json')) {
+    event.respondWith(networkFirst(req, '{"papers":[]}'));
+    return;
+  }
   /* 💼🏠 뿌듯·행복핫초 데이터: 온라인일 때 항상 새 JSON, 오프라인일 때만 캐시 */
   if (path.endsWith('/hotcho_news.json') || path.endsWith('/hotcho_hub.json') || path.endsWith('/hotcho_family.json')
       || path.endsWith('/hotcho_monitor.json') || path.endsWith('/hotcho_briefings.json')) {
@@ -451,7 +464,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
   /* 📄 지면 이미지(papers/날짜/…webp): 날짜별로 주소가 고정이라 캐시 먼저 — 두 번부터는 안 받음 */
-  if (path.indexOf('/papers/') !== -1) {
+  if (path.indexOf('/papers/') !== -1 || path.indexOf('/papers_kw/') !== -1) {
     event.respondWith(
       caches.match(req).then((hit) => hit || fresh(req).then((res) => {
         if (res && res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => {}); }

@@ -27,7 +27,7 @@ TD.c1 = [
     ],
     lines: [
       { en: "Hi, I'm Chohee.", ko: "안녕하세요, 저는 초희예요.", tip: "I'm = I am. 이름 앞에 붙이면 자기소개 끝." },
-      { en: "My name is Chohee Han.", ko: "제 이름은 한초희입니다.", tip: "격식 있는 자리에서는 My name is." },
+      { en: "My name is Chohee Ha.", ko: "제 이름은 하초희입니다.", tip: "격식 있는 자리에서는 My name is." },
       { en: "Nice to meet you.", ko: "만나서 반가워요.", tip: "처음 만날 때만 meet. 헤어질 땐 Nice meeting you." },
       { en: "Nice to see you again.", ko: "다시 만나 반가워요.", tip: "두 번째 만남부터는 see." }
     ],
@@ -185,7 +185,7 @@ TD.c2 = {
       { en: "The weather will be cold tomorrow.", ko: "내일 날씨가 추울 거예요." } ] },
     { t: "여행 영어 — 다낭", g: "공항·호텔·식당에서 필요한 10문장", ph: [
       { en: "Where is the gate for Danang?", ko: "다낭 가는 탑승구가 어디예요?" },
-      { en: "I have a reservation under Han.", ko: "한 이름으로 예약했어요." },
+      { en: "I have a reservation under Ha.", ko: "하 이름으로 예약했어요." },
       { en: "Could we have the bill, please?", ko: "계산서 주시겠어요?" } ] },
     { t: "전화·예약", g: "숫자·시간을 듣고 예약을 잡는 표현", ph: [
       { en: "I'd like to book a table for four.", ko: "네 명 자리를 예약하고 싶어요." },
@@ -273,8 +273,8 @@ TD.c3 = {
         {
           who: "Front desk", role: "male", en: "Good evening. Checking in?", ko: "안녕하세요. 체크인하시나요?",
           opts: [
-            { en: "Yes, a reservation under the name Han.", ok: 2, why: "정답! 'under the name ~'이 예약자 이름을 밝히는 자연스러운 표현이에요." },
-            { en: "Yes, I have reservation Han.", ok: 1, why: "알아듣긴 해요. a reservation under the name Han이 정확해요." },
+            { en: "Yes, a reservation under the name Ha.", ok: 2, why: "정답! 'under the name ~'이 예약자 이름을 밝히는 자연스러운 표현이에요." },
+            { en: "Yes, I have reservation Ha.", ok: 1, why: "알아듣긴 해요. a reservation under the name Ha가 정확해요." },
             { en: "Yes, check in me.", ok: 0, why: "check in은 '체크인하다'라는 동사예요. me를 목적어로 붙이지 않아요." }
           ]
         },
@@ -360,7 +360,7 @@ TD.c4 = [
     id: "travel", name: "여행·다낭", emoji: "🌴", note: "공항·호텔·해변",
     items: [
       { en: "Where is the gate for Danang?", ko: "다낭 가는 탑승구가 어디예요?", tip: "공항에서 길을 물을 때는 Where is ~?로 시작해요.", ex: "Excuse me, where is the gate for Danang?", exKo: "실례합니다, 다낭 가는 탑승구가 어디예요?" },
-      { en: "I have a reservation under Han.", ko: "한 이름으로 예약했어요.", tip: "under + 예약자 이름 = '~ 이름으로'. 호텔에서 첫 문장.", ex: "Hello, I have a reservation under Han.", exKo: "안녕하세요, 한 이름으로 예약했어요." },
+      { en: "I have a reservation under Ha.", ko: "하 이름으로 예약했어요.", tip: "under + 예약자 이름 = '~ 이름으로'. 호텔에서 첫 문장.", ex: "Hello, I have a reservation under Ha.", exKo: "안녕하세요, 하 이름으로 예약했어요." },
       { en: "Could I get an extra towel?", ko: "수건 한 장 더 주시겠어요?", tip: "정중한 요청은 Could I get ~? extra = 여분의.", ex: "Could I get an extra towel for the kids?", exKo: "아이들 쓸 수건 한 장 더 주시겠어요?" },
       { en: "How much is this?", ko: "이거 얼마예요?", tip: "시장에서 손가락으로 가리키며 이 한마디면 됩니다.", ex: "How much is this mango?", exKo: "이 망고 얼마예요?" },
       { en: "Could you take a picture of us?", ko: "저희 사진 좀 찍어 주시겠어요?", tip: "찍어 달라고 부탁할 때는 take a picture of ~.", ex: "Excuse me, could you take a picture of us?", exKo: "실례합니다, 저희 사진 좀 찍어 주시겠어요?" },
@@ -645,9 +645,9 @@ TD.c7 = [
     steps: [
       { who: "Front desk", role: "male", en: "Do you have a reservation?", ko: "예약하셨나요?", hint: "예약자 이름을 under the name으로 붙여 보세요.",
         opts: [
-          { en: "Yes, under the name Han.", ok: 2, why: "정답! 예약 이름은 under the name ~." },
+          { en: "Yes, under the name Ha.", ok: 2, why: "정답! 예약 이름은 under the name ~." },
           { en: "Yes, reservation.", ok: 1, why: "통하지만 이름을 말해야 찾을 수 있어요." },
-          { en: "Yes, my name Han reservation.", ok: 0, why: "어순이 무너져요. under the name Han." }
+          { en: "Yes, my name Ha reservation.", ok: 0, why: "어순이 무너져요. under the name Ha." }
         ] },
       { who: "Front desk", role: "male", en: "How many nights?", ko: "며칠 묵으시나요?", hint: "4박, 28일에 체크아웃이라고 말해 보세요.",
         opts: [

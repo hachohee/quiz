@@ -133,7 +133,7 @@ def find_node():
 JSON_FILES = [
     "hotcho_briefings.json", "hotcho_news.json", "hotcho_monitor.json", "hotcho_hub.json",
     "hotcho_family.json", "radio_episodes.json", "radio_transcripts.json", "docs_episodes.json",
-    "my_articles.json", "recipes.json", "finance_charts.enc.json", "economy_papers.json",
+    "my_articles.json", "recipes.json", "finance_charts.enc.json", "economy_papers.json", "local_papers.json",
 ]
 
 
@@ -204,6 +204,70 @@ def check_economy_papers():
         lag = (NOW.date() - dt.date.fromisoformat(newest)).days
         if lag >= 2:
             add(WARN, sec, "최신 지면이 %s — %d일째 새 날짜가 없습니다(아침 갱신 중단 의심)" % (newest, lag))
+
+
+# ---------------------------------------------------------------- 2-2) 🗞 지역 신문 지면(v96)
+def check_local_papers():
+    sec = "지역신문"
+    data, err = load_json("local_papers.json")
+    if err:
+        return
+    if not isinstance(data, dict) or not isinstance(data.get("papers"), list) or not data["papers"]:
+        add(FAIL, sec, "papers 목록이 없습니다")
+        return
+    papers = {p.get("id"): p for p in data["papers"]}
+    kw = papers.get("kw")
+    if not kw:
+        add(FAIL, sec, "강원일보(kw) 항목이 없습니다")
+        return
+    if not kw.get("ok") or not (kw.get("days") or []):
+        add(FAIL, sec, "강원일보 지면이 비어 있습니다(수집 실패)")
+        return
+    dates = []
+    for day in kw.get("days") or []:
+        d = day.get("date")
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", d or ""):
+            add(FAIL, sec, "날짜 형식이 이상함: %r" % (d,))
+            continue
+        dates.append(d)
+        pgs = day.get("pages") or []
+        if not pgs:
+            add(FAIL, sec, "%s 강원일보 지면이 0면" % d)
+            continue
+        if 1 not in [pg.get("page") for pg in pgs]:
+            add(WARN, sec, "%s 강원일보 1면이 없음" % d)
+        for pg in pgs:
+            n = pg.get("page")
+            for key in ("img", "jpg", "pdf"):
+                u = pg.get(key) or ""
+                if not re.match(r"^https://[^\s/]+", u):
+                    add(FAIL, sec, "%s 강원일보 %s면 %s 주소 이상: %s" % (d, n, key, u[:40]))
+            th = pg.get("thumb")
+            fp = os.path.join(ROOT, th or "")
+            if not th or not os.path.isfile(fp):
+                add(WARN, sec, "%s 강원일보 %s면 썸네일 없음: %s" % (d, n, th or "(경로 없음)"))
+            elif os.path.getsize(fp) < 800:
+                add(WARN, sec, "%s 강원일보 %s면 썸네일이 너무 작음(%d바이트)" % (d, n, os.path.getsize(fp)))
+    if len(set(dates)) != len(dates):
+        add(FAIL, sec, "같은 날짜가 두 번 들어 있음")
+    base = os.path.join(ROOT, "papers_kw")
+    if os.path.isdir(base):
+        stray = sorted(x for x in os.listdir(base)
+                       if re.fullmatch(r"\d{4}-\d{2}-\d{2}", x) and x not in set(dates))
+        if stray:
+            add(WARN, sec, "papers_kw/ 에 최근 2일 밖 썸네일 폴더가 남음: %s" % ", ".join(stray))
+    if dates:
+        lag = (NOW.date() - dt.date.fromisoformat(max(dates))).days
+        if lag >= 4:      # 주말·휴간은 지면이 없다(월요일엔 금·목 지면)
+            add(WARN, sec, "최신 강원일보 지면이 %s — %d일째 새 날짜가 없습니다(아침 갱신 중단 의심)"
+                % (max(dates), lag))
+    kd = papers.get("kd")
+    if kd:
+        if kd.get("ok"):
+            if not (kd.get("days") or []):
+                add(WARN, sec, "강원도민일보가 열린다고 되어 있는데 지면이 없습니다")
+        elif not kd.get("login") and kd.get("status") not in ("login",):
+            add(WARN, sec, "강원도민일보 상태 확인 불가: %s" % (kd.get("status") or "?"))
 
 
 # ---------------------------------------------------------------- 2) 일일브리핑
@@ -848,6 +912,7 @@ def main():
     try:
         check_json_syntax()
         check_economy_papers()
+        check_local_papers()
         check_briefings(fix=args.fix)
         check_monitor()
         check_news()

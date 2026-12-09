@@ -1075,3 +1075,34 @@ body.hc-pv-lock { overflow: hidden; }
 }
 .hc-pv-foot a { font-size: 11.4px; font-weight: 700; color: #c4b5fd; text-decoration: none; }
 .hc-pv-foot span { font-size: 10.4px; color: #7f74b3; text-align: right; line-height: 1.4; }
+
+/* ---------- 🗞 지역 신문 지면 (v96) ---------- */
+.hc-lp-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; margin: 3px 0 9px; }
+.hc-lp-th {
+  position: relative; padding: 0; margin: 0; text-align: left; cursor: pointer; font: inherit; color: inherit;
+  border: 1px solid rgba(167, 139, 250, .24); border-radius: 10px; overflow: hidden;
+  background: rgba(255, 255, 255, .04);
+}
+.hc-lp-th:active { transform: scale(.985); }
+.hc-lp-th img { display: block; width: 100%; height: auto; background: #fff; }
+.hc-lp-th .noimg {
+  display: flex; align-items: center; justify-content: center; aspect-ratio: 3 / 4;
+  font-size: 10px; font-style: normal; color: #7f74b3; line-height: 1.4;
+}
+.hc-lp-th b.pg {
+  position: absolute; top: 4px; left: 4px; padding: 1px 6px; border-radius: 999px;
+  background: rgba(12, 8, 24, .74); border: 1px solid rgba(167, 139, 250, .38);
+  color: #ede8ff; font-size: 9.6px; font-weight: 800; letter-spacing: -.1px;
+}
+.hc-lp-notice {
+  padding: 9px 11px; border-radius: 12px; background: rgba(139, 92, 246, .09);
+  border: 1px dashed rgba(167, 139, 250, .32); font-size: 11.5px; line-height: 1.55; color: #c9c0ea;
+}
+.hc-lp-pdf { margin-top: 2px; }
+.hc-lp-pdfs { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px 0 2px; }
+.hc-lp-pdfs a {
+  font-size: 11px; font-weight: 700; padding: 5px 10px; border-radius: 999px; text-decoration: none;
+  border: 1px solid rgba(167, 139, 250, .28); background: rgba(139, 92, 246, .1); color: #d7ccfa;
+}
+.hc-pv-scroll[style*="background-image"] { background-size: 100% auto; background-position: top center; background-repeat: no-repeat; }
+
