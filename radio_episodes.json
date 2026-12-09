@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T13:01:28+09:00",
- "updatedLabel": "12/9 13:01",
+ "updated": "2026-12-10T06:09:39+09:00",
+ "updatedLabel": "12/10 06:09",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,26 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "Trump Turns Up His Fed Pressure Campaign",
+     "guid": "a95bb514-b04d-11f0-b754-2bd800709688",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY5452073106.mp3",
+     "dateISO": "2026-12-10T01:45:00+09:00",
+     "dateLabel": "12/10(목) 01:45",
+     "dateShort": "12/10(목)",
+     "durationSec": 461,
+     "durationLabel": "7분 41초"
+    },
+    {
+     "title": "Microsoft Calls for New Limits on Dangerous AI Capabilities",
+     "guid": "041619f4-b04e-11f0-adaa-730996073717",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7576504382.mp3",
+     "dateISO": "2026-12-09T21:17:00+09:00",
+     "dateLabel": "12/9(수) 21:17",
+     "dateShort": "12/9(수)",
+     "durationSec": 610,
+     "durationLabel": "10분 10초"
+    },
     {
      "title": "DOJ Indicts Three Over Smuggled Nvidia Chips",
      "guid": "5d1563a8-b04d-11f0-a7a7-7fc19db17602",
@@ -73,26 +93,6 @@
      "dateShort": "12/7(월)",
      "durationSec": 482,
      "durationLabel": "8분 02초"
-    },
-    {
-     "title": "How Social Media Helped Her Leave ‘America’s Most Hated Family’",
-     "guid": "2aef054a-af7c-11f0-9be7-23ee14e02f90",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3238861970.mp3",
-     "dateISO": "2026-12-06T18:30:00+09:00",
-     "dateLabel": "12/6(일) 18:30",
-     "dateShort": "12/6(일)",
-     "durationSec": 1539,
-     "durationLabel": "25분 39초"
-    },
-    {
-     "title": "John Bolton Sentenced to Prison",
-     "guid": "6081e0e8-b04d-11f0-a7a7-e7a0a28b8505",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4947609606.mp3",
-     "dateISO": "2026-12-06T07:11:00+09:00",
-     "dateLabel": "12/6(일) 07:11",
-     "dateShort": "12/6(일)",
-     "durationSec": 490,
-     "durationLabel": "8분 10초"
     }
    ],
    "ok": true,
@@ -109,6 +109,26 @@
    "desc": "하루 두 번, 세계 뉴스를 깊이 있게 (보통 25~30분)",
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
+    {
+     "title": "An impromptu public holiday takes place in Iran",
+     "guid": "urn:bbc:podcast:p0psbqfn",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0psbnyg.mp3",
+     "dateISO": "2026-12-10T01:08:00+09:00",
+     "dateLabel": "12/10(목) 01:08",
+     "dateShort": "12/10(목)",
+     "durationSec": 1627,
+     "durationLabel": "27분 07초"
+    },
+    {
+     "title": "Chinese executive accused of smuggling Nvidia chips to China",
+     "guid": "urn:bbc:podcast:p0ps76x2",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0ps76k5.mp3",
+     "dateISO": "2026-12-09T14:34:00+09:00",
+     "dateLabel": "12/9(수) 14:34",
+     "dateShort": "12/9(수)",
+     "durationSec": 1710,
+     "durationLabel": "28분 30초"
+    },
     {
      "title": "Germany gets first far-right state premier since WW2",
      "guid": "urn:bbc:podcast:p0ps52pp",
@@ -168,26 +188,6 @@
      "dateShort": "12/6(일)",
      "durationSec": 1820,
      "durationLabel": "30분 20초"
-    },
-    {
-     "title": "The Happy Pod: Alone for the holidays? Have lunch with 'Mrs Christmas'",
-     "guid": "urn:bbc:podcast:p0prhpss",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0prhnbf.mp3",
-     "dateISO": "2026-12-05T21:00:00+09:00",
-     "dateLabel": "12/5(토) 21:00",
-     "dateShort": "12/5(토)",
-     "durationSec": 1589,
-     "durationLabel": "26분 29초"
-    },
-    {
-     "title": "Ex-Trump adviser John Bolton jailed",
-     "guid": "urn:bbc:podcast:p0prm60c",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0prm5x6.mp3",
-     "dateISO": "2026-12-05T12:49:00+09:00",
-     "dateLabel": "12/5(토) 12:49",
-     "dateShort": "12/5(토)",
-     "durationSec": 1681,
-     "durationLabel": "28분 01초"
     }
    ],
    "ok": true,
@@ -585,6 +585,26 @@
    "rss": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/rss/R2018-0169-mightysuccess",
    "episodes": [
     {
+     "title": "오늘의 경제 뉴스 - 뉴욕증시, 보안·기술주 강세에 나스닥 0.8%↑",
+     "guid": "gid://kbs-podcast/6b18d89b08062234165bbe48",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b18d89b08062234165bbe48.mp3",
+     "dateISO": "2026-12-09T13:27:30+09:00",
+     "dateLabel": "12/9(수) 13:27",
+     "dateShort": "12/9(수)",
+     "durationSec": 1313,
+     "durationLabel": "21분 53초"
+    },
+    {
+     "title": "12/9(수) - [미래생활사전] 담배꽁초 투자법부터 친절의 복리까지, 워런 버핏이 남긴 길",
+     "guid": "gid://kbs-podcast/6b18d89308062234165bbe47",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b18d89308062234165bbe47.mp3",
+     "dateISO": "2026-12-09T13:26:30+09:00",
+     "dateLabel": "12/9(수) 13:26",
+     "dateShort": "12/9(수)",
+     "durationSec": 5985,
+     "durationLabel": "1시간 39분"
+    },
+    {
      "title": "원탁의 기자들K - 양자 공포에 흔들... 비트코인 반토막",
      "guid": "gid://kbs-podcast/6b178839faec22a01453ebc2",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b178839faec22a01453ebc2.mp3",
@@ -643,26 +663,6 @@
      "dateShort": "12/4(금)",
      "durationSec": 2140,
      "durationLabel": "35분 40초"
-    },
-    {
-     "title": "12/4(금) - [뿌리 깊은 제조업] 증기 기관부터 K-보일러까지… 보일러의 모든 것",
-     "guid": "gid://kbs-podcast/6b123f7e045adfc305c66031",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b123f7e045adfc305c66031.mp3",
-     "dateISO": "2026-12-04T13:20:29+09:00",
-     "dateLabel": "12/4(금) 13:20",
-     "dateShort": "12/4(금)",
-     "durationSec": 5988,
-     "durationLabel": "1시간 39분"
-    },
-    {
-     "title": "오늘의 경제 뉴스 - 서학개미, 지난달 미국 주식 7.3조 순매수… 올해 '최대'",
-     "guid": "gid://kbs-podcast/6b10ef6713134bfa93adecb4",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b10ef6713134bfa93adecb4.mp3",
-     "dateISO": "2026-12-03T13:26:30+09:00",
-     "dateLabel": "12/3(목) 13:26",
-     "dateShort": "12/3(목)",
-     "durationSec": 1114,
-     "durationLabel": "18분 34초"
     }
    ],
    "ok": true,
@@ -679,6 +679,16 @@
    "desc": "국제 정세를 기자들이 풀어 주는 45분",
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/todayworld",
    "episodes": [
+    {
+     "title": "12/9(수) - [글로벌 이슈] 반도체는 막혀도 제조업은 버틴다 : 중국 AI경제의 두 얼굴",
+     "guid": "gid://kbs-podcast/6b18d56908062234165bbe24",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b18d56908062234165bbe24.mp3",
+     "dateISO": "2026-12-09T13:13:30+09:00",
+     "dateLabel": "12/9(수) 13:13",
+     "dateShort": "12/9(수)",
+     "durationSec": 2773,
+     "durationLabel": "46분 13초"
+    },
     {
      "title": "12/8(화) - [글로벌 이슈] 네타냐후 장기 집권 종식… 아이젠코트의 이스라엘은 어디로?",
      "guid": "gid://kbs-podcast/6b1785cbfaec22a01453eb91",
@@ -748,16 +758,6 @@
      "dateShort": "11/30(월)",
      "durationSec": 2848,
      "durationLabel": "47분 28초"
-    },
-    {
-     "title": "11/27(금) - [수상한 GPS] 폴란드 '녹색 방패'… 숲으로 러시아를 막는다?",
-     "guid": "gid://kbs-podcast/6b09028008062234165acc10",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b09028008062234165acc10.mp3",
-     "dateISO": "2026-11-27T13:09:30+09:00",
-     "dateLabel": "11/27(금) 13:09",
-     "dateShort": "11/27(금)",
-     "durationSec": 2846,
-     "durationLabel": "47분 26초"
     }
    ],
    "ok": true,
