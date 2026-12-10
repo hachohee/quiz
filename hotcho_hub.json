@@ -1,38 +1,20 @@
 {
- "updated": "2026-12-11 06:09",
+ "updated": "2026-12-11 06:42",
  "cartelwatch": {
-  "updated": "2026-12-10 06:31",
-  "collected": 18088,
-  "total_amount": 1460156846387,
+  "updated": "2026-12-11 06:41",
+  "collected": 18784,
+  "total_amount": 1521699110387,
   "period": {
    "from": "2026-08-10",
-   "to": "2026-12-18"
+   "to": "2026-12-28"
   },
-  "anomaly_count": 476,
+  "anomaly_count": 495,
   "by_type": {
    "CONCENTRATION": 9,
-   "SPLIT": 442,
+   "SPLIT": 461,
    "NEWCOMER": 25
   },
   "recent": [
-   {
-    "type_label": "일감 몰아주기",
-    "severity": "상",
-    "agency": "태백교육지원청",
-    "title": "태백교육지원청(기관 전체) · 주식회사 오감 점유율 72.3%",
-    "summary": "태백교육지원청(기관 전체) 계약 124.3억 원 중 주식회사 오감이 89.8억 원 (72.3%, 4건 / 모집단 58건)",
-    "amount": 8981189900,
-    "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01923052&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y"
-   },
-   {
-    "type_label": "일감 몰아주기",
-    "severity": "상",
-    "agency": "태백교육지원청",
-    "title": "행정과 · 주식회사 오감 점유율 72.3%",
-    "summary": "행정과 계약 124.3억 원 중 주식회사 오감이 89.8억 원 (72.3%, 4건 / 모집단 58건)",
-    "amount": 8981189900,
-    "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01923052&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y"
-   },
    {
     "type_label": "일감 몰아주기",
     "severity": "상",
@@ -41,6 +23,24 @@
     "summary": "강원외국어고등학교(기관 전체) 계약 37.7억 원 중 우보종합건설(주)가 25.5억 원 (67.8%, 3건 / 모집단 6건)",
     "amount": 2554383000,
     "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02056488&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y"
+   },
+   {
+    "type_label": "일감 몰아주기",
+    "severity": "상",
+    "agency": "강원외국어고등학교",
+    "title": "강원외고행정실 · 우보종합건설(주) 점유율 67.8%",
+    "summary": "강원외고행정실 계약 37.7억 원 중 우보종합건설(주)가 25.5억 원 (67.8%, 3건 / 모집단 6건)",
+    "amount": 2554383000,
+    "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02056488&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y"
+   },
+   {
+    "type_label": "쪼개기 수의계약",
+    "severity": "상",
+    "agency": "원주시",
+    "title": "원주시 회계과 · 2026~2027년 동절기 제설장비(굴삭기 0.6W) 임차용역(고동권)",
+    "summary": "대호건기가 7일 안에 13건을 나눠 받음 · 합산 1.9억 원 (건별 최대 1,468만 원)",
+    "amount": 188751620,
+    "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02357562&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y"
    }
   ],
   "url": "https://hachohee.github.io/cartelwatch/"
