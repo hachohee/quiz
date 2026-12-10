@@ -7077,9 +7077,10 @@ radioSpdState();
 
 /* 앱 버전 표기 — 폰에 새 코드가 내려왔는지 한눈에 확인용 */
 (function showVer(){
-  var a=$("appVer"), b=$("rsVer");
+  var a=$("appVer"), b=$("rsVer"), c=$("phoneVer");
   if(a) a.textContent=APP_VER;
   if(b) b.textContent=APP_VER;
+  if(c) c.textContent=APP_VER;   /* 전화영어 화면 표기 — v97에 박혀 있어 계속 옛 버전이 보이던 것 (2026-12-10) */
   rsOffsetShow();
 })();
 /* 화면을 다시 열었을 때도 자막 추적을 놓치지 않게 (안드로이드 절전 후 복귀 포함) */
