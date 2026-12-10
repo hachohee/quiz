@@ -5282,7 +5282,7 @@
 
       /* 📊 내 가계부 그래프(잠금) — v44 */
       '<section class="hc-card">' +
-      '<div class="hc-card-head"><h3>📊 내 가계부 그래프 · 보험 8건</h3><span class="hc-tiny" id="hcFinChartMeta">암호화 · 이 폰에서만</span></div>' +
+      '<div class="hc-card-head"><h3>📊 내 가계부 그래프 · 보험 · 주식</h3><span class="hc-tiny" id="hcFinChartMeta">암호화 · 이 폰에서만</span></div>' +
       '<div id="hcFinChartBody"></div>' +
       '</section>' +
 
