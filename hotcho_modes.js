@@ -2636,7 +2636,7 @@
        · '이 폰에 기억하기'를 켜면 비밀번호가 아니라 **복호화된 숫자만** localStorage에 남는다.
          (비밀번호를 저장하지 않는 이유: 다른 곳과 같은 번호를 쓸 수 있어서) */
   var FIN_CHARTS_SRC = './finance_charts.enc.json';
-  var CHART_PAYLOAD_V = 2;      /* v2 = 보험 8건(ins) 포함 — v1 저장분은 새로 풀게 한다 */
+  var CHART_PAYLOAD_V = 3;      /* v3 = 삼성전자 보유·실현손익(inv) 포함 — 옛 저장분(v1·v2)은 새로 풀게 한다 */
   var CHART_DATA = null;        /* 복호화된 가계부 숫자 — 메모리에만 */
   var CHART_BUSY = false;
   var CHART_PIE_COLORS = ['#8b5cf6', '#f472b6', '#fbbf24', '#34d399', '#60a5fa', '#fb923c',
@@ -2721,7 +2721,7 @@
       var rem = $('hcFinChartRemember');
       if (!rem || rem.checked) finChartSave(data); else finChartForget();
       renderFinCharts();
-      toast('가계부 그래프·보험 8건을 열었어 · 이 폰에서만 보여');
+      toast('가계부 그래프·보험 8건·삼성전자 2주를 열었어 · 이 폰에서만 보여');
     }).catch(function (e) {
       CHART_BUSY = false; finChartBusy(false);
       finChartErr((e && e.message) ? e.message : '열리지 않았어 — 비밀번호를 확인해줘');
@@ -2878,6 +2878,41 @@
     return h;
   }
 
+  /* ④ 내 주식 — 삼성전자 1주 부분 익절 (같은 암호문 안의 inv)
+     초희 요청(12/10): 3주 중 1주만 익절(+18,617원)하고 2주는 홀딩 → 재정 탭에 보유·실현손익을 남긴다.
+     금액은 새 코드가 아니라 finance_charts.enc.json(payload.inv) 안에만 있다. */
+  function finInvHtml(inv) {
+    if (!inv || !inv.hold) return '';
+    var hold = inv.hold, sale = inv.sale || {}, re = inv.realized || {};
+    var items = re.items || [], i;
+    var h = '<div class="hc-chart-block hc-inv"><div class="hc-chart-title">④ 내 주식 · 삼성전자 <span>' +
+      esc(inv.asof || '') + ' 확인 · ' + num(hold.q) + '주 홀딩</span></div>';
+    h += '<div class="hc-ins-hero"><div><b>' + num(hold.q) + '주</b><span>남음 · 평단 ' + num(hold.avg) + '원</span></div>' +
+      '<div><b class="up">+' + num(sale.net) + '원</b><span>' + esc(String(sale.d || '').replace(/-/g, '.')) +
+      ' 1주 익절 · ' + (+sale.rate || 0).toFixed(2) + '%</span></div></div>';
+    h += '<div class="hc-ins-kv">' +
+      '<div><span>보유 매입원금</span><b>' + num(hold.cost) + '원</b></div>' +
+      '<div><span>오늘 판 값</span><b>' + num(sale.sell) + '원 <em>' + num(sale.buy) + '원에 삼</em></b></div>' +
+      '<div><span>예수금으로</span><b>+' + num(sale.proceeds) + '원</b></div>' +
+      '<div><span>실현손익 누적</span><b class="up">+' + num(re.sum) + '원 <em>' + (+re.win || 0) + '/' + (+re.n || 0) +
+      '승 · ' + (+re.rate || 0).toFixed(2) + '%</em></b></div>' +
+      '</div>';
+    if (items.length) {
+      h += '<div class="hc-ins-grp"><span>실현손익 ' + items.length + '건</span><em>' + esc(re.since || '') + '~</em></div>';
+      for (i = 0; i < items.length; i++) {
+        var it = items[i];
+        h += '<div class="hc-ins-row"><span class="nm"><b>' + esc(it.k) + '</b>' +
+          '<em>' + esc(String(it.d || '').replace(/-/g, '.')) + ' · 단가 ' + num(it.buy) + ' → ' + num(it.sell) + '</em></span>' +
+          '<span class="v">+' + num(it.v) + '</span>' +
+          '<span class="st">+' + (+it.r || 0).toFixed(2) + '%</span></div>';
+      }
+    }
+    if (inv.cash_note) h += '<p class="hc-chart-cap">' + esc(inv.cash_note) + '</p>';
+    if (inv.note) h += '<p class="hc-chart-cap">' + esc(inv.note) + '</p>';
+    h += '</div>';
+    return h;
+  }
+
   function finChartOpenHtml(d) {
     var nov = d.nov || {};
     var cats = nov.cats || [];
@@ -2916,6 +2951,8 @@
     h += '</div>';
     /* ③ 보험 8건 · 종신 2건 전략 — 같은 암호문 안의 ins */
     h += finInsHtml(d.ins);
+    /* ④ 내 주식 · 삼성전자(2주 홀딩, 12/10 1주 익절) — 같은 암호문 안의 inv */
+    h += finInvHtml(d.inv);
     h += '<p class="hc-note">이 숫자는 이 폰에서만 풀립니다 · 서버로는 아무것도 보내지 않아요 · 🔒 잠그기를 누르면 이 폰에 남긴 숫자도 지워요</p>';
     return h;
   }
@@ -2932,7 +2969,7 @@
     }
     if (meta) meta.textContent = '암호화 · 이 폰에서만';
     el.innerHTML =
-      '<p class="hc-chart-lead">뱅크샐러드 1년 원장과 11월 토스 결산을 그래프로, <b>보험 8건·종신 2건 전략</b>까지 같은 열쇠로 담아 뒀어. 공개 저장소라 <b>AES 암호</b>로 잠가 두고, 이 폰에서만 풀려.</p>' +
+      '<p class="hc-chart-lead">뱅크샐러드 1년 원장과 11월 토스 결산을 그래프로, <b>보험 8건·종신 2건 전략</b>과 <b>삼성전자 2주·실현손익</b>까지 같은 열쇠로 담아 뒀어. 공개 저장소라 <b>AES 암호</b>로 잠가 두고, 이 폰에서만 풀려.</p>' +
       '<div class="hc-add-row" style="margin-top:0">' +
       '<input class="hc-input" id="hcFinChartPw" type="password" inputmode="numeric" autocomplete="off" maxlength="14" placeholder="뱅샐 비밀번호 4자리">' +
       '<button type="button" class="hc-btn primary" id="hcFinChartOpenBtn" data-act="fin-charts-open" style="flex:0 0 auto">열기</button></div>' +

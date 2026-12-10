@@ -1106,3 +1106,9 @@ body.hc-pv-lock { overflow: hidden; }
 }
 .hc-pv-scroll[style*="background-image"] { background-size: 100% auto; background-position: top center; background-repeat: no-repeat; }
 
+
+/* ④ 내 주식(삼성전자) — 같은 암호문(inv) 안의 숫자만 그린다 (2026-12-10) */
+.hc-inv .hc-ins-hero b.up { color: #6ee7b7; }
+.hc-inv .hc-ins-kv b.up { color: #6ee7b7; }
+.hc-inv .hc-ins-row .v { color: #6ee7b7; }
+.hc-inv .hc-ins-row .st { color: #6ee7b7; background: rgba(52,211,153,.14); }
