@@ -1,238 +1,238 @@
 {
-  "updated": "2026-12-10 06:10",
-  "daily_brief": {
-    "date": "2026-12-10",
-    "context": [
-      "🌍 세계 — WSJ 보도 기준 딥시크·문샷·알리바바 등 중국산 '오픈 웨이트' AI 모델이 오픈라우터 토큰 사용 비중 80%를 돌파해 작년 5월(20%) 대비 급증했고, 앤트로픽·오픈AI 등 미국 기업은 80%대에서 20%대로 줄었다. 일본 정부는 미국의 대미투자 프로젝트 자금 조기 입금 요구에 공식 항의했다.",
-      "🏛 전국 — 범여권 180명이 공동발의한 조희대 대법원장 탄핵소추안이 9일 본회의에 보고돼 여당이 오늘(10일) 표결을 추진 중이다. 여야 필리버스터 대치로 '도현이법'과 '어선안전조업법'은 9일 정기국회 마지막 본회의에 상정되지 못했다.",
-      "🏔 강원 — 강원도가 강원연구개발특구 본부·테크비즈센터(545억) 우선 입지로 춘천 강원대 캠퍼스혁신파크를 선정했다. 강삼영 강원교육감은 선거법 위반 불구속기소로 내년 1월 14일 첫 공판을 앞두고 있으며, 도내 3개 병원 전공의 모집에선 필수의료 과목 지원자가 0명이었다."
-    ]
-  },
-  "categories": {
-    "world": {
-      "label": "세계",
-      "items": [
-        {
-          "title": "LA한인회, 뉴욕 중국계 피살에 목소리…\"한인과 다르지 않아\"",
-          "source": "연합뉴스",
-          "when": "12/10 04:51",
-          "ts": "2026-12-10T04:51+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43aGVIZXFuclVVaVJfRnRxVVpkSVBqYjlua2padnVUeHphYUpwZkJuVTFzS0x6ckZNVHkwVlY1WWJ4M3JsOW5mTUtOdTdKWERNY2RKTVRqLS1VQm_SAWBBVV95cUxOemlRbkVaa1FMTm56U0NBTkxQU3hkVEhOckswOGo1ZjNBYU1TdWgxSmI0YmpvaVlNTGoza3NUNThPWXM1Y3BoTkxPVGJucmM5c2NXVjg3RGY4OE1rMGtvRko?oc=5"
-        },
-        {
-          "title": "루비오 “러·우 전쟁, 곧 끝날 단계 아냐…최악의 시나리오 대비해야”",
-          "source": "VOA 한국어 홈페이지",
-          "when": "12/10 04:02",
-          "ts": "2026-12-10T04:02+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HYy0zQ0pLNWE3ZGctY3NaSUtfbGlaUUROQXRwNzFqYXAwbEk3aXVDZTlYeGl2RVJTOW85U3FZalZBM01NQkpGdkpjRVZWUnll0gFTQVVfeXFMTjNuM2UtOFJxbnFmTEtUY1VzbGlkZDlVUnZtU2xlRl9rT3phNHN1Q01BalZvTkUwSWo5OXNPaGF3TEFCQjJwM2EtMmZmWThlMFhvTkE?oc=5"
-        },
-        {
-          "title": "美루비오 \"젤렌스키 배은망덕…우크라 지원 미국에 감사 표해야\"",
-          "source": "뉴스1",
-          "when": "12/10 03:29",
-          "ts": "2026-12-10T03:29+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zMG9zbmd6QXAzbjhiUVgzeGFlem1RTjg1VVJxdlV5b3B5QjNxTmJGRzBTb3JDWFNoRGloQnc1SUlhWnNOYkVuUHJ0YWowUVJBc1Y3SjZrNjI?oc=5"
-        },
-        {
-          "title": "후티 반군 미사일 공격으로 사우디아라비아 고층 건물 피격…13명 부상",
-          "source": "VOA 한국어 홈페이지",
-          "when": "12/10 03:01",
-          "ts": "2026-12-10T03:01+09:00",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zeFpFRGQ2R3lORzI5ZjFxLUFXY3g2U0tXeGIweW90LWF1MFhldmhOV1o4WnJXcFdrSzdIYmZmdzVwYlVibkJsR3lycnQzMkZkUElYTlY2TFhSTWlQRlNLcE40ZmRpNE8xSThaOU5R0gFwQVVfeXFMUE90RWhvUWpocmFFSjc4dXBxazZrdU9zLXNDc1AtOGlUbmRPV1lCdDdrQ2VLdVFla3VtVE1VNEpzZlE2aDJBQTRMemFvdEdVNE85NlNEMmVyaEVXbTlBY0R3MTlyYkpoQUZNZTFJVW5leg?oc=5"
-        },
-        {
-          "title": "독일 극우 주총리 \"이민 문제 최우선\"…유대인 단체도 우려(종합)",
-          "source": "연합뉴스",
-          "when": "12/10 01:26",
-          "ts": "2026-12-10T01:26+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TX3ZGMGlKR1otc0F4ZmpMQ2RzSXUxTmZEUHg4NGZGMkFJdUd4V1JZTmNiODFRVEdCM1BiRmx6d2FvNzB1bkdfTzU4a0RESjh1WnZPYnBYSHRDakXSAWBBVV95cUxQT1B6Sl8yM2VOMHNGUGIxQ0JiTmxOblRMQ1RGUXdBOHN3TE1mdnVnVkwxZHFMNDNWMTNyeWxSVTNMNV9LWU9lQ1A2WVVrbExYQklGc05UcWJBTHFwYWxEZlQ?oc=5"
-        },
-        {
-          "title": "“북핵 실험 연구 미 학자 부당 구금”…미 국무부, 중국에 즉각 석방 요구",
-          "source": "VOA 한국어 홈페이지",
-          "when": "12/10 00:46",
-          "ts": "2026-12-10T00:46+09:00",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYkNma0dDRERSWkc2N1c5TTdTazlsY3N0MHprQ1FScVFRalBiNjhwMTdyRlV6Vy1sdEN5bWcwTHVxNFZJQlcyS3J4WU9IaTZzSkdNQ3p6MnJnYWc2NEVaQXlwWUpkcExYR0JfeFpYcXBzcDZxRVVQN3d2dkhBazEzSzZRdmsyV3lENVE4bDFZb1R2X05PN3fSAZgBQVVfeXFMTU5PaUI4eG84c3J5UnMtTEYzTmFfdHVOM21nRGhkVUx6cjBfdEprNXVBdjMyVWppOC1mejFIWWlzSXMwa0NqUDJNRHJEdjhURU5yblBwT0RJem1Cb1Jvbms1UlpSWE54bktFSE1wNmxjdUR1Vzh0THdLVGZSbTEyUDhOVmpZLTljZDBCdmFHaFVNSlh6bzFPVFQ?oc=5"
-        },
-        {
-          "title": "한국 젊은이들은 왜 반기를 들지 않는가 [박노자의 한국, 안과 밖]",
-          "source": "한겨레",
-          "when": "12/10 00:44",
-          "ts": "2026-12-10T00:44+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zS2JoWXJscjVMNGRYM2ZQZkI5dkhIRURRWURmWDd3THlHeklsNFphYlRqZTQtdXpvVExTeTZiSG9ZNkpGTEpMUEQ3WW1fb29NQWZDWnJxWlR1LXpaLTY0LUxjcGxEdw?oc=5"
-        },
-        {
-          "title": "’네타냐후 축출’ 가시화…아이젠코트, 초정통파 유대 정당과 연정 합의",
-          "source": "연합뉴스TV",
-          "when": "12/09 23:48",
-          "ts": "2026-12-09T23:48+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RZVVGVGZEZ083WGYzTUlLZFNHNjBHcFBhRFo0V21uLURDQU4yc1JCUEd0YTZWeHNzaDlwaHRjRnlxVUZ4YVlzckNpQUZjcm5ta3R6bVdZZW92VFpPeWhXdnNTZVZnQzA?oc=5"
-        },
-        {
-          "title": "\"챗GPT, 총기난사범에 범행 시뮬레이션 제공\"...유족, 오픈AI 제소",
-          "source": "YTN",
-          "when": "12/09 23:29",
-          "ts": "2026-12-09T23:29+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YNDRveHlmSDVodGh6MmZNdVphcWluQ0JYaWpoQXN0VW1iRjZBNzBpdTN6dEc4RjhQNXlxM2VkTnA2S3BIaWVHVkFnTDVsaFdKUzBHSXFNYXgyeVJvc0E?oc=5"
-        },
-        {
-          "title": "中, 독일·폴란드·프랑스 연쇄 외교… 유럽과 관세 전쟁 막기 나서",
-          "source": "조선일보",
-          "when": "12/09 21:31",
-          "ts": "2026-12-09T21:31+09:00",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQelhlaDBkQlF4UWFZSVptSXNqbUlyeXlDOXNFQUVhQ2tjZnlYMkpzVFBUQ1hlU0gtWVJDVWwyOUVzcjQ2dC1MbVBjRHdmbFM4SGpwZmlCZWN0NnZuLXVvT2NiNklKNXZUckNFc0F1RmRQNEdaR2lhUjJwcnJ4aDlYb21XWFhRTm5NdC1RVGItT2VoM0hrZWp6S0Y3dFM5Zw?oc=5"
-        }
-      ]
+ "updated": "2026-12-11 06:09",
+ "daily_brief": {
+  "date": "2026-12-10",
+  "context": [
+   "🌍 세계 — WSJ 보도 기준 딥시크·문샷·알리바바 등 중국산 '오픈 웨이트' AI 모델이 오픈라우터 토큰 사용 비중 80%를 돌파해 작년 5월(20%) 대비 급증했고, 앤트로픽·오픈AI 등 미국 기업은 80%대에서 20%대로 줄었다. 일본 정부는 미국의 대미투자 프로젝트 자금 조기 입금 요구에 공식 항의했다.",
+   "🏛 전국 — 범여권 180명이 공동발의한 조희대 대법원장 탄핵소추안이 9일 본회의에 보고돼 여당이 오늘(10일) 표결을 추진 중이다. 여야 필리버스터 대치로 '도현이법'과 '어선안전조업법'은 9일 정기국회 마지막 본회의에 상정되지 못했다.",
+   "🏔 강원 — 강원도가 강원연구개발특구 본부·테크비즈센터(545억) 우선 입지로 춘천 강원대 캠퍼스혁신파크를 선정했다. 강삼영 강원교육감은 선거법 위반 불구속기소로 내년 1월 14일 첫 공판을 앞두고 있으며, 도내 3개 병원 전공의 모집에선 필수의료 과목 지원자가 0명이었다."
+  ]
+ },
+ "categories": {
+  "world": {
+   "label": "세계",
+   "items": [
+    {
+     "title": "이스라엘 아이젠코트, 정권교체 성공…네타냐후 실각",
+     "source": "연합뉴스TV",
+     "when": "12/11 05:40",
+     "ts": "2026-12-11T05:40+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZNWc1MGZ6TmNMSGVJNlJFOWI3d1UtdGJFZ1NFdGg3U0thNUJ4elRSUVFEVkZ0VzNKQVVfVnpyY2VYa0VWWjRYX09acW91RGdfV1JRVWI1eXk2TXZPaktneFVCdldGQ28?oc=5"
     },
-    "nation": {
-      "label": "전국",
-      "items": [
-        {
-          "title": "강원에 폭설, 전국은 비…밤에 차차 그쳐",
-          "source": "KBS 뉴스",
-          "when": "12/10 05:00",
-          "ts": "2026-12-10T05:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02VGdDaVV0cVpqTVFnbEZKWHVMWVJUZFc1d2VhZW9RUldqQ3d1RWpabF90LWpiOWp4Y0Q5czVOVGpCLVZocmw1WFNSazN0R3BuY295cFhQb0NXZ3M?oc=5"
-        },
-        {
-          "title": "이 대통령, 영등포 쪽방촌 공공정비 현장 방문…\"최저주거기준 상향 필요\"",
-          "source": "정책브리핑",
-          "when": "12/10 01:46",
-          "ts": "2026-12-10T01:46+09:00",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qcEtCdDhoWE5GYlE1eUhJX1hDaGJOSXVsd3hSYnNZeHlKTkpsTHlxc0cyanFmY21kdk5LZzhjdmNwbU5ocG04SjBrekhJekRUbWJ2WHh0MzFZQzc5YUJDSXhIWjVvNW56cnoyMQ?oc=5"
-        },
-        {
-          "title": "민주 “당당하게 조희대 탄핵 개시”…국힘, 탁상 내리치며 격렬 반발",
-          "source": "한겨레",
-          "when": "12/10 00:37",
-          "ts": "2026-12-10T00:37+09:00",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYZzdWTk0tbXZycHlWZDFfTmZqaXlraTFIM1F3U3BPOHU1MFNNcWxPMEJXd0ZOaFdlZDgxRnNYY2VlTUVWRktfZ0FxeG1NM0NwSFFUdk5jUFpKT2Jia09Pejk2eEJubDFCYzVTMjFZYU55TjJl?oc=5"
-        },
-        {
-          "title": "철도노조, 파업 9시간 앞두고 잠정합의…오늘 열차 '정상 운행'",
-          "source": "한국경제",
-          "when": "12/09 23:59",
-          "ts": "2026-12-09T23:59+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96ZnB0cnN6OXpUUFdlSEdwLXYydkhmNDNQLWhSYm15bG5iV1NBSlVRRmhSY213cTRwX3h1QWFtcHk2NFhrMTBtVy12QmhueHVrSGZDWC1YY3ljUQ?oc=5"
-        },
-        {
-          "title": "[단독] ‘최저가 임플란트’라더니 정보 팔았다?…경찰 200여 곳 의료기관 수사",
-          "source": "KBS 뉴스",
-          "when": "12/09 21:17",
-          "ts": "2026-12-09T21:17+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xdmJGUEowT1k3M2ZpWWhLSG8zYTVVWGNBYjFURzhKdHZUeHBiRW1PdzVuVlByc21zVUExLVdzRVIySVhSLXdqQldwX0phbnFRSmVOeTlySWpTR0E?oc=5"
-        },
-        {
-          "title": "미 국방수권법안에 한미 전작권 전환 ‘의회 감독 강화’ 담겼다",
-          "source": "한겨레",
-          "when": "12/09 20:51",
-          "ts": "2026-12-09T20:51+09:00",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42cGQyY2VDV0U5RlJaS2FBRkFEdWZKTHpfZTlxRlpENXNVM1dkWjhRbWNpajFTSTFuS0FMWTRYYzR0M08zRHRtTEg1Q0hyand2QUlzaTZXYm5NQnF6MUIxR1hxVGZfY0k2amJZSG0xMA?oc=5"
-        },
-        {
-          "title": "‘박영수 딸에 11억원 지급’ 김만배, 징역 2년6개월 구형받아",
-          "source": "조선일보",
-          "when": "12/09 20:25",
-          "ts": "2026-12-09T20:25+09:00",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTEJULVJLcGxWbzVNZ1RqNFI2VEEtRGRocEJsR25mNnR4VENBQXRDdTFoaC1WOFRBdWFOSVlMeGxfLWJFNjd4djc4OXBnQ3YzcHRZQ3kyNkVSN2JfYVl1QlMxZmdkMURhMjNrSDNjZ1pBcFo4R2UzM0R6T25Zc0hHZE1MVVMtcnc?oc=5"
-        },
-        {
-          "title": "특검, 위철환 선관위원장 대행 내일 참고인 조사‥활동비 부당 지급 관련",
-          "source": "MBC 뉴스",
-          "when": "12/09 18:54",
-          "ts": "2026-12-09T18:54+09:00",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PQi1aVTFQcnZFTDdiblVVbklzTVdITmM5WDNVZG5GM05INzhPZzltczRaWU1zakNScmR3NTBLTzZNazNYN1VWTzVKOWFrdDUzbWFhdUVxRUw5R1lYNVNsT0VsajZQcFI0dWRLc2pZcFRsa0NJNkM40gF3QVVfeXFMTjgyV2hmRVAzbW13NDV1MjI0Z2hJN1IxeGtOQllSY29BcXBja2pPRGJYWnVvbjJ4eUViNng4QUJTRnRQU21NT3ZHRFZZaWN6X2htUF95RXkyWlNDc1Vmc1dwOVZSU3dyQ3pGdHhqcTdydFhCemlEcEk?oc=5"
-        },
-        {
-          "title": "[단독] 공공기관 2차이전 내주 발표…먼저 옮기면 이주비용 지원",
-          "source": "매일경제",
-          "when": "12/09 18:18",
-          "ts": "2026-12-09T18:18+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwQW1sSWVvQmlVbUcwamZ4R0NZZ1BGbHlsbEUxdDFBWjFia2RRQkdDMXpXa0dOT2xlZ3lGS1E3YWJYdzZYZ1kxdV9qWGpwSk5mZG5IMQ?oc=5"
-        },
-        {
-          "title": "지하철에 불 지르려던 20대남, 60대가 막았다…감사장 거부하며 한 말",
-          "source": "한겨레",
-          "when": "12/09 18:01",
-          "ts": "2026-12-09T18:01+09:00",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoR2laeldTOHgydFNtcEtlQktEZmV0bVVwMi1WTHY2R0JQZFZJYVA5eTNDS2VrTFJVV2dRd01wWE4yam8tZzhhU25BNVNtek5PT1FuT04xNmJ2V1draDFuYmtGaDBYUG1Dd0c3cHp6SWJ0QQ?oc=5"
-        }
-      ]
+    {
+     "title": "이 대통령, G20 참석·페루 공식 방문…핵심광물·방산 협력 강화",
+     "source": "정책브리핑",
+     "when": "12/11 05:01",
+     "ts": "2026-12-11T05:01+09:00",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5weTIwdGRuSGZjRk0tUkl4Y0drUnMyUzdpUVBiUHVxR1hSb29xbl9YUTl2dzdPZG9lcjJxNUhfdmFwUWRxZW1JQ3BKVTEyaXZ4MlRqZk9ZOHhBTVRVMUlCZHZBXzRxRmZ0a1BkcA?oc=5"
     },
-    "gangwon": {
-      "label": "강원",
-      "items": [
-        {
-          "title": "강원직업병안심센터, 직업성 질병 예방 협력체계 강화",
-          "source": "원주신문",
-          "when": "12/10 04:46",
-          "ts": "2026-12-10T04:46+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNQTVJUUZSRGRfMjVaclBGOFBvcGR3dExRUzRwaFlRV25WU1RvMUFrVVh6bHM2aVAwakNCbmRIZng0cUlaUjF5SW1ZOFkwZEVCcmZTOWpHaG0tX3AwY2dSQ0d4YzNGS28?oc=5"
-        },
-        {
-          "title": "춘천 모텔서 남편 숨진 채 발견⋯80대 아내 긴급체포",
-          "source": "강원일보",
-          "when": "12/10 00:20",
-          "ts": "2026-12-10T00:20+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NZVBpb05vUTB0dHA0dkxONDhmcll5SVJySDF3Y1VoMW5VNzVjYVdRa094WFFlb0E2b3lTdDlVcElaZUpCakgtNWxzMGZZSXBVTmZlaDJtbDQ1c1k?oc=5"
-        },
-        {
-          "title": "[포토뉴스]강원경찰청·강원도교육청 통학로 안전활동 추진",
-          "source": "강원일보",
-          "when": "12/10 00:20",
-          "ts": "2026-12-10T00:20+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ibnFsanRuUFZrbEhCUHFESFE4X0RnUEpSU3dnOHlJNW1NYjRJSFlDNndQQ2ZQNXBxaGllXzg3RlpzNnRJR2NVOHBZZWdqNG1vM3NyM2ZpTjJ6UTA?oc=5"
-        },
-        {
-          "title": "강원경찰청·강원도교육청 통학로 안전활동 추진",
-          "source": "강원일보",
-          "when": "12/10 00:20",
-          "ts": "2026-12-10T00:20+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wMER0QjIxMkF0OElWQTJHOVNGd0J6SWIySlg1cF9TWF9LMl9vanNhY0JoUzhMTlFueWNqTG5QeERIVWJTTmZlLXRZNmZiMXVqaWtXQlZHekdiX00?oc=5"
-        },
-        {
-          "title": "“40년 세월 함께한 느티나무 어디로” 강릉 포남2동 가로수 교체에 주민들 아쉬움",
-          "source": "강원일보",
-          "when": "12/10 00:05",
-          "ts": "2026-12-10T00:05+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84OUE0cGhScTFmR2F1WTlsTFNuWEVRbnp1aXZOMjM2WFBqWmp4bV9DTEQ2V05oR1l6X3d5ZHo2djFZZWEtOGswWXhmV05MSlpWWVNQN2NraFAydEE?oc=5"
-        },
-        {
-          "title": "재해예방사업 일환 ‘원주 학성저류지 조성사업’ 지연 우려",
-          "source": "강원일보",
-          "when": "12/10 00:05",
-          "ts": "2026-12-10T00:05+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Pc01GU3FXYWI3UldPT1NOMnc4LWZCN21Ya0J3T252eGJ1Q2VRNHFJTWdvc2hZcEkyRXFha2YwNllkdWFFQzVuSzdfVnZrV3h4TThpU09OM0MwODg?oc=5"
-        },
-        {
-          "title": "강원도내 3개 대학·종합 병원 2027년도 상반기 전공의 모집 난항",
-          "source": "강원일보",
-          "when": "12/10 00:05",
-          "ts": "2026-12-10T00:05+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JV0dvZ25JNGVESjJNU2dSTVhiMVJhRnZjby1nVVY5VHE4aG1HT0p1MDRjeEpOekFXT2NGMENoVGdLNE9zWVVaSVRwSnpyaVdwSC1sNHI4MFJLNEE?oc=5"
-        },
-        {
-          "title": "원주·대만 신주시, AI 의료산업 글로벌 협력 나선다",
-          "source": "강원일보",
-          "when": "12/10 00:05",
-          "ts": "2026-12-10T00:05+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95ejl4QWhjYVhLdUNtYUxBNHI2Nlg1MzBYclZ2cUQzenBjczhLVGFRVGg0ZlNkX0xDZVltalJZR2lvR3N2MmdFRldBak1wYzZXR1MweTBqT3RfdTQ?oc=5"
-        },
-        {
-          "title": "한파·폭설 대비…원주환경청, 산양 먹이 공급 활동",
-          "source": "강원일보",
-          "when": "12/10 00:05",
-          "ts": "2026-12-10T00:05+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uamR0X1oxSDZXbU5waDdGVl9lVGRwNnpGT2k4OVRXTEMtdTFOYnNZZ3Ayb0ZHV0ZPbTluam95VzJiWjd0ZU1Ha2lHTHpEMEd4TEdYaTRCSVIwckE?oc=5"
-        },
-        {
-          "title": "SF 탈춤극 ‘우주인 최씨’ 원주 무대 올라",
-          "source": "강원일보",
-          "when": "12/10 00:05",
-          "ts": "2026-12-10T00:05+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xbFZzWDBzRzRFOVFfejNyaWtNWDFTbjJaNFd3cEZabE5MSHl1dnJjWUN2cWV6ZDQ2Q1BIU05adGZTRFVySHhsOGtBZ0x3bjlFWXlybkVqZmc?oc=5"
-        }
-      ]
+    {
+     "title": "젤렌스키 “美, 우크라 승리 원치 않아” 루비오 “배은망덕… 美에 감사 표하라”",
+     "source": "동아일보",
+     "when": "12/11 04:30",
+     "ts": "2026-12-11T04:30+09:00",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3TE1OSy1IOGF5aDh1ZzFqUEdWc2NKR1hQNGNqdVJuaDU1cGw1WUdWQjNndFg2MlgzaElrM0hQb3BGN3hmQjdFUnVpUXVPR19FTDB5aWRUUlRoZGZWT2dVN0NmMTNCQWgwak5pLXNFUDBMUU3SAWZBVV95cUxNMWVGZ3VMeUlMR0tQZUVzdTVvTFNXODJ0NlRIemlhWmQ4Q0JpcUg5SnZaUG45Tm01a2hkb3FiNDlwTzlVd1JwMmhJcEVlS0lQUXFfRUJTVjY0TnBLX0hmTGo5RDFRY3c?oc=5"
+    },
+    {
+     "title": "푸틴, 도네츠크주 전역 장악을 우크라이나 평화 합의 조건으로 제시",
+     "source": "VOA 한국어 홈페이지",
+     "when": "12/11 04:29",
+     "ts": "2026-12-11T04:29+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwb2FaOGJYRFExTFc1X2xUdWZ1R1JFWXhIYThueGZDUGR5NmtMU1pDSHNMRjQtOVVYd1p6YjYyX3o1MFNNVVhKSUM3SDBsc2x2c2dKMm4yeUF5bkdCa0t3YVpXQllFd1Ns0gFrQVVfeXFMTUI4aVc0U29ldU5nRUd4Tl83WXlPWE1nVENXcTlTTFZ3ZVQzTExDWE1lVFl0Znp0aHRrdUN6ZTRHcFhmeE8wbFQ0WHZBYW9vaXpWSDJQZC1xa2xrTjFBNEVRazZaLUQ1UlJKNHM?oc=5"
+    },
+    {
+     "title": "미 태평양사령부, 연이틀 북한 미사일 발사에 “동맹 방어 공약 확고”",
+     "source": "VOA 한국어 홈페이지",
+     "when": "12/11 04:25",
+     "ts": "2026-12-11T04:25+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lWUV4ZHJ0SGJLaVNmaEdMc0JvRjloUWZmVVZ3M2lndFFzNmlyM3hLNlZVdlNNUzQ2WFhiX2tHcV9UMkFxLTQwZ0I3QzhNV1J4b0cwWE9yTUdETmpoUFpUWWo4VlRuXzhiekHSAWxBVV95cUxQTi10NGlNcHZGNVdaaDRKWUZBcFBPcmoycjlyU1kzQnFCZVpsUGpiU0pPSGpMX3ZGVnp3eF9ReVUyM0JQeTJGRkJQUDA0ajZ0Vm1IbkxBSGtlcndNLVdlamVzamlOdnNESHduTEE?oc=5"
+    },
+    {
+     "title": "트럼프 \"시진핑과 '중국계 이민자 피살' 통화…유족 美입국\"",
+     "source": "연합뉴스",
+     "when": "12/11 02:35",
+     "ts": "2026-12-11T02:35+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5OWNCQmY4LUdVUTBoYlVINjlLNjU1N3VKUGhmQzVwS2FURjlFMllmUGctRFVrbGhoNWU5bmQzRHNqck1fM3ZsV1ZPTDBBSWZHSXNJczFOb29nZFnSAWBBVV95cUxNajRyN2ZVaDZzTnhnMkRvRF80MG1IRk9OUGVlcktpYlVhbUFuY3E5ZWpQWHdSMzc1WTFORk9ZWC1iTTB6aXZNUHFwR3VPeTRyUjlYN01qMUt5N201dVlkRUs?oc=5"
+    },
+    {
+     "title": "트럼프 \"이란 완전히 혼란에 빠져…향후 대응 결정할 것\"",
+     "source": "뉴스핌",
+     "when": "12/11 02:30",
+     "ts": "2026-12-11T02:30+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91ZWM1UGQwYUJEZW03TmZxNHVZVDY2dWhrTERTeG12OUNfQmhUUTFxR3BWb0gwSm5NbE5pcHItVE5PUjRvSVljODVmZXp4c2tvZFEyTnd5Y3A5QUlp?oc=5"
+    },
+    {
+     "title": "산타가 된 공군… 외딴섬에 구호물품 투하",
+     "source": "조선일보",
+     "when": "12/11 00:46",
+     "ts": "2026-12-11T00:46+09:00",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZjZ4d0k0bkw1NVpDX0hCOTBYTGtMX1JQN05uTGZYRDRIdWlyNnNwN1AzR0NPUlNsUG9HYzZkSE1aTEJobFVLUkVsNlUyM19VWVpYLXJ6cEFJbkpBSThXdnhpWldNakFwLXpqMm5Rd3ZjWEFHWEtJbzZDYVc5aTlmM2tFc3pScUFBUFdhb09RLVE?oc=5"
+    },
+    {
+     "title": "中, 병력 17명으로 '중대급 전투력' AI 자율전투소대 첫 공개",
+     "source": "한국일보",
+     "when": "12/10 19:32",
+     "ts": "2026-12-10T19:32+09:00",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NZEhFUU9zZ1lEUzNFQkNuV1ZNMG1xVkR0U0ZQV0lZVWxJaEQ0bG9Dcl8zQmo4azZTNUZVVGo1WjRpZ09NMFRoUDg1S1pINGp6U1U1Ml8ydjZEWFRiNzdTYUFFbjlWR2RmMVhiNm5R0gFzQVVfeXFMTVZPNEVPYkNtSDdjbUo2WFJuckxpXzhHemlERUFoZFRoazIxbVpnVlVMOTFubE9oOWozUGlHdF9ZR2U2VVhwbFJUOUVoZ05QWGgyamttQVYtd056THhLQURMdHB2M2M2UEkwSnV4MmNIaW9IOA?oc=5"
+    },
+    {
+     "title": "[포토] 후티반군 폭격 맞은 사우디의 상징 '킹덤타워'",
+     "source": "한국경제",
+     "when": "12/10 17:24",
+     "ts": "2026-12-10T17:24+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zRzRRNTBvc3NsbUNGM0FYNHFBaXR6Rm4wUzdoR3JYUXhoVFR0c1ZlYkpsUEZpYURRX2tyWXlaRWlMM1ZGdWJNV0J6c05LTG5sM05oa2FJOFJkUQ?oc=5"
     }
+   ]
+  },
+  "nation": {
+   "label": "전국",
+   "items": [
+    {
+     "title": "골수기증했다던 한준호 \"헌혈이었다\"‥靑관계자 문자도 구설",
+     "source": "MBC 뉴스",
+     "when": "12/11 01:06",
+     "ts": "2026-12-11T01:06+09:00",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqTllVbE1hZFN0My0wakppTi1ZUi1oQjY3ZkVWZER4STJlTmVIaGV2MHR3QlRZN3VRVUdheFkzZDhxOU5FT2JKRHhpbkhRNGdhVm0yN2VDb2RNUWpUOWg2RDhBVldkcFpWVDNZUG1mMXQ5UGlJd2EyMtIBeEFVX3lxTE93b3QtR1BiZWtkU0JBWTVBM3dsdnNwcUdDcE5MZ3J2Y2RkRmZ0WDZWYW9DS2dhc2E3cnBzY0hHRkVkRmhadmhLNGpxTE5yakN6MHpzSEJOZktPdTBBOUFhb3Vkbi0xSEFiT0c0M0hSdG0yRm5kMzBEbQ?oc=5"
+    },
+    {
+     "title": "출산율 반등에도 인구 내리막…2046년 5천만명 밑으로",
+     "source": "한겨레",
+     "when": "12/11 00:35",
+     "ts": "2026-12-11T00:35+09:00",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IbWdNV2xTWGZrYUx4Q1dUVHRZX1JOMHNSUGRUTk1uZjBiMnNpcGxkSWdtMkpvVkJBcFMtZkxyYVc4SlVLSGwySHpzcE5WcTJra0NIYldBYzNkY2pGLUdkcTFrTkZYQklCaXZBMEQxWU5XZw?oc=5"
+    },
+    {
+     "title": "트럼프, ‘내년 1월 만료’ 미중 무역휴전에 “연장할 것”",
+     "source": "KBS 뉴스",
+     "when": "12/11 00:09",
+     "ts": "2026-12-11T00:09+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qNWk5SUhWLVk5UE42X1ZVbjI5Ni1kVGowWTVQWC1VLU5ZOThFSjh4UEhiNXlvdFFTQjBXcUpSMWltdTlCX012R2RlMnQyNEVURHhpNlZvdkd4ZG8?oc=5"
+    },
+    {
+     "title": "이재명 대통령, 청주 복대동 먹자골목 방문 관련 김성완 대변인 서면 브리핑",
+     "source": "대한민국 청와대",
+     "when": "12/10 23:43",
+     "ts": "2026-12-10T23:43+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44T1UxRXZLcFF2dGw1UW9iUnpqWkRVLUllOFRCRXN3UzdkdmROdGw0ZmVWRkhLVXFkWERVT3ExaDdvY1F5blhHb2ctX3pUSTdlSWZyZFVQblhFZw?oc=5"
+    },
+    {
+     "title": "[속보] 트럼프, '내년 1월 만료' 미중 무역휴전에 \"연장할 것\"",
+     "source": "연합뉴스",
+     "when": "12/10 23:36",
+     "ts": "2026-12-10T23:36+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuZHVEaC12QzBjTFl2c3BoWUQ3OVJfbUJEU0tQNm1aazQzU1ktc1JpMWpzVnF4U0lwT25YS0dfNjB6Vnh6dUNOeWE4bjViQmprRkFaVC1NSE1VNFHSAWBBVV95cUxNekF6bW82bjRBazJzeF9wX2NSdkIyQklkNGhvUzVybjdmYkZhT0dfYzVrVUZIaWZmOTE4VGNJdnpOQVZZc2hSS2hmMVZNZ25SRkY2VmlpNXE4T1lPdXpoa1Q?oc=5"
+    },
+    {
+     "title": "사상 첫 대법원장 탄핵안 통과…“역사적 사명감” “역사의 죄인”",
+     "source": "한겨레",
+     "when": "12/10 23:18",
+     "ts": "2026-12-10T23:18+09:00",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0MXduR0pmTi1vdE43aDVqa3FPQTBCQm01OHkzSE9RVENnZXFVdXJSSHRNWWNnLUlMaWltNzJUQjd6OW5OcGFJYjF5SEtIVk9OaWJPTXRqSFp2RkxVT09aVDBKaGtXalh4N184NEhyYzdxVjJR?oc=5"
+    },
+    {
+     "title": "이 대통령, 주식 얘기에 “저도 가슴 콱 막힌다…지금은 조정 국면”",
+     "source": "한겨레",
+     "when": "12/10 22:14",
+     "ts": "2026-12-10T22:14+09:00",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yV20xZlE1MXJwRndjMjU0Vko3bU1iWER0dzZnb0pPLVRmR3h4bTZ0WS03WE5iSDM3S1JxeUpOOF9ZX2tyT3YzbENrRjBtby0tNGRjTnp4c2VaWFRFZ2wtdmpZcUNnc0xnZ3Rn?oc=5"
+    },
+    {
+     "title": "‘헉’ 소리나는 RSV 예방주사…왜 비쌀까?",
+     "source": "KBS 뉴스",
+     "when": "12/10 21:39",
+     "ts": "2026-12-10T21:39+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtamUxSGMyQ3FNWlZCeVFlbWlNY2VlaVhIbzZER1JHMi0xQlIyTldpcElNMUZHU0xxS243bnFIZlBWTm1rRmVBZDdTc2xTNWFsSkZtOWNrSEQ2MHM?oc=5"
+    },
+    {
+     "title": "‘대북 송금 수사’ 박상용 검사, 징계위 출석... “부당성 소명”",
+     "source": "조선일보",
+     "when": "12/10 20:23",
+     "ts": "2026-12-10T20:23+09:00",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOXR0RUlNTktBYjBSb3RUcDdwbkxUMDl6VnRCdzJ2bEQ4YWkyR0w2SXBDZjdEaGJOYzNVa2tiRlQxRXB5QllvZXpYNEc4Qzd2ZEpVcXY2dmJ5RU0xVEFxZjQxS182RjkzaGxrdGRTR3N5NVE2SEtYQWFpRkwxZHhvVWRWeEJ0dmc?oc=5"
+    },
+    {
+     "title": "수능 수준 학교시험 감독…‘분쟁 책임 우려’",
+     "source": "KBS 뉴스",
+     "when": "12/10 19:28",
+     "ts": "2026-12-10T19:28+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NTFNQcXhrR1I2Q2FteFJ2SDJKUFNNVkhRNk0xaGpIVDlHNlVQSGVib0xnemRlallPVVBmNmJMR3JURmxBYUtlRUVpZmxkN0lkdDBHaUh6QnlCamdieS15WDFnMGxrQQ?oc=5"
+    }
+   ]
+  },
+  "gangwon": {
+   "label": "강원",
+   "items": [
+    {
+     "title": "해맞이-스토브리그… 강릉의 겨울은 뜨겁다",
+     "source": "동아일보",
+     "when": "12/11 04:30",
+     "ts": "2026-12-11T04:30+09:00",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XQWlPSnMyOE5ZU1hKWERUX29Xbllfak1SSlFfNWMyOUNxU3RKbU14UmowMmhVVXFSOFhUQU5lYUZHRk9mRnVZdzctN1dUUlpHdXVPdWpVXzZCV29oRENGY3BpR1NsZGhJdHJCYjE3djZsTUducHfSAWZBVV95cUxPb01ja0dfU0JXcU9rbnh4QjdhV3lhbWhfcFhSa25BWWFLT2lhd0dodlRGYkduNVVKeUtqVW4yMFloMVlacXFCaVdtTk5QNmEwTE9VblBtZ3NzWks2c2dLVTRmVktBM0E?oc=5"
+    },
+    {
+     "title": "[강릉 4·7 보선] 권혁열 출마 선언…AI 데이터센터·동계올림픽 재유치 공약",
+     "source": "강릉뉴스",
+     "when": "12/11 01:37",
+     "ts": "2026-12-11T01:37+09:00",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZZTNBVFJyRlFHVVhwaGptbm45OFBETG8tb09OUmMtVmlnaUNaNXd3ek9ibXFja3hGaGxkcUpNem43NmUxN1VGX2RqendwaDBETXZ3dUhWeTMtaVNzTk1yQVQ1aGswSHBOaFhYal9Cdw?oc=5"
+    },
+    {
+     "title": "원주우체국 영포스트맨, 취약계층 어르신 후원",
+     "source": "원주신문",
+     "when": "12/11 01:05",
+     "ts": "2026-12-11T01:05+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KdUc3MklRNENiVUdBRDRjZEJ0WEkyTmp1SEI2bmxjWksyN09waDhiMDU0VHM2ZTJmTzk5RUV1Y1VrUDYxNUdfSVhxSVQxamdlX0l6OVZBT2FsRkVfczBCMGppblA5M1E?oc=5"
+    },
+    {
+     "title": "권태형 원주의료원장, 청소년 마약 예방 캠페인 동참",
+     "source": "원주신문",
+     "when": "12/11 00:51",
+     "ts": "2026-12-11T00:51+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwc3EtXzB4dHd6dkViN1VySktqVXJlMXpmNUpNeTY3SkdaWDVEN2xrdXNsWkptNUx1b1FKSzU5R2pqd3o5OUl5NFFQb1IzbXVnNk9nMDRpdEdZZjI4OTEyS1NMaVVFaGM?oc=5"
+    },
+    {
+     "title": "2차 공공기관 이전 발표 초읽기⋯강원도 특화기관 유치 총력",
+     "source": "강원일보",
+     "when": "12/11 00:05",
+     "ts": "2026-12-11T00:05+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5weVBnN0lfVUtOcXFUa3o0blRsQnVkMVhLcS11VEJ3TEo1Q1R0RGluMWEyalI4Z0ljZXhqbE9lM2htWWNEeE1OckNhc3REanlPOTFvZmFVeVJVWEE?oc=5"
+    },
+    {
+     "title": "환경운동실천협의회 강원도지부 장학금 전달",
+     "source": "강원도민일보",
+     "when": "12/11 00:02",
+     "ts": "2026-12-11T00:02+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NZ3NibndfX0hDbVdsN1RNTGE5VnFTVVRmSVFxYTJIUC1KaG16OGU1LUFPNlpCeWlibkFrNDhCRkRTeFNWRmtQeXM3QjRMUUh0MVI1SDlSLVdLbW93dXJ3Szl2aUpFV2s?oc=5"
+    },
+    {
+     "title": "강원도·도교육청 전시 홍보부스 북적",
+     "source": "강원도민일보",
+     "when": "12/11 00:02",
+     "ts": "2026-12-11T00:02+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oSkNydWg2QzZkNl9SSzM2UURDYmVtaUVmYkdkSEdUOE55SHhFN1o0aFFuZWlySk5Fem9oTWJoSFZzSjlSbElOZlBwYXFmV3hjSUVnZFhyRGFzUzBFUF9pQXpHR0l5QVU?oc=5"
+    },
+    {
+     "title": "춘천예술인대회",
+     "source": "강원도민일보",
+     "when": "12/11 00:02",
+     "ts": "2026-12-11T00:02+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45bUFzLWRKM3ExNHh4WmRjOGR2RUk1MjVDOHhlQjlqNlNQcmZlSV9WRU85R0ZkcE9ZSHNqSi1FZUozczRhcl9PV2FwbjVrNlZVVUNybEtaTkhaMXZuWkFpU0huTjZ1cFk?oc=5"
+    },
+    {
+     "title": "강원도정 첫 예산 대치 봉합 수순…협치 복원은 과제",
+     "source": "강원도민일보",
+     "when": "12/11 00:02",
+     "ts": "2026-12-11T00:02+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ERDJkczIwaUxDX1VfLWVFVmVoam9LWTk3Rzl0dGlEdXAydE5PQmQ0M3dtbXc3X2JyS0lOQXJLamdOVmlJRnh2bl9FQWtpMWl6NDBLNm1KTTlZaFBjcnFHS2w0cWc3N0U?oc=5"
+    },
+    {
+     "title": "[4·7 강릉보선] 권혁열 전 도의장, 강릉시 국회의원 보선 출사표",
+     "source": "강원도민일보",
+     "when": "12/11 00:02",
+     "ts": "2026-12-11T00:02+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05NFA0QzdYc240VlotZ0NFYUlXNWp0c0dZdncxWUVMN05GZ0plLVEtbDJYb19NZWFKLXoySS1Ha0gtdlI4NlBDa2xsTkVBclVMQUhIRVFqeVF4VkgtU0sxOEp1MGN1M25p?oc=5"
+    }
+   ]
   }
+ }
 }
