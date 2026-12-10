@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T13:02:04+09:00",
- "updatedLabel": "12/10 13:02",
+ "updated": "2026-12-11T06:08:47+09:00",
+ "updatedLabel": "12/11 06:08",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,26 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "Huang Back on the Hill",
+     "guid": "a918f30a-b04d-11f0-b754-3fbfd0a74858",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY6277498624.mp3",
+     "dateISO": "2026-12-11T01:41:00+09:00",
+     "dateLabel": "12/11(금) 01:41",
+     "dateShort": "12/11(금)",
+     "durationSec": 474,
+     "durationLabel": "7분 54초"
+    },
+    {
+     "title": "FBI Director Visits Moscow, Ignoring Calls To Cancel",
+     "guid": "03d02e58-b04e-11f0-adaa-df89d6591f20",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY6033216015.mp3",
+     "dateISO": "2026-12-10T21:12:00+09:00",
+     "dateLabel": "12/10(목) 21:12",
+     "dateShort": "12/10(목)",
+     "durationSec": 558,
+     "durationLabel": "9분 18초"
+    },
     {
      "title": "Fed’s 2027 Forecast Rattles Wall Street",
      "guid": "2c4a799c-af7c-11f0-9be7-9335ba6920cb",
@@ -73,26 +93,6 @@
      "dateShort": "12/8(화)",
      "durationSec": 577,
      "durationLabel": "9분 37초"
-    },
-    {
-     "title": "Musk’s Mega-Merger Talks Fall Through",
-     "guid": "5d56c8a2-b04d-11f0-a7a7-d368d3494ea3",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4615456001.mp3",
-     "dateISO": "2026-12-08T07:24:00+09:00",
-     "dateLabel": "12/8(화) 07:24",
-     "dateShort": "12/8(화)",
-     "durationSec": 589,
-     "durationLabel": "9분 49초"
-    },
-    {
-     "title": "How TikTok is Helping to Pay for Trump’s DC Renovations",
-     "guid": "a9e93c54-b04d-11f0-b754-77bad0d27628",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2204320010.mp3",
-     "dateISO": "2026-12-08T01:45:00+09:00",
-     "dateLabel": "12/8(화) 01:45",
-     "dateShort": "12/8(화)",
-     "durationSec": 496,
-     "durationLabel": "8분 16초"
     }
    ],
    "ok": true,
@@ -109,6 +109,26 @@
    "desc": "하루 두 번, 세계 뉴스를 깊이 있게 (보통 25~30분)",
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
+    {
+     "title": "2027 is predicted to be hottest year on record",
+     "guid": "urn:bbc:podcast:p0psjx8c",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0psjtv8.mp3",
+     "dateISO": "2026-12-11T00:36:00+09:00",
+     "dateLabel": "12/11(금) 00:36",
+     "dateShort": "12/11(금)",
+     "durationSec": 1603,
+     "durationLabel": "26분 43초"
+    },
+    {
+     "title": "Nvidia cuts Jensen Huang's salary to $1",
+     "guid": "urn:bbc:podcast:p0psfdyc",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0psfdqq.mp3",
+     "dateISO": "2026-12-10T14:39:00+09:00",
+     "dateLabel": "12/10(목) 14:39",
+     "dateShort": "12/10(목)",
+     "durationSec": 1706,
+     "durationLabel": "28분 26초"
+    },
     {
      "title": "An impromptu public holiday takes place in Iran",
      "guid": "urn:bbc:podcast:p0psbqfn",
@@ -168,26 +188,6 @@
      "dateShort": "12/7(월)",
      "durationSec": 1869,
      "durationLabel": "31분 09초"
-    },
-    {
-     "title": "The Global Story: The journalist who took on Rodrigo Duterte",
-     "guid": "urn:bbc:podcast:p0prgyxf",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0prgypq.mp3",
-     "dateISO": "2026-12-07T05:00:00+09:00",
-     "dateLabel": "12/7(월) 05:00",
-     "dateShort": "12/7(월)",
-     "durationSec": 1661,
-     "durationLabel": "27분 41초"
-    },
-    {
-     "title": "US military executes Fort Hood killer by firing squad",
-     "guid": "urn:bbc:podcast:p0prr3vv",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0prr3rh.mp3",
-     "dateISO": "2026-12-06T12:50:00+09:00",
-     "dateLabel": "12/6(일) 12:50",
-     "dateShort": "12/6(일)",
-     "durationSec": 1820,
-     "durationLabel": "30분 20초"
     }
    ],
    "ok": true,
@@ -204,6 +204,16 @@
    "desc": "6분 안에 영단어·표현 하나 — 출퇴근·설거지용",
    "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
    "episodes": [
+    {
+     "title": "The future of Vietnam’s coffee",
+     "guid": "urn:bbc:podcast:p0psgn8p",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0psghlz.mp3",
+     "dateISO": "2026-12-10T19:20:00+09:00",
+     "dateLabel": "12/10(목) 19:20",
+     "dateShort": "12/10(목)",
+     "durationSec": 400,
+     "durationLabel": "6분 40초"
+    },
     {
      "title": "Is ignoring someone ever OK?",
      "guid": "urn:bbc:podcast:p0pr6jv8",
@@ -273,16 +283,6 @@
      "dateShort": "10/22(목)",
      "durationSec": 423,
      "durationLabel": "7분 03초"
-    },
-    {
-     "title": "Why has gold got so expensive?",
-     "guid": "urn:bbc:podcast:p0pgs2w6",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pgs15w.mp3",
-     "dateISO": "2026-10-15T18:24:00+09:00",
-     "dateLabel": "10/15(목) 18:24",
-     "dateShort": "10/15(목)",
-     "durationSec": 419,
-     "durationLabel": "6분 59초"
     }
    ],
    "ok": true,
@@ -585,6 +585,26 @@
    "rss": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/rss/R2018-0169-mightysuccess",
    "episodes": [
     {
+     "title": "오늘의 경제 뉴스 - 美 연준, 기준금리 인상 및 27년 2차례 인상 시사",
+     "guid": "gid://kbs-podcast/6b1a282a045adfc305c6d9a3",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b1a282a045adfc305c6d9a3.mp3",
+     "dateISO": "2026-12-10T13:18:30+09:00",
+     "dateLabel": "12/10(목) 13:18",
+     "dateShort": "12/10(목)",
+     "durationSec": 976,
+     "durationLabel": "16분 16초"
+    },
+    {
+     "title": "12/10(목) - [투자의 민족] 이상기후를 견뎌낸 선조들 이야기",
+     "guid": "gid://kbs-podcast/6b1a280e045adfc305c6d9a0",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b1a280e045adfc305c6d9a0.mp3",
+     "dateISO": "2026-12-10T13:18:29+09:00",
+     "dateLabel": "12/10(목) 13:18",
+     "dateShort": "12/10(목)",
+     "durationSec": 5984,
+     "durationLabel": "1시간 39분"
+    },
+    {
      "title": "오늘의 경제 뉴스 - 뉴욕증시, 보안·기술주 강세에 나스닥 0.8%↑",
      "guid": "gid://kbs-podcast/6b18d89b08062234165bbe48",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b18d89b08062234165bbe48.mp3",
@@ -643,26 +663,6 @@
      "dateShort": "12/7(월)",
      "durationSec": 1052,
      "durationLabel": "17분 32초"
-    },
-    {
-     "title": "12/7(월) - [개미스쿨] 산타 랠리 올까? 연준·관세·AI 변수 속 연말 장세 전망",
-     "guid": "gid://kbs-podcast/6b16342b08062234165b8e77",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b16342b08062234165b8e77.mp3",
-     "dateISO": "2026-12-07T13:20:30+09:00",
-     "dateLabel": "12/7(월) 13:20",
-     "dateShort": "12/7(월)",
-     "durationSec": 5986,
-     "durationLabel": "1시간 39분"
-    },
-    {
-     "title": "원탁의 기자들 - 825조 '슈퍼예산'… 늘어나는 빚 vs 경제 마중물",
-     "guid": "gid://kbs-podcast/6b123f9908062234165b5ff9",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b123f9908062234165b5ff9.mp3",
-     "dateISO": "2026-12-04T13:20:30+09:00",
-     "dateLabel": "12/4(금) 13:20",
-     "dateShort": "12/4(금)",
-     "durationSec": 2140,
-     "durationLabel": "35분 40초"
     }
    ],
    "ok": true,
@@ -679,6 +679,16 @@
    "desc": "국제 정세를 기자들이 풀어 주는 45분",
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/todayworld",
    "episodes": [
+    {
+     "title": "12/10(목) - [글로벌 경제] \"월가는 잠들지 않는다\"… 미 증시 '23시간'시대, 아시아엔 악재?",
+     "guid": "gid://kbs-podcast/6b1a272313134bfa93ae7dc9",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b1a272313134bfa93ae7dc9.mp3",
+     "dateISO": "2026-12-10T13:14:30+09:00",
+     "dateLabel": "12/10(목) 13:14",
+     "dateShort": "12/10(목)",
+     "durationSec": 2802,
+     "durationLabel": "46분 42초"
+    },
     {
      "title": "12/9(수) - [글로벌 이슈] 반도체는 막혀도 제조업은 버틴다 : 중국 AI경제의 두 얼굴",
      "guid": "gid://kbs-podcast/6b18d56908062234165bbe24",
@@ -748,16 +758,6 @@
      "dateShort": "12/1(화)",
      "durationSec": 2769,
      "durationLabel": "46분 09초"
-    },
-    {
-     "title": "11/30(월) - [글로벌 이슈] 8년 만의 정권 교체, 스페인은 왜 오른쪽으로 갔나?",
-     "guid": "gid://kbs-podcast/6b0cf80808062234165afee1",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0cf80808062234165afee1.mp3",
-     "dateISO": "2026-11-30T13:14:30+09:00",
-     "dateLabel": "11/30(월) 13:14",
-     "dateShort": "11/30(월)",
-     "durationSec": 2848,
-     "durationLabel": "47분 28초"
     }
    ],
    "ok": true,
