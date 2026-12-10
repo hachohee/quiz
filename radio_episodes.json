@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T06:08:47+09:00",
- "updatedLabel": "12/11 06:08",
+ "updated": "2026-12-11T07:35:04+09:00",
+ "updatedLabel": "12/11 07:35",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "Netanyahu Ousted",
+     "guid": "5ffa69d8-b04d-11f0-a7a7-ffdda3d82127",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3253003780.mp3",
+     "dateISO": "2026-12-11T06:52:00+09:00",
+     "dateLabel": "12/11(금) 06:52",
+     "dateShort": "12/11(금)",
+     "durationSec": 442,
+     "durationLabel": "7분 22초"
+    },
     {
      "title": "Huang Back on the Hill",
      "guid": "a918f30a-b04d-11f0-b754-3fbfd0a74858",
@@ -83,16 +93,6 @@
      "dateShort": "12/9(수)",
      "durationSec": 519,
      "durationLabel": "8분 39초"
-    },
-    {
-     "title": "President Calls For Retribution in Fatal Subway Attack",
-     "guid": "045f5cb8-b04e-11f0-adaa-c7ee9af6485b",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7489362674.mp3",
-     "dateISO": "2026-12-08T22:06:00+09:00",
-     "dateLabel": "12/8(화) 22:06",
-     "dateShort": "12/8(화)",
-     "durationSec": 577,
-     "durationLabel": "9분 37초"
     }
    ],
    "ok": true,
@@ -300,6 +300,16 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/I0000-2014-goodmorningpops",
    "episodes": [
     {
+     "title": "12/11(금) Here If You Want (Pale Blue) - MOSSS",
+     "guid": "gid://kbs-podcast/6b1b2190b8062ecd5b7daac7",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b1b2190b8062ecd5b7daac7.mp3",
+     "dateISO": "2026-12-11T07:02:30+09:00",
+     "dateLabel": "12/11(금) 07:02",
+     "dateShort": "12/11(금)",
+     "durationSec": 713,
+     "durationLabel": "11분 53초"
+    },
+    {
      "title": "12/10(목) Cayman Islands - Kings of Convenience",
      "guid": "gid://kbs-podcast/6b19d042faec22a01454159d",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b19d042faec22a01454159d.mp3",
@@ -368,16 +378,6 @@
      "dateShort": "12/2(수)",
      "durationSec": 625,
      "durationLabel": "10분 25초"
-    },
-    {
-     "title": "12/1(화) That Man - Caro Emerald",
-     "guid": "gid://kbs-podcast/6b0df23e045adfc305c6148b",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0df23e045adfc305c6148b.mp3",
-     "dateISO": "2026-12-01T07:01:30+09:00",
-     "dateLabel": "12/1(화) 07:01",
-     "dateShort": "12/1(화)",
-     "durationSec": 617,
-     "durationLabel": "10분 17초"
     }
    ],
    "ok": true,
