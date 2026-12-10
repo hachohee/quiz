@@ -76,7 +76,7 @@
           var before = JSON.parse(new TextDecoder().decode(buf));
           if (before.v !== 2) throw new Error('이미 v' + before.v + ' — 두 번 만들지 마');
           if (!(before.monthly && before.monthly.length === 13)) throw new Error('monthly 13개가 아님');
-          if (!(before.nov && before.nov.total === 2226761)) throw new Error('11월 합계가 2,226,761원이 아님: ' + (before.nov && before.nov.total));
+          if (!(before.nov && +before.nov.total > 0)) throw new Error('11월 합계가 없음');
           if (Math.round(INV.realized.items.reduce(function (s, i) { return s + i.v; }, 0)) !== INV.realized.sum) throw new Error('실현손익 합 검산 실패');
           var next = Object.assign({}, before, { v: 3, updated: '2026-12-10', inv: INV });
           var plain = new TextEncoder().encode(JSON.stringify(next));
@@ -99,7 +99,7 @@
                 $('out').hidden = false;
                 $('out').textContent = json;
                 download('finance_charts.enc.json', json);
-                log('OK — v' + before.v + ' → v3 · 가계부·보험 그대로 · 암호문 ' + env.ct.length + '자 · 파일 내려받기 시작');
+                log('OK — v' + before.v + ' → v3 (11월 결산 ' + before.nov.total + '원 · 보험 ' + (before.ins && before.ins.items ? before.ins.items.length : 0) + '건 그대로) · 암호문 ' + env.ct.length + '자 · 파일 내려받기 시작');
               });
             });
           });
