@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T06:05:44+09:00",
- "updatedLabel": "12/12 06:05",
+ "updated": "2026-12-12T07:34:40+09:00",
+ "updatedLabel": "12/12 07:34",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "At Least 1 Killed in Shooting at Milwaukee Islamic Center",
+     "guid": "60c105e8-b04d-11f0-a7a7-bb75197493a0",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2287439296.mp3",
+     "dateISO": "2026-12-12T07:09:00+09:00",
+     "dateLabel": "12/12(토) 07:09",
+     "dateShort": "12/12(토)",
+     "durationSec": 483,
+     "durationLabel": "8분 03초"
+    },
     {
      "title": "RIP Punch the Monkey",
      "guid": "a8d461ae-b04d-11f0-b754-0731907e5618",
@@ -83,16 +93,6 @@
      "dateShort": "12/10(목)",
      "durationSec": 461,
      "durationLabel": "7분 41초"
-    },
-    {
-     "title": "Microsoft Calls for New Limits on Dangerous AI Capabilities",
-     "guid": "041619f4-b04e-11f0-adaa-730996073717",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7576504382.mp3",
-     "dateISO": "2026-12-09T21:17:00+09:00",
-     "dateLabel": "12/9(수) 21:17",
-     "dateShort": "12/9(수)",
-     "durationSec": 610,
-     "durationLabel": "10분 10초"
     }
    ],
    "ok": true,
