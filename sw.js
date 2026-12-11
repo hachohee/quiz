@@ -304,6 +304,7 @@
         · 금액은 새 코드가 아니라 finance_charts.enc.json 암호문 안(payload.ins)에만 있음 — 같은 4자리로 열림
         · 예전에 저장된 그래프 숫자(localStorage, v1)는 보험 항목이 없어 자동으로 버리고 다시 풀게 함
         (index.html ?v=88 · APP_VER v88 · hotcho_modes.js·css?v=88)
+   v104: 🏠 2026-12-12 새벽 3시 가족 일정(hotcho_family.json)·찬우 공부방 Day 22 동기화 (v104)
    v103: 📚 Day 31 (2026-12-11 금) 새 단어 15개 + Part 5 2문제 + 상식 '기저효과' 반영.
         · ensure extend adopt integrate pursue / coverage negotiation tendency certification perspective /
           satisfactory prominent optional / jointly steadily
@@ -385,7 +386,7 @@
         · hotcho_family.json 최신 캘린더 반영 (🧹 집 청소 12/10 → 12/11 금 09:00~12:00)
         (index.html ?v=89 · APP_VER v89 · hotcho_modes.js·css?v=89)
  */
-const CACHE = 'toeic-bts-v103';
+const CACHE = 'toeic-bts-v104';
 const SHELL = [
   './',
   './index.html',
