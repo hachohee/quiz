@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""🦉 핫초링고 · 🇬🇧 영어 허브 점검 (v99)
+"""🦉 핫초링고 · 🇬🇧 영어 허브 점검
 
   python3 scripts/test_lingo.py
 
 · 똑똑핫초 홈 → `🇬🇧 영어 한 칸에 모아`(#btnEnglish) 한 칸으로 모였는지
 · 그 안에 4코너(핫초링고·토익 4과목·영어 라디오·전화영어)가 다 있는지
 · 핫초링고(lingo.js·lingo.css)의 화면 요소·저장 키·색·손맛이 살아 있는지
-· 오프라인 캐시(sw.js SHELL)와 버전(v99)이 맞는지
+· 오프라인 캐시(sw.js SHELL)와 버전(APP_VER · ?v= · CACHE)이 서로 맞는지
 · (node 가 있으면) 문제 내용 검사 test_lingo_content.js 도 함께 실행
 """
 import os
@@ -112,10 +112,16 @@ for sel in (".lg-node", ".lg-pic", ".lg-tile", ".lg-fb", ".lg-done", ".lg-cd", "
 check("transition:width.5s" in css.replace(" ", "").replace("\n", ""), "0.5초 진행 막대가 없음")
 
 # ---------------------------------------------------------------- 5) 버전·캐시
-check('var APP_VER="v99"' in html, "APP_VER 가 v99 이 아님")
-check("hotcho_modes.js?v=99" in html and "hotcho_modes.css?v=99" in html, "hotcho_modes ?v=99 아님")
+# 버전 번호를 고정하지 않고 'APP_VER · ?v= · sw.js CACHE 가 서로 같은지'를 본다
+# (v99 로 못 박아 두어 버전을 올릴 때마다 이 검사만 빨갛게 떴음 · 2026-12-12)
+_mv = re.search(r'var APP_VER="(v\d+)"', html)
+ver = _mv.group(1) if _mv else ""
+vnum = ver.lstrip("v")
+check(bool(ver), "APP_VER 없음")
+check("hotcho_modes.js?v=" + vnum in html and "hotcho_modes.css?v=" + vnum in html,
+      "hotcho_modes ?v=%s 아님" % vnum)
 check("lingo.js?v=99" in html and "lingo.css?v=99" in html, "lingo.js·css ?v=99 아님")
-check("toeic-bts-v99" in sw, "sw.js 캐시가 v99 이 아님")
+check("toeic-bts-" + ver in sw, "sw.js 캐시가 %s 이 아님" % ver)
 check("'./lingo.js'" in sw and "'./lingo.css'" in sw, "sw.js SHELL 에 lingo.js·css 가 없음")
 
 # ---------------------------------------------------------------- 6) 문제 내용(node)

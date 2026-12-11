@@ -223,32 +223,34 @@ js("clSub('이상한 값')")
 check(js("S.clean.sub") == "diary", "모르는 값은 케어 일지로")
 
 print("[6] 시작일 기본값 · 시작 전 안내")
-check(js("CARE_START_DEF") == "2026-12-11", "기본 시작일은 2026-12-11 (준비기 1일차)")
-check("if (!c.care.start) { c.care.start = '2026-12-11';" in src, "앱을 처음 열 때도 12/11이 시작일")
+check(js("CARE_START_DEF") == "2026-12-12", "기본 시작일은 2026-12-12 (준비기 1일차)")
+check("if (!c.care.start) { c.care.start = '2026-12-12';" in src, "앱을 처음 열 때도 12/12가 시작일")
 js("var __keep = S.clean.care; S.clean.care = {}")
-check(js("careStore().start") == "2026-12-11", "처음 열면 12/11이 시작일")
+check(js("careStore().start") == "2026-12-12", "처음 열면 12/12가 시작일")
 check(js("careStore().startBy") == "default", "기본값으로 시작")
 js("S.clean.care = { start: '2026-12-07' }")
-check(js("careStore().start") == "2026-12-11", "v83 기본값(처음 연 날)은 12/11로 옮김")
+check(js("careStore().start") == "2026-12-12", "v83 기본값(처음 연 날)은 12/12로 옮김")
 js("S.clean.care = { start: '2026-12-10', startBy: 'default', days: {} }")
-check(js("careStore().start") == "2026-12-11", "v84 기본값(12/10)도 12/11로 옮김")
+check(js("careStore().start") == "2026-12-12", "v84 기본값(12/10)도 12/12로 옮김")
+js("S.clean.care = { start: '2026-12-11', startBy: 'default', days: {} }")
+check(js("careStore().start") == "2026-12-12", "v87 기본값(12/11)도 12/12로 옮김")
 js("S.clean.care = { start: '2026-12-10', startBy: 'user', days: {} }")
 check(js("careStore().start") == "2026-12-10", "사람이 고른 12/10은 그대로 둠")
 js("S.clean.care = { start: '2026-12-20' }")
 check(js("careStore().start") == "2026-12-20", "직접 고른 시작일은 그대로 둠")
-js("S.clean.care = { start: '2026-12-11', startBy: 'default', days: {} }; FIXED_TODAY = '2026-12-07'; renderCare()")
-check(js("careDayNo()") == -3, "12/11 이전은 1일차 아래")
-check("12/11" in js("EL.hcCareDay.innerHTML") and "D-4" in js("EL.hcCareDay.innerHTML"),
-      "머리에 '12/11(금) 시작 · D-4'")
+js("S.clean.care = { start: '2026-12-12', startBy: 'default', days: {} }; FIXED_TODAY = '2026-12-07'; renderCare()")
+check(js("careDayNo()") == -4, "12/12 이전은 1일차 아래")
+check("12/12" in js("EL.hcCareDay.innerHTML") and "D-5" in js("EL.hcCareDay.innerHTML"),
+      "머리에 '12/12(토) 시작 · D-5'")
 check("부터 1일차야" in js("EL.hcCareMsg.textContent"), "시작 전엔 시작일을 다독여 안내")
 check(" future" in js("EL.hcCareGrid.innerHTML") and " today" not in js("EL.hcCareGrid.innerHTML"),
       "시작 전엔 오늘 칸이 없고 21칸 모두 남은 날")
 js("S.clean.care = __keep; FIXED_TODAY = '2026-12-07'; renderCare()")
 
 print("[7] 오늘의 추천 식단 (아침 · 점심 · 저녁)")
-check(js("CLP_START") == "2026-12-11", "프로그램 기준일 12/11 (준비기 1일차)")
+check(js("CLP_START") == "2026-12-12", "프로그램 기준일 12/12 (준비기 1일차)")
 check(js("CLP_PREP.length") == 2, "준비기는 2일")
-check(js("CLP_CLEANSE_FROM") == "2026-12-13" and js("CLP_CLEANSE_TO") == "2027-01-02", "클렌즈 12/13~1/2")
+check(js("CLP_CLEANSE_FROM") == "2026-12-14" and js("CLP_CLEANSE_TO") == "2027-01-03", "클렌즈 12/14~1/3")
 check(js("CLP_SMOOTHIE.length") == 7 and js("CLP_SOUP.length") == 8 and js("CLP_LUNCH.length") == 21,
       "아침 7 · 저녁 8 · 점심 21개")
 h = js("mealHTML('2026-12-07')")
@@ -262,32 +264,38 @@ check("쿠우쿠우 예외" in h and "자유식" in h and "시금치 나물" in 
       "12/10 점심 쿠우쿠우 예외 · 아침/저녁은 가볍게")
 check("data-act=\"meal-swap\"" not in h, "12/10은 다른 메뉴 돌리기 없음(예외 하루)")
 h = js("mealHTML('2026-12-11')")
-check("준비기 1일차 (2일 중)" in h and "연어" in h, "12/11 준비기 1일차 (2일 중) 연어 덮밥")
+check("시작 전" in h and "12/12(토) 준비기 1일차부터 시작" in h, "12/11은 시작 전(준비기 전날)")
 h = js("mealHTML('2026-12-12')")
-check("준비기 2일차 (2일 중)" in h and "알배추" in h, "12/12 준비기 2일차 (2일 중) 닭가슴살 알배추 쌈 샐러드")
-check("멸치 볶음밥" not in h, "12/12 점심은 notes.md 최신본(닭가슴살 알배추)로 바뀜")
+check("준비기 1일차 (2일 중)" in h and "결혼식" in h and "알배추" in h,
+      "12/12 준비기 1일차 · 점심 결혼식 뷔페 · 저녁 병아리콩 후무스")
+check("멸치 볶음밥" not in h, "12/12 점심은 notes.md 최신본으로")
 h = js("mealHTML('2026-12-13')")
-check("클렌즈 1일차" in h, "12/13 클렌즈 1일차")
+check("준비기 2일차 (2일 중)" in h and "닭가슴살 알배추" in h and "오리" in h,
+      "12/13 준비기 2일차(마지막 고형식)")
+h = js("mealHTML('2026-12-14')")
+check("클렌즈 1일차" in h, "12/14 클렌즈 1일차")
 check(h.count("data-meal-chk=") == 3, "아침·점심·저녁 체크박스 3개")
 check(h.count("액상") >= 2 and "고형식" in h, "아침·저녁 액상 · 점심 고형식")
 h = js("mealHTML('2026-12-15')")
-check("클렌즈 3일차" in h and "약속" in h and "빼고" in h, "12/15는 점심 액상 · 저녁 고형식(약속)")
+check("클렌즈 2일차" in h and "약속" in h and "빼고" in h, "12/15는 점심 액상 · 저녁 고형식(약속)")
 check("순서를 바꿔요" in h, "12/15 안내 문구")
 h = js("mealHTML('2026-12-20')")
-check("클렌즈 8일차" in h and "점심" in h, "클렌즈 8일차")
-h = js("mealHTML('2027-01-02')")
-check("클렌즈 21일차" in h, "1/2 클렌즈 21일차")
+check("클렌즈 7일차" in h and "점심" in h, "클렌즈 7일차")
 h = js("mealHTML('2027-01-03')")
-check("재도입 1일차" in h and "달걀" in h, "1/3 재도입 1일차 · 달걀")
+check("클렌즈 21일차" in h, "1/3 클렌즈 21일차")
+h = js("mealHTML('2027-01-04')")
+check("재도입 1일차" in h and "달걀" in h, "1/4 재도입 1일차 · 달걀")
 check("data-meal-chk=" in h, "재도입일도 체크는 그대로")
 js("careMealToggle('am', false)")
+h = js("mealHTML('2027-01-07')")
+check("재도입 4일차" in h and "카페인" in h, "1/7 재도입 4일차 · 카페인(마지막)")
 h = js("mealHTML('2027-01-08')")
 check("클린 여정 마침" in h and "data-meal-chk=" not in h, "1/8 이후는 여정 마침 카드")
 
-# 클린 기간(12/07~1/02) 메뉴에는 제외 식품이 한 번도 안 나온다
+# 클린 기간(12/07~1/03) 메뉴에는 제외 식품이 한 번도 안 나온다
 alltext = js("""(function () {
   var out = [], d = '2026-12-07', ks = ['am', 'noon', 'pm'];
-  while (d <= '2027-01-02') {
+  while (d <= '2027-01-03') {
     if (d !== '2026-12-15') {
       var p = clpPlan(d, 0);
       if (p.meals) for (var i = 0; i < 3; i++) { var it = p.meals[ks[i]]; if (it) out.push(it.t + ' ' + it.d); }
@@ -327,8 +335,8 @@ check("세 끼 다 챙겼어" in js("TOASTS.join('|')"), "세 끼 다 챙기면 
 js("careMealToggle('am', false); careMealToggle('noon', false); careMealToggle('pm', false)")
 js("careMealNext()")
 check("hc-meal-next" in js("EL.hcMealWrap.innerHTML"), "내일 식단 미리보기 펼침")
-check("12/14" in js("EL.hcMealWrap.innerHTML") or "클렌즈 2일차" in js("EL.hcMealWrap.innerHTML"),
-      "미리보기는 내일(12/14) 메뉴")
+check("12/14" in js("EL.hcMealWrap.innerHTML") and "클렌즈 1일차" in js("EL.hcMealWrap.innerHTML"),
+      "미리보기는 내일(12/14) 클렌즈 1일차 메뉴")
 js("careMealNext()")
 check("hc-meal-next" not in js("EL.hcMealWrap.innerHTML"), "한 번 더 누르면 접힘")
 js("FIXED_TODAY = '2026-12-07'")

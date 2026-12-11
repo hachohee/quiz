@@ -304,6 +304,13 @@
         · 금액은 새 코드가 아니라 finance_charts.enc.json 암호문 안(payload.ins)에만 있음 — 같은 4자리로 열림
         · 예전에 저장된 그래프 숫자(localStorage, v1)는 보험 항목이 없어 자동으로 버리고 다시 풀게 함
         (index.html ?v=88 · APP_VER v88 · hotcho_modes.js·css?v=88)
+   v105: 🥗 클린 식단 12/12 확정 일정 반영 — 준비기 2일 12/12(토)~13(일) · 클렌즈 21일 12/14(월)~1/3(일) ·
+        재도입기 4일 1/4(월)~7(목) · 1/8(금) 다낭 출국
+        · 🍽️ 오늘의 추천 식단: 12/12 결혼식 뷔페(점심만 자리 식사・클린 픽), 12/13 준비기 2일차
+        · 재도입은 달걀 1/4 → 유제품 1/5 → 귀리 1/6 → 카페인 1/7 4일(출국 전 마무리)
+        · 🌿 케어 일지 기본 시작일 12/11 → 12/12(준비기 1일차), 예전 기본값은 12/12로 한 번만 옮김
+        · 🗺 로드맵 2 · 21 · 4 = 총 27일
+        (index.html ?v=105 · APP_VER v105 · hotcho_modes.js·css?v=105)
    v104: 🏠 2026-12-12 새벽 3시 가족 일정(hotcho_family.json)·찬우 공부방 Day 22 동기화 (v104)
    v103: 📚 Day 31 (2026-12-11 금) 새 단어 15개 + Part 5 2문제 + 상식 '기저효과' 반영.
         · ensure extend adopt integrate pursue / coverage negotiation tendency certification perspective /
@@ -386,7 +393,7 @@
         · hotcho_family.json 최신 캘린더 반영 (🧹 집 청소 12/10 → 12/11 금 09:00~12:00)
         (index.html ?v=89 · APP_VER v89 · hotcho_modes.js·css?v=89)
  */
-const CACHE = 'toeic-bts-v104';
+const CACHE = 'toeic-bts-v105';
 const SHELL = [
   './',
   './index.html',
