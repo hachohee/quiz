@@ -304,6 +304,11 @@
         · 금액은 새 코드가 아니라 finance_charts.enc.json 암호문 안(payload.ins)에만 있음 — 같은 4자리로 열림
         · 예전에 저장된 그래프 숫자(localStorage, v1)는 보험 항목이 없어 자동으로 버리고 다시 풀게 함
         (index.html ?v=88 · APP_VER v88 · hotcho_modes.js·css?v=88)
+   v103: 📚 Day 31 (2026-12-11 금) 새 단어 15개 + Part 5 2문제 + 상식 '기저효과' 반영.
+        · ensure extend adopt integrate pursue / coverage negotiation tendency certification perspective /
+          satisfactory prominent optional / jointly steadily
+        · STAGE_DEFS.words 에 {n:25, Day 31} 카드 추가 · BTS 육성·mp3 는 v70 그대로(오디오 변경 없음)
+        (index.html ?v=103 · APP_VER v103 · hotcho_modes.js·css?v=103)
    v102: 📚 Day 30 (2026-12-10 목) 새 단어 15개 + Part 5 2문제 + 상식 '공유지의 비극' 반영.
         · procure entail render deem outweigh / proxy attrition downturn royalty trademark / concise legitimate invaluable / exclusively inadvertently
         · STAGE_DEFS.words 에 {n:24, Day 30} 카드 추가 · BTS 육성·mp3 는 v70 그대로(오디오 변경 없음)
@@ -380,7 +385,7 @@
         · hotcho_family.json 최신 캘린더 반영 (🧹 집 청소 12/10 → 12/11 금 09:00~12:00)
         (index.html ?v=89 · APP_VER v89 · hotcho_modes.js·css?v=89)
  */
-const CACHE = 'toeic-bts-v102';
+const CACHE = 'toeic-bts-v103';
 const SHELL = [
   './',
   './index.html',
