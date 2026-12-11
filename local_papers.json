@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 06:16",
+ "updated": "2026-12-12 06:18",
  "source": "강원일보 지면 서비스(kwnews.co.kr/pdfList) — 면 이름표·jpg/pdf 주소를 그대로 읽고, 확대용 HD jpg·원본 PDF 는 네이버 클라우드 공개 주소를 그대로 씀 · 썸네일만 300px WebP 로 저장 · 강원도민일보는 위고뷰 로그인 필요라 안내 페이지 바로가기만",
  "papers": [
   {
@@ -131,13 +131,13 @@
        "label": "01판 09면",
        "ed": 1,
        "page": 9,
-       "img": "https://kr.object.ncloudstorage.com/srv-kwnews/data2/content/pdf/2026/12/11/20261211_0101_01009.jpg",
+       "img": "https://kr.object.ncloudstorage.com/srv-kwnews/data2/content/pdf/2026/12/11/20261211_0101_01009_hd.jpg",
        "jpg": "https://kr.object.ncloudstorage.com/srv-kwnews/data2/content/pdf/2026/12/11/20261211_0101_01009.jpg",
        "pdf": "https://kr.object.ncloudstorage.com/srv-kwnews/data2/content/pdf/2026/12/11/20261211_0101_01009.pdf",
        "thumb": "papers_kw/2026-12-11/kw-09.t.webp",
        "tw": 300,
        "th": 403,
-       "hd_ok": false,
+       "hd_ok": true,
        "pdf_ok": true
       },
       {
@@ -711,13 +711,13 @@
    "note": "강원도민일보 지면보기 페이지(kado.net)에서 카카오 로그인 후 '지면보러가기'를 누르면 오늘·어제 지면이 열립니다.",
    "days": [
     {
-     "date": "2026-12-11",
-     "label": "12/11(금)",
+     "date": "2026-12-12",
+     "label": "12/12(토)",
      "url": "https://www.kado.net/com/com-27.html"
     },
     {
-     "date": "2026-12-10",
-     "label": "12/10(목)",
+     "date": "2026-12-11",
+     "label": "12/11(금)",
      "url": "https://www.kado.net/com/com-27.html"
     }
    ]
