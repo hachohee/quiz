@@ -114,11 +114,16 @@ for sel in (".hc-lp-grid", ".hc-lp-th", ".hc-lp-notice", ".hc-lp-pdfs"):
     check(sel in css, "CSS 없음: %s" % sel)
 
 html = read("index.html")
-check('var APP_VER="v99"' in html, "APP_VER 가 v99 이 아님")
-check("hotcho_modes.js?v=99" in html, "hotcho_modes.js ?v=99 아님")
-check("hotcho_modes.css?v=99" in html, "hotcho_modes.css ?v=99 아님")
+# 버전 번호를 고정하지 않고 'APP_VER · sw.js CACHE · ?v= 가 서로 같은지'를 본다
+# (v99 로 못 박아 두어 버전을 올릴 때마다 이 검사만 빨갛게 떴음 · 2026-12-12)
+_mv = re.search(r'var APP_VER="(v\d+)"', html)
+ver = _mv.group(1) if _mv else ""
+vnum = ver.lstrip("v")
+check(bool(ver), "APP_VER 없음")
+check("hotcho_modes.js?v=" + vnum in html, "hotcho_modes.js ?v=%s 아님" % vnum)
+check("hotcho_modes.css?v=" + vnum in html, "hotcho_modes.css ?v=%s 아님" % vnum)
 sw = read("sw.js")
-check("toeic-bts-v99" in sw, "sw.js 캐시가 v99 이 아님")
+check("toeic-bts-" + ver in sw, "sw.js 캐시가 %s 이 아님" % ver)
 check("local_papers.json" in sw, "sw.js 가 local_papers.json 을 처리하지 않음")
 
 # 📞 행복이랑 전화영어(v97) — 영어 튜터 자리를 대신함
