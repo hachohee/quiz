@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T13:04:43+09:00",
- "updatedLabel": "12/11 13:04",
+ "updated": "2026-12-12T06:05:44+09:00",
+ "updatedLabel": "12/12 06:05",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,26 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "RIP Punch the Monkey",
+     "guid": "a8d461ae-b04d-11f0-b754-0731907e5618",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7270234899.mp3",
+     "dateISO": "2026-12-12T01:52:00+09:00",
+     "dateLabel": "12/12(토) 01:52",
+     "dateShort": "12/12(토)",
+     "durationSec": 453,
+     "durationLabel": "7분 33초"
+    },
+    {
+     "title": "Is the Nvidia Scandal a “Counterintelligence Catastrophe”?",
+     "guid": "038fbbb6-b04e-11f0-adaa-e3a185623779",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY1842030532.mp3",
+     "dateISO": "2026-12-11T21:17:00+09:00",
+     "dateLabel": "12/11(금) 21:17",
+     "dateShort": "12/11(금)",
+     "durationSec": 596,
+     "durationLabel": "9분 56초"
+    },
     {
      "title": "Netanyahu Ousted",
      "guid": "5ffa69d8-b04d-11f0-a7a7-ffdda3d82127",
@@ -73,26 +93,6 @@
      "dateShort": "12/9(수)",
      "durationSec": 610,
      "durationLabel": "10분 10초"
-    },
-    {
-     "title": "DOJ Indicts Three Over Smuggled Nvidia Chips",
-     "guid": "5d1563a8-b04d-11f0-a7a7-7fc19db17602",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY6408329330.mp3",
-     "dateISO": "2026-12-09T06:57:00+09:00",
-     "dateLabel": "12/9(수) 06:57",
-     "dateShort": "12/9(수)",
-     "durationSec": 442,
-     "durationLabel": "7분 22초"
-    },
-    {
-     "title": "AOC Sets Her Sights on the Senate",
-     "guid": "a9a4a544-b04d-11f0-b754-b7fecb0c22da",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY5536284173.mp3",
-     "dateISO": "2026-12-09T01:44:00+09:00",
-     "dateLabel": "12/9(수) 01:44",
-     "dateShort": "12/9(수)",
-     "durationSec": 519,
-     "durationLabel": "8분 39초"
     }
    ],
    "ok": true,
@@ -109,6 +109,26 @@
    "desc": "하루 두 번, 세계 뉴스를 깊이 있게 (보통 25~30분)",
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
+    {
+     "title": "Passport hacker: 'I wanted to expose security risk'",
+     "guid": "urn:bbc:podcast:p0psrxh3",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0psrvm5.mp3",
+     "dateISO": "2026-12-12T01:16:00+09:00",
+     "dateLabel": "12/12(토) 01:16",
+     "dateShort": "12/12(토)",
+     "durationSec": 1612,
+     "durationLabel": "26분 52초"
+    },
+    {
+     "title": "Eisenkot ousts Netanyahu as Israeli PM",
+     "guid": "urn:bbc:podcast:p0psnwbs",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0psnkgn.mp3",
+     "dateISO": "2026-12-11T15:02:00+09:00",
+     "dateLabel": "12/11(금) 15:02",
+     "dateShort": "12/11(금)",
+     "durationSec": 1680,
+     "durationLabel": "28분 00초"
+    },
     {
      "title": "2027 is predicted to be hottest year on record",
      "guid": "urn:bbc:podcast:p0psjx8c",
@@ -168,26 +188,6 @@
      "dateShort": "12/8(화)",
      "durationSec": 1720,
      "durationLabel": "28분 40초"
-    },
-    {
-     "title": "Global battery giant suffers cyber attack",
-     "guid": "urn:bbc:podcast:p0pryx8k",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pryv8h.mp3",
-     "dateISO": "2026-12-08T01:05:00+09:00",
-     "dateLabel": "12/8(화) 01:05",
-     "dateShort": "12/8(화)",
-     "durationSec": 1471,
-     "durationLabel": "24분 31초"
-    },
-    {
-     "title": "Eisenkot announces new government to oust Netanyahu",
-     "guid": "urn:bbc:podcast:p0prvtxp",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0prvtvt.mp3",
-     "dateISO": "2026-12-07T14:21:00+09:00",
-     "dateLabel": "12/7(월) 14:21",
-     "dateShort": "12/7(월)",
-     "durationSec": 1869,
-     "durationLabel": "31분 09초"
     }
    ],
    "ok": true,
@@ -585,6 +585,26 @@
    "rss": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/rss/R2018-0169-mightysuccess",
    "episodes": [
     {
+     "title": "원탁의 기자들 - 연준 '물가 전쟁' 계속… 트럼프 \"금리 낮춰야”",
+     "guid": "gid://kbs-podcast/6b1b7a3eb8062ecd5b7db09a",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b1b7a3eb8062ecd5b7db09a.mp3",
+     "dateISO": "2026-12-11T13:21:30+09:00",
+     "dateLabel": "12/11(금) 13:21",
+     "dateShort": "12/11(금)",
+     "durationSec": 2273,
+     "durationLabel": "37분 53초"
+    },
+    {
+     "title": "12/11(금) - [뿌리 깊은 암호] \"암호 튼튼한데 내 정보는 왜 샐까?' 뿌리 깊은 암호의 세계",
+     "guid": "gid://kbs-podcast/6b1b7a339451d746eaccb4d8",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b1b7a339451d746eaccb4d8.mp3",
+     "dateISO": "2026-12-11T13:21:29+09:00",
+     "dateLabel": "12/11(금) 13:21",
+     "dateShort": "12/11(금)",
+     "durationSec": 5971,
+     "durationLabel": "1시간 39분"
+    },
+    {
      "title": "오늘의 경제 뉴스 - 美 연준, 기준금리 인상 및 27년 2차례 인상 시사",
      "guid": "gid://kbs-podcast/6b1a282a045adfc305c6d9a3",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b1a282a045adfc305c6d9a3.mp3",
@@ -643,26 +663,6 @@
      "dateShort": "12/8(화)",
      "durationSec": 5973,
      "durationLabel": "1시간 39분"
-    },
-    {
-     "title": "개미스쿨 - 산타 랠리 올까? 연준·관세·AI 변수 속 연말 장세 전망",
-     "guid": "gid://kbs-podcast/6b163439045adfc305c68edb",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b163439045adfc305c68edb.mp3",
-     "dateISO": "2026-12-07T13:21:30+09:00",
-     "dateLabel": "12/7(월) 13:21",
-     "dateShort": "12/7(월)",
-     "durationSec": 2791,
-     "durationLabel": "46분 31초"
-    },
-    {
-     "title": "오늘의 경제 뉴스 - 엔비디아, 분기 보고서 제출 연기…\"체계에 중대한 결함”",
-     "guid": "gid://kbs-podcast/6b16343108062234165b8e78",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b16343108062234165b8e78.mp3",
-     "dateISO": "2026-12-07T13:21:29+09:00",
-     "dateLabel": "12/7(월) 13:21",
-     "dateShort": "12/7(월)",
-     "durationSec": 1052,
-     "durationLabel": "17분 32초"
     }
    ],
    "ok": true,
@@ -679,6 +679,16 @@
    "desc": "국제 정세를 기자들이 풀어 주는 45분",
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/todayworld",
    "episodes": [
+    {
+     "title": "12/11(금) - [수상한 GPS] 파키스탄의 캐나다 광산, 왜 습격 당했나?",
+     "guid": "gid://kbs-podcast/6b1b772622c35d2cf90cf2ce",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b1b772622c35d2cf90cf2ce.mp3",
+     "dateISO": "2026-12-11T13:08:30+09:00",
+     "dateLabel": "12/11(금) 13:08",
+     "dateShort": "12/11(금)",
+     "durationSec": 2856,
+     "durationLabel": "47분 36초"
+    },
     {
      "title": "12/10(목) - [글로벌 경제] \"월가는 잠들지 않는다\"… 미 증시 '23시간'시대, 아시아엔 악재?",
      "guid": "gid://kbs-podcast/6b1a272313134bfa93ae7dc9",
@@ -748,16 +758,6 @@
      "dateShort": "12/2(수)",
      "durationSec": 2763,
      "durationLabel": "46분 03초"
-    },
-    {
-     "title": "12/1(화) - [글로벌 이슈] 김정은, 첫 '국빈' 방중… 트럼프 바람맞히고 북한 외교 새판 짠다?",
-     "guid": "gid://kbs-podcast/6b0e47a713134bfa93adbb4d",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0e47a713134bfa93adbb4d.mp3",
-     "dateISO": "2026-12-01T13:05:30+09:00",
-     "dateLabel": "12/1(화) 13:05",
-     "dateShort": "12/1(화)",
-     "durationSec": 2769,
-     "durationLabel": "46분 09초"
     }
    ],
    "ok": true,
