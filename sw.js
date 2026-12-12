@@ -304,6 +304,11 @@
         · 금액은 새 코드가 아니라 finance_charts.enc.json 암호문 안(payload.ins)에만 있음 — 같은 4자리로 열림
         · 예전에 저장된 그래프 숫자(localStorage, v1)는 보험 항목이 없어 자동으로 버리고 다시 풀게 함
         (index.html ?v=88 · APP_VER v88 · hotcho_modes.js·css?v=88)
+   v106: 📚 Day 32 (2026-12-12 토) 새 단어 15개 + Part 5 2문제 + 상식 '다모클레스의 검' 반영.
+        · administer constitute eliminate formulate undergo / deficiency enrollment scrutiny shortfall transition /
+          applicable cautious proficient / initially simultaneously
+        · STAGE_DEFS.words 에 {n:26, Day 32} 카드 추가 · BTS 육성·mp3 는 v70 그대로(오디오 변경 없음)
+        (index.html ?v=106 · APP_VER v106 · hotcho_modes.js·css?v=106)
    v105: 🥗 클린 식단 12/12 확정 일정 반영 — 준비기 2일 12/12(토)~13(일) · 클렌즈 21일 12/14(월)~1/3(일) ·
         재도입기 4일 1/4(월)~7(목) · 1/8(금) 다낭 출국
         · 🍽️ 오늘의 추천 식단: 12/12 결혼식 뷔페(점심만 자리 식사・클린 픽), 12/13 준비기 2일차
@@ -393,7 +398,7 @@
         · hotcho_family.json 최신 캘린더 반영 (🧹 집 청소 12/10 → 12/11 금 09:00~12:00)
         (index.html ?v=89 · APP_VER v89 · hotcho_modes.js·css?v=89)
  */
-const CACHE = 'toeic-bts-v105';
+const CACHE = 'toeic-bts-v106';
 const SHELL = [
   './',
   './index.html',
