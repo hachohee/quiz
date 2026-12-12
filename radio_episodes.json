@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T07:34:40+09:00",
- "updatedLabel": "12/12 07:34",
+ "updated": "2026-12-13T06:08:48+09:00",
+ "updatedLabel": "12/13 06:08",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "Forget Bingo: These Retirees are Playing GTA",
+     "guid": "09034eaa-af72-11f0-8a77-23723b3e5d92",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY1094679374.mp3",
+     "dateISO": "2026-12-12T18:30:00+09:00",
+     "dateLabel": "12/12(토) 18:30",
+     "dateShort": "12/12(토)",
+     "durationSec": 1107,
+     "durationLabel": "18분 27초"
+    },
     {
      "title": "At Least 1 Killed in Shooting at Milwaukee Islamic Center",
      "guid": "60c105e8-b04d-11f0-a7a7-bb75197493a0",
@@ -83,16 +93,6 @@
      "dateShort": "12/10(목)",
      "durationSec": 454,
      "durationLabel": "7분 34초"
-    },
-    {
-     "title": "Trump Turns Up His Fed Pressure Campaign",
-     "guid": "a95bb514-b04d-11f0-b754-2bd800709688",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY5452073106.mp3",
-     "dateISO": "2026-12-10T01:45:00+09:00",
-     "dateLabel": "12/10(목) 01:45",
-     "dateShort": "12/10(목)",
-     "durationSec": 461,
-     "durationLabel": "7분 41초"
     }
    ],
    "ok": true,
@@ -109,6 +109,26 @@
    "desc": "하루 두 번, 세계 뉴스를 깊이 있게 (보통 25~30분)",
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
+    {
+     "title": "The Happy Pod: Birthday wishes to our baby, from the world",
+     "guid": "urn:bbc:podcast:p0psrhnh",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0psrh3n.mp3",
+     "dateISO": "2026-12-12T21:00:00+09:00",
+     "dateLabel": "12/12(토) 21:00",
+     "dateShort": "12/12(토)",
+     "durationSec": 1590,
+     "durationLabel": "26분 30초"
+    },
+    {
+     "title": "Are planned festive ceasefires in Ukraine just a gesture?",
+     "guid": "urn:bbc:podcast:p0psvfxb",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0psxjkv.mp3",
+     "dateISO": "2026-12-12T13:38:00+09:00",
+     "dateLabel": "12/12(토) 13:38",
+     "dateShort": "12/12(토)",
+     "durationSec": 1640,
+     "durationLabel": "27분 20초"
+    },
     {
      "title": "Passport hacker: 'I wanted to expose security risk'",
      "guid": "urn:bbc:podcast:p0psrxh3",
@@ -168,26 +188,6 @@
      "dateShort": "12/9(수)",
      "durationSec": 1710,
      "durationLabel": "28분 30초"
-    },
-    {
-     "title": "Germany gets first far-right state premier since WW2",
-     "guid": "urn:bbc:podcast:p0ps52pp",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0ps4xnt.mp3",
-     "dateISO": "2026-12-09T01:30:00+09:00",
-     "dateLabel": "12/9(수) 01:30",
-     "dateShort": "12/9(수)",
-     "durationSec": 1550,
-     "durationLabel": "25분 50초"
-    },
-    {
-     "title": "NASA publishes 'magical' first images from new telescope",
-     "guid": "urn:bbc:podcast:p0ps164l",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0ps15m2.mp3",
-     "dateISO": "2026-12-08T14:53:00+09:00",
-     "dateLabel": "12/8(화) 14:53",
-     "dateShort": "12/8(화)",
-     "durationSec": 1720,
-     "durationLabel": "28분 40초"
     }
    ],
    "ok": true,
@@ -395,6 +395,16 @@
    "rss": "https://minicast.imbc.com/PodCast/pod.aspx?code=1000674100000100000",
    "episodes": [
     {
+     "title": "12/12(토) [GB TIMES] 美 중국계 이민자 피살 사건 | 아프가니스탄의 여성 차별",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261212.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261212.mp3",
+     "dateISO": "2026-12-12T07:05:00+09:00",
+     "dateLabel": "12/12(토) 07:05",
+     "dateShort": "12/12(토)",
+     "durationSec": 2596,
+     "durationLabel": "43분 16초"
+    },
+    {
      "title": "12/11(금) [언론어때] 한준호, 인사 검증 보도의 새 장을 열다? (구교형 경향TV 기자, 노지민 미디어오늘 기자)",
      "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261211_11.mp3",
      "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261211_11.mp3",
@@ -463,16 +473,6 @@
      "dateShort": "12/10(목)",
      "durationSec": 1351,
      "durationLabel": "22분 31초"
-    },
-    {
-     "title": "12/10(목) 1부 [JB TIMES] 곽상언 ”탄핵 당론, 무기명투표 취지 어긋나” | 靑, 한준호 리스크에도 “리더십 발휘할 수 있는 사람” | 장동혁 \"생도들 北주체사상 공부할 것\" | '학폭 재판 노쇼' 권경애, 유족에 총 1억5500만원 지급해야 | ‘라이언아이즈’ 안경테 전원 틀자 15초 뒤 붉은 알람 | \"3명이 1년간 4천281건 신고\"… 119상습신고 대응 강화 (더 막내작가)",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261210_1.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261210_1.mp3",
-     "dateISO": "2026-12-10T07:05:00+09:00",
-     "dateLabel": "12/10(목) 07:05",
-     "dateShort": "12/10(목)",
-     "durationSec": 1241,
-     "durationLabel": "20분 41초"
     }
    ],
    "ok": true,
