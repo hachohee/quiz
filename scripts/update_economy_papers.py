@@ -333,9 +333,13 @@ def hk_index(date):
     h = hk_get(path)
     out = {}
     for m in re.finditer(
-            r'<a[^>]+href="(/apps/newsinside\.view\?date=\d+&face=(A00[12])[^"]*)"[^>]*>(.*?)</a>',
+            r'<a[^>]+href="(/apps/newsinside\.view\?date=(\d+)&face=(A00[12])[^"]*)"[^>]*>(.*?)</a>',
             h, re.S):
-        href, face, label = m.group(1), m.group(2), m.group(3)
+        href, link_ymd, face, label = m.group(1), m.group(2), m.group(3), m.group(4)
+        # 휴간일(일요일 등)에는 지면 index 가 직전 지면(토요일) 링크를 그대로 돌려줍니다.
+        # 그대로 담으면 토요일 지면이 일요일 지면으로 잘못 표시되므로, 요청한 날짜와 다른 링크는 버립니다.
+        if link_ymd != ymd:
+            continue
         t = one_line(clean(label))
         if not t:
             continue
@@ -376,7 +380,7 @@ def hk_day(date):
         time.sleep(2.0)
         idx, url = hk_index(date)
         if not idx:
-            raise RuntimeError("지면 목록 0건(차단된 것 같음)")
+            raise RuntimeError("지면 목록 0건(휴간일이거나 차단된 것 같음)")
     pages = []
     for face in HK_FACES:
         items = idx.get(face) or []
