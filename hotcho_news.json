@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 06:06",
+ "updated": "2026-12-13 06:08",
  "daily_brief": {
   "date": "2026-12-12",
   "context": [
@@ -14,74 +14,74 @@
    "label": "세계",
    "items": [
     {
-     "title": "이란, 미국의 경제 압박 속 전국 관공서 또 폐쇄",
-     "source": "VOA 한국어 홈페이지",
-     "when": "12/12 05:34",
-     "ts": "2026-12-12T05:34+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KMlk4X3FWcnZvSFBkNm9IN1k4ZzV1YWI0Z3RKYlFPUWFLMm1TYk1Mbk1DSlJvV0g5SC1EeXRpUV9Kd1RSNlgyaWFOV0dWWVVGT3dJVEpBQjNyQ2PSAV5BVV95cUxPRko0ZWNUdzVpMjhqNlA1Tll0VTV3X2U0VS1zczZvaWVPS2lRdXBCRmR5dFAwT3p4azBNZ1oyb1o5OUg4R0VDYXVnRUNTdzJFR2FNVG10X01henhseEJB?oc=5"
-    },
-    {
-     "title": "사우디·후티 간 충돌 심화…빈 살만 왕세자 G20 불참",
+     "title": "\"트럼프, 젤렌스키와 통화서 언성…종전 노력 방해한다\"",
      "source": "연합뉴스TV",
-     "when": "12/12 04:28",
-     "ts": "2026-12-12T04:28+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94M1NtUlRtU0tSb0ExQ3FmYldSM3lSWlJERkdLQXIzOTloNzFIbVhpWElQSnZTQVV2YWY5LWI3Mnc5V0prTFN3ZmRhYlVZZ2dXU3dyaEtIdXlvQTJYaW8yYzR4eTY1cXM?oc=5"
+     "when": "12/13 05:25",
+     "ts": "2026-12-13T05:25+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hWFFGOUp0cmdQV2ttcTJUVzZ5d1dIY1I1V0hxZ0JVdlk0TlVUR3lqamRRTEVxOXNEMTkyRGRMZ01icXFHaDRLWWZaWHMxalJ0TzBUdFczdWRVeUJybHVIQXVxcDBjWFU?oc=5"
     },
     {
-     "title": "러, 푸틴 회견 직후 우크라 대공습‥버스 피격 25명 사망",
-     "source": "MBC 뉴스",
-     "when": "12/12 04:13",
-     "ts": "2026-12-12T04:13+09:00",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44Ukw5d1MwcTlnbThZOTl6Qlk5VlBEOG9BQ1JmeEFOX2FFeDBCSzFzWU8xNEdhTWtnRW9acUdhbkFSdzc0cXo1aC16WWx1aEJqYmlJaE94dHk3ZGpMTkp5MGRtVnZCZEFsZHBKWVRwUFZkdmVXNVHSAXZBVV95cUxNNHAzcHhaakdCN0x0MnR4VFREQkxyZWZYSEV0dG51UmtQLXhPczVEY2VVdGw4MkhMbUl5eFBScGs0dnU4UnBUOElLMWNuTVNKMmNqeGlvWlBOb0FmU2ZuODk0ODE2Q3YyVS1TQ2RWODB4di1XTHZn?oc=5"
-    },
-    {
-     "title": "트럼프 \"푸틴, 연말 연초 두차례 우크라전 휴전에 동의\"(종합)",
-     "source": "연합뉴스",
-     "when": "12/12 02:42",
-     "ts": "2026-12-12T02:42+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BUFBvblVqMll2c3c3U25ha2lDcjFSemFzSDV5NlU2YVF4QzRycHh5Z2lDLVFWQmxOcl9qSDJoUFZTcGh6OS1wYWRVWWlSekowVlh3dVdsNEdLOE3SAWBBVV95cUxOOW5ja0RRdlFFRFZXLW84TFYwWEZMSkwtQjNvT01UbVhLVFVHc1ROeVlCbVl5MVYzZXIxWUJXaDFhMFVTSEFXSVZjWVNDTkM0UXYwaUNlaEpMTGgtYTdobWI?oc=5"
-    },
-    {
-     "title": "캐나다, 북한 단거리 미사일 발사 강력 규탄",
-     "source": "VOA 한국어 홈페이지",
-     "when": "12/12 02:27",
-     "ts": "2026-12-12T02:27+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJbzlmUk1vcWtiZ2NrbXVoY3dHV0dOd1E2S20wWmFPSk9qeDBTUmZlaXVYUjNGVkZacWI5SWtLOHlKU0JRTkZyS1FoSHF0cUdFdFpSMkg0OEN2OTBtWF92TmozLURkZ9IBaEFVX3lxTE1UNElrX1JKMjM1dU85NlYzNlVCNUFwZ091YlVReHVHTGJpTDFRY0J0M2R0Y0pIbC1SaF85MFhNLThZaEoySmg1UzVhYlpEQWpGUU0wVFUyYmZCOXZtcHRXMHFiYUxibmMx?oc=5"
-    },
-    {
-     "title": "'우크라 영웅' 훈장 받은 장성, 키이우 한복판 차량 폭발로 사망(종합2보)",
-     "source": "연합뉴스",
-     "when": "12/12 02:14",
-     "ts": "2026-12-12T02:14+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XT3hwenk3aHpUTklwa1VLWDRiZ3pReW9tamlSb1BnZ25kLTlmNjZyODdmbkhwUngxZXhjM0VzSWRZdzA2ckw2NnNIbTZVUldka3I5a3JNci0teWvSAWBBVV95cUxQTzRUdU1Qblh2anRkVHZnQnpfMVhrLThOaHp3SUJYekQ0cVdBRUx3U0Z2RnpwYXJJUHlrd3lzTUxDbHU5LVBYWGtVek4yY1dISEEwR3c3dmNMVjNCb2xBWGM?oc=5"
-    },
-    {
-     "title": "죽은 아기 원숭이 펀치 곁엔…엄마 대신하던 오랑우탄 인형만 덩그러니",
-     "source": "한겨레",
-     "when": "12/11 22:27",
-     "ts": "2026-12-11T22:27+09:00",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPVTVGLXRnRGJjakQwNkZsR05CRXBtQkJWMlFkYzFoenpJNTJ3LXp2bHNfaTVoRi1ubjlTNk92NHJBX3NYeHozWVZ2eFl5OXUwcm9WUnJVNEZ3TFgwT0hienRDZTNKNUE0QkNJVA?oc=5"
-    },
-    {
-     "title": "전쟁에서 아들 잃은 이스라엘 장군, 전쟁 끝낼 수 있을까...막 내린 네타냐후 시대",
-     "source": "조선일보",
-     "when": "12/11 21:11",
-     "ts": "2026-12-11T21:11+09:00",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMnBqSzl1SmNfVXZjN3o2QkVqU3ZXeDVvRlRVNWpZZ010RXMzZUhocjJGMVE3QnRTX19yMU90YlNrNFUxaGZxS1RZWHBrQ01rd0VGUWY0UnBoX2VfVDRPaFd0WlFYbXlWcWhKZ3FOdGFFZzBpSWpSUkZ0eGNCOFJhSjQ4ZXZ6RWhZZHFBbldseXFSQmVBVzctNm1PRFM5Zw?oc=5"
-    },
-    {
-     "title": "獨 메르츠, 극우 주총리와 첫 만남서 충돌…우크라 지원 이견",
+     "title": "李대통령, 오늘 4박7일 순방길…'한미 안보협상·K방산 세일즈' 주목",
      "source": "뉴스1",
-     "when": "12/11 20:31",
-     "ts": "2026-12-11T20:31+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00TkhlNXQwZFdnMXNCbFZQN3hwdzNOb2R1M3RmSmM3OEZrOUZLRmNlOXlYU2czRGllYmlIRnN5dVZ4cWVrVFBPeGZTRFBFZ1lqWTNV?oc=5"
+     "when": "12/13 05:05",
+     "ts": "2026-12-13T05:05+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fT29DaVV1ZmlDZVpKX1BXaWI0MG1SWUZvOW45WWFoYWN6bHdKVXZrMzVkM1ZFZW1aQzNHTVd6Ymd6TVVpUnNDTExyNUsxc3NyWFlvamtVNjJMaXM?oc=5"
     },
     {
-     "title": "5년 만에 군복 입은 펑리위안…中 퍼스트레이디의 계급은? [이 사람@world]",
-     "source": "세계일보",
-     "when": "12/11 19:00",
-     "ts": "2026-12-11T19:00+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EWDZ6cE1pUm9jak9TNWUtazlTZEdhRVlRakF2aGVqRmJjbkY5LVQzZnJOV1VLNG52VEhXb2xRc1NBT2hRNUQ2VzJLYjd1a0ZVU2FnQlNjdFTSAVRBVV95cUxNZVJoamYxOXgwS2ZCRk9TQTIyckNIU3Ffc2RDUmt1d01SZUNXYW5iMnJoT3dFb3NyZ2g4cFFIbjJtU3RhOW1RN2Zua2JQWC1velZGR0g?oc=5"
+     "title": "트럼프 \"12세라 사람 죽이고 18개월형\" 소년범 처벌 강화 촉구",
+     "source": "연합뉴스",
+     "when": "12/13 04:55",
+     "ts": "2026-12-13T04:55+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hSmFmeDhGeUdPUU9HVUJlQ0d3YmkwOWhDUFBqZmt6dnhfLUFKckE2SFRLc2RYcFhhNkJyVWlhMVFtck14VkxHNFh5b2dDNXJwRHo1MVBYU0pITzTSAWBBVV95cUxQWlhwVVAxQmVyc1Nkc0lEa2hGQ2NZdzBmR0pEVlJoU1VONEtUVzIzWEk4Mk1Wa2l4eC0zQm1rbTVtUTBSMlpuSkIwcXR1VThta2pxQ0NZMzMzZlNWN0lLUEI?oc=5"
+    },
+    {
+     "title": "트럼프, G20 마지막 날 시진핑과 만찬…미중 무역휴전 연장 등 논의",
+     "source": "연합뉴스TV",
+     "when": "12/13 04:14",
+     "ts": "2026-12-13T04:14+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aMEY4SmJ2V20teTAyalV0VE9aMy1xaGh4Q0NiaFNYSUZYaHJOVkVtS0NlenR4c2d0OGlFOExRY0hCcUg3UF9Eb09QYVFjNnU3QVk3c0VBV3RkQUotUklmM0VPX2Z3Ums?oc=5"
+    },
+    {
+     "title": "\"네타냐후, 아이젠코트에 이란 즉시 공격 촉구…인수인계차 만나\"",
+     "source": "뉴스1",
+     "when": "12/13 04:13",
+     "ts": "2026-12-13T04:13+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90MWRVOFZhZnc2bWluZGZTVVVMdUt3Y25CM3NnTFRBTkJUMjdieGJPN2dRWHpOZkRSdkJ2OGJjMW5weTNla0lLam9DN1p3NXo2bjNranV6QVMwU25NakpoY2tB?oc=5"
+    },
+    {
+     "title": "'극우 방화벽 붕괴' 독일서 반극우 집회…\"AfD 금지하라\"",
+     "source": "연합뉴스",
+     "when": "12/13 02:50",
+     "ts": "2026-12-13T02:50+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZVllNTUMzX2ZCOHFZSHlmZTRhNDQ1eTYwbHBCd21Cdmg1QmFLY3g3MjRVUWJBdXNuWjgxWHlTcXJveWJHWEtzRHFoVF9iWURsellqVHRhZnhZQWvSAWBBVV95cUxOUjlmRlFMTXFjVjZkYTRwaGdVRkZyZVZSTHlVblBpcS1xbXhtbTdtMGxKU1JiVkNYTGRDek96TnZ6anh0UjZDazRyZk1Wc0lzMUJqWnhUYmM1Sy1yRUE1R1Q?oc=5"
+    },
+    {
+     "title": "보수가 불평등 외면하면 혁명 온다…밴스의 경고",
+     "source": "마켓인",
+     "when": "12/13 02:07",
+     "ts": "2026-12-13T02:07+09:00",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wdXdYQWZXUU4wcXNlcVB4ME5qYW9nbGpxTFBkUTNiMUg0a3VXY2lQYjc3YkFHaHh5WVMwbE9kYmhOUHZSOGZIMVRMbTVXYWpoNHhQbWhfcldsU1VUUXRxb09Va0pkQ1FqRWZBVjVYU1BXbHc?oc=5"
+    },
+    {
+     "title": "후티 반군, 예멘 아덴 공격…\"선박 나포에 보복\"",
+     "source": "연합뉴스",
+     "when": "12/12 23:40",
+     "ts": "2026-12-12T23:40+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96NThVaG1VWTJRdnBqU3A2azVQV3piMGwzT2g1d2NrM3I3QUE4TDM0alZOTkoyaGJrVi1kNDkxWHBlVEhsZ09PRnZWWE9WUGdja1NqTkd4VXhFVmvSAWBBVV95cUxOVGVKV3dlcWVKZ2hKeEZFVUU0NzhxUHk0NmpDZlJHaEpXYTZNaDh3NHBRRnNQNUtfSTlLNG1OMGpFQ3d1UHEtc1hxS3QzV3hpT3h2V1BMa2tIXzlNTGZ6YzY?oc=5"
+    },
+    {
+     "title": "野 \"한준호 외교성과 中합작사, 美서 안보 위험 지적\"",
+     "source": "연합뉴스TV",
+     "when": "12/12 18:44",
+     "ts": "2026-12-12T18:44+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CRWc4XzJoVUFzaEJ2Q1d1aGVFa0tvTERUU0VNMjFPc3VjaTRlZEpfSFVncTJ5c0FxTlljY1dWZEZTSDN3bWp4N0pkM3FvTE9GZnhUT3ZPQ1ZpTTZnS2dMQjVRTDkyYkU?oc=5"
+    },
+    {
+     "title": "“절대 다투지 않아”…117살 111일, 세계 최고령 할머니 별세",
+     "source": "한겨레",
+     "when": "12/12 18:24",
+     "ts": "2026-12-12T18:24+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVVZVXzdMOTlwaS1pVEdwRWFoNVVmS25MeU83bktWeVhYVkdTTFlkZldadlhVZWh5VnlSRVUza2hHcGhENHM5S0JKNVFPSjlfZkYyTjYtMThHQ3VyU0Q1S0JEZHlMVHByeklLNVIzcDBBUEJ0UDM2XzEwVmgtbXBIcWdR?oc=5"
     }
    ]
   },
@@ -89,74 +89,74 @@
    "label": "전국",
    "items": [
     {
-     "title": "[날씨] 토요일 아침 영하권 추위‥오후부터 구름",
+     "title": "80대 노모 살해한 50대 아들 체포",
      "source": "MBC 뉴스",
-     "when": "12/12 02:16",
-     "ts": "2026-12-12T02:16+09:00",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xblZqTWhPNjVfLV9CazlmTVRmOEtXbFNxcGw5bmIzcmhCWVNUUXF5ejExLUN2RzBpa2NsNnpGRVQ2anBVdDBxSFk5T0tzbzRsQmtrN0J4NGtfZnZwS2Nad25YdE5ZUEdVcmdjSWYwYndCMENMWGMtctIBeEFVX3lxTE5EZmNuWGd3LW9yQTU3YWp5aEk4OERtMFNtMkdwX2gzUjE5LWZCTUYyQTVrelZqNEJjSFBCVFYtSGJxejVFWXFDai01c1gwQkFWSlVLOVFNTFQ5dnRZT2RST0s5SGtUNWNOUS16ZkZQdE41aWJkbmZ0eQ?oc=5"
+     "when": "12/13 00:26",
+     "ts": "2026-12-13T00:26+09:00",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LaUFhamZ3T0k4REFjNmJKdVFuSE1iWUpuczFaMGhRR1BhR3Bhc0RRZnJmc3ZZTk9CVmdTcElUX2hDSXBQUlluRm92ZTc4Z0d1VldzTmkxTmhjN0hVaVVBMVkyNG80M3Z0ZHVfVzBkVVhtYVREOE5wX9IBeEFVX3lxTE5Pd2Q5TUdFcERuZmpjSE9tZmNRbGdHYjM3UUMwdlpJY05ZNHF5QWlkdlFqMlNYTHJmc3lZRHFhNVNtQXFQZk96dlh4ejlEbVltUUpUUmtLZVhqX09Dbm5BcFd6TGNwMHBkS2tzdGphZ1djUnZieDNsUw?oc=5"
     },
     {
-     "title": "李 국정 지지율 35%, 정부 출범 이후 최저치",
-     "source": "동아일보",
-     "when": "12/12 01:40",
-     "ts": "2026-12-12T01:40+09:00",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OSklUV0o0Xzk5Zlc5TUtxQXBMX25EUmttM1laV2RlVDZKVkx5aXhUWGVTTnhnMkpZVVNpRW1UNTBDUjRhSU1kdnVaR1I5RFNYelh1dEVPWFhOalJ2N05rLTdPUTdLUjlaMjFNM0RoM1NxMDdPNmhJ0gFmQVVfeXFMT1huQzY0UWJDdXQ0VmZWdjZuTE9McXNHV1pVWHRYMTNvU09waDNNSGdjUVRGalVvbFZIZDEzcGgtZWxsN0xlcVVhaFBDcXdONU5teTdHdjZuYk9iX1VOY1R3YU1sMGhB?oc=5"
+     "title": "장수군 도로에서 승용차 2대 충돌‥1명 사망·1명 부상",
+     "source": "MBC 뉴스",
+     "when": "12/13 00:19",
+     "ts": "2026-12-13T00:19+09:00",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RV1ZqWVc2X0JnMWRCUjJWbWVzNEpHclJUdWNjS2VFdHMtYXg0RXBGV0tpVURuYWNfVG5vcWU5N2I1aVNEZWZ4VkVqc0EzcG4xeGhrZWwtOHZIamdORkNoWTRtbUM0VExHZW80c1l3eXNqUU0tbWU4Y9IBeEFVX3lxTE15Rm8yRzRySUFUOUR0WWd5U2ZYQm5fb0s1U0J1LUp5bGhHOVVVanlMZmlQQkVVVTNROUlFeGEtLWNIbTZfWXZQV1FPNUh4RFdKUDJScEdPZGMtNHBDaktIYlRWdXYxWFlSN0x2RXhEOXBuUUdvUjA0bw?oc=5"
     },
     {
-     "title": "국힘 “조정식 의장이 의원들 짓밟고 갔다” 국회의장실 “거짓말”",
-     "source": "한겨레",
-     "when": "12/11 22:14",
-     "ts": "2026-12-11T22:14+09:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TWllUa1cwV0VER0QtWjVlc1BjaE1mUEl4RmtYUU5aTjZZdmRURmM2djhWNWliM1FVX09yQjU2cW5JeHRBUUkzM01WUnpyOUE1V2RhQlBvZlhiSklJVmppZnNadmNMWlA1UWVnNHhtYmJ4TENW?oc=5"
+     "title": "직장 동료 차도로 밀어 살해한 50대‥\"기억 안 난다\"",
+     "source": "MBC 뉴스",
+     "when": "12/12 23:37",
+     "ts": "2026-12-12T23:37+09:00",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HUHMyVXd6bkFGZGhqZnJRYXQzb1VEZjJlNnRkZG1NUFFKeFFPajBnSXBBakhlNl9VeTROZWJRXzdaeTNxM0daSWw1VjI3YmxtSGl2UUNBM3lSUmpBRlhrcTBsMWo5ZUstZUtFTzN2OHJhWjMySy0xVtIBeEFVX3lxTE16LWd6VXJ3Rlg3Nm92RnNWcUtFTk9zTk5SbHI3VTR0NW9kRUNkVlFKTjVzZjFnNGE4YkVHTXIzMnRsdkg5SURPZS0tZVNSclFhbW5SQTZxM3NqaVhGcGRTZ1F2QUM3OTU1ay1zMjdER0NycmVfZU9XbQ?oc=5"
     },
     {
-     "title": "미 무역대표부 “한국이 중국산 중간재 원산지 세탁”…표적 관세 정당화 의도",
-     "source": "한겨레",
-     "when": "12/11 22:03",
-     "ts": "2026-12-11T22:03+09:00",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBybzM2UVFIRF9wQ2ZOUGlDSDVPcmtSRXJZWThCc1pkbnZfaldpb0dHUklYZGVLWVNkMF9OUnpiTTB4TFhsY0lHNHk1Q2ZvaXlEdGFsSFFtdXBKV1l0SXZIRkg2UkVMbXpPU2RQMk1Tdw?oc=5"
+     "title": "파타야 콘도서 2주 지난 한국인 여성 시신…20대 한국인 남성 체포",
+     "source": "연합뉴스TV",
+     "when": "12/12 23:08",
+     "ts": "2026-12-12T23:08+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hbmNDczhmQmZoaVRkOGVVZUNwc3I4R3Q5Y0o0aVhVRkVuLTJfUml4S2VzQnhUcTg1VE42bVFjclhEeEE0dXFlWTI4R2lfZG8yVC11NnY4Q1lQeHgtT0psQUhReHZHQnc?oc=5"
     },
     {
-     "title": "국립암센터, 아시아 6개국 암생존자 국제심포지엄 개최",
-     "source": "MEDI:GATE NEWS",
-     "when": "12/11 21:59",
-     "ts": "2026-12-11T21:59+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JU3RVU1NpQ1lKZnBjUXBGUlNYVGxsMGktYV9ueWJmeElCN2h1bi1OTWI5dkhfN2hhSExWNEJQcGhsYXFhMmxIZk5qTWs4XzlCM19icUVIaw?oc=5"
+     "title": "\"기부하겠다\"‥졸업 고등학교 둔기 들고 찾아간 20대 체포",
+     "source": "MBC 뉴스",
+     "when": "12/12 22:26",
+     "ts": "2026-12-12T22:26+09:00",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlVTZIV0h1VHdkNzFNZS1WcnhIM0hKVzlzRjVaeVVaME14WF9mbzNoZkEwNnlqbzFEWmswYnl5eVVvMEZIemxoR2huaFBTaFIza3hVRFZlOWZ1eXZqVFVWejkwWTcxMnJOVndxY0M3dEgtRzN2R1p3UdIBeEFVX3lxTE44aXpzaEJlTU9qMkp3NGxoOGFDT1NucGhSOFVYbGl1eDNXOW9OTVliZTRibUNzUGJkVEMyLXpZNldkTzBXZ2VuYUI3Q0NEQjlDOGtqZnIxYy11SmxmQzNIZjJSTFAtVVVsVjRCRDVxcjdCLXRUVjJ3bQ?oc=5"
     },
     {
-     "title": "첫 8조 원 넘긴 제주도 예산…진통 끝에 ‘확정’",
+     "title": "로또 1등 '14.6억'씩 20명…판매점 한 곳서만 수동 1등 5건",
+     "source": "뉴스1",
+     "when": "12/12 21:13",
+     "ts": "2026-12-12T21:13+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03N1lzSGZneVhRMUowNmtHMmZwWVZxV2ViSW1oU09hX01IcnJBN251aEVRYVVzanJhazhIdGNKME5oRzEycGtfTThYaVo1RlFuLUhtY1ZJdjlnZjduVzVBYkhR?oc=5"
+    },
+    {
+     "title": "도심엔 크리스마스트리…벌써 연말 성탄절 분위기",
      "source": "KBS 뉴스",
-     "when": "12/11 21:47",
-     "ts": "2026-12-11T21:47+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1idHBSYUlHcnRHdTB6a1M0MXVTS05DbThhbXNfWUtaUzJodDFvVmFCaGZPWkRtOUtPaTA1NHR1cWpHQ1pIUFpJdHMxbEFxSWhCMEFLdGwzSDBkM3lSQ3dXNUJxdktWUQ?oc=5"
+     "when": "12/12 21:07",
+     "ts": "2026-12-12T21:07+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JRVRjZG9QZzZjM0N5TkFIelFNQXlfeUJpcGNCOWpxcmtvcWQ4TFBtZ3NLTlo4NTFZcE1tUzR0Q0FneXgtdjRLT0ROYU5vdmlMVWhqZ0ZYVEJiRk1Nd3BTeGFoT0NWZw?oc=5"
     },
     {
-     "title": "심평원-제주도, 지역 필수의료 강화 업무협약 체결",
-     "source": "MEDI:GATE NEWS",
-     "when": "12/11 21:47",
-     "ts": "2026-12-11T21:47+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZU01YRGFwZjJ4Q1lZbW02VnVLaTJyeWh4ZVBhMWctODBKLW5oTHZNZDViZlhRNU5fcTNVMVdyYXJKSzY4eWc3MmwwNXNIQXJNbzFvY2VJQQ?oc=5"
+     "title": "1254회 로또 1등 '24, 33, 36, 39, 41, 43'",
+     "source": "연합뉴스",
+     "when": "12/12 20:44",
+     "ts": "2026-12-12T20:44+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3NDBPUFJIbVk5Y3dONHJ1VVFZNWdfaTVwR2RPNTIyVmpfaVZ1MHY4bWlMWVE3VFZ3dnZibEhLaVJpMms4YkU2b1ZUVEpMZ3ROUUlDT0VkSTJlbHPSAWBBVV95cUxPWmQ3Wl9RRmVJQWUyb3V2aWV0SnBfaWNzcWZWR2JzWVhpTUhNNlNnLUFxTGV5dFVsaGZnU3JTWVptQnhJemg4VVJvXzRDSTM4S0tlTzZzb1lfN3dHakkzcVU?oc=5"
     },
     {
-     "title": "청주공항 500만 명 시대…개항 29년 만의 신기록",
-     "source": "KBS 뉴스",
-     "when": "12/11 21:38",
-     "ts": "2026-12-11T21:38+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lRnA3RzZNM0huZ1MySzBIb1F6bTUzenNZcEhNY3RBT0dmOThRUUZMTkRBUEdGZTNUdVQ3ejhJRVFKLTliU3NGQlJRMU85SjRkYnFOMWs5VUFTdWhJVDJNNFI4RzQ0QQ?oc=5"
+     "title": "[날씨] 일요일 전국 흐리고 곳곳 비·눈…강원산지엔 30㎝ 폭설",
+     "source": "연합뉴스",
+     "when": "12/12 20:00",
+     "ts": "2026-12-12T20:00+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51MTEtNmUxeVh3eTFVRmY4eVBJTXBmb19KR3RVRWk1aXhncWxGT192cGFPdkJnRjYtUGFPUS1VM0FmSjVENDJGT3U4S3pkYWVLWFN3cklPVE5ybjTSAWBBVV95cUxQYzREWVVKam1fNWtCXzhpVVY4UGNzSHRxektnNlBQVjB4anI3Ymlkc0I0bVpJWVFPcU1EcmdMeHVzVER5R2M3aUgtM0pXRFVsbE8tZ2p5bjcxTW94WkxjWHg?oc=5"
     },
     {
-     "title": "2km 도주한 음주 운전자…차량 버리고 뛰다 붙잡혀",
-     "source": "KBS 뉴스",
-     "when": "12/11 21:34",
-     "ts": "2026-12-11T21:34+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vd3k5RTBULUhIcnZrcEFDYjNpamdzU21CVFdocWRVTlVjTzBQb3VIR1FqMFdLbVp0bDU4cHFWRHhuTGMwQ0VOamtDSHNIejgtaTctV19Ka3BpYnphUi1kYTlIRS1fdw?oc=5"
-    },
-    {
-     "title": "이용수 할머니 ‘99세 생일잔치’... “청년들은 日과 친하게 지내야”",
-     "source": "조선일보",
-     "when": "12/11 21:34",
-     "ts": "2026-12-11T21:34+09:00",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZktYaTJjOXMwaW1IVm96T202WXhEWlNha2ZNU2llSE01X2E5YmpISEp3bDBjT3hDcDg4RllWZlRnRDRvMC05cnNhWExXUldPRnFXSm9taVE3YmNsLVB3MnNfOG5yMEVvajhlc2hhdXhuWm5mNm53MGhadkJoQUZnYno1RTNfaW9JeTJPbzVGTi0?oc=5"
+     "title": "민주당, 대학가 조희대 탄핵 반대 시국선언에 “취지 부합 안 해···정당한 견제 장치”",
+     "source": "경향신문",
+     "when": "12/12 19:43",
+     "ts": "2026-12-12T19:43+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12SFEyN1dkbDJBTlBYVkhjTzRBd200aDdjZFdyUGpvc1NBanMxTTAxWWQ3QjQ3Y3FOQnUwUnVzY1hpMU5lNzl3azV5LWttbXNVMGJGY1d3LUFPUQ?oc=5"
     }
    ]
   },
@@ -164,74 +164,74 @@
    "label": "강원",
    "items": [
     {
-     "title": "강원대 강릉캠퍼스 학생 2명, 글로벌녹색성장기구 인턴십 최종 선발",
-     "source": "스포트라이트유",
-     "when": "12/12 05:04",
-     "ts": "2026-12-12T05:04+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOUFRhLUp5U0RXRFBXQ3d4RHpCZ3F1MFV4YnFkcnJyR0ZHYzNJU2hJV1c3WFFpVkZGMHl5b3lURTRCOGpiV2tfcmp5V2RIN0hQSlh0Z1daUXhJNVhmeWNaX0dRY0VPb05PZ1N5SHRTRUNHcXhyNnltLUExaktsRTl2ci1kaVEyWHFleG9vQmNhU0RPbkFoQ3l2Rm16c0c0YXhIVXFWdUw4cmNyeG1uOGNJZHVmUnVkVkFBRUJZYXpwVmZaWXk5Q2xxNXJDZzJzMVppbGxlS213SGhJdmVfcjF0aTJ6ZzZMTHdMbkZvSkZ1ZDhfcnh0b0xDY1ZXZUZkMWp0czlTMG1TeHZQWmFKMVQ4YzJZLVcxZ2tmQ1MxeEpsckk3ZWJ4OXNxMjNJalVlOVV0N1hkUDlqMXdlY3A5Z0RQbXQxaUR2RkhEcEE?oc=5"
+     "title": "원주 영동고속도로 강릉방향서 차량 8중 추돌…75세 운전자 경상",
+     "source": "국제뉴스",
+     "when": "12/13 02:09",
+     "ts": "2026-12-13T02:09+09:00",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85TG12cS1NaVAyd1lkOVVvQUJfamdRcXVIMGFWMFJMYlNTWVExbDktb1JWN2NrRFJ1b1hyRHpCTGNGUEI4Ymk3YjlTa1ZBVklxQ2tRcnpURTRHaUpyd2d2NEwyTWFJTUs2VkNhV0p3?oc=5"
     },
     {
-     "title": "강릉 국회의원 보궐선거, 여야 공천 경쟁 본격화…10여 명 출마 채비",
-     "source": "강원신문",
-     "when": "12/11 23:52",
-     "ts": "2026-12-11T23:52+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UVzRlWHdNeXVWaEZ2MkJYREVWemQtSEVhTkFfVTRGRVNFdzVTYWVZWjZ1QmJPcmdfT2R5MXVkV0JkVDRXV2VTaElIVC0wODNBT3NmclZoX2lYZVd3bDZpMk1uWGl2ZXRF?oc=5"
+     "title": "[날씨] 강원도, 높은산지 30cm 이상 폭설· · ·당분간 눈 꽃 나라",
+     "source": "국제뉴스",
+     "when": "12/13 01:32",
+     "ts": "2026-12-13T01:32+09:00",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93WW5RdVI5ZWRiYzZjSnJYQnVaWHVZZDdhTW1rV2VOUnFrSzNMdTRXV0RVRTNCOHl0YWhfclU5eXYxbHNNV0VuX2lZVzN1VWpFQ052Zjc0XzRQYUpISVFxQmFyUWc0bDR2TWRibmFR?oc=5"
     },
     {
-     "title": "원주전통문화교육원, 심경을 배우다",
-     "source": "유교신문",
-     "when": "12/11 23:12",
-     "ts": "2026-12-11T23:12+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50VmJCSFVsMl9EVmxKWkVUWkdJLUFWLTJmMUU0VUdSYWlKenJZTmxlMFZEMUU1LVlXdUxqTUZjZW9jQmdFX1Fqa21sWDdTdmVfcW1WSTNFTGNnZ3ZodmNEcw?oc=5"
+     "title": "강원특별자치도, 1월 정기인사 232명 승진…역대 최대",
+     "source": "국제뉴스",
+     "when": "12/12 22:45",
+     "ts": "2026-12-12T22:45+09:00",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uMmRlN1dFT2dKOUdBOTVLeDhxLTZWMHZYUWtjYXFIWUxHTmotQ2xQaEhmM3EyNi1aRklYRkRKa1g3N1hDNS1ycjF5ZFZpVHgyNnNOV255cXdGN2tZbGMxQTEzWm9DYmRtSnZpRmpB?oc=5"
     },
     {
-     "title": "원주의대, 페루서 한-중남미 삼각협력 콘퍼런스 개최",
-     "source": "메드월드뉴스",
-     "when": "12/11 23:05",
-     "ts": "2026-12-11T23:05+09:00",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MRHRUbDdEQVVSaDlVdmJSeXlGWEJteFd6SkhWQmcyNWNnUmpmQVQ5aEtHTUs3eDdpbGVOSzd2clMtVlg0cU84S3J3dkpwV1BKSmpZcFdLTzRuUGhHX191RTY3R095TjFOVkZndQ?oc=5"
+     "title": "강원특별자치도, 지역완결형 응급의료체계 논의…포럼에 80여 명 참석",
+     "source": "국제뉴스",
+     "when": "12/12 22:44",
+     "ts": "2026-12-12T22:44+09:00",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BYzRfa05xcmtlX2dOc1RZTkoxUnIzUUVjYThWTldfb3lwdlM3bklOa2F1MmUtWVExN2hRSHI0SGt0bkFZQjB6Q0dmaEljWks0R1JUQlFfSHJtZi1nUDFNUHhyOHRlNnRrak9RQVJR?oc=5"
     },
     {
-     "title": "강릉 소나무재선충병 확산 비상… 군부대까지 예찰망 확대",
-     "source": "강원신문",
-     "when": "12/11 22:50",
-     "ts": "2026-12-11T22:50+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmNkVNQlRUakhPLXk5aTBkTDFDdjh4SlRQOG5KemNyRjNvUlNfZ3N2TVRDS19rWEZrQkYwVDI5aURPOUhUMGZQZlBUWTh2QXRETWg1MWxISmtVTEVZdHc2UGk1bjJrbWhF?oc=5"
+     "title": "강릉국유림관리소, 소나무재선충병 확산방지 총력 대응",
+     "source": "강원타임즈",
+     "when": "12/12 22:06",
+     "ts": "2026-12-12T22:06+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuVThKTXFPOXdVUThPTzVVb0QybGY2SFZKZ2dVWGVUb0txRFNaOERJWjZvS2Z1QXFZUEZjaXBfNVE1NjZqNFdYSHVKNUxYUWpTeUYtSVV5MVFHUTVl?oc=5"
     },
     {
-     "title": "강원특별자치도의회, 결핵협회·적십자사에 성금 전달",
-     "source": "글로벌뉴스통신GNA",
-     "when": "12/11 22:50",
-     "ts": "2026-12-11T22:50+09:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qWjhLSzJuZGp6Y3g3Z1Z1QkViVmc5MlVCQUVqZDdrSnBPSmlKLVFtSTh6bWJ3U285TUFOaFVla0hjcnphT1ZHWlVwamg4bl91MGxxZ2JfcUVoYXVGOUxjY1lrOHBCSDBkLXdGRGE5WWwzRGV6?oc=5"
+     "title": "[강릉 4·7 보선] 최돈익 14일·고광록 15일 출마 선언…오세인·배선식도 출격 예고",
+     "source": "강릉뉴스",
+     "when": "12/12 21:34",
+     "ts": "2026-12-12T21:34+09:00",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12WDdOSlNEWGFIcFMxT1cwWlY1b1RzUTAxZmg1eXQ0WFhFNGx0M01JNDlKR3p2aWZkdjRTcEJ1djk3VUt1VUtYckF2MUpkdUNLX0FEcXpxZ1M1MEFtbEpjTHpMdjNpcWNIVW92cHdJYw?oc=5"
     },
     {
-     "title": "지역의 변화를 만드는 시민들, 원주에서 연결과 연대의 장 열린다",
-     "source": "강원신문",
-     "when": "12/11 22:36",
-     "ts": "2026-12-11T22:36+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCVnJmQmFXQmR2SnpKZGxPT2xwSnFwX1BqSEVnaXktWGhZUTJKOHFKOXdzOXZmcUVRbEo4a1p5NDN5Z2JPalhvUEtmaTVhekkzem1QbzRBV0tsdG9RRnVLcHZ3bnlDWkJl?oc=5"
+     "title": "‘천년 한지’ 유네스코 등재 축하…‘한지의 날, 원주에서 세계로’",
+     "source": "쿠키뉴스",
+     "when": "12/12 21:03",
+     "ts": "2026-12-12T21:03+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BQUxBazlHd05ycDIzTldPUDlnRzZrTTB4RWxFcjdqeVlWN3NrNlVEZEtocWNCNEc3Q0ktWjlNcjNQX1BIeENXREZVSjlzRlRiTlVSaU12Mng4RFoybW9RdzhVQQ?oc=5"
     },
     {
-     "title": "춘천서 배운 영상 제작 기술, 취업으로…첫해 106명 수료",
-     "source": "글로벌뉴스통신GNA",
-     "when": "12/11 22:36",
-     "ts": "2026-12-11T22:36+09:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMZ1hnYTF4YU03N2cxQU81R050eFpOS2xBZkVMWmEtdjVzaXZWM1FxTndiZ0V2c3FqNmZOTkpibUhOVHZtQWlya3A2Vy0tTUZZcmxPdXJFd0pZWm5kMGVUQ0JHaUh3TnczZ1hmR19RcUEtUmNS?oc=5"
+     "title": "‘율문천을 정원으로’ 춘천 신북읍 주민자치회 혁신상 수상",
+     "source": "뉴스파이어",
+     "when": "12/12 20:20",
+     "ts": "2026-12-12T20:20+09:00",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nNzAwTUZJZDlyRHBrNWVSNUI5ZFZYVUJveUoxSkt1M0xJOTdVVmk1eTZ4dlBOM1ZrbzRCb2ZWRVgxOWlCSEVZTHJXV0xVRVpieFMwYVh2THZJcmlZOGNQUTVOR1Axclkyc2FqSl9YTQ?oc=5"
     },
     {
-     "title": "강릉 대학로 상권 ‘찬바람’…문화공간으로 활력 모색",
-     "source": "KBS 뉴스",
-     "when": "12/11 21:49",
-     "ts": "2026-12-11T21:49+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LeHpWQ0hXR05PQS1iQ2cyTXkzb0Q3Wk9uamVuaEdCZU02T3VJRnFvSWZfbl9EekUyU0N5TnlqZFhtejRGdGI0SThyd2czZjI0MEdHYnV2YU13MWkxZm90UUs4enVfQQ?oc=5"
+     "title": "강릉해경, 강릉파출소 증축 “근무환경 개선·해양 안전관리 강화”",
+     "source": "강원도민일보",
+     "when": "12/12 20:17",
+     "ts": "2026-12-12T20:17+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSOXVVam9uWlZEZHMzYTdCV2FoVmRkTjJlSjVjME56SUtMTUhkRjY4dlAwUTBpOUlzWVllNjlKbkJlSjdOSVZCak9UYjFXUllxUzNLYmRJdC1tQzJ0ZXhjQ1lYUjRSSnM?oc=5"
     },
     {
-     "title": "가방·식료품으로 청소년 겨울나기 지원…보훈공단, 원주 ‘숨길’에 전달",
-     "source": "뉴스탭",
-     "when": "12/11 21:44",
-     "ts": "2026-12-11T21:44+09:00",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02cnFWUVRFV0k2TklVMWhFaFhsM280RURwVHdKUkZySi1HVWJIYzBHQmxQNXhOYWxiZHdZWVI1dU9Ib3JpdHo3UUxyaHVqVXdlY29aU0J1dkJzNGtHbWdtd0d0UGgxVTB5NS1mNQ?oc=5"
+     "title": "‘6명 두 자릿수 득점’ 원주DB, 2위 삼성 잡고 공동 4위 도약",
+     "source": "강원일보",
+     "when": "12/12 20:02",
+     "ts": "2026-12-12T20:02+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91ZmhjRlRmbkJiM01fUDdyd3lOdmloYlZpZGZTVC1RRzhYTGZqNEZjTTZBdU9LcWJRSXUzWWk3ZjZKdWJ0LVJ3azNRSFhiWVpJMnB6UjdCangyOHM?oc=5"
     }
    ]
   }
