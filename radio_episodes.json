@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T06:08:48+09:00",
- "updatedLabel": "12/13 06:08",
+ "updated": "2026-12-14T06:10:17+09:00",
+ "updatedLabel": "12/14 06:10",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "Why Are So Many Public Schools Closing?",
+     "guid": "2b33f150-af7c-11f0-9be7-b7085618d903",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY1560863125.mp3",
+     "dateISO": "2026-12-13T18:30:00+09:00",
+     "dateLabel": "12/13(일) 18:30",
+     "dateShort": "12/13(일)",
+     "durationSec": 1603,
+     "durationLabel": "26분 43초"
+    },
     {
      "title": "Forget Bingo: These Retirees are Playing GTA",
      "guid": "09034eaa-af72-11f0-8a77-23723b3e5d92",
@@ -83,16 +93,6 @@
      "dateShort": "12/10(목)",
      "durationSec": 558,
      "durationLabel": "9분 18초"
-    },
-    {
-     "title": "Fed’s 2027 Forecast Rattles Wall Street",
-     "guid": "2c4a799c-af7c-11f0-9be7-9335ba6920cb",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY1055537901.mp3",
-     "dateISO": "2026-12-10T07:04:00+09:00",
-     "dateLabel": "12/10(목) 07:04",
-     "dateShort": "12/10(목)",
-     "durationSec": 454,
-     "durationLabel": "7분 34초"
     }
    ],
    "ok": true,
@@ -109,6 +109,26 @@
    "desc": "하루 두 번, 세계 뉴스를 깊이 있게 (보통 25~30분)",
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
+    {
+     "title": "The Global Story: The fake transcript that could upend the Ukraine peace talks",
+     "guid": "urn:bbc:podcast:p0psq520",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0psq4hx.mp3",
+     "dateISO": "2026-12-14T05:00:00+09:00",
+     "dateLabel": "12/14(월) 05:00",
+     "dateShort": "12/14(월)",
+     "durationSec": 1663,
+     "durationLabel": "27분 43초"
+    },
+    {
+     "title": "Serbia in mourning after deadly explosion at weapons factory",
+     "guid": "urn:bbc:podcast:p0pszkg4",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pszjm0.mp3",
+     "dateISO": "2026-12-13T13:38:00+09:00",
+     "dateLabel": "12/13(일) 13:38",
+     "dateShort": "12/13(일)",
+     "durationSec": 1606,
+     "durationLabel": "26분 46초"
+    },
     {
      "title": "The Happy Pod: Birthday wishes to our baby, from the world",
      "guid": "urn:bbc:podcast:p0psrhnh",
@@ -168,26 +188,6 @@
      "dateShort": "12/10(목)",
      "durationSec": 1706,
      "durationLabel": "28분 26초"
-    },
-    {
-     "title": "An impromptu public holiday takes place in Iran",
-     "guid": "urn:bbc:podcast:p0psbqfn",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0psbnyg.mp3",
-     "dateISO": "2026-12-10T01:08:00+09:00",
-     "dateLabel": "12/10(목) 01:08",
-     "dateShort": "12/10(목)",
-     "durationSec": 1627,
-     "durationLabel": "27분 07초"
-    },
-    {
-     "title": "Chinese executive accused of smuggling Nvidia chips to China",
-     "guid": "urn:bbc:podcast:p0ps76x2",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0ps76k5.mp3",
-     "dateISO": "2026-12-09T14:34:00+09:00",
-     "dateLabel": "12/9(수) 14:34",
-     "dateShort": "12/9(수)",
-     "durationSec": 1710,
-     "durationLabel": "28분 30초"
     }
    ],
    "ok": true,
@@ -395,6 +395,16 @@
    "rss": "https://minicast.imbc.com/PodCast/pod.aspx?code=1000674100000100000",
    "episodes": [
     {
+     "title": "12/13(일) 인문학으로 읽는 세계 인.문.계. | 역사 속 선동가들 - 가브리엘레 단눈치오",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261213.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261213.mp3",
+     "dateISO": "2026-12-13T07:05:00+09:00",
+     "dateLabel": "12/13(일) 07:05",
+     "dateShort": "12/13(일)",
+     "durationSec": 2586,
+     "durationLabel": "43분 06초"
+    },
+    {
      "title": "12/12(토) [GB TIMES] 美 중국계 이민자 피살 사건 | 아프가니스탄의 여성 차별",
      "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261212.mp3",
      "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261212.mp3",
@@ -463,16 +473,6 @@
      "dateShort": "12/10(목)",
      "durationSec": 1434,
      "durationLabel": "23분 54초"
-    },
-    {
-     "title": "12/10(목) 2부 [블루캠프] 한준호 청문회 시작, 논란 돌파 가능할까? (윤건영 더불어민주당 의원) | [6분집중] AI로 번역하고 책엔 가짜 이름을? (유승민 작가)",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_2/LOOK_20261210_2.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_2/LOOK_20261210_2.mp3",
-     "dateISO": "2026-12-10T07:30:00+09:00",
-     "dateLabel": "12/10(목) 07:30",
-     "dateShort": "12/10(목)",
-     "durationSec": 1351,
-     "durationLabel": "22분 31초"
     }
    ],
    "ok": true,
