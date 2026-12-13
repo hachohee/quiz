@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T06:10:17+09:00",
- "updatedLabel": "12/14 06:10",
+ "updated": "2026-12-14T07:35:17+09:00",
+ "updatedLabel": "12/14 07:35",
  "perProgram": 8,
  "programs": [
   {
@@ -300,6 +300,16 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/I0000-2014-goodmorningpops",
    "episodes": [
     {
+     "title": "12/14(월) Come and Get Your Love - The Star-Lord's",
+     "guid": "gid://kbs-podcast/6b1f16bab8062ecd5b7dd81e",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b1f16bab8062ecd5b7dd81e.mp3",
+     "dateISO": "2026-12-14T07:05:30+09:00",
+     "dateLabel": "12/14(월) 07:05",
+     "dateShort": "12/14(월)",
+     "durationSec": 606,
+     "durationLabel": "10분 06초"
+    },
+    {
      "title": "12/11(금) Here If You Want (Pale Blue) - MOSSS",
      "guid": "gid://kbs-podcast/6b1b2190b8062ecd5b7daac7",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b1b2190b8062ecd5b7daac7.mp3",
@@ -368,16 +378,6 @@
      "dateShort": "12/3(목)",
      "durationSec": 665,
      "durationLabel": "11분 05초"
-    },
-    {
-     "title": "12/2(수) This and That - WIM",
-     "guid": "gid://kbs-podcast/6b0f435dfaec22a014536cef",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b0f435dfaec22a014536cef.mp3",
-     "dateISO": "2026-12-02T06:59:30+09:00",
-     "dateLabel": "12/2(수) 06:59",
-     "dateShort": "12/2(수)",
-     "durationSec": 625,
-     "durationLabel": "10분 25초"
     }
    ],
    "ok": true,
