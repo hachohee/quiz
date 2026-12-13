@@ -316,6 +316,10 @@
           2027.1.1 생산적금융 ISA 신설(국내주식·국내주식형펀드 등 국내자산만, 이자·배당 전액 비과세(금융소득종합과세 대상자 제외), 연 2,000만·총 2억, 3년 의무)을 덧붙임
         · 4단계 경제 퀴즈에 '생산적금융 ISA' 1문항 추가 + 오답 설명에서 3강으로 바로 연결
         (index.html ?v=108 · APP_VER v108 · hotcho_modes.js·css?v=108)
+   v110: 🏠 2026-12-14 새벽 3시 가족 일정(hotcho_family.json) 동기화 — 12/23 🎂 친정엄마 생신(하루 종일),
+        12/28 남편휴가 08:00~09:00 추가 · 범위 12/14~12/28 · 찬우 공부방 Day 24(헌종과 철종·주시경과 한글·동지와 팥죽·Step 5 음식과 맛).
+        일요일 휴간이라 신문 지면(economy_papers.json)은 그대로 두고 06:00 지면 갱신에 맡김.
+        (index.html ?v=110 · APP_VER v110 · hotcho_modes.js·css?v=110)
    v107: 🏠 2026-12-13 새벽 3시 가족 일정(hotcho_family.json) 동기화 — 12/15 조리원 동기 모임 19:00~21:00 반영,
         범위 12/13~12/27 · 찬우 공부방 Day 23. 일요일 휴간이라 신문 지면(economy_papers.json)은 그대로.
         (index.html ?v=107 · APP_VER v107 · hotcho_modes.js·css?v=107)
@@ -413,7 +417,7 @@
         · hotcho_family.json 최신 캘린더 반영 (🧹 집 청소 12/10 → 12/11 금 09:00~12:00)
         (index.html ?v=89 · APP_VER v89 · hotcho_modes.js·css?v=89)
  */
-const CACHE = 'toeic-bts-v109';
+const CACHE = 'toeic-bts-v110';
 const SHELL = [
   './',
   './index.html',
