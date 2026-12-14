@@ -304,6 +304,13 @@
         · 금액은 새 코드가 아니라 finance_charts.enc.json 암호문 안(payload.ins)에만 있음 — 같은 4자리로 열림
         · 예전에 저장된 그래프 숫자(localStorage, v1)는 보험 항목이 없어 자동으로 버리고 다시 풀게 함
         (index.html ?v=88 · APP_VER v88 · hotcho_modes.js·css?v=88)
+   v112: 🏠 2026-12-15 새벽 3시(크레딧 소진으로 08:46 대체 실행) 가족 일정(hotcho_family.json) 동기화.
+        · 12/21(월) 15:00~15:30 ⚖️ 경매 매각결정기일 · 2026타경69 (춘천지법 2계 · 경매법정 102호) 추가
+        · 12/28(월) 08:00~09:00 남편휴가 복원 — 12/14 06:11 자동 갱신이 창 밖으로 밀어냈던 건
+        · 범위 12/15~12/29 · 찬우 공부방 Day 25(흥선대원군과 개혁·삼국유사를 쓴 일연·신용창조와 물가·Step 24 산책과 공원)
+        · 마감일 정리 규칙대로 12/12 컴포즈 1+1 종료는 D+3로 회색 유지(내일 D+4에 자동 정리), 삭제 없음
+        · 신문 지면(economy_papers.json 12/15 06:18 갱신분) 최신 확인 — 변경 없음
+        (index.html ?v=112 · APP_VER v112 · hotcho_modes.js·css?v=112)
    v111: 📚 Day 34 (2026-12-14 월) 새 단어 15개 + Part 5 2문제 + 상식 '래칫 효과' 반영.
         · bolster relinquish solicit retract contemplate / loophole caveat precedent backlash magnitude /
           adamant plausible stagnant / explicitly thereby
@@ -422,7 +429,7 @@
         · hotcho_family.json 최신 캘린더 반영 (🧹 집 청소 12/10 → 12/11 금 09:00~12:00)
         (index.html ?v=89 · APP_VER v89 · hotcho_modes.js·css?v=89)
  */
-const CACHE = 'toeic-bts-v111';
+const CACHE = 'toeic-bts-v112';
 const SHELL = [
   './',
   './index.html',
