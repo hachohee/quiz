@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T06:10:28+09:00",
+ "updated_at": "2026-12-15T06:08:36+09:00",
  "source": "YouTube channel RSS (official channels)",
  "per_program": 8,
  "failed": [],
@@ -163,15 +163,224 @@
  ],
  "episodes": [
   {
-   "v": "q3NmOcKQyK0",
+   "v": "Lc126sftPgg",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "톈산'을 따라 이어지는 광활한 자연 속, '키르기스스탄'?!ㅣ톈산로드, 천 개의 삶ㅣ세계테마기행ㅣTV로 보는 #골라듄다큐",
+   "date": "2026-12-15",
+   "dt": "2026-12-15T02:00:14+09:00",
+   "thumb": "https://i1.ytimg.com/vi/Lc126sftPgg/hqdefault.jpg"
+  },
+  {
+   "v": "yUK0nROqw5k",
    "pid": "kbs-docu",
    "b": "kbs",
    "cat": "edu",
    "program": "KBS 다큐",
-   "title": "\"너 여기서 죽을래\" 성공 확률 10%도 안 되는 야간운행, 방향감각 잃고 12km 떠내려간 위기 | KBS 수요기획 20120613 방송",
-   "date": "2026-12-13",
-   "dt": "2026-12-13T23:00:01+09:00",
-   "thumb": "https://i2.ytimg.com/vi/q3NmOcKQyK0/hqdefault.jpg"
+   "title": "영하 40도 추위 속 텐트 잠복, 굶주림에 지친 아무르표범이 다가온 밤 | KBS 파노라마 20130607 방송",
+   "date": "2026-12-14",
+   "dt": "2026-12-14T23:00:18+09:00",
+   "thumb": "https://i2.ytimg.com/vi/yUK0nROqw5k/hqdefault.jpg"
+  },
+  {
+   "v": "UEzNV6Z6muY",
+   "pid": "kbs-docu",
+   "b": "kbs",
+   "cat": "edu",
+   "program": "KBS 다큐",
+   "title": "\"지지않기 위해 최선을 다했구나.. 그것만이라도 알아주길..\" 육사 입교 25일 만에 참전한 노병 만났더니.. | KBS 시사기획 창 20240625 방송",
+   "date": "2026-12-14",
+   "dt": "2026-12-14T22:00:12+09:00",
+   "thumb": "https://i2.ytimg.com/vi/UEzNV6Z6muY/hqdefault.jpg"
+  },
+  {
+   "v": "Z5LWbnp3FDs",
+   "pid": "kbs-docu",
+   "b": "kbs",
+   "cat": "edu",
+   "program": "KBS 다큐",
+   "title": "서민형이라는 말이 무색한 가격, 5억 원 넘어버린 다세대 한옥의 현실 | KBS 취재파일 4321 20120722 방송",
+   "date": "2026-12-14",
+   "dt": "2026-12-14T21:15:25+09:00",
+   "thumb": "https://i3.ytimg.com/vi/Z5LWbnp3FDs/hqdefault.jpg"
+  },
+  {
+   "v": "qjAKiEcFdf4",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "고향에 돌아왔더니 나만 남았다. 100년 된 집에서 홀로 살아가는 자급자족 무인도 생활. 매일 잘 먹고 잘 자면 그걸로 충분하다! 자연인이 사는 법｜한국기행｜#골라듄다큐",
+   "date": "2026-12-14",
+   "dt": "2026-12-14T20:30:03+09:00",
+   "thumb": "https://i2.ytimg.com/vi/qjAKiEcFdf4/hqdefault.jpg"
+  },
+  {
+   "v": "owsLqEI59-s",
+   "pid": "kbs-docu",
+   "b": "kbs",
+   "cat": "edu",
+   "program": "KBS 다큐",
+   "title": "방 15개 중 7개가 빈집, 1억 9천만 원 대출 이자까지 떠안은 노후 투자자의 속앓이 | KBS 취재파일 4321 20120624 방송",
+   "date": "2026-12-14",
+   "dt": "2026-12-14T20:15:02+09:00",
+   "thumb": "https://i4.ytimg.com/vi/owsLqEI59-s/hqdefault.jpg"
+  },
+  {
+   "v": "wa_FS7JC1qY",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "매운데 너무 맛있다. 50년 연탄불 닭발부터 찜갈비까지 한국인이 사랑하는 전국팔도 진짜 매운맛 총집합｜한국기행｜#골라듄다큐",
+   "date": "2026-12-14",
+   "dt": "2026-12-14T20:00:24+09:00",
+   "thumb": "https://i4.ytimg.com/vi/wa_FS7JC1qY/hqdefault.jpg"
+  },
+  {
+   "v": "Wj0cJ1ZOh2w",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "잡기도 쉽지 않은 제주도에서 가장 귀한 생선의 정체. 담백하고 은은한 고소함에 반해서 자꾸 찾게 된다! 옥돔 잡는 과정부터 반건조 생선으로 말리는 과정까지｜극한직업｜#골라듄다큐",
+   "date": "2026-12-14",
+   "dt": "2026-12-14T19:30:09+09:00",
+   "thumb": "https://i4.ytimg.com/vi/Wj0cJ1ZOh2w/hqdefault.jpg"
+  },
+  {
+   "v": "OxYhKyWHy2o",
+   "pid": "kbs-docu",
+   "b": "kbs",
+   "cat": "edu",
+   "program": "KBS 다큐",
+   "title": "1년간의 추적과 단독 입수 메신저! 미쉐린 브로커 실체와 내통 의혹 추적 | KBS 시사기획 창 20191130 방송",
+   "date": "2026-12-14",
+   "dt": "2026-12-14T19:15:36+09:00",
+   "thumb": "https://i4.ytimg.com/vi/OxYhKyWHy2o/hqdefault.jpg"
+  },
+  {
+   "v": "AjhY3gnpQMY",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "18시간 밤새 그물 당겼는데 참조기 대신 고등어만 한가득. 포기하려던 순간 터진 350상자 대박｜상처 나면 2천 원짜리가 500원 된다는 제주 참조기잡이｜극한직업｜#골라듄다큐",
+   "date": "2026-12-14",
+   "dt": "2026-12-14T19:00:35+09:00",
+   "thumb": "https://i2.ytimg.com/vi/AjhY3gnpQMY/hqdefault.jpg"
+  },
+  {
+   "v": "z2zYgebtzoY",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "1분에 한개씩 만들어도 부족하다. 연말까지 예약 꽉 찼다는 케이크 공장 가봤더니｜크리스마스 케익｜극한직업｜#골라듄다큐",
+   "date": "2026-12-14",
+   "dt": "2026-12-14T18:45:18+09:00",
+   "thumb": "https://i3.ytimg.com/vi/z2zYgebtzoY/hqdefault.jpg"
+  },
+  {
+   "v": "bImI4cjjrNQ",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "어부들만 아는 바다 라면의 맛. 추운 겨울 바다에서 먹는 뜨끈한 쭈꾸미 라면, 이 맛에 바다에 나간다는 어부 부자｜한국기행｜#골라듄다큐",
+   "date": "2026-12-14",
+   "dt": "2026-12-14T18:30:04+09:00",
+   "thumb": "https://i3.ytimg.com/vi/bImI4cjjrNQ/hqdefault.jpg"
+  },
+  {
+   "v": "gQ8gXZIZw7g",
+   "pid": "mbc-docu",
+   "b": "mbc",
+   "cat": "edu",
+   "program": "MBC 다큐",
+   "title": "[타임머신] 150만 원이 걸리자, 서문시장 아저씨 셋이 마라톤에 나갔다",
+   "date": "2026-12-14",
+   "dt": "2026-12-14T18:00:01+09:00",
+   "thumb": "https://i4.ytimg.com/vi/gQ8gXZIZw7g/hqdefault.jpg"
+  },
+  {
+   "v": "Tws4wco1IgQ",
+   "pid": "kbs-chu60",
+   "b": "kbs",
+   "cat": "news",
+   "program": "추적 60분",
+   "title": "옆집 성인 PC방에서 시작한 도박… 30년차 전기기술자는 전세금을 잃고 사무실에서 잔다 | 추적60분 KBS 261211 방송",
+   "date": "2026-12-14",
+   "dt": "2026-12-14T17:00:27+09:00",
+   "thumb": "https://i1.ytimg.com/vi/Tws4wco1IgQ/hqdefault.jpg"
+  },
+  {
+   "v": "pLBduOD9Oxw",
+   "pid": "kbs-docu",
+   "b": "kbs",
+   "cat": "edu",
+   "program": "KBS 다큐",
+   "title": "'인지발달 10~12세' 발달장애가 있지만, 홀로 9살 딸을 키우는 아빠의 하루 따라가보니 | KBS 인간극장 20261207 방송",
+   "date": "2026-12-14",
+   "dt": "2026-12-14T16:00:36+09:00",
+   "thumb": "https://i1.ytimg.com/vi/pLBduOD9Oxw/hqdefault.jpg"
+  },
+  {
+   "v": "Ffm-bWPCHeA",
+   "pid": "kbs-docu",
+   "b": "kbs",
+   "cat": "edu",
+   "program": "KBS 다큐",
+   "title": "\"매워, 너무 매워\" 생강골에서 만난 알싸한 맛과 달달한 뒷맛의 정체 | KBS 한국인의 밥상 20261210 방송",
+   "date": "2026-12-14",
+   "dt": "2026-12-14T15:15:18+09:00",
+   "thumb": "https://i3.ytimg.com/vi/Ffm-bWPCHeA/hqdefault.jpg"
+  },
+  {
+   "v": "mzP3-MsjnCg",
+   "pid": "kbs-docu",
+   "b": "kbs",
+   "cat": "edu",
+   "program": "KBS 다큐",
+   "title": "1,400년 만에 결국 밝혀진 진실.. 일본을 지배한 가문, 알고보니 백제였다.... | KBS 역사추적 20090608 방송",
+   "date": "2026-12-14",
+   "dt": "2026-12-14T14:00:03+09:00",
+   "thumb": "https://i2.ytimg.com/vi/mzP3-MsjnCg/hqdefault.jpg"
+  },
+  {
+   "v": "EaquZWkGCqM",
+   "pid": "sbs-dali",
+   "b": "sbs",
+   "cat": "edu",
+   "program": "SBS 교양",
+   "title": "털 뭉치를 짊어지고 마을을 떠도는 의문의 누더기 견의 정체는?! #동물농장 #달리",
+   "date": "2026-12-14",
+   "dt": "2026-12-14T12:00:08+09:00",
+   "thumb": "https://i2.ytimg.com/vi/EaquZWkGCqM/hqdefault.jpg"
+  },
+  {
+   "v": "ExN_9XFEWAc",
+   "pid": "mbc-straight",
+   "b": "mbc",
+   "cat": "news",
+   "program": "스트레이트",
+   "title": "[풀버전] \"돈다발로 산다\"는 '꿈의 직장'‥항구의 '60년 왕국' / 방송사에서 크루즈까지‥어느 경영학자의 '대학 왕국' | 스트레이트 365회 (26.12.13)",
+   "date": "2026-12-14",
+   "dt": "2026-12-14T09:08:15+09:00",
+   "thumb": "https://i2.ytimg.com/vi/ExN_9XFEWAc/hqdefault.jpg"
+  },
+  {
+   "v": "NPDSFhQWpkY",
+   "pid": "sbs-dali",
+   "b": "sbs",
+   "cat": "edu",
+   "program": "SBS 교양",
+   "title": "유턴 차량에 깔린 아내… 가해자는 \"단순 접촉사고\" #모닝와이드 #달리",
+   "date": "2026-12-14",
+   "dt": "2026-12-14T08:00:18+09:00",
+   "thumb": "https://i3.ytimg.com/vi/NPDSFhQWpkY/hqdefault.jpg"
   },
   {
    "v": "2RA_sFz21ZM",
@@ -196,105 +405,6 @@
    "thumb": "https://i4.ytimg.com/vi/gKonS5ZsJeU/hqdefault.jpg"
   },
   {
-   "v": "AWHmcyAz0i8",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "현대적 감각으로 일상을 물들이는 천연 염색 [특집 다큐 맞춤의 시간, 장인은 어떻게 살아남는가] | KBS 261213 방송",
-   "date": "2026-12-13",
-   "dt": "2026-12-13T21:28:27+09:00",
-   "thumb": "https://i2.ytimg.com/vi/AWHmcyAz0i8/hqdefault.jpg"
-  },
-  {
-   "v": "3XvtPkYTT60",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "쓰임의 경계를 넓혀가는 생활 자기 [특집 다큐 맞춤의 시간, 장인은 어떻게 살아남는가] | KBS 261213 방송",
-   "date": "2026-12-13",
-   "dt": "2026-12-13T21:16:07+09:00",
-   "thumb": "https://i4.ytimg.com/vi/3XvtPkYTT60/hqdefault.jpg"
-  },
-  {
-   "v": "22qoil8gDBw",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "잃어버린 물건이 무엇인지도 모른다? 기록도 증거도 없는 약탈의 흔적 | KBS 취재파일 4321 20130310 방송",
-   "date": "2026-12-13",
-   "dt": "2026-12-13T21:15:21+09:00",
-   "thumb": "https://i3.ytimg.com/vi/22qoil8gDBw/hqdefault.jpg"
-  },
-  {
-   "v": "J98u4OG3c6g",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "오랜 내공으로 빚어낸 선의 아름다움 [특집 다큐 맞춤의 시간, 장인은 어떻게 살아남는가] | KBS 261213 방송",
-   "date": "2026-12-13",
-   "dt": "2026-12-13T21:02:57+09:00",
-   "thumb": "https://i3.ytimg.com/vi/J98u4OG3c6g/hqdefault.jpg"
-  },
-  {
-   "v": "pusdw_7vm2o",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "안성유기, 전통은 지키고 새로움을 더하다 [특집 다큐 맞춤의 시간, 장인은 어떻게 살아남는가] | KBS 261213 방송",
-   "date": "2026-12-13",
-   "dt": "2026-12-13T20:57:01+09:00",
-   "thumb": "https://i1.ytimg.com/vi/pusdw_7vm2o/hqdefault.jpg"
-  },
-  {
-   "v": "puuK1XpSeck",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "섬세한 기술과 정성으로 완성하는 안성유기 [특집 다큐 맞춤의 시간, 장인은 어떻게 살아남는가] | KBS 261213 방송",
-   "date": "2026-12-13",
-   "dt": "2026-12-13T20:42:02+09:00",
-   "thumb": "https://i1.ytimg.com/vi/puuK1XpSeck/hqdefault.jpg"
-  },
-  {
-   "v": "y_4g4yPXvy4",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "그야말로 대박. 매일 8,000개씩 팔린다. 온라인 연 매출만 10억 달성! 온 가족이 떡 하나에 매달렸더니 공장까지 열게 된 찹쌀떡집｜극한직업｜#골라듄다큐",
-   "date": "2026-12-13",
-   "dt": "2026-12-13T20:30:25+09:00",
-   "thumb": "https://i2.ytimg.com/vi/y_4g4yPXvy4/hqdefault.jpg"
-  },
-  {
-   "v": "-Tyql_DR6Z4",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "오늘 선상 특식은 제대로 준비했다. 산더미 꽃게 라면｜악천후에 조업까지 포기하려 했는데 결국 만선｜봄보다 싸고 살은 더 꽉 찼다. 초겨울 꽃게가 진짜인 이유｜극한직업｜#골라듄다큐",
-   "date": "2026-12-13",
-   "dt": "2026-12-13T20:30:14+09:00",
-   "thumb": "https://i2.ytimg.com/vi/-Tyql_DR6Z4/hqdefault.jpg"
-  },
-  {
-   "v": "BN1luRG16Yw",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "2006년 11월 달력 그대로 멈춘 집, 숨진 지 6년 만에 백골로 발견됐다 | KBS 취재파일 4321 20130203 방송",
-   "date": "2026-12-13",
-   "dt": "2026-12-13T20:15:33+09:00",
-   "thumb": "https://i3.ytimg.com/vi/BN1luRG16Yw/hqdefault.jpg"
-  },
-  {
    "v": "fBrX-Ae7WGw",
    "pid": "kbs-chu60",
    "b": "kbs",
@@ -306,61 +416,6 @@
    "thumb": "https://i3.ytimg.com/vi/fBrX-Ae7WGw/hqdefault.jpg"
   },
   {
-   "v": "4Iw0OTa5HTY",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "1년이면 원금 회수. 치어 4억 5천만원어치 구매해서 어떻게 키우나 봤더니｜역대급 민물장어 양식장｜극한직업｜#골라듄다큐",
-   "date": "2026-12-13",
-   "dt": "2026-12-13T19:56:04+09:00",
-   "thumb": "https://i1.ytimg.com/vi/4Iw0OTa5HTY/hqdefault.jpg"
-  },
-  {
-   "v": "OekfYS8Mlfw",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "\"의지가 약해서가 아니다\" 지방 만만하게 보면 큰코다치는 이유. 살 뺀 뒤 최소 2년은 버텨야 몸무게가 유지된다?｜요요를 부르는 몸속 스위치와 세트포인트｜취미는과학｜#골라듄다큐",
-   "date": "2026-12-13",
-   "dt": "2026-12-13T19:30:30+09:00",
-   "thumb": "https://i4.ytimg.com/vi/OekfYS8Mlfw/hqdefault.jpg"
-  },
-  {
-   "v": "45nrg-aW5AI",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "남편이 직접 지은 숲속 오두막에서 20년. 전기 없는 오지 마을에서 천국처럼 사는 부부｜딴 사람이 부르면 묵묵부답. 주인 목소리만 알아듣는 거위｜한국기행｜#골라듄다큐",
-   "date": "2026-12-13",
-   "dt": "2026-12-13T19:00:21+09:00",
-   "thumb": "https://i1.ytimg.com/vi/45nrg-aW5AI/hqdefault.jpg"
-  },
-  {
-   "v": "PUXkJcD1JvE",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "성인 몸 만한 통발에 가득 찬 제철 홍게가 줄줄이 올라온다. 잠도 안 자고 쉼없이 일하는 홍게 어선 탔더니｜극한직업｜#골라듄다큐",
-   "date": "2026-12-13",
-   "dt": "2026-12-13T18:30:13+09:00",
-   "thumb": "https://i1.ytimg.com/vi/PUXkJcD1JvE/hqdefault.jpg"
-  },
-  {
-   "v": "chlrrhWFeIw",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "매실 농원 놀러 오라고 엽서 한 장 보냈더니 어느새 산골 밥집 주인이 됐다｜밥상까지 직접 깎아서 손님 대접하는 오지 부부｜산속 계곡 집의 여름 산골 한 상｜한국기행｜#골라듄다큐",
-   "date": "2026-12-13",
-   "dt": "2026-12-13T18:00:31+09:00",
-   "thumb": "https://i4.ytimg.com/vi/chlrrhWFeIw/hqdefault.jpg"
-  },
-  {
    "v": "zVM_qC4FW_Y",
    "pid": "mbc-pd",
    "b": "mbc",
@@ -370,17 +425,6 @@
    "date": "2026-12-13",
    "dt": "2026-12-13T17:00:20+09:00",
    "thumb": "https://i3.ytimg.com/vi/zVM_qC4FW_Y/hqdefault.jpg"
-  },
-  {
-   "v": "ExN_9XFEWAc",
-   "pid": "mbc-straight",
-   "b": "mbc",
-   "cat": "news",
-   "program": "스트레이트",
-   "title": "[풀버전] \"돈다발로 산다\"는 '꿈의 직장'‥항구의 '60년 왕국' / 방송사에서 크루즈까지‥어느 경영학자의 '대학 왕국' | 스트레이트 365회 (26.12.13)",
-   "date": "2026-12-13",
-   "dt": "2026-12-13T16:46:32+09:00",
-   "thumb": "https://i2.ytimg.com/vi/ExN_9XFEWAc/hqdefault.jpg"
   },
   {
    "v": "Qbre-bsl3p4",
@@ -559,28 +603,6 @@
    "thumb": "https://i2.ytimg.com/vi/QRKxm9LxskA/hqdefault.jpg"
   },
   {
-   "v": "KBcPt1yAFXo",
-   "pid": "sbs-dali",
-   "b": "sbs",
-   "cat": "edu",
-   "program": "SBS 교양",
-   "title": "논밭과 산 넘어 출근 도장 찍는 댕댕이🐶 고양이 천국 침입견의 정체는? #동물농장 #달리",
-   "date": "2026-12-11",
-   "dt": "2026-12-11T17:00:27+09:00",
-   "thumb": "https://i4.ytimg.com/vi/KBcPt1yAFXo/hqdefault.jpg"
-  },
-  {
-   "v": "8LjSuKP-hZ0",
-   "pid": "sbs-dali",
-   "b": "sbs",
-   "cat": "edu",
-   "program": "SBS 교양",
-   "title": "야외 냉장고라고 들어보셨습니까 #달리 #DALI",
-   "date": "2026-12-11",
-   "dt": "2026-12-11T17:00:16+09:00",
-   "thumb": "https://i1.ytimg.com/vi/8LjSuKP-hZ0/hqdefault.jpg"
-  },
-  {
    "v": "8FRzganVNRc",
    "pid": "sbs-geal",
    "b": "sbs",
@@ -735,17 +757,6 @@
    "thumb": "https://i4.ytimg.com/vi/o1rPdV2uAKQ/hqdefault.jpg"
   },
   {
-   "v": "dNkZDONsauc",
-   "pid": "mbc-docu",
-   "b": "mbc",
-   "cat": "edu",
-   "program": "MBC 다큐",
-   "title": "[책책책! 책을 읽읍시다 리턴즈] AI가 인간을 대체 가능한가? 독서를 통해 나눈 학생들의 다양한 생각, MBC 261209 방송",
-   "date": "2026-12-09",
-   "dt": "2026-12-09T22:07:31+09:00",
-   "thumb": "https://i1.ytimg.com/vi/dNkZDONsauc/hqdefault.jpg"
-  },
-  {
    "v": "qxvnAs1n840",
    "pid": "sbs-geal",
    "b": "sbs",
@@ -854,17 +865,6 @@
    "date": "2026-12-05",
    "dt": "2026-12-05T17:00:03+09:00",
    "thumb": "https://i1.ytimg.com/vi/t1e44a2l1Kw/hqdefault.jpg"
-  },
-  {
-   "v": "fiibn_Wb3jY",
-   "pid": "kbs-chu60",
-   "b": "kbs",
-   "cat": "news",
-   "program": "추적 60분",
-   "title": "[full] 아파트 관리비, 누가 눈먼 돈을 빼먹는가 | 추적60분 KBS 261204 방송",
-   "date": "2026-12-04",
-   "dt": "2026-12-04T22:00:10+09:00",
-   "thumb": "https://i3.ytimg.com/vi/fiibn_Wb3jY/hqdefault.jpg"
   },
   {
    "v": "Df-hvNB5LVI",
