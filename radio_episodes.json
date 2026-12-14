@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T06:08:07+09:00",
- "updatedLabel": "12/15 06:08",
+ "updated": "2026-12-15T07:36:31+09:00",
+ "updatedLabel": "12/15 07:36",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "Putin to G20: The War on Ukraine is Justified",
+     "guid": "5d9d0380-b04d-11f0-a7a7-a3c3a6604e09",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3023635675.mp3",
+     "dateISO": "2026-12-15T07:00:00+09:00",
+     "dateLabel": "12/15(화) 07:00",
+     "dateShort": "12/15(화)",
+     "durationSec": 455,
+     "durationLabel": "7분 35초"
+    },
     {
      "title": "Powerful Earthquake Kills More Than 60 in China",
      "guid": "aa30468a-b04d-11f0-b754-377df5a92282",
@@ -83,16 +93,6 @@
      "dateShort": "12/11(금)",
      "durationSec": 596,
      "durationLabel": "9분 56초"
-    },
-    {
-     "title": "Netanyahu Ousted",
-     "guid": "5ffa69d8-b04d-11f0-a7a7-ffdda3d82127",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3253003780.mp3",
-     "dateISO": "2026-12-11T06:52:00+09:00",
-     "dateLabel": "12/11(금) 06:52",
-     "dateShort": "12/11(금)",
-     "durationSec": 442,
-     "durationLabel": "7분 22초"
     }
    ],
    "ok": true,
@@ -300,6 +300,16 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/I0000-2014-goodmorningpops",
    "episodes": [
     {
+     "title": "12/15(화) Virtual Insanity - Jamiroquai",
+     "guid": "gid://kbs-podcast/6b20675ab8062ecd5b7df031",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b20675ab8062ecd5b7df031.mp3",
+     "dateISO": "2026-12-15T07:02:30+09:00",
+     "dateLabel": "12/15(화) 07:02",
+     "dateShort": "12/15(화)",
+     "durationSec": 786,
+     "durationLabel": "13분 06초"
+    },
+    {
      "title": "12/14(월) Come and Get Your Love - The Star-Lord's",
      "guid": "gid://kbs-podcast/6b1f16bab8062ecd5b7dd81e",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b1f16bab8062ecd5b7dd81e.mp3",
@@ -368,16 +378,6 @@
      "dateShort": "12/4(금)",
      "durationSec": 633,
      "durationLabel": "10분 33초"
-    },
-    {
-     "title": "12/3(목) Lash Out - Alice Merton",
-     "guid": "gid://kbs-podcast/6b10966efaec22a014538594",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b10966efaec22a014538594.mp3",
-     "dateISO": "2026-12-03T07:06:30+09:00",
-     "dateLabel": "12/3(목) 07:06",
-     "dateShort": "12/3(목)",
-     "durationSec": 665,
-     "durationLabel": "11분 05초"
     }
    ],
    "ok": true,
