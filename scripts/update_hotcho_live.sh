@@ -16,7 +16,10 @@ python3 scripts/update_hotcho_hub.py
 python3 scripts/update_hotcho_monitor.py || echo "언론·정책 모니터 갱신 실패 — 이전 목록을 그대로 둡니다."
 
 CAL_JSON="$(mktemp)"
-if gog --readonly calendar events primary --days 14 --all-pages --results-only \
+# 사흘 전부터 14일 뒤까지 — 1~3일 지난 일정은 회색(D+1~D+3)으로 남기고 나흘째부터 지우는 규칙(v89)에 맞춘 창
+CAL_FROM="$(TZ=Asia/Seoul date -d '-3 days' +%Y-%m-%d)"
+CAL_TO="$(TZ=Asia/Seoul date -d '+15 days' +%Y-%m-%d)"
+if gog --readonly calendar events primary --from "${CAL_FROM}T00:00:00+09:00" --to "${CAL_TO}T00:00:00+09:00" --all-pages --results-only \
       --select id,summary,start,end,location,status 2>/dev/null > "$CAL_JSON" \
    && grep -q '"result"' "$CAL_JSON"; then
   # gog 출력 앞뒤의 안내 줄을 걷어 내고 JSON만 남깁니다.

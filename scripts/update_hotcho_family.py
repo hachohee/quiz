@@ -6,14 +6,18 @@
 `gog calendar events`로 받은 일정 JSON을 **공개해도 되는 형태로 걸러** `hotcho_family.json`에 담고,
 찬우 공부방(studywithfriends)의 **오늘의 주제**를 함께 계산해 넣습니다.
 
-    gog --readonly calendar events primary --days 14 --all-pages --results-only \
+    gog --readonly calendar events primary --from <3일 전>T00:00:00+09:00 \
+        --to <15일 뒤>T00:00:00+09:00 --all-pages --results-only \
         --select id,summary,start,end,location,status > /tmp/cal.json
     python3 scripts/update_hotcho_family.py --calendar /tmp/cal.json
+
+날짜 창: 오늘부터 14일 뒤까지 넣고, 1~3일 지난 일정은 회색(D+1~D+3)으로 남깁니다(`--lookback 3`).
 
 걸러내는 것(이 JSON은 GitHub Pages에 공개됩니다):
   · 병원·진료·검진·약국·처방 등 **건강/의료 일정은 아예 넣지 않습니다.**
   · 회의 ID·비밀번호, 전화번호, 이메일 같은 접속 정보를 지웁니다.
   · 가족 이름은 역할 말로 바꿉니다(이찬우·찬우 → 아이, 이동민·동민 → 남편, 하초희·초희 → 엄마).
+  · 취소·삭제된 일정은 캘린더에서 사라지므로 여기에도 남지 않습니다(지난 1~3일 유지보다 취소가 우선).
 """
 
 import argparse
@@ -26,6 +30,9 @@ import sys
 
 KST = dt.timezone(dt.timedelta(hours=9))
 DAYS_AHEAD = 14
+# v89 규칙: 1~3일 지난 일정은 회색(D+1~D+3)으로 남기고 나흘째부터 지운다.
+# 그래서 캘린더 조회도 사흘 전부터 받고(update_hotcho_live.sh), 여기서도 그만큼 남긴다.
+DAYS_BACK = 3
 
 # 절대 공개하지 않는 갈래 — 일정 자체를 뺍니다.
 BLOCK_WORDS = [
@@ -103,9 +110,10 @@ def event_dt(node):
     return None, False
 
 
-def build_events(raw_events, today):
+def build_events(raw_events, today, back=DAYS_BACK):
     out, hidden = [], 0
     horizon = today + dt.timedelta(days=DAYS_AHEAD)
+    floor = today - dt.timedelta(days=back)
     for ev in raw_events:
         if (ev.get("status") or "confirmed") == "cancelled":
             continue
@@ -122,7 +130,7 @@ def build_events(raw_events, today):
             continue
         start = start.astimezone(KST)
         day = start.date()
-        if day < today or day > horizon:
+        if day < floor or day > horizon:
             continue
         item = {
             "date": day.isoformat(),
@@ -217,6 +225,8 @@ def main():
     ap.add_argument("--out", default=os.path.join(os.path.dirname(__file__), ".."))
     ap.add_argument("--kids-app", default=KIDS_APP)
     ap.add_argument("--today", default="", help="YYYY-MM-DD (테스트용)")
+    ap.add_argument("--lookback", type=int, default=DAYS_BACK,
+                    help="며칠 전 일정까지 남길지(기본 3 — D+1~D+3 회색 유지)")
     args = ap.parse_args()
 
     today = dt.date.fromisoformat(args.today) if args.today else dt.datetime.now(KST).date()
@@ -230,7 +240,7 @@ def main():
     except Exception:
         pass
 
-    events, hidden = build_events(load_calendar(args.calendar), today)
+    events, hidden = build_events(load_calendar(args.calendar), today, args.lookback)
     daynum = (today - dt.date(1970, 1, 1)).days
     kids = build_kids(daynum, args.kids_app) or prev.get("kids")
 

@@ -304,6 +304,11 @@
         · 금액은 새 코드가 아니라 finance_charts.enc.json 암호문 안(payload.ins)에만 있음 — 같은 4자리로 열림
         · 예전에 저장된 그래프 숫자(localStorage, v1)는 보험 항목이 없어 자동으로 버리고 다시 풀게 함
         (index.html ?v=88 · APP_VER v88 · hotcho_modes.js·css?v=88)
+   v114: 🏠 2026-12-16 새벽 3시 가족 일정(hotcho_family.json) 동기화.
+        · 12/30(수) 08:00 🗓 아이일기 마감 추가 · 범위 12/16~12/30 · 찬우 공부방 Day 26(고종과 대한제국·광주 학생 항일 운동·독감과 예방 주사·Step 1 인사와 기분)
+        · 지난 1~3일 일정 유지 규칙을 갱신 스크립트에도 넣음 — 12/14 남편휴가가 D+2 회색으로 남고, 취소·삭제된 일정은 바로 빠짐
+        · 마감일 기본 목록에서 12/12 컴포즈 1+1 종료(D+4) 정리 — 남은 기본 마감일은 12/20 네이버페이 KYC · 12/24 이마트 상품권
+        (index.html ?v=114 · APP_VER v114 · hotcho_modes.js·css?v=114)
    v113: 📚 Day 35 (2026-12-15 화) 새 단어 15개 + Part 5 1문제(화요일 가볍게) + 상식 '구축효과' 반영.
         · speculate supplement deplete prevail gauge / discretion turmoil nuance repercussion plateau /
           cumbersome volatile inherent / arguably predominantly
@@ -435,7 +440,7 @@
         · hotcho_family.json 최신 캘린더 반영 (🧹 집 청소 12/10 → 12/11 금 09:00~12:00)
         (index.html ?v=89 · APP_VER v89 · hotcho_modes.js·css?v=89)
  */
-const CACHE = 'toeic-bts-v113';
+const CACHE = 'toeic-bts-v114';
 const SHELL = [
   './',
   './index.html',
