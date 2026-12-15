@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T13:05:33+09:00",
- "updatedLabel": "12/15 13:05",
+ "updated": "2026-12-16T03:46:39+09:00",
+ "updatedLabel": "12/16 03:46",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,26 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "Police Force Resigns After 70-year-old Woman Tased",
+     "guid": "052c239c-b04e-11f0-adaa-abedead760ae",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY6051789277.mp3",
+     "dateISO": "2026-12-16T01:26:00+09:00",
+     "dateLabel": "12/16(수) 01:26",
+     "dateShort": "12/16(수)",
+     "durationSec": 494,
+     "durationLabel": "8분 14초"
+    },
+    {
+     "title": "Lawyers For Death Row Inmate Christa Pike Back In Court Today",
+     "guid": "5ddf2dbe-b04d-11f0-a7a7-8fcb924a704b",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4876202339.mp3",
+     "dateISO": "2026-12-15T21:17:00+09:00",
+     "dateLabel": "12/15(화) 21:17",
+     "dateShort": "12/15(화)",
+     "durationSec": 407,
+     "durationLabel": "6분 47초"
+    },
     {
      "title": "Putin to G20: The War on Ukraine is Justified",
      "guid": "5d9d0380-b04d-11f0-a7a7-a3c3a6604e09",
@@ -73,26 +93,6 @@
      "dateShort": "12/12(토)",
      "durationSec": 483,
      "durationLabel": "8분 03초"
-    },
-    {
-     "title": "RIP Punch the Monkey",
-     "guid": "a8d461ae-b04d-11f0-b754-0731907e5618",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7270234899.mp3",
-     "dateISO": "2026-12-12T01:52:00+09:00",
-     "dateLabel": "12/12(토) 01:52",
-     "dateShort": "12/12(토)",
-     "durationSec": 453,
-     "durationLabel": "7분 33초"
-    },
-    {
-     "title": "Is the Nvidia Scandal a “Counterintelligence Catastrophe”?",
-     "guid": "038fbbb6-b04e-11f0-adaa-e3a185623779",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY1842030532.mp3",
-     "dateISO": "2026-12-11T21:17:00+09:00",
-     "dateLabel": "12/11(금) 21:17",
-     "dateShort": "12/11(금)",
-     "durationSec": 596,
-     "durationLabel": "9분 56초"
     }
    ],
    "ok": true,
@@ -109,6 +109,26 @@
    "desc": "하루 두 번, 세계 뉴스를 깊이 있게 (보통 25~30분)",
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
+    {
+     "title": "Russia and Ukraine begin largest prisoner exchange",
+     "guid": "urn:bbc:podcast:p0ptdf2t",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0ptdd5f.mp3",
+     "dateISO": "2026-12-16T00:58:00+09:00",
+     "dateLabel": "12/16(수) 00:58",
+     "dateShort": "12/16(수)",
+     "durationSec": 1866,
+     "durationLabel": "31분 06초"
+    },
+    {
+     "title": "G20 summit overshadowed by Putin video call",
+     "guid": "urn:bbc:podcast:p0pt9dlf",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pt94hq.mp3",
+     "dateISO": "2026-12-15T15:00:00+09:00",
+     "dateLabel": "12/15(화) 15:00",
+     "dateShort": "12/15(화)",
+     "durationSec": 1581,
+     "durationLabel": "26분 21초"
+    },
     {
      "title": "Woman drugged and raped by husband speaks to BBC",
      "guid": "urn:bbc:podcast:p0pt6rqt",
@@ -168,26 +188,6 @@
      "dateShort": "12/12(토)",
      "durationSec": 1640,
      "durationLabel": "27분 20초"
-    },
-    {
-     "title": "Passport hacker: 'I wanted to expose security risk'",
-     "guid": "urn:bbc:podcast:p0psrxh3",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0psrvm5.mp3",
-     "dateISO": "2026-12-12T01:16:00+09:00",
-     "dateLabel": "12/12(토) 01:16",
-     "dateShort": "12/12(토)",
-     "durationSec": 1612,
-     "durationLabel": "26분 52초"
-    },
-    {
-     "title": "Eisenkot ousts Netanyahu as Israeli PM",
-     "guid": "urn:bbc:podcast:p0psnwbs",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0psnkgn.mp3",
-     "dateISO": "2026-12-11T15:02:00+09:00",
-     "dateLabel": "12/11(금) 15:02",
-     "dateShort": "12/11(금)",
-     "durationSec": 1680,
-     "durationLabel": "28분 00초"
     }
    ],
    "ok": true,
@@ -585,6 +585,26 @@
    "rss": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/rss/R2018-0169-mightysuccess",
    "episodes": [
     {
+     "title": "원탁의 기자들K - 재벌집 자녀들 잇단 승진… 경영 책임은?",
+     "guid": "gid://kbs-podcast/6b20c04222c35d2cf90d38ba",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b20c04222c35d2cf90d38ba.mp3",
+     "dateISO": "2026-12-15T13:21:30+09:00",
+     "dateLabel": "12/15(화) 13:21",
+     "dateShort": "12/15(화)",
+     "durationSec": 2060,
+     "durationLabel": "34분 20초"
+    },
+    {
+     "title": "12/15(화) - [심층 인터뷰] \"수백억 몸값, 제값일까?\" 스토브리그 머니 게임 완벽 분석",
+     "guid": "gid://kbs-podcast/6b20c039b8062ecd5b7df5cb",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b20c039b8062ecd5b7df5cb.mp3",
+     "dateISO": "2026-12-15T13:21:29+09:00",
+     "dateLabel": "12/15(화) 13:21",
+     "dateShort": "12/15(화)",
+     "durationSec": 5983,
+     "durationLabel": "1시간 39분"
+    },
+    {
      "title": "개미스쿨 - 2주 연속 검은 금요일, 방향 안 잡히는 장세… 연말 투자 전략은?",
      "guid": "gid://kbs-podcast/6b1f6ebbb8062ecd5b7ddd3e",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b1f6ebbb8062ecd5b7ddd3e.mp3",
@@ -643,26 +663,6 @@
      "dateShort": "12/10(목)",
      "durationSec": 976,
      "durationLabel": "16분 16초"
-    },
-    {
-     "title": "12/10(목) - [투자의 민족] 이상기후를 견뎌낸 선조들 이야기",
-     "guid": "gid://kbs-podcast/6b1a280e045adfc305c6d9a0",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b1a280e045adfc305c6d9a0.mp3",
-     "dateISO": "2026-12-10T13:18:29+09:00",
-     "dateLabel": "12/10(목) 13:18",
-     "dateShort": "12/10(목)",
-     "durationSec": 5984,
-     "durationLabel": "1시간 39분"
-    },
-    {
-     "title": "오늘의 경제 뉴스 - 뉴욕증시, 보안·기술주 강세에 나스닥 0.8%↑",
-     "guid": "gid://kbs-podcast/6b18d89b08062234165bbe48",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b18d89b08062234165bbe48.mp3",
-     "dateISO": "2026-12-09T13:27:30+09:00",
-     "dateLabel": "12/9(수) 13:27",
-     "dateShort": "12/9(수)",
-     "durationSec": 1313,
-     "durationLabel": "21분 53초"
     }
    ],
    "ok": true,
@@ -679,6 +679,16 @@
    "desc": "국제 정세를 기자들이 풀어 주는 45분",
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/todayworld",
    "episodes": [
+    {
+     "title": "12/15(화) - [글로벌 이슈] 네타냐후 물러난 중동… 전쟁 멈출까?",
+     "guid": "gid://kbs-podcast/6b20c0109451d746eaccfc7b",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b20c0109451d746eaccfc7b.mp3",
+     "dateISO": "2026-12-15T13:20:30+09:00",
+     "dateLabel": "12/15(화) 13:20",
+     "dateShort": "12/15(화)",
+     "durationSec": 2852,
+     "durationLabel": "47분 32초"
+    },
     {
      "title": "12/14(월) - [글로벌 이슈] 제3차 세계대전 임박? 다음 화약고는 어디?",
      "guid": "gid://kbs-podcast/6b1f6c439451d746eacce42e",
@@ -748,16 +758,6 @@
      "dateShort": "12/4(금)",
      "durationSec": 2814,
      "durationLabel": "46분 54초"
-    },
-    {
-     "title": "12/3(목) - [글로벌 경제] \"중국차 물량까지 막았다”… EU, 중국 하이브리드 ‘수입상한' 파장",
-     "guid": "gid://kbs-podcast/6b10ebddfaec22a014538c6f",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b10ebddfaec22a014538c6f.mp3",
-     "dateISO": "2026-12-03T13:11:30+09:00",
-     "dateLabel": "12/3(목) 13:11",
-     "dateShort": "12/3(목)",
-     "durationSec": 2851,
-     "durationLabel": "47분 31초"
     }
    ],
    "ok": true,
