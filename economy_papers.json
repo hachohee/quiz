@@ -1,7 +1,155 @@
 {
- "updated": "2026-12-15 06:18",
+ "updated": "2026-12-16 06:17",
  "source": "매일경제 오늘의매경 · 한국경제 지면(plus.hankyung.com) · 각 사 경제 RSS · 지면 이미지: 매경 wimg.mk.co.kr(A1·A2) · 한경 plusimg.hankyung.com(A001·A002)를 1000px WebP 로 저장",
  "days": [
+  {
+   "date": "2026-12-16",
+   "label": "12/16(수)",
+   "papers": [
+    {
+     "id": "mk",
+     "name": "매일경제",
+     "short": "매경",
+     "url": "https://www.mk.co.kr/today-paper?date=20261216",
+     "pages": [
+      {
+       "page": 1,
+       "sec": "종합",
+       "arts": [
+        {
+         "t": "자국 이기주의 경연장 된 G20…관세·전쟁 파열음",
+         "u": "https://www.mk.co.kr/news/world/12234949",
+         "d": [
+          "트럼프 환대 받은 習 \"보호주의, 산업육성 못해\"",
+          "'영상연설' 푸틴, 유럽정상들과 우크라전쟁 충돌"
+         ],
+         "w": "최승진,오수현 기자"
+        },
+        {
+         "t": "[단독] 갈라선 현대차·GM … 신차 공동개발 중단",
+         "u": "https://www.mk.co.kr/news/business/12234948",
+         "d": [
+          "두 기업 MOU 체결 2년만에",
+          "80만대 양산 프로젝트 철회",
+          "中·테슬라 공세 위기감 커져",
+          "협력보다 속도 중요하다 판단"
+         ],
+         "w": "추동훈 기자"
+        },
+        {
+         "t": "조선업 무너진 도시, 이혼·우울증 급증",
+         "u": "https://www.mk.co.kr/news/economy/12234950",
+         "d": [
+          "한국판 러스트벨트의 경고",
+          "일감 회복돼도 가정붕괴 지속",
+          "석화·철강 위기지역도 경고음"
+         ],
+         "w": "나현준,강민우 기자"
+        },
+        {
+         "t": "서울 단독주택 공시가 5.4%↑ … 내년 보유세 최대 50% 뛴다",
+         "u": "https://www.mk.co.kr/news/economy/12234951",
+         "w": "박소은,곽은산 기자"
+        }
+       ],
+       "img": "papers/2026-12-16/mk-1.webp",
+       "thumb": "papers/2026-12-16/mk-1.t.webp",
+       "iw": 1000,
+       "ih": 1371,
+       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/16/page/01_01_ORG.jpg"
+      },
+      {
+       "page": 2,
+       "sec": "전국 청소년 AI 경진대회",
+       "arts": [
+        {
+         "t": "\"어려운 뉴스 기사, AI 활용해 그림일기로 바꿨죠\"",
+         "u": "https://www.mk.co.kr/news/society/12234943",
+         "d": [
+          "매경·서울대 공대 공동주최 제1회 청소년 AI 경진대회",
+          "AI로 개인정보 약관 요약하고",
+          "시험장 부정행위 실시간 분석",
+          "생활 밀착 아이디어 돋보여",
+          "전국 청소년 230여 명 참여",
+          "\"시험도 잊고 서비스 만들어\""
+         ],
+         "w": "권한울,박자경,임경진 기자"
+        },
+        {
+         "t": "\"AI시대 교실에 필요한 3가지는 질문·판단, 그리고 함께하는 힘\"",
+         "u": "https://www.mk.co.kr/news/society/12234942",
+         "d": [
+          "정근식 \"답 찾는 과정 중요\"",
+          "김영오 \"교실 밖 문제 읽는",
+          "학생들 따뜻한 시선에 감명\""
+         ],
+         "w": "권한울,박자경,임경진 기자"
+        }
+       ],
+       "img": "papers/2026-12-16/mk-2.webp",
+       "thumb": "papers/2026-12-16/mk-2.t.webp",
+       "iw": 1000,
+       "ih": 1371,
+       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/16/page/01_02_ORG.jpg"
+      }
+     ]
+    },
+    {
+     "id": "hk",
+     "name": "한국경제",
+     "short": "한경",
+     "url": "https://plus.hankyung.com/apps/newspaper.index?date=20261216",
+     "pages": [
+      {
+       "page": 1,
+       "sec": "종합",
+       "arts": [
+        {
+         "t": "최태원의 ‘한·일 경제공동체’ 속도 낸다",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261216&face=A001&orgId=YJA0000003588381&gnb=no&appinfo="
+        },
+        {
+         "t": "정기적금으로 ‘역머니무브’ 5대 은행 적금액 사상 최대",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261216&face=A001&orgId=YJA0000003588243&gnb=no&appinfo="
+        },
+        {
+         "t": "내년 단독주택 공시가격 2.8% 오른다",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261216&face=A001&orgId=YJA0000003588216&gnb=no&appinfo="
+        },
+        {
+         "t": "EU, 공급망 대수술 … 中 대신 한국산 사면 보조금",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261216&face=A001&orgId=YJA0000003588279&gnb=no&appinfo="
+        }
+       ],
+       "img": "papers/2026-12-16/hk-1.webp",
+       "thumb": "papers/2026-12-16/hk-1.t.webp",
+       "iw": 1000,
+       "ih": 1456,
+       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261216&ftype=A&sz=myun2400&face=A001"
+      },
+      {
+       "page": 2,
+       "sec": "종합",
+       "arts": [
+        {
+         "t": "산재 막을 조선소 ‘AI CCTV’는 왜 무산됐나",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261216&face=A002&orgId=YJA0000003588366&gnb=no&appinfo="
+        },
+        {
+         "t": "AI 학습 위해 종이책 2000만권 스캔 추진 … 메타 비밀 프로젝트 ‘들통’",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261216&face=A002&orgId=YJA0000003588399&gnb=no&appinfo="
+        }
+       ],
+       "img": "papers/2026-12-16/hk-2.webp",
+       "thumb": "papers/2026-12-16/hk-2.t.webp",
+       "iw": 1000,
+       "ih": 1456,
+       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261216&ftype=A&sz=myun2400&face=A002"
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-15",
    "label": "12/15(화)",
@@ -328,85 +476,66 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-12-13",
-   "label": "12/13(일)",
-   "papers": [
-    {
-     "id": "mk",
-     "name": "매일경제",
-     "short": "매경",
-     "url": "https://www.mk.co.kr/today-paper?date=20261213",
-     "pages": [],
-     "missing": true,
-     "stale": true
-    },
-    {
-     "id": "hk",
-     "name": "한국경제",
-     "short": "한경",
-     "url": "https://plus.hankyung.com/apps/newspaper.index?date=20261213",
-     "pages": [],
-     "missing": true,
-     "stale": true
-    }
-   ]
   }
  ],
  "live": {
   "mk": [
    {
-    "t": "“요즘 신혼부부 허들 너무 높네”…평균 연소득 8375만원 찍었다",
-    "u": "https://www.mk.co.kr/news/economy/12234171",
-    "ts": "05:55"
+    "t": "AI 비상장주 투자로 대박내겠다고?…일반 개미에겐 불가능하답니다",
+    "u": "https://www.mk.co.kr/news/stock/12235132",
+    "ts": "06:01"
    },
    {
-    "t": "한은, 13년만에 金 사들였다",
-    "u": "https://www.mk.co.kr/news/economy/12233977",
-    "ts": "19:43"
+    "t": "‘많이, 안정적으로, 평생토록’ ... 3가지 조건을 충족하는 연금은?",
+    "u": "https://www.mk.co.kr/news/economy/12234754",
+    "ts": "05:00"
    },
    {
-    "t": "“국내 생산 금 350㎏ 첫 매입”…한은, 13년만에 실물 금 매입",
-    "u": "https://www.mk.co.kr/news/economy/12233962",
-    "ts": "18:18"
+    "t": "올해만 나랏돈 76억원 줄줄 샜다…육아휴직 급여 부정수급 754건 적발",
+    "u": "https://www.mk.co.kr/news/economy/12235018",
+    "ts": "20:48"
    },
    {
-    "t": "매경·통일연구원 청소년나눔아카데미 졸업식",
-    "u": "https://www.mk.co.kr/news/economy/12233918",
-    "ts": "17:39"
+    "t": "조선 구조조정 10년의 그늘 … 일감 늘었지만 골목 비고 우울 깊어져",
+    "u": "https://www.mk.co.kr/news/economy/12234960",
+    "ts": "17:56"
    },
    {
-    "t": "현대해상 오너3세 정경선 사장 승진",
-    "u": "https://www.mk.co.kr/news/economy/12233915",
-    "ts": "17:39"
+    "t": "서울 단독주택 공시가 5.4%↑ … 내년 보유세 최대 50% 뛴다",
+    "u": "https://www.mk.co.kr/news/economy/12234951",
+    "ts": "17:49"
    },
    {
-    "t": "기업은 부도, 서민은 연체…금융권으로 부실 번진다",
-    "u": "https://www.mk.co.kr/news/economy/12233903",
-    "ts": "17:39"
+    "t": "조선업 무너진 도시, 이혼·우울증 급증",
+    "u": "https://www.mk.co.kr/news/economy/12234950",
+    "ts": "17:48"
    },
    {
-    "t": "“다른 은행 찾아야 하나”…우리은행, 15일부터 신용대출 한도 ‘팍’ 줄인다",
-    "u": "https://www.mk.co.kr/news/economy/12233902",
-    "ts": "17:39"
+    "t": "“퇴직연금 죽어도 깨기 싫었는데”…6만7000명 ‘최후의 보루’ 손댔다",
+    "u": "https://www.mk.co.kr/news/economy/12234944",
+    "ts": "17:46"
    },
    {
-    "t": "10년만에 늘어난 신혼 … 연소득은 8천만원 돌파",
-    "u": "https://www.mk.co.kr/news/economy/12233887",
-    "ts": "17:34"
+    "t": "신현송 \"물가 안정 확신때까지 대응\"… 추가긴축 예고",
+    "u": "https://www.mk.co.kr/news/economy/12234925",
+    "ts": "17:43"
    }
   ],
   "hk": [
    {
-    "t": "한국에 수조원 쏟아부으려던 MS…일본으로 눈 돌린 이유",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvaV9GRnpuaHpBRUZ4Z004NzNMUmtZaGk1UmdLMXF6RFd1OWRZVl84UkltUXJGMUhRaWw1clExcHBFNEJudFQzc3pJaUl4cjFncUJVeWlGUERSdw?oc=5",
-    "ts": "17:41"
+    "t": "집값 잡으려 갭투자 막았는데…세입자들까지 '속앓이' [시장톡]",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IU0FOWDQzZXZwRHdtSUdpWWxQZlAyb3l4QUxLdXFoX3AzTnl0V2JXTUp3SVNuTjlsQ3YyZmJ3U3RVelE0MzVwLVl6NzJybzMxU05kVVQwaDQxdw?oc=5",
+    "ts": "06:30"
    },
    {
-    "t": "\"딸기값 왜 이래?\"…1만8000원 주고 사 먹었는데 '대반전'",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lNWROTks0Z2QwXy15cXVpM1pJMm4wTWxBSUdCZjBqVXJfLUVFWEdtTUZyVlZEUTRKa2FkWDBHQS0tU0FYaTl0SWhVNXQ2OGFMMlg3NHBsblZCdw?oc=5",
-    "ts": "18:08"
+    "t": "\"월급만으론 빠듯해요\"…연말 '하루 알바'에 지원 폭주",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WMzEyV0tzOTI0UzN6ZWYwQlk0WVdvNVJkR2E0cjE4QlZoRUY5ZEwxOEkxTlJnbW14NTlTUHh4c2N2ZHNJZFhMcXBpZWJJWVphT3dsY2xUQ3BsZw?oc=5",
+    "ts": "09:01"
+   },
+   {
+    "t": "공시가격 5년만에 최대 상승…초고가 단독주택 보유세 50% 가까이 뛴다",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HUEFxeEstaUxPSG1FUkM4RndfdlRPQlFYMFh5Ymd6NGRFaVJBVF8xcFJtTC1tcVU1UGpQRWlpVWRHRFJ0QmY2WDBSY3JoSFVzZGE2aFNpQ3REQQ?oc=5",
+    "ts": "11:00"
    },
    {
     "t": "싼 맛에 타던 비행기였는데…저가항공의 반란이 시작됐다",
@@ -424,23 +553,18 @@
     "ts": "06:00"
    },
    {
-    "t": "코스맥스, 로레알과 손잡고 '주름 개선' 천연 소재 발굴",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LQ2lPN25JRHRIbVFnd0xBWktveTY0bm5jNzZWa2I5UWJCTWdvZUJfRE01X1F2QS1LQTR4YnB3LUZVMzlkX3IxZTJoeWZOVTE3R2g4Wi1IbEM0Zw?oc=5",
-    "ts": "15:56"
+    "t": "1조2000억 손실에 '금 투자' 꺼리더니…한은이 움직인 이유",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8teE1nMlk4YndRa3VWYlh4bHNNd2RoMTg5WXowSGdZZEdvU19ES0lCemZpZ21yT3p5ZFgwRjZlcTBVVW5WWEZFVTg5aTMxOGYyRHNmd2diOUR3QQ?oc=5",
+    "ts": "18:00"
    },
    {
-    "t": "유재석, 현금 198억에 강남 땅 두 곳 사더니…이유 있었다 [집코노미-핫!부동산]",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBT2dKXzZvOXIxZlUxeEVTR3NWMEFfa09tWDlodlVKbW5iMHZnakhWOUNNUmZxbzJZZ1plYmNSdkNrR3dKV2JjYk5XckllcWkwSnBBTnBhQXN4Zw?oc=5",
-    "ts": "10:49"
-   },
-   {
-    "t": "상습 공연음란 40대 \"속세 떠나 승려 되겠다\"…호소했지만 결국",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NZTc4WHlvczlVVjltSG9qQXdYZkFPcGJHb1h2MndwdzM2WHNPLVRIREtWUDFNN2JoZUlDelZMcnJ5QkRSTWZ3VzIyeTF4cC15LVRwWjJMOExadw?oc=5",
-    "ts": "20:32"
+    "t": "[마감시황] 외국인 2.8조 매도에 코스피 5010선 마감…코스닥은 상승 전환",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9icWpWTTduOHc4ZlpZTkJRamtzT1VPVUc4LWN2V3JYV0Fkei1MNHRJTVNWa09jeW9semRJRzBTOFFsZ1gtT3JmWlFKUzdpX1k1SGhkdS1YT1hrUQ?oc=5",
+    "ts": "15:55"
    }
   ],
   "hk_src": "구글뉴스 경유",
-  "updated": "06:18",
+  "updated": "06:17",
   "links": {
    "mk_live": "https://www.mk.co.kr/news/economy/",
    "hk_live": "https://www.hankyung.com/economy",
