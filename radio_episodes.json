@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T03:46:39+09:00",
- "updatedLabel": "12/16 03:46",
+ "updated": "2026-12-16T07:33:44+09:00",
+ "updatedLabel": "12/16 07:33",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "Agent Charged in Alex Pretti Killing",
+     "guid": "aa79870a-b04d-11f0-b754-435ce2d13f3d",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3976586020.mp3",
+     "dateISO": "2026-12-16T06:42:00+09:00",
+     "dateLabel": "12/16(수) 06:42",
+     "dateShort": "12/16(수)",
+     "durationSec": 546,
+     "durationLabel": "9분 06초"
+    },
     {
      "title": "Police Force Resigns After 70-year-old Woman Tased",
      "guid": "052c239c-b04e-11f0-adaa-abedead760ae",
@@ -83,16 +93,6 @@
      "dateShort": "12/12(토)",
      "durationSec": 1107,
      "durationLabel": "18분 27초"
-    },
-    {
-     "title": "At Least 1 Killed in Shooting at Milwaukee Islamic Center",
-     "guid": "60c105e8-b04d-11f0-a7a7-bb75197493a0",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2287439296.mp3",
-     "dateISO": "2026-12-12T07:09:00+09:00",
-     "dateLabel": "12/12(토) 07:09",
-     "dateShort": "12/12(토)",
-     "durationSec": 483,
-     "durationLabel": "8분 03초"
     }
    ],
    "ok": true,
@@ -300,6 +300,16 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/I0000-2014-goodmorningpops",
    "episodes": [
     {
+     "title": "12/16(수) You're the One That I Want - John Travolta and Olivia Newton-John",
+     "guid": "gid://kbs-podcast/6b21b95722c35d2cf90d4adc",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b21b95722c35d2cf90d4adc.mp3",
+     "dateISO": "2026-12-16T07:04:30+09:00",
+     "dateLabel": "12/16(수) 07:04",
+     "dateShort": "12/16(수)",
+     "durationSec": 612,
+     "durationLabel": "10분 12초"
+    },
+    {
      "title": "12/15(화) Virtual Insanity - Jamiroquai",
      "guid": "gid://kbs-podcast/6b20675ab8062ecd5b7df031",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b20675ab8062ecd5b7df031.mp3",
@@ -368,16 +378,6 @@
      "dateShort": "12/7(월)",
      "durationSec": 714,
      "durationLabel": "11분 54초"
-    },
-    {
-     "title": "12/4(금) I Like It - DeBarge",
-     "guid": "gid://kbs-podcast/6b11e783faec22a014539d2d",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b11e783faec22a014539d2d.mp3",
-     "dateISO": "2026-12-04T07:04:30+09:00",
-     "dateLabel": "12/4(금) 07:04",
-     "dateShort": "12/4(금)",
-     "durationSec": 633,
-     "durationLabel": "10분 33초"
     }
    ],
    "ok": true,
@@ -405,7 +405,7 @@
      "durationLabel": "25분 56초"
     },
     {
-     "title": "12/15 (화) 3부 [레드캠프] 대법원장 탄핵 반대, 연대 움직임은? (성일종 국민의힘 의원)",
+     "title": "12/15 (화) 3부 [레드캠프] 대법원장 탄핵 반대, 연대 움직임은? (성일종 국민의힘 의원) | [6분집중] 공공기관 이벤트도 무력화하는 AI비서 (유승민 작가)",
      "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_3/LOOK_20261215_3.mp3",
      "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_3/LOOK_20261215_3.mp3",
      "dateISO": "2026-12-15T08:00:00+09:00",
