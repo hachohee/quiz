@@ -1129,6 +1129,7 @@ body.hc-pv-lock { overflow: hidden; }
 .hc-pt-item:first-child { border-top: 0; }
 .hc-pt-l1 { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 .hc-pt-nm { font-size: 13px; font-weight: 700; color: #f3f0ff; letter-spacing: -.1px; }
+.hc-pt-memo { font-style: normal; font-size: 10px; font-weight: 600; color: #8f85bd; background: rgba(255, 255, 255, .06); padding: 1.5px 6px; border-radius: 6px; white-space: nowrap; }
 .hc-pt-cat { font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 999px; background: rgba(255, 255, 255, .08); color: #c9c0ea; white-space: nowrap; }
 .hc-pt-cat.c1 { background: rgba(96, 165, 250, .16); color: #93c5fd; }
 .hc-pt-cat.c2 { background: rgba(244, 114, 182, .16); color: #f9a8d4; }
