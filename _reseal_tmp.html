@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>재잠금 도구 (임시)</title>
+<style>
+  body{background:#160f2b;color:#e6e1f7;font:14px/1.5 -apple-system,system-ui,"Malgun Gothic",sans-serif;margin:0;padding:18px}
+  h1{font-size:16px;margin:0 0 10px}
+  p{color:#b9b0e0;font-size:12.5px;margin:6px 0}
+  input,textarea,button{font-size:15px;padding:9px 11px;border-radius:10px;border:1px solid #4b3f78;background:#201738;color:#f3f0ff;box-sizing:border-box}
+  textarea{width:100%;min-height:120px;font-family:monospace;font-size:12px}
+  button{background:#6d4bd8;border-color:#8b5cf6;font-weight:700;cursor:pointer}
+  pre{white-space:pre-wrap;word-break:break-all;background:#0f0a20;border:1px solid #37295f;border-radius:10px;padding:10px;font-size:11px;max-height:280px;overflow:auto}
+  .row{display:flex;gap:8px;margin:12px 0}
+  #log{font-size:12px;color:#a7f3d0;white-space:pre-wrap}
+  .err{color:#fb7185}
+</style>
+</head>
+<body>
+<h1>finance_charts.enc.json 재잠금 (일회용)</h1>
+<p>이 페이지는 브라우저 안에서만 계산합니다. 비밀번호·붙여넣은 기록은 어디로도 전송하지 않고, 결과는 암호문뿐입니다. (이 페이지에는 금액이 없습니다)</p>
+<div class="row">
+  <input id="pw" type="password" inputmode="numeric" maxlength="14" placeholder="뱅샐 비밀번호 4자리" autocomplete="off">
+</div>
+<p>추가할 기록(JSON): fin_points · fin_cashflow · fin_networth</p>
+<textarea id="patch" autocomplete="off" spellcheck="false" placeholder='{"fin_points":…,"fin_cashflow":…,"fin_networth":…}'></textarea>
+<div class="row"><button id="go" type="button">열어서 다시 잠그기</button></div>
+<div id="log"></div>
+<pre id="out" hidden></pre>
+<script>
+(function () {
+  var enc = null;
+  var $ = function (id) { return document.getElementById(id); };
+  function log(t, err) { var el = $('log'); el.className = err ? 'err' : ''; el.textContent = t; }
+  function b64d(s) { var b = atob(String(s).replace(/\s+/g, '')), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; }
+  function b64e(buf) { var u = new Uint8Array(buf), s = ''; for (var i = 0; i < u.length; i++) s += String.fromCharCode(u[i]); return btoa(s); }
+  function fetchEnc() {
+    return fetch('./finance_charts.enc.json?x=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); })
+      .then(function (j) { enc = j; return j; });
+  }
+  function keyOf(base, salt) {
+    return crypto.subtle.deriveKey({ name: 'PBKDF2', salt: salt, iterations: enc.iter || 600000, hash: 'SHA-256' },
+      base, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
+  }
+  function download(name, text) {
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([text], { type: 'application/json' }));
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
+  }
+  $('go').addEventListener('click', function () {
+    var pw = ($('pw').value || '').trim();
+    if (!pw) { log('비밀번호를 넣어줘', true); return; }
+    var patch;
+    try { patch = JSON.parse(($('patch').value || '').trim()); }
+    catch (e) { log('붙여넣은 기록이 JSON이 아니야: ' + e.message, true); return; }
+    if (!patch || !patch.fin_points || !patch.fin_cashflow || !patch.fin_networth) { log('fin_points·fin_cashflow·fin_networth 세 칸이 다 있어야 해', true); return; }
+    log('여는 중…');
+    var base;
+    var run = function () {
+      return crypto.subtle.importKey('raw', new TextEncoder().encode(pw), { name: 'PBKDF2' }, false, ['deriveKey'])
+        .then(function (b) { base = b; return keyOf(base, b64d(enc.salt)); })
+        .then(function (k0) { return crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64d(enc.iv) }, k0, b64d(enc.ct)); })
+        .then(function (buf) {
+          var before = JSON.parse(new TextDecoder().decode(buf));
+          log('열림 — v' + before.v + ' · updated ' + before.updated + ' · monthly ' + ((before.monthly || []).length) + ' · nov ' + (before.nov && before.nov.total) + ' · ins ' + ((before.ins && before.ins.items) ? before.ins.items.length : 0) + ' · inv ' + (before.inv ? '있음' : '없음'));
+          if (before.v !== 3) throw new Error('이미 v' + before.v + ' — 두 번 만들지 마');
+          if (!(before.monthly && before.monthly.length === 13)) throw new Error('monthly 13개가 아님');
+          if (!(before.nov && before.nov.total > 0)) throw new Error('11월 합계가 없음');
+          if (!(before.ins && before.ins.total_month === 795223)) throw new Error('보험 합계가 795,223원이 아님: ' + (before.ins && before.ins.total_month));
+          if (!before.inv || !before.inv.hold) throw new Error('inv 가 없음');
+          var next = Object.assign({}, before, { v: 4, updated: '2026-12-16' });
+          next.fin_points = patch.fin_points;
+          next.fin_cashflow = patch.fin_cashflow;
+          next.fin_networth = patch.fin_networth;
+          var plain = new TextEncoder().encode(JSON.stringify(next));
+          var salt = crypto.getRandomValues(new Uint8Array(16));
+          var iv = crypto.getRandomValues(new Uint8Array(12));
+          return keyOf(base, salt).then(function (k1) {
+            return crypto.subtle.encrypt({ name: 'AES-GCM', iv: iv }, k1, plain).then(function (ct) {
+              var env = { v: 1, alg: 'AES-GCM-256', kdf: 'PBKDF2-SHA256', iter: enc.iter || 600000,
+                salt: b64e(salt), iv: b64e(iv), ct: b64e(ct),
+                hint: '뱅샐 비밀번호 4자리', note: '복호화는 이 폰에서만(WebCrypto). 저장소에는 암호문만 있습니다.' };
+              return keyOf(base, b64d(env.salt)).then(function (k2) {
+                return crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64d(env.iv) }, k2, b64d(env.ct));
+              }).then(function (buf2) {
+                var back = JSON.parse(new TextDecoder().decode(buf2));
+                var keep = Object.keys(before).filter(function (k) { return k !== 'v' && k !== 'updated'; });
+                var okSame = keep.every(function (k) { return JSON.stringify(back[k]) === JSON.stringify(before[k]); });
+                if (!okSame) throw new Error('재잠금 검증 실패(기존 칸이 바뀜)');
+                if (JSON.stringify(back) !== JSON.stringify(next)) throw new Error('왕복 검증 실패');
+                if (JSON.stringify(back.fin_points) !== JSON.stringify(patch.fin_points) ||
+                    JSON.stringify(back.fin_cashflow) !== JSON.stringify(patch.fin_cashflow) ||
+                    JSON.stringify(back.fin_networth) !== JSON.stringify(patch.fin_networth)) throw new Error('patch 비교 실패');
+                var json = JSON.stringify(env);
+                $('out').hidden = false;
+                $('out').textContent = json;
+                download('finance_charts.enc.json', json);
+                log('OK — v' + before.v + ' → v4 · 기존 가계부·보험·주식 그대로 · 암호문 ' + env.ct.length + '자 · 파일 내려받기 시작');
+              });
+            });
+          });
+        });
+    };
+    (enc ? Promise.resolve() : fetchEnc()).then(run).catch(function (e) {
+      log('실패: ' + (e && e.message ? e.message : e) + (e && e.name === 'OperationError' ? ' (비밀번호가 맞지 않아)' : ''), true);
+    });
+  });
+  fetchEnc().then(function (j) {
+    log('지금 암호문을 읽었어 · kdf ' + j.kdf + ' ' + j.iter + '회 · salt ' + j.salt.length + '자');
+  }).catch(function (e) { log('암호문을 못 읽었어: ' + e, true); });
+})();
+</script>
+</body>
+</html>
