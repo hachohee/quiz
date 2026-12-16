@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-17 06:08",
+ "updated": "2026-12-17 06:29",
  "cartelwatch": {
-  "updated": "2026-12-16 06:32",
-  "collected": 21242,
-  "total_amount": 1773401426157,
+  "updated": "2026-12-17 06:28",
+  "collected": 22126,
+  "total_amount": 1871263317887,
   "period": {
    "from": "2026-08-10",
    "to": "2026-12-28"
   },
-  "anomaly_count": 568,
+  "anomaly_count": 584,
   "by_type": {
-   "CONCENTRATION": 11,
-   "SPLIT": 532,
+   "CONCENTRATION": 14,
+   "SPLIT": 545,
    "NEWCOMER": 25
   },
   "recent": [
