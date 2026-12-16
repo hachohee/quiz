@@ -163,6 +163,9 @@ for day, targets in (
     (35, ["speculate", "supplement", "deplete", "prevail", "gauge",
           "discretion", "turmoil", "nuance", "repercussion", "plateau",
           "cumbersome", "volatile", "inherent", "arguably", "predominantly"]),
+    (36, ["impose", "withdraw", "strive", "tackle", "utilize",
+          "concession", "obstacle", "rebate", "endorsement", "turnout",
+          "coherent", "resilient", "prone", "presumably", "likewise"]),
 ):
     names = [w["w"] for w in words if w.get("d") == day]
     for target in targets:

@@ -304,6 +304,13 @@
         · 금액은 새 코드가 아니라 finance_charts.enc.json 암호문 안(payload.ins)에만 있음 — 같은 4자리로 열림
         · 예전에 저장된 그래프 숫자(localStorage, v1)는 보험 항목이 없어 자동으로 버리고 다시 풀게 함
         (index.html ?v=88 · APP_VER v88 · hotcho_modes.js·css?v=88)
+   v117: 📚 Day 36 (2026-12-16 수) 새 단어 15개 + Part 5 2문제 + 상식 '오컴의 면도날' + 💬 요즘 트렌드 영어 1문장 신설.
+        · impose withdraw strive tackle utilize / concession obstacle rebate endorsement turnout /
+          coherent resilient prone / presumably likewise
+        · Part 5 2문제(to + withdraw · more + coherent) · STAGE_DEFS.words {n:30, Day 36} 카드 추가
+        · SENSE 항목에 trend 필드(That tracks.) — 상식 카드·퀴즈 해설에 '💬 요즘 트렌드 영어 1문장' 박스
+        · BTS 육성·mp3 는 v70 그대로(오디오 변경 없음)
+        (index.html ?v=117 · APP_VER v117 · hotcho_modes.js·css?v=117)
    v116: 🔐 재정 3종 도구에 실제 기록 연결 — finance_charts.enc.json(payload v4)에
         fin_points · fin_cashflow · fin_networth 를 더해 같은 4자리로 잠금 해제 때 자동으로 채운다.
         · 🎫 포인트·마일리지(12/12 점검 기준 — 간편결제 4종 잔액 + 12/24 만료 기프티콘 1건 빨강,
@@ -464,7 +471,7 @@
         · hotcho_family.json 최신 캘린더 반영 (🧹 집 청소 12/10 → 12/11 금 09:00~12:00)
         (index.html ?v=89 · APP_VER v89 · hotcho_modes.js·css?v=89)
  */
-const CACHE = 'toeic-bts-v116';
+const CACHE = 'toeic-bts-v117';
 const SHELL = [
   './',
   './index.html',
