@@ -304,6 +304,13 @@
         · 금액은 새 코드가 아니라 finance_charts.enc.json 암호문 안(payload.ins)에만 있음 — 같은 4자리로 열림
         · 예전에 저장된 그래프 숫자(localStorage, v1)는 보험 항목이 없어 자동으로 버리고 다시 풀게 함
         (index.html ?v=88 · APP_VER v88 · hotcho_modes.js·css?v=88)
+   v118: 🏠 2026-12-17 새벽 3시 가족 일정(hotcho_family.json) 동기화.
+        · 12/17(목) 14:00~14:30 🤖 엑스로보 3·4단계 구매 (안재철 선생님) 추가
+        · 12/18(금) 17:30~18:30 ✂️ 아이·엄마 머리 커트 (510헤어) 추가
+        · 12/19(토) 19:00~21:00 🎂 친정엄마 생신 저녁식사 (화돈가든) 추가
+        · 범위 12/17~12/31 · 찬우 공부방 Day 27(일제강점기 무단통치·정약용과 실학·반려동물 펫티켓·Step 26 겨울 눈놀이)
+        · 12/14 남편휴가가 D+3 회색으로 남고, D+4가 되는 12/18 새벽에 자동 정리됩니다 · 마감일 기본 목록은 그대로(12/20 KYC · 12/24 이마트 상품권)
+        (index.html ?v=118 · APP_VER v118 · hotcho_modes.js·css?v=118)
    v117: 📚 Day 36 (2026-12-16 수) 새 단어 15개 + Part 5 2문제 + 상식 '오컴의 면도날' + 💬 요즘 트렌드 영어 1문장 신설.
         · impose withdraw strive tackle utilize / concession obstacle rebate endorsement turnout /
           coherent resilient prone / presumably likewise
@@ -471,7 +478,7 @@
         · hotcho_family.json 최신 캘린더 반영 (🧹 집 청소 12/10 → 12/11 금 09:00~12:00)
         (index.html ?v=89 · APP_VER v89 · hotcho_modes.js·css?v=89)
  */
-const CACHE = 'toeic-bts-v117';
+const CACHE = 'toeic-bts-v118';
 const SHELL = [
   './',
   './index.html',
