@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T06:08:01+09:00",
- "updatedLabel": "12/17 06:08",
+ "updated": "2026-12-17T07:32:10+09:00",
+ "updatedLabel": "12/17 07:32",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "List of Nvidia’s Investigations Keeps Growing",
+     "guid": "2c895e8c-af7c-11f0-9be7-2f258c1bd15f",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY8277177941.mp3",
+     "dateISO": "2026-12-17T06:36:00+09:00",
+     "dateLabel": "12/17(목) 06:36",
+     "dateShort": "12/17(목)",
+     "durationSec": 492,
+     "durationLabel": "8분 12초"
+    },
     {
      "title": "States Sue to Block ‘High-Risk’ AI",
      "guid": "aabcd1cc-b04d-11f0-b754-27e623066e27",
@@ -83,16 +93,6 @@
      "dateShort": "12/15(화)",
      "durationSec": 436,
      "durationLabel": "7분 16초"
-    },
-    {
-     "title": "President Trump Hosting the G20 Summit at His Hotel",
-     "guid": "04e7d296-b04e-11f0-adaa-87223cce0e13",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4956104580.mp3",
-     "dateISO": "2026-12-14T21:33:00+09:00",
-     "dateLabel": "12/14(월) 21:33",
-     "dateShort": "12/14(월)",
-     "durationSec": 396,
-     "durationLabel": "6분 36초"
     }
    ],
    "ok": true,
@@ -300,6 +300,16 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/I0000-2014-goodmorningpops",
    "episodes": [
     {
+     "title": "12/17(목) Leave the Door Open - Anderson .Paak and Bruno Mars",
+     "guid": "gid://kbs-podcast/6b230c4822c35d2cf90d62de",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b230c4822c35d2cf90d62de.mp3",
+     "dateISO": "2026-12-17T07:10:30+09:00",
+     "dateLabel": "12/17(목) 07:10",
+     "dateShort": "12/17(목)",
+     "durationSec": 626,
+     "durationLabel": "10분 26초"
+    },
+    {
      "title": "12/16(수) You're the One That I Want - John Travolta and Olivia Newton-John",
      "guid": "gid://kbs-podcast/6b21b95722c35d2cf90d4adc",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b21b95722c35d2cf90d4adc.mp3",
@@ -368,16 +378,6 @@
      "dateShort": "12/8(화)",
      "durationSec": 628,
      "durationLabel": "10분 28초"
-    },
-    {
-     "title": "12/7(월) GORGEOUS - Olivia Knox",
-     "guid": "gid://kbs-podcast/6b15dc3a045adfc305c68906",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b15dc3a045adfc305c68906.mp3",
-     "dateISO": "2026-12-07T07:05:30+09:00",
-     "dateLabel": "12/7(월) 07:05",
-     "dateShort": "12/7(월)",
-     "durationSec": 714,
-     "durationLabel": "11분 54초"
     }
    ],
    "ok": true,
@@ -425,7 +425,7 @@
      "durationLabel": "22분 10초"
     },
     {
-     "title": "12/16(수) 1부 [JB TIMES]",
+     "title": "12/16(수) 1부 [JB TIMES]헌재, 조희대 탄핵심판 본격 심리 착수 | 법무부 '조작기소 특검 파견 검사' 공모받아 | 전금법 개정안, 금융사 해킹 과징금 99% 감경? | 미국, 전작권 전환 조건으로 '전략적 유연성 확대' 요구 | '이화영 진술 회유 의혹' 박상용 면직 처분 | AI가 키우는 노동격차 (더 막내작가)",
      "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261216_1.mp3",
      "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261216_1.mp3",
      "dateISO": "2026-12-16T07:05:00+09:00",
