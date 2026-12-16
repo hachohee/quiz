@@ -1112,3 +1112,124 @@ body.hc-pv-lock { overflow: hidden; }
 .hc-inv .hc-ins-kv b.up { color: #6ee7b7; }
 .hc-inv .hc-ins-row .v { color: #6ee7b7; }
 .hc-inv .hc-ins-row .st { color: #6ee7b7; background: rgba(52,211,153,.14); }
+
+/* ============================================================ v115 — 💰 재정 3종 도구
+   ① 🎫 포인트 · 마일리지 관리판 ② 📅 월급날 현금흐름 달력 ③ 📊 순자산 계산기
+   공개 저장소에는 숫자를 두지 않는다 — 금액은 이 폰의 localStorage(hotcho_*)에만. */
+
+/* ---------- ① 🎫 포인트 · 마일리지 관리판 ---------- */
+.hc-pt-sum { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-bottom: 10px; }
+.hc-pt-sum > div { background: rgba(255, 255, 255, .05); border-radius: 12px; padding: 9px 5px; text-align: center; }
+.hc-pt-sum b { display: block; font-size: 14px; font-weight: 800; color: #fff; line-height: 1.25; letter-spacing: -.3px; font-variant-numeric: tabular-nums; word-break: keep-all; }
+.hc-pt-sum span { display: block; margin-top: 2px; font-size: 10px; color: #8f85bd; }
+.hc-pt-sum .warn { background: rgba(251, 113, 133, .14); }
+.hc-pt-sum .warn b { color: #fb7185; }
+
+.hc-pt-item { padding: 10px 2px; border-top: 1px solid rgba(255, 255, 255, .07); }
+.hc-pt-item:first-child { border-top: 0; }
+.hc-pt-l1 { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.hc-pt-nm { font-size: 13px; font-weight: 700; color: #f3f0ff; letter-spacing: -.1px; }
+.hc-pt-cat { font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 999px; background: rgba(255, 255, 255, .08); color: #c9c0ea; white-space: nowrap; }
+.hc-pt-cat.c1 { background: rgba(96, 165, 250, .16); color: #93c5fd; }
+.hc-pt-cat.c2 { background: rgba(244, 114, 182, .16); color: #f9a8d4; }
+.hc-pt-cat.c3 { background: rgba(167, 139, 250, .2); color: #c4b5fd; }
+.hc-pt-cat.c4 { background: rgba(52, 211, 153, .15); color: #6ee7b7; }
+.hc-pt-due { margin-left: auto; font-size: 10.5px; font-weight: 800; padding: 2px 8px; border-radius: 999px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.hc-pt-due.red { background: rgba(251, 113, 133, .2); color: #fb7185; }
+.hc-pt-due.yel { background: rgba(251, 191, 36, .18); color: #fbbf24; }
+.hc-pt-due.grn { background: rgba(52, 211, 153, .15); color: #34d399; }
+.hc-pt-l2 { display: flex; align-items: baseline; gap: 6px; margin-top: 5px; }
+.hc-pt-bal { font-size: 12.5px; font-weight: 700; color: #e6e0ff; font-variant-numeric: tabular-nums; }
+.hc-pt-rate { font-size: 10.5px; color: #8f85bd; }
+.hc-pt-won { margin-left: auto; font-size: 14px; font-weight: 800; color: #6ee7b7; font-variant-numeric: tabular-nums; letter-spacing: -.2px; }
+.hc-pt-l3 { display: flex; align-items: center; gap: 6px; margin-top: 3px; font-size: 10.5px; color: #8f85bd; }
+.hc-pt-l3 .act { margin-left: auto; display: inline-flex; gap: 4px; }
+.hc-pt-mini { border: 0; background: rgba(255, 255, 255, .07); color: #c9c0ea; font: inherit; font-size: 11px; padding: 3px 8px; border-radius: 7px; cursor: pointer; white-space: nowrap; }
+.hc-pt-mini.del { color: #fb7185; background: rgba(251, 113, 133, .12); }
+
+/* ---------- ② 📅 월급날 현금흐름 달력 ---------- */
+.hc-cf-nav { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 10px; }
+.hc-cf-month { border: 0; background: transparent; color: inherit; font: inherit; font-size: 15px; font-weight: 800; letter-spacing: -.3px; cursor: pointer; padding: 4px 2px; }
+.hc-cf-sum { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin: 10px 0; }
+.hc-cf-sum > div { background: rgba(255, 255, 255, .05); border-radius: 12px; padding: 8px 9px; }
+.hc-cf-sum span { display: block; font-size: 10px; color: #8f85bd; }
+.hc-cf-sum span em { font-style: normal; color: #b9b0e0; margin-left: 3px; }
+.hc-cf-sum b { display: block; margin-top: 2px; font-size: 14px; font-weight: 800; color: #f3f0ff; letter-spacing: -.3px; font-variant-numeric: tabular-nums; }
+.hc-cf-sum b.good { color: #6ee7b7; }
+.hc-cf-sum b.bad { color: #fb7185; }
+.hc-cf-cal { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px; margin-top: 4px; }
+.hc-cf-wd { text-align: center; font-size: 10px; font-weight: 700; color: #8f85bd; padding: 2px 0 3px; }
+.hc-cf-wd.sun { color: #fb7185; }
+.hc-cf-day { min-height: 46px; border-radius: 8px; background: rgba(255, 255, 255, .04); padding: 2px 2px 3px; overflow: hidden; }
+.hc-cf-day.blank { background: transparent; }
+.hc-cf-day.today { outline: 1.5px solid #a78bfa; background: rgba(139, 92, 246, .16); }
+.hc-cf-day .dn { display: block; font-size: 10px; line-height: 1.3; color: #b9b0e0; font-weight: 600; font-variant-numeric: tabular-nums; }
+.hc-cf-day.today .dn { color: #fff; font-weight: 800; }
+.hc-cf-chip { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; margin-top: 1px; padding: 1px 3px; border-radius: 4px; font-size: 8.6px; line-height: 1.25; font-weight: 700; white-space: normal; word-break: keep-all; overflow: hidden; }
+.hc-cf-chip.in { background: rgba(52, 211, 153, .18); color: #6ee7b7; }
+.hc-cf-chip.out { background: rgba(251, 113, 133, .17); color: #fda4af; }
+
+.hc-cf-wk { display: flex; align-items: center; gap: 6px; margin: 6px 0; }
+.hc-cf-wk .lb { flex: 0 0 56px; font-size: 11px; font-weight: 700; color: #a89ddb; white-space: nowrap; }
+.hc-cf-wk .lb em { display: block; font-style: normal; font-size: 9px; font-weight: 800; color: #fbbf24; }
+.hc-cf-wk.tight .lb { color: #fbbf24; }
+.hc-cf-wk.bad .lb em { color: #fb7185; }
+.hc-cf-wk .track { flex: 1 1 auto; height: 13px; border-radius: 7px; background: rgba(255, 255, 255, .07); overflow: hidden; }
+.hc-cf-wk .track i { display: block; height: 100%; border-radius: 7px; background: linear-gradient(90deg, #8b5cf6, #34d399); }
+.hc-cf-wk .track i.warn { background: linear-gradient(90deg, #f59e0b, #fb7185); }
+.hc-cf-wk .track i.bad { background: linear-gradient(90deg, #ef4444, #f97316); }
+.hc-cf-wk .v { flex: 0 0 64px; text-align: right; font-size: 11px; font-weight: 800; color: #e6e0ff; font-variant-numeric: tabular-nums; }
+.hc-cf-wk.tight .v { color: #fbbf24; }
+.hc-cf-wk.bad .v { color: #fb7185; }
+
+.hc-cf-row { display: flex; align-items: center; gap: 6px; padding: 7px 2px; border-top: 1px solid rgba(255, 255, 255, .06); }
+.hc-cf-row:first-child { border-top: 0; }
+.hc-cf-row .day { flex: 0 0 30px; font-size: 10.5px; font-weight: 700; color: #b9b0e0; font-variant-numeric: tabular-nums; }
+.hc-cf-row .kind { flex: 0 0 auto; font-size: 9.5px; font-weight: 800; padding: 1.5px 6px; border-radius: 999px; }
+.hc-cf-row .kind.in { background: rgba(52, 211, 153, .18); color: #6ee7b7; }
+.hc-cf-row .kind.out { background: rgba(251, 113, 133, .16); color: #fda4af; }
+.hc-cf-row .nm { flex: 1 1 auto; min-width: 0; font-size: 12.3px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hc-cf-row .amt { flex: 0 0 auto; font-size: 12.3px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.hc-cf-row .amt.in { color: #6ee7b7; }
+.hc-cf-row .amt.out { color: #fda4af; }
+
+/* ---------- ③ 📊 순자산 계산기 ---------- */
+.hc-nw-hero { text-align: center; padding: 8px 4px 4px; }
+.hc-nw-label { font-size: 11px; font-weight: 700; color: #8f85bd; letter-spacing: .2px; }
+.hc-nw-big { margin: 2px 0 4px; font-size: 33px; font-weight: 900; line-height: 1.15; letter-spacing: -1.2px; color: #fff; font-variant-numeric: tabular-nums; word-break: break-all; }
+.hc-nw-big.neg { color: #fb7185; }
+.hc-nw-big small { font-size: 15px; font-weight: 700; margin-left: 2px; letter-spacing: -.3px; color: #b9b0e0; }
+.hc-nw-chg { font-size: 12px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.hc-nw-chg em { font-style: normal; font-weight: 500; color: #8f85bd; font-size: 10.5px; margin-left: 3px; }
+.hc-nw-chg.up { color: #6ee7b7; }
+.hc-nw-chg.down { color: #fb7185; }
+.hc-nw-chg.none { color: #8f85bd; font-weight: 500; }
+.hc-nw-mini { display: flex; justify-content: center; gap: 6px 16px; flex-wrap: wrap; margin: 8px 0 2px; font-size: 11px; color: #a89ddb; }
+.hc-nw-mini b { color: #f3f0ff; font-variant-numeric: tabular-nums; margin-left: 3px; }
+
+.hc-nw-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.hc-nw-col { background: rgba(255, 255, 255, .035); border: 1px solid rgba(255, 255, 255, .08); border-radius: 13px; padding: 9px 8px 10px; min-width: 0; }
+.hc-nw-col.asset { border-color: rgba(52, 211, 153, .22); }
+.hc-nw-col.debt { border-color: rgba(251, 113, 133, .24); }
+.hc-nw-col h4 { display: flex; align-items: baseline; justify-content: space-between; gap: 4px; margin: 0 0 4px; font-size: 11.5px; font-weight: 800; flex-wrap: wrap; }
+.hc-nw-col.asset h4 { color: #6ee7b7; }
+.hc-nw-col.debt h4 { color: #fda4af; }
+.hc-nw-tot { font-size: 11px; font-weight: 800; color: #f3f0ff; font-variant-numeric: tabular-nums; }
+.hc-nw-row { margin-top: 6px; }
+.hc-nw-h { display: flex; align-items: center; justify-content: space-between; gap: 4px; font-size: 10.5px; color: #c9c0ea; line-height: 1.25; }
+.hc-nw-h span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hc-nw-del { flex: 0 0 auto; border: 0; background: transparent; color: #6f65a0; font-size: 11px; line-height: 1; cursor: pointer; padding: 2px 3px; }
+.hc-nw-row .hc-nw-in { margin-top: 2px; padding: 6px 7px; font-size: 12.3px; text-align: right; font-variant-numeric: tabular-nums; border-radius: 9px; }
+.hc-nw-addrow { display: flex; gap: 5px; margin-top: 8px; }
+.hc-nw-addrow .hc-input { flex: 1 1 auto; min-width: 0; padding: 6px 7px; font-size: 11px; border-radius: 9px; }
+.hc-nw-addrow .hc-btn { flex: 0 0 auto; padding: 5px 8px; font-size: 11px; border-radius: 8px; }
+
+.hc-nw-snap { margin-top: 7px; padding: 8px 9px; border-radius: 12px; background: rgba(255, 255, 255, .04); border: 1px solid rgba(255, 255, 255, .08); }
+.hc-nw-snap.cur { border-color: rgba(196, 181, 253, .4); background: rgba(139, 92, 246, .1); }
+.hc-nw-snap-h { display: flex; align-items: center; gap: 6px; margin-bottom: 5px; }
+.hc-nw-snap-h b { font-size: 12px; font-weight: 800; color: #e6e0ff; font-variant-numeric: tabular-nums; }
+.hc-nw-snap-h b em { font-style: normal; font-size: 9.5px; font-weight: 700; color: #f9a8d4; margin-left: 3px; }
+.hc-nw-snap-h .net { margin-left: auto; font-size: 12px; font-weight: 800; color: #6ee7b7; font-variant-numeric: tabular-nums; }
+.hc-nw-snap-in { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.hc-nw-snap-in label { display: block; font-size: 10px; color: #8f85bd; font-weight: 600; }
+.hc-nw-snap-in input { margin-top: 2px; padding: 6px 7px; font-size: 12px; text-align: right; border-radius: 9px; font-variant-numeric: tabular-nums; }

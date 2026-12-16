@@ -43,6 +43,9 @@
     fin: 'hotcho_finance_v1',     /* 💰 재정 — 예산·지출·마감일(이 폰에만) */
     paper: 'hotcho_paper_v1',     /* 📰 매경·한경 신문보기 — 날짜별 읽음 체크·한줄 메모 */
     finCharts: 'hotcho_fin_charts_v1',  /* 📊 가계부 그래프 — 복호화된 숫자만(비밀번호는 저장 안 함) */
+    points: 'hotcho_points_v1',   /* 🎫 포인트·마일리지 관리판 — 항목·소멸일(이 폰에만) */
+    cashflow: 'hotcho_cashflow_v1', /* 📅 월급날 현금흐름 달력 — 기초 잔액·수입·고정지출(이 폰에만) */
+    networth: 'hotcho_networth_v1', /* 📊 순자산 계산기 — 자산·부채·월별 스냅샷(이 폰에만) */
     gratitude: 'hotcho_gratitude_v1'    /* 🙏 감사일기 — 날짜별 세 줄(이 폰 + 서버) */
   };
 
@@ -77,6 +80,31 @@
     { d: '2026-12-20', label: '네이버페이 고객확인(KYC)' },
     { d: '2026-12-24', label: '이마트 상품권' }
   ];
+  /* 🎫 포인트 · 마일리지 관리판(v115) — 처음 열 때 담아 두는 기본 항목 틀.
+     이름·분류·환산 단가만 있고 잔액은 모두 0 — 실제 잔액·금액은 폰에서만 입력한다. */
+  var PT_CATS = ['항공 마일리지', '호텔 포인트', '카드 포인트', '간편결제 포인트'];
+  var PT_CAT_E = { '항공 마일리지': '✈️', '호텔 포인트': '🏨', '카드 포인트': '💳', '간편결제 포인트': '📱' };
+  var PT_TPL = [
+    { name: '대한항공 마일리지', cat: '항공 마일리지', rate: 15 },
+    { name: '호텔 포인트', cat: '호텔 포인트', rate: 1 },
+    { name: '하나머니', cat: '카드 포인트', rate: 1 },
+    { name: '마이신한포인트', cat: '카드 포인트', rate: 1 },
+    { name: '네이버페이 포인트', cat: '간편결제 포인트', rate: 1 },
+    { name: '쿠팡캐시', cat: '간편결제 포인트', rate: 1 }
+  ];
+  /* 📅 월급날 현금흐름 달력(v115) — 처음 열 때 담아 두는 기본 항목 틀. 금액은 모두 0. */
+  var CF_TPL = [
+    { day: 25, name: '월급', kind: 'in' },
+    { day: 1, name: '주담대', kind: 'out' },
+    { day: 5, name: '관리비', kind: 'out' },
+    { day: 8, name: '구독료', kind: 'out' },
+    { day: 14, name: '카드값', kind: 'out' },
+    { day: 15, name: '통신비', kind: 'out' },
+    { day: 20, name: '보험', kind: 'out' }
+  ];
+  /* 📊 순자산 계산기(v115) — 처음 열 때 담아 두는 기본 항목 틀. 금액은 모두 0. */
+  var NW_TPL_A = ['통장', '적금', '주식', '연금', '집', '차'];
+  var NW_TPL_D = ['주담대', '학자금', '카드값', '차 할부'];
   var STATUS = [
     { k: '아이디어', cls: 's-idea' },
     { k: '취재중', cls: 's-work' },
@@ -271,6 +299,59 @@
     return p;
   })();
   function paperSave() { save(K.paper, S.paper); }
+
+  /* 🎫 포인트·마일리지 관리판 (v115) — 항목·소멸일은 이 폰에만.
+     hotcho_ 로 시작하는 키라 ⚙️ 백업·기기 옮기기에도 그대로 담긴다. 처음 한 번 기본 틀(잔액 0)을 담아 둔다. */
+  S.points = (function () {
+    var p = load(K.points, null) || {};
+    if (!Array.isArray(p.items)) p.items = [];
+    if (p.sort !== 'value') p.sort = 'expiry';
+    if (typeof p.filter !== 'string') p.filter = 'all';
+    if (!p.seeded) {
+      for (var i = 0; i < PT_TPL.length; i++) {
+        p.items.push({ id: uid(), name: PT_TPL[i].name, cat: PT_TPL[i].cat, bal: 0, rate: PT_TPL[i].rate, exp: '' });
+      }
+      p.seeded = 1;
+      try { localStorage.setItem(K.points, JSON.stringify(p)); } catch (e) {}
+    }
+    return p;
+  })();
+  function ptSave() { save(K.points, S.points); }
+
+  /* 📅 월급날 현금흐름 달력 (v115) — 기초 잔액·수입·고정지출은 이 폰에만.
+     처음 한 번 기본 틀(금액 0)을 담아 둔다. hotcho_ 접두사라 백업·기기 옮기기에도 함께 담긴다. */
+  S.cashflow = (function () {
+    var c = load(K.cashflow, null) || {};
+    if (!Array.isArray(c.items)) c.items = [];
+    c.base = finNum(c.base);
+    if (!/^\d{4}-\d{2}$/.test(String(c.ym || ''))) c.ym = finMonthKey();
+    if (!c.seeded) {
+      for (var i = 0; i < CF_TPL.length; i++) {
+        c.items.push({ id: uid(), day: CF_TPL[i].day, name: CF_TPL[i].name, amt: 0, kind: CF_TPL[i].kind });
+      }
+      c.seeded = 1;
+      try { localStorage.setItem(K.cashflow, JSON.stringify(c)); } catch (e) {}
+    }
+    return c;
+  })();
+  function cfSave() { save(K.cashflow, S.cashflow); }
+
+  /* 📊 순자산 계산기 (v115) — 자산·부채·월별 스냅샷은 이 폰에만.
+     처음 한 번 기본 틀(금액 0)을 담아 둔다. hotcho_ 접두사라 백업·기기 옮기기에도 함께 담긴다. */
+  S.networth = (function () {
+    var n = load(K.networth, null) || {};
+    if (!Array.isArray(n.assets)) n.assets = [];
+    if (!Array.isArray(n.debts)) n.debts = [];
+    if (!n.snaps || typeof n.snaps !== 'object') n.snaps = {};
+    if (!n.seeded) {
+      for (var i = 0; i < NW_TPL_A.length; i++) n.assets.push({ id: uid(), name: NW_TPL_A[i], amt: 0 });
+      for (var j = 0; j < NW_TPL_D.length; j++) n.debts.push({ id: uid(), name: NW_TPL_D[j], amt: 0 });
+      n.seeded = 1;
+      try { localStorage.setItem(K.networth, JSON.stringify(n)); } catch (e) {}
+    }
+    return n;
+  })();
+  function nwSave() { save(K.networth, S.networth); }
 
   /* 🙏 감사일기 — 이 폰(localStorage)에 먼저 100% 저장하고, 서버(Supabase hotcho_gratitude)에도
      upsert 해서 밤 11:50 노션 1분 일지가 scripts/fetch_gratitude.py 로 받아 갈 수 있게 한다.
@@ -2985,6 +3066,7 @@
     var bi = $('hcFinBudgetIn'); if (bi) bi.value = finBudget(mk) ? String(finBudget(mk)) : '';
     var dd = $('hcFinDDate'); if (dd && !dd.value) dd.value = kstToday();
     finGauge(); finSpendList(); finDDayList(); finCalc(); renderFinCharts(); renderPaper();
+    renderPoints(); renderCashflow(); renderNetworth();
   }
 
   /* ② 이번 달 누적 · 남은 예산 게이지 */
@@ -3156,6 +3238,571 @@
   function finDelDDay(id) {
     S.fin.ddays = (S.fin.ddays || []).filter(function (x) { return x.id !== id; });
     finSave(); finDDayList();
+  }
+
+  /* ============================================================ 🎫 포인트 · 마일리지 관리판 (v115)
+     초희 요청(12/16): 항공 마일리지 · 호텔 포인트 · 카드 포인트 · 간편결제 포인트를 한곳에.
+       · 상단 요약: 총 가치(원) · 프로그램 수 · 곧 소멸 개수(90일 이내)
+       · 항목마다 잔액 · 원화 환산 가치(환산 단가 적용) · 소멸일 · 색 배지
+         (임박 ≤30일 빨강 / 3달 내 31~90일 노랑 / 여유 91일 이상·소멸 없음 초록)
+       · 추가·수정·삭제, 소멸 임박순/가치순 정렬, 분류 필터
+     · 공개 저장소라 실제 잔액·금액은 코드에 두지 않는다. 처음 기본 틀은 이름만, 잔액은 모두 0.
+     · 저장: hotcho_points_v1 (이 폰) — hotcho_ 접두사라 ⚙️ 백업·기기 옮기기에도 함께 담긴다. */
+  function ptUnit(cat) { return cat === '항공 마일리지' ? '마일' : 'P'; }
+  function ptVal(it) { return Math.round((+it.bal || 0) * (+it.rate || 0)); }
+  function ptDefRate(cat) { return cat === '항공 마일리지' ? 15 : 1; }
+  function ptFind(id) {
+    var a = S.points.items || [];
+    for (var i = 0; i < a.length; i++) if (a[i].id === id) return a[i];
+    return null;
+  }
+  function ptDue(it) {
+    if (!it.exp) return { cls: 'grn', txt: '소멸 없음', diff: null };
+    var diff = finDiffDays(kstToday(), it.exp);
+    if (diff < 0) return { cls: 'red', txt: '만료 D+' + Math.abs(diff), diff: diff };
+    if (diff === 0) return { cls: 'red', txt: '오늘 소멸', diff: 0 };
+    if (diff <= 30) return { cls: 'red', txt: '임박 D-' + diff, diff: diff };
+    if (diff <= 90) return { cls: 'yel', txt: '3달 내 D-' + diff, diff: diff };
+    return { cls: 'grn', txt: '여유 D-' + diff, diff: diff };
+  }
+  function ptFillForm(it) {
+    var n = $('hcPtName'), c = $('hcPtCat'), b = $('hcPtBal'), r = $('hcPtRate'), e = $('hcPtExp');
+    var cat = it ? it.cat : PT_CATS[0];
+    if (n) n.value = it ? it.name : '';
+    if (c) c.value = cat;
+    if (b) b.value = (it && +it.bal) ? String(it.bal) : '';
+    if (r) { r.value = it ? String(it.rate || ptDefRate(cat)) : ''; r.placeholder = String(ptDefRate(cat)); }
+    if (e) e.value = it ? (it.exp || '') : '';
+    var sb = $('hcPtSaveBtn'), cb = $('hcPtCancelBtn');
+    if (sb) sb.textContent = it ? '💾 수정 저장' : '＋ 추가';
+    if (cb) cb.hidden = !it;
+  }
+  function renderPoints() {
+    if (!$('hcPtSummary')) return;
+    var items = S.points.items || [], i;
+    var total = 0, soon = 0;
+    for (i = 0; i < items.length; i++) {
+      total += ptVal(items[i]);
+      var dd = ptDue(items[i]);
+      if (dd.diff !== null && dd.diff >= 0 && dd.diff <= 90) soon++;
+    }
+    $('hcPtSummary').innerHTML =
+      '<div><b>' + num(total) + '원</b><span>총 가치</span></div>' +
+      '<div><b>' + items.length + '개</b><span>프로그램 수</span></div>' +
+      '<div' + (soon ? ' class="warn"' : '') + '><b>' + soon + '개</b><span>곧 소멸 (90일)</span></div>';
+
+    /* 분류 필터 */
+    var catsEl = $('hcPtCats');
+    if (catsEl) {
+      var cnt = {}, fl = S.points.filter || 'all';
+      cnt.all = items.length;
+      for (i = 0; i < PT_CATS.length; i++) cnt[PT_CATS[i]] = 0;
+      for (i = 0; i < items.length; i++) if (cnt[items[i].cat] != null) cnt[items[i].cat]++;
+      var ch = '<button type="button" data-act="pt-filter" data-v="all" class="' + (fl === 'all' ? 'on' : '') + '">전체<span class="n">' + cnt.all + '</span></button>';
+      for (i = 0; i < PT_CATS.length; i++) {
+        var cn = PT_CATS[i];
+        ch += '<button type="button" data-act="pt-filter" data-v="' + esc(cn) + '" class="' + (fl === cn ? 'on' : '') + '">' +
+          PT_CAT_E[cn] + ' ' + esc(cn) + '<span class="n">' + cnt[cn] + '</span></button>';
+      }
+      catsEl.innerHTML = ch;
+    }
+    /* 정렬 */
+    var sortEl = $('hcPtSort');
+    if (sortEl) {
+      var so = S.points.sort === 'value' ? 'value' : 'expiry';
+      sortEl.innerHTML =
+        '<button type="button" class="hc-btn sm ' + (so === 'expiry' ? 'primary' : 'ghost') + '" data-act="pt-sort" data-v="expiry">⏳ 소멸 임박순</button>' +
+        '<button type="button" class="hc-btn sm ' + (so === 'value' ? 'primary' : 'ghost') + '" data-act="pt-sort" data-v="value">💰 가치순</button>';
+    }
+    /* 목록 */
+    var listEl = $('hcPtList');
+    if (!listEl) return;
+    var list = [], flt = S.points.filter || 'all';
+    for (i = 0; i < items.length; i++) if (flt === 'all' || items[i].cat === flt) list.push(items[i]);
+    if (S.points.sort === 'value') {
+      list.sort(function (a, b) { return ptVal(b) - ptVal(a); });
+    } else {
+      list.sort(function (a, b) {
+        var da = ptDue(a).diff, db = ptDue(b).diff;
+        if (da === null && db === null) return 0;
+        if (da === null) return 1;
+        if (db === null) return -1;
+        return da - db;
+      });
+    }
+    if (!list.length) {
+      listEl.innerHTML = '<div class="hc-empty">' + (items.length ? '이 분류엔 아직 항목이 없어요.' : '아직 포인트 항목이 없어요.<br>아래에서 추가해 보세요') + '</div>';
+      return;
+    }
+    var h = '';
+    for (i = 0; i < list.length; i++) {
+      var it = list[i], due = ptDue(it), val = ptVal(it);
+      var cidx = PT_CATS.indexOf(it.cat) + 1;
+      h += '<div class="hc-pt-item">' +
+        '<div class="hc-pt-l1">' +
+          '<b class="hc-pt-nm">' + esc(it.name) + '</b>' +
+          '<span class="hc-pt-cat c' + (cidx > 0 ? cidx : 1) + '">' + (PT_CAT_E[it.cat] || '🎫') + ' ' + esc(it.cat || '기타') + '</span>' +
+          '<span class="hc-pt-due ' + due.cls + '">' + due.txt + '</span>' +
+        '</div>' +
+        '<div class="hc-pt-l2">' +
+          '<span class="hc-pt-bal">' + num(+it.bal || 0) + ' ' + ptUnit(it.cat) + '</span>' +
+          '<span class="hc-pt-rate">× ' + (+it.rate || 0) + '원</span>' +
+          '<span class="hc-pt-won">' + num(val) + '원</span>' +
+        '</div>' +
+        '<div class="hc-pt-l3">' +
+          '<span>' + (it.exp ? '소멸일 ' + esc(String(it.exp).replace(/-/g, '.')) : '소멸일 없음') + '</span>' +
+          '<span class="act">' +
+            '<button type="button" class="hc-pt-mini" data-act="pt-edit" data-id="' + esc(it.id) + '">✏️ 수정</button>' +
+            '<button type="button" class="hc-pt-mini del" data-act="pt-del" data-id="' + esc(it.id) + '" aria-label="항목 지우기">✕</button>' +
+          '</span>' +
+        '</div></div>';
+    }
+    listEl.innerHTML = h;
+  }
+  function ptSaveItem() {
+    var ni = $('hcPtName'), ci = $('hcPtCat'), bi = $('hcPtBal'), ri = $('hcPtRate'), ei = $('hcPtExp');
+    var name = ((ni && ni.value) || '').replace(/^\s+|\s+$/g, '');
+    if (!name) { toast('프로그램 이름을 적어 주세요'); if (ni) ni.focus(); return; }
+    var cat = (ci && ci.value) || PT_CATS[0];
+    if (PT_CATS.indexOf(cat) < 0) cat = PT_CATS[0];
+    var bal = Math.max(0, finNum(bi && bi.value));
+    var rate = finNum(ri && ri.value);
+    if (!(rate > 0)) rate = ptDefRate(cat);
+    var exp = (ei && ei.value) || '';
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(exp)) exp = '';
+    if (S.ptEdit) {
+      var it = ptFind(S.ptEdit);
+      if (it) { it.name = name; it.cat = cat; it.bal = bal; it.rate = rate; it.exp = exp; }
+      S.ptEdit = '';
+      toast('「' + name + '」 수정했어');
+    } else {
+      S.points.items.push({ id: uid(), name: name, cat: cat, bal: bal, rate: rate, exp: exp });
+      S.points.filter = 'all';
+      toast('「' + name + '」 추가했어 · 이 폰에만 저장');
+    }
+    ptSave(); ptFillForm(null); renderPoints();
+  }
+  function ptDel(id) {
+    var it = ptFind(id);
+    if (!it) return;
+    if (!window.confirm('「' + it.name + '」 항목을 지울까요?')) return;
+    S.points.items = (S.points.items || []).filter(function (x) { return x.id !== id; });
+    if (S.ptEdit === id) { S.ptEdit = ''; ptFillForm(null); }
+    ptSave(); renderPoints(); toast('지웠어');
+  }
+
+  /* ============================================================ 📅 월급날 현금흐름 달력 (v115)
+     초희 요청(12/16): 이번 달(월 이동 가능) 달력에 수입(초록)·고정지출(빨강)을 날짜별 칩으로.
+       · 요약 4칸: 수입 합계 · 지출 합계 · 남는 돈 · 잔고 최저점
+       · 기초 잔액 입력 → 일별 누적 잔고, 주차별(1~5주차) 예상 잔고 막대 + 빠듯한 주 강조
+       · 항목(날짜 1~31 · 이름 · 금액 · 수입/지출) 추가·수정·삭제, 매달 같은 날 반복으로 계산
+     · 공개 저장소라 금액은 코드에 두지 않는다. 처음 기본 틀은 이름만, 금액은 모두 0.
+     · 저장: hotcho_cashflow_v1 (이 폰) — hotcho_ 접두사라 ⚙️ 백업·기기 옮기기에도 함께 담긴다. */
+  function cfYM() {
+    var y = String(S.cashflow.ym || '');
+    return /^\d{4}-\d{2}$/.test(y) ? y : finMonthKey();
+  }
+  function cfShift(ym, n) {
+    var p = ym.split('-'), d = new Date(Date.UTC(+p[0], (+p[1]) - 1 + n, 1));
+    return d.getUTCFullYear() + '-' + pad(d.getUTCMonth() + 1);
+  }
+  function cfLastDay(ym) {
+    var p = ym.split('-');
+    return new Date(Date.UTC(+p[0], +p[1], 0)).getUTCDate();
+  }
+  function cfFind(id) {
+    var a = S.cashflow.items || [];
+    for (var i = 0; i < a.length; i++) if (a[i].id === id) return a[i];
+    return null;
+  }
+  function cfCompute(ym) {
+    ym = ym || cfYM();
+    var last = cfLastDay(ym), items = S.cashflow.items || [], i, d;
+    var days = [];
+    for (i = 0; i <= last; i++) days.push({ inc: 0, out: 0, list: [] });
+    var inc = 0, out = 0;
+    for (i = 0; i < items.length; i++) {
+      var it = items[i];
+      d = Math.min(last, Math.max(1, Math.round(+it.day || 1)));
+      var amt = +it.amt || 0;
+      if (it.kind === 'in') { days[d].inc += amt; inc += amt; }
+      else { days[d].out += amt; out += amt; }
+      days[d].list.push(it);
+    }
+    var base = +S.cashflow.base || 0;
+    var bal = base, min = base, minDay = 0;
+    for (d = 1; d <= last; d++) {
+      bal += days[d].inc - days[d].out;
+      days[d].bal = bal;
+      if (bal < min) { min = bal; minDay = d; }
+    }
+    var weeks = [];
+    for (var w = 0; w < 5; w++) {
+      var s = w * 7 + 1, e = Math.min(last, (w + 1) * 7);
+      if (s > last) break;
+      var wmin = Infinity, wminDay = s;
+      for (d = s; d <= e; d++) if (days[d].bal < wmin) { wmin = days[d].bal; wminDay = d; }
+      weeks.push({ w: w + 1, s: s, e: e, end: days[e].bal, min: wmin, minDay: wminDay });
+    }
+    var tightIdx = -1;
+    for (i = 0; i < weeks.length; i++) {
+      if (minDay >= weeks[i].s && minDay <= weeks[i].e) { tightIdx = i; break; }
+    }
+    if (minDay === 0 && weeks.length) tightIdx = 0;   /* 기초 잔액이 가장 낮으면 1주차 시작이 최저점 */
+    return { ym: ym, last: last, days: days, inc: inc, out: out, net: inc - out, base: base, min: min, minDay: minDay, weeks: weeks, tightIdx: tightIdx };
+  }
+  function cfFillForm(it) {
+    var d = $('hcCfDay'), n = $('hcCfName'), a = $('hcCfAmt'), k = $('hcCfKind');
+    if (d) d.value = it ? String(it.day) : '';
+    if (n) n.value = it ? it.name : '';
+    if (a) a.value = (it && +it.amt) ? String(it.amt) : '';
+    if (k) k.value = it ? (it.kind === 'in' ? 'in' : 'out') : 'out';
+    var sb = $('hcCfSaveBtn'), cb = $('hcCfCancelBtn');
+    if (sb) sb.textContent = it ? '💾 수정 저장' : '＋ 추가';
+    if (cb) cb.hidden = !it;
+  }
+  function renderCfStats(ym) {
+    var el = $('hcCfSummary'); if (!el) return;
+    var c = cfCompute(ym);
+    var netCls = c.net < 0 ? 'bad' : (c.net > 0 ? 'good' : '');
+    var minCls = c.min < 0 ? 'bad' : '';
+    var minDayTxt = c.minDay > 0 ? (+c.ym.slice(5)) + '/' + c.minDay : '시작';
+    el.innerHTML =
+      '<div><span>수입 합계</span><b class="good">+' + num(c.inc) + '원</b></div>' +
+      '<div><span>지출 합계</span><b class="bad">-' + num(c.out) + '원</b></div>' +
+      '<div><span>남는 돈</span><b class="' + netCls + '">' + (c.net > 0 ? '+' : '') + num(c.net) + '원</b></div>' +
+      '<div><span>잔고 최저점 <em>' + minDayTxt + '</em></span><b class="' + minCls + '">' + num(c.min) + '원</b></div>';
+
+    var wk = $('hcCfWeeks'), cap = $('hcCfWeekCap');
+    if (wk) {
+      var maxAbs = 0, i;
+      for (i = 0; i < c.weeks.length; i++) maxAbs = Math.max(maxAbs, Math.abs(c.weeks[i].end), Math.abs(c.weeks[i].min));
+      var h = '';
+      for (i = 0; i < c.weeks.length; i++) {
+        var W = c.weeks[i];
+        var isTight = (i === c.tightIdx);
+        var isBad = (W.min < 0);
+        var cls = isBad ? 'bad' : (isTight ? 'warn' : '');
+        var pct = maxAbs > 0 ? Math.max(2, Math.round(Math.abs(W.end) / maxAbs * 100)) : 0;
+        h += '<div class="hc-cf-wk' + (isTight ? ' tight' : '') + (isBad ? ' bad' : '') + '">' +
+          '<span class="lb">' + W.w + '주차' + (isTight ? '<em>⚠ 빠듯</em>' : (isBad ? '<em>⚠ 마이너스</em>' : '')) + '</span>' +
+          '<div class="track"><i class="' + cls + '" style="width:' + pct + '%"></i></div>' +
+          '<span class="v">' + (W.end > 0 ? '+' : '') + moneyShort(W.end) + '원</span>' +
+          '</div>';
+      }
+      wk.innerHTML = h || '<div class="hc-empty">이 달에 표시할 주가 없어요</div>';
+      if (cap) {
+        cap.textContent = maxAbs === 0 ? '금액을 넣으면 주차별 잔고 막대가 그려져요' :
+          '가장 낮은 날 ' + (c.minDay > 0 ? (+c.ym.slice(5)) + '/' + c.minDay : '시작') + ' · ' + num(c.min) +
+          '원 — 노랑·빨강 막대는 돈이 가장 빠듯한 주예요';
+      }
+    }
+  }
+  function renderCfCal(ym) {
+    var el = $('hcCfCal'); if (!el) return;
+    var c = cfCompute(ym), today = kstToday();
+    var p = ym.split('-'), first = new Date(Date.UTC(+p[0], (+p[1]) - 1, 1)).getUTCDay();
+    var h = '', wd = ['일', '월', '화', '수', '목', '금', '토'], i, d, j;
+    for (i = 0; i < 7; i++) h += '<div class="hc-cf-wd' + (i === 0 ? ' sun' : '') + '">' + wd[i] + '</div>';
+    for (i = 0; i < first; i++) h += '<div class="hc-cf-day blank"></div>';
+    for (d = 1; d <= c.last; d++) {
+      var iso = ym + '-' + pad(d), chips = '';
+      for (j = 0; j < c.days[d].list.length; j++) {
+        var it = c.days[d].list[j], isIn = it.kind === 'in', amt = +it.amt || 0;
+        chips += '<span class="hc-cf-chip ' + (isIn ? 'in' : 'out') + '">' + esc(it.name) +
+          (amt ? ' ' + (isIn ? '+' : '−') + moneyShort(amt) : '') + '</span>';
+      }
+      h += '<div class="hc-cf-day' + (iso === today ? ' today' : '') + '">' +
+        '<span class="dn">' + d + '</span>' + chips + '</div>';
+    }
+    el.innerHTML = h;
+  }
+  function renderCfList() {
+    var el = $('hcCfList'); if (!el) return;
+    var items = (S.cashflow.items || []).slice().sort(function (a, b) {
+      if ((+a.day || 0) !== (+b.day || 0)) return (+a.day || 0) - (+b.day || 0);
+      return a.kind === b.kind ? 0 : (a.kind === 'in' ? -1 : 1);
+    });
+    if (!items.length) {
+      el.innerHTML = '<div class="hc-empty">수입·고정지출 항목이 없어요.<br>아래에서 추가해 보세요</div>';
+      return;
+    }
+    var h = '';
+    for (var i = 0; i < items.length; i++) {
+      var it = items[i], isIn = it.kind === 'in';
+      h += '<div class="hc-cf-row">' +
+        '<span class="day">' + (+it.day || 1) + '일</span>' +
+        '<span class="kind ' + (isIn ? 'in' : 'out') + '">' + (isIn ? '수입' : '지출') + '</span>' +
+        '<span class="nm">' + esc(it.name) + '</span>' +
+        '<span class="amt ' + (isIn ? 'in' : 'out') + '">' + (isIn ? '+' : '-') + num(+it.amt || 0) + '</span>' +
+        '<button type="button" class="hc-pt-mini" data-act="cf-edit" data-id="' + esc(it.id) + '" aria-label="수정">✏️</button>' +
+        '<button type="button" class="hc-pt-mini del" data-act="cf-del" data-id="' + esc(it.id) + '" aria-label="항목 지우기">✕</button>' +
+        '</div>';
+    }
+    el.innerHTML = h;
+  }
+  function renderCashflow() {
+    if (!$('hcCfSummary')) return;
+    var ym = cfYM();
+    var ml = $('hcCfMonth'); if (ml) ml.textContent = finMonthName(ym) + (ym === finMonthKey() ? '' : ' · 이번 달로 ↺');
+    var bi = $('hcCfBase');
+    if (bi && document.activeElement !== bi) bi.value = (+S.cashflow.base) ? String(S.cashflow.base) : '';
+    renderCfStats(ym); renderCfCal(ym); renderCfList();
+    var meta = $('hcCfMeta'); if (meta) meta.textContent = ym === finMonthKey() ? '이번 달' : '다른 달 보기 중'; 
+  }
+  function cfSaveItem() {
+    var di = $('hcCfDay'), ni = $('hcCfName'), ai = $('hcCfAmt'), ki = $('hcCfKind');
+    var day = Math.round(finNum(di && di.value));
+    var name = ((ni && ni.value) || '').replace(/^\s+|\s+$/g, '');
+    var amt = Math.max(0, Math.round(finNum(ai && ai.value)));
+    var kind = (ki && ki.value) === 'in' ? 'in' : 'out';
+    if (!name) { toast('이름을 적어 주세요 (예: 월급, 카드값)'); if (ni) ni.focus(); return; }
+    if (!(day >= 1 && day <= 31) || day !== Math.round(day)) { toast('날짜는 1~31 사이로 적어 주세요'); if (di) di.focus(); return; }
+    if (S.cfEdit) {
+      var it = cfFind(S.cfEdit);
+      if (it) { it.day = day; it.name = name; it.amt = amt; it.kind = kind; }
+      S.cfEdit = '';
+      toast('「' + name + '」 수정했어');
+    } else {
+      S.cashflow.items.push({ id: uid(), day: day, name: name, amt: amt, kind: kind });
+      toast('「' + name + '」 추가했어 · 이 폰에만 저장');
+    }
+    cfSave(); cfFillForm(null); renderCashflow();
+  }
+  function cfDel(id) {
+    var it = cfFind(id);
+    if (!it) return;
+    if (!window.confirm('「' + it.name + '」 항목을 지울까요?')) return;
+    S.cashflow.items = (S.cashflow.items || []).filter(function (x) { return x.id !== id; });
+    if (S.cfEdit === id) { S.cfEdit = ''; cfFillForm(null); }
+    cfSave(); renderCashflow(); toast('지웠어');
+  }
+
+  /* ============================================================ 📊 순자산 계산기 (v115)
+     초희 요청(12/16): 자산 칸 · 부채 칸에 금액을 넣으면 맨 위에 내 순자산을 크게,
+       지난달 대비 변화(▲▼ 금액·%)와 최근 6개월 추이 선 그래프(SVG)를 그린다.
+       · 이번 달 스냅샷 저장 → 월별 기록(localStorage)에 누적
+       · 이전 달 스냅샷도 직접 편집 가능 · 지난 달 기록 추가 가능
+     · 공개 저장소라 금액은 코드에 두지 않는다. 처음 기본 틀은 이름만, 금액은 모두 0.
+     · 저장: hotcho_networth_v1 (이 폰) — hotcho_ 접두사라 ⚙️ 백업·기기 옮기기에도 함께 담긴다. */
+  function nwTotals() {
+    var a = 0, d = 0, i, arr = S.networth.assets || [], arr2 = S.networth.debts || [];
+    for (i = 0; i < arr.length; i++) a += +arr[i].amt || 0;
+    for (i = 0; i < arr2.length; i++) d += +arr2[i].amt || 0;
+    return { a: a, d: d, n: a - d };
+  }
+  function nwMonths(n) {
+    var cur = finMonthKey(), p = cur.split('-'), out = [];
+    for (var i = n - 1; i >= 0; i--) {
+      var dt = new Date(Date.UTC(+p[0], (+p[1]) - 1 - i, 1));
+      out.push(dt.getUTCFullYear() + '-' + pad(dt.getUTCMonth() + 1));
+    }
+    return out;
+  }
+  function nwMonthLabel(ym) { var p = String(ym).split('-'); return p[0] + '.' + p[1]; }
+  function nwAxisLabel(v) {
+    v = Math.round(v || 0);
+    if (v === 0) return '0';
+    if (Math.abs(v) >= 100000000) return (v / 100000000).toFixed(1).replace(/\.0$/, '') + '억';
+    if (Math.abs(v) >= 10000) return num(Math.round(v / 10000)) + '만';
+    return num(v);
+  }
+  function nwGraphSvg() {
+    var months = nwMonths(6), cur = finMonthKey(), vals = [], i;
+    var t = nwTotals(), hasSnap = false;
+    for (i = 0; i < months.length; i++) {
+      var ym = months[i];
+      if (ym === cur) vals.push(t.n);
+      else {
+        var s = S.networth.snaps[ym];
+        if (s && typeof s.n === 'number' && isFinite(s.n)) { vals.push(s.n); hasSnap = true; }
+        else vals.push(null);
+      }
+    }
+    if (!hasSnap && t.a === 0 && t.d === 0) {
+      return '<div class="hc-empty">스냅샷을 저장하거나 금액을 넣으면<br>최근 6개월 추이 선 그래프가 그려져요</div>';
+    }
+    var pts = [];
+    for (i = 0; i < vals.length; i++) if (vals[i] !== null) pts.push({ i: i, v: vals[i] });
+    if (!pts.length) return '';
+    var W = 340, H = 176, padL = 44, padR = 14, padT = 18, padB = 26;
+    var plotW = W - padL - padR, plotH = H - padT - padB;
+    var vmin = pts[0].v, vmax = pts[0].v;
+    for (i = 1; i < pts.length; i++) { vmin = Math.min(vmin, pts[i].v); vmax = Math.max(vmax, pts[i].v); }
+    var lo, hi, span = vmax - vmin;
+    if (vmin === vmax) {
+      var pd = Math.max(Math.abs(vmin) * 0.1, 1);
+      lo = vmin - pd; hi = vmax + pd;
+      if (vmin > 0 && lo < 0) lo = 0;
+    } else if (vmin > 0) {
+      /* 전부 +면 0을 넣지 않고 추이 변화가 잘 보이게 */
+      lo = Math.max(0, vmin - span * 0.2); hi = vmax + span * 0.18;
+    } else if (vmax < 0) {
+      hi = Math.min(0, vmax + span * 0.2); lo = vmin - span * 0.18;
+    } else {
+      lo = vmin - span * 0.18; hi = vmax + span * 0.18;
+    }
+    var xs = function (idx) { return padL + (plotW * idx) / 5; };
+    var y = function (v) { return padT + plotH - ((v - lo) / (hi - lo)) * plotH; };
+    var s = '<svg class="hc-chart-svg hc-nw-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="최근 6개월 순자산 추이 선 그래프">';
+    var gv = [hi, (hi + lo) / 2, lo];
+    for (var g = 0; g < 3; g++) {
+      var gy = y(gv[g]).toFixed(1);
+      s += '<line x1="' + padL + '" y1="' + gy + '" x2="' + (W - padR) + '" y2="' + gy + '" stroke="rgba(255,255,255,' + (g === 2 ? '.18' : '.08') + ')" stroke-width=".8"/>';
+      s += '<text x="' + (padL - 4) + '" y="' + (+gy + 2.2) + '" font-size="5.6" fill="#8f85bd" text-anchor="end">' + esc(nwAxisLabel(gv[g])) + '</text>';
+    }
+    if (lo < 0 && hi > 0) {
+      var zy = y(0).toFixed(1);
+      s += '<line x1="' + padL + '" y1="' + zy + '" x2="' + (W - padR) + '" y2="' + zy + '" stroke="rgba(251,113,133,.45)" stroke-width=".8" stroke-dasharray="2 2"/>';
+    }
+    /* 선 — 기록이 붙어 있는 달끼리만 이어 그린다 */
+    var segs = [], seg = [];
+    for (i = 0; i < vals.length; i++) {
+      if (vals[i] === null) { if (seg.length) { segs.push(seg); seg = []; } }
+      else seg.push({ i: i, v: vals[i] });
+    }
+    if (seg.length) segs.push(seg);
+    for (var si = 0; si < segs.length; si++) {
+      if (segs[si].length < 2) continue;
+      var dstr = '';
+      for (var pi = 0; pi < segs[si].length; pi++) {
+        dstr += (pi ? ' L' : 'M') + xs(segs[si][pi].i).toFixed(1) + ' ' + y(segs[si][pi].v).toFixed(1);
+      }
+      s += '<path d="' + dstr + '" fill="none" stroke="#c4b5fd" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>';
+    }
+    for (i = 0; i < pts.length; i++) {
+      var p0 = pts[i], cx = xs(p0.i), cy = y(p0.v), isCur = (p0.i === 5);
+      s += '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="' + (isCur ? 4 : 3) + '" fill="' + (isCur ? '#f472b6' : '#a78bfa') + '" stroke="#160f2b" stroke-width="1"/>';
+      var ly = cy - 6; if (ly < padT - 2) ly = cy + 10;
+      s += '<text x="' + cx.toFixed(1) + '" y="' + ly.toFixed(1) + '" font-size="5.8" font-weight="700" fill="' + (isCur ? '#fbcfe8' : '#ddd6fe') + '" text-anchor="middle" stroke="#160f2b" stroke-width="1.6" paint-order="stroke">' + esc(nwAxisLabel(p0.v)) + '</text>';
+    }
+    for (i = 0; i < 6; i++) {
+      var isLast = (i === 5);
+      s += '<text x="' + (isLast ? (W - 4) : xs(i).toFixed(1)) + '" y="' + (padT + plotH + 15) + '" font-size="6" fill="' + (isLast ? '#fbcfe8' : '#8f85bd') + '" text-anchor="' + (isLast ? 'end' : 'middle') + '">' + (isLast ? '이번 달' : (+months[i].slice(5)) + '월') + '</text>';
+    }
+    s += '</svg>';
+    return s;
+  }
+  function renderNwSummary() {
+    var el = $('hcNwSummary'); if (!el) return;
+    var t = nwTotals();
+    var curYm = finMonthKey(), prevYm = cfShift(curYm, -1);
+    var prev = S.networth.snaps[prevYm];
+    var chg = '', cls = 'none';
+    if (prev && typeof prev.n === 'number' && isFinite(prev.n)) {
+      var dv = t.n - prev.n;
+      var pct = prev.n !== 0 ? (dv / Math.abs(prev.n) * 100) : null;
+      cls = dv > 0 ? 'up' : (dv < 0 ? 'down' : 'none');
+      chg = (dv > 0 ? '▲ +' : (dv < 0 ? '▼ ' : '－ ')) + num(dv) + '원' +
+        (pct !== null ? ' (' + (dv > 0 ? '+' : '') + pct.toFixed(1) + '%)' : '') + ' <em>지난달 대비</em>';
+    } else {
+      chg = '<em>지난달 스냅샷이 없어요 — 이번 달을 저장하면 다음 달부터 비교돼요</em>';
+    }
+    el.innerHTML = '<div class="hc-nw-hero">' +
+      '<div class="hc-nw-label">내 순자산</div>' +
+      '<div class="hc-nw-big' + (t.n < 0 ? ' neg' : '') + '">' + num(t.n) + '<small>원</small></div>' +
+      '<div class="hc-nw-chg ' + cls + '">' + chg + '</div></div>' +
+      '<div class="hc-nw-mini">' +
+      '<div><span>💚 총 자산</span><b>' + num(t.a) + '원</b></div>' +
+      '<div><span>❤️ 총 부채</span><b>' + num(t.d) + '원</b></div></div>';
+  }
+  function renderNwCols() {
+    var el = $('hcNwCols'); if (!el) return;
+    var t = nwTotals();
+    function col(side, title, cls, list, total) {
+      var h = '<div class="hc-nw-col ' + cls + '"><h4><span>' + title + '</span>' +
+        '<b class="hc-nw-tot" id="hcNwTot' + (side === 'a' ? 'A' : 'D') + '">' + num(total) + '원</b></h4>';
+      for (var i = 0; i < list.length; i++) {
+        var it = list[i];
+        h += '<div class="hc-nw-row">' +
+          '<div class="hc-nw-h"><span>' + esc(it.name) + '</span>' +
+          '<button type="button" class="hc-nw-del" data-act="nw-del" data-side="' + side + '" data-id="' + esc(it.id) + '" aria-label="항목 지우기">✕</button></div>' +
+          '<input class="hc-input hc-nw-in" type="number" inputmode="numeric" min="0" placeholder="0" data-nw-side="' + side + '" data-nw-id="' + esc(it.id) + '" value="' + (+it.amt ? esc(String(it.amt)) : '') + '">' +
+          '</div>';
+      }
+      h += '<div class="hc-nw-addrow"><input class="hc-input" id="hcNwAdd' + (side === 'a' ? 'A' : 'D') + '" placeholder="＋ 항목 (예: 예금)" autocomplete="off">' +
+        '<button type="button" class="hc-btn sm" data-act="nw-add" data-side="' + side + '">추가</button></div></div>';
+      return h;
+    }
+    el.innerHTML = col('a', '💚 자산', 'asset', S.networth.assets || [], t.a) +
+      col('d', '❤️ 부채 (빚)', 'debt', S.networth.debts || [], t.d);
+  }
+  function renderNwSnaps() {
+    var el = $('hcNwSnaps'); if (!el) return;
+    var keys = Object.keys(S.networth.snaps || {}).sort().reverse();
+    if (!keys.length) {
+      el.innerHTML = '<div class="hc-empty">아직 저장한 달별 기록이 없어요.<br>[💾 이번 달 스냅샷 저장]을 누르거나 아래에서 지난 달을 추가해 보세요</div>';
+      return;
+    }
+    var h = '', cur = finMonthKey();
+    for (var i = 0; i < keys.length; i++) {
+      var mk = keys[i], s = S.networth.snaps[mk] || {};
+      var a = +s.a || 0, d = +s.d || 0, n = (typeof s.n === 'number' ? s.n : (a - d));
+      h += '<div class="hc-nw-snap' + (mk === cur ? ' cur' : '') + '">' +
+        '<div class="hc-nw-snap-h"><b>' + esc(nwMonthLabel(mk)) + (mk === cur ? ' <em>이번 달</em>' : '') + '</b>' +
+        '<span class="net" data-nw-snet="' + esc(mk) + '">' + num(n) + '원</span>' +
+        '<button type="button" class="hc-nw-del" data-act="nw-snap-del" data-mk="' + esc(mk) + '" aria-label="이 달 기록 지우기">✕</button></div>' +
+        '<div class="hc-nw-snap-in">' +
+          '<label>자산 <input class="hc-input" type="number" inputmode="numeric" min="0" placeholder="0" data-nw-snap="' + esc(mk) + '" data-nw-field="a" value="' + (a ? esc(String(a)) : '') + '"></label>' +
+          '<label>부채 <input class="hc-input" type="number" inputmode="numeric" min="0" placeholder="0" data-nw-snap="' + esc(mk) + '" data-nw-field="d" value="' + (d ? esc(String(d)) : '') + '"></label>' +
+        '</div></div>';
+    }
+    el.innerHTML = h;
+  }
+  function renderNetworth() {
+    if (!$('hcNwSummary')) return;
+    renderNwSummary();
+    var g = $('hcNwGraph'); if (g) g.innerHTML = nwGraphSvg();
+    renderNwCols();
+    renderNwSnaps();
+    var am = $('hcNwAddMonth');
+    if (am && !am.value) am.value = cfShift(finMonthKey(), -1);
+  }
+  function nwStatsLive() {
+    var t = nwTotals();
+    var ta = $('hcNwTotA'), td = $('hcNwTotD');
+    if (ta) ta.textContent = num(t.a) + '원';
+    if (td) td.textContent = num(t.d) + '원';
+    renderNwSummary();
+    var g = $('hcNwGraph'); if (g) g.innerHTML = nwGraphSvg();
+  }
+  function nwSaveSnap() {
+    var t = nwTotals(), cur = finMonthKey();
+    if (!S.networth.snaps) S.networth.snaps = {};
+    S.networth.snaps[cur] = { a: t.a, d: t.d, n: t.n, at: Date.now() };
+    nwSave(); renderNwSnaps(); nwStatsLive();
+    toast(finMonthName(cur) + ' 스냅샷 저장 · 순자산 ' + num(t.n) + '원');
+  }
+  function nwAddItem(side) {
+    side = side === 'd' ? 'd' : 'a';
+    var inp = $('hcNwAdd' + (side === 'a' ? 'A' : 'D'));
+    var name = ((inp && inp.value) || '').replace(/^\s+|\s+$/g, '');
+    if (!name) { toast('추가할 항목 이름을 적어 주세요'); if (inp) inp.focus(); return; }
+    (side === 'a' ? S.networth.assets : S.networth.debts).push({ id: uid(), name: name, amt: 0 });
+    nwSave(); renderNetworth(); toast('「' + name + '」 추가했어');
+  }
+  function nwDelItem(side, id) {
+    side = side === 'd' ? 'd' : 'a';
+    var list = side === 'a' ? (S.networth.assets || []) : (S.networth.debts || []), hit = null, i;
+    for (i = 0; i < list.length; i++) if (list[i].id === id) hit = list[i];
+    if (!hit) return;
+    if (!window.confirm('「' + hit.name + '」 항목을 지울까요?')) return;
+    var next = list.filter(function (x) { return x.id !== id; });
+    if (side === 'a') S.networth.assets = next; else S.networth.debts = next;
+    nwSave(); renderNetworth(); toast('지웠어');
+  }
+  function nwDelSnap(mk) {
+    if (!mk || !S.networth.snaps || !S.networth.snaps[mk]) return;
+    if (!window.confirm(nwMonthLabel(mk) + ' 스냅샷을 지울까요?')) return;
+    delete S.networth.snaps[mk];
+    nwSave(); renderNetworth(); toast('그 달 기록 지웠어');
+  }
+  function nwAddMonth() {
+    var ami = $('hcNwAddMonth'), v = (ami && ami.value) || '';
+    if (!/^\d{4}-\d{2}$/.test(v)) { toast('연월을 골라 주세요'); if (ami) ami.focus(); return; }
+    if (S.networth.snaps[v]) { toast(nwMonthLabel(v) + ' 기록은 이미 있어요 — 아래에서 고치면 돼'); return; }
+    S.networth.snaps[v] = { a: 0, d: 0, n: 0, at: Date.now() };
+    nwSave(); renderNwSnaps(); toast(nwMonthLabel(v) + ' 기록 칸을 추가했어 · 자산·부채를 적어 주세요');
   }
 
   /* ============================================================ 📰 매경·한경 신문보기 (v89)
@@ -5284,6 +5931,86 @@
       '<div id="hcFinChartBody"></div>' +
       '</section>' +
 
+      /* 🎫 포인트 · 마일리지 관리판 — v115 (초희 요청 12/16) */
+      '<section class="hc-card" id="hcPtCard">' +
+      '<div class="hc-card-head"><h3>🎫 포인트 · 마일리지 관리판</h3><span class="hc-tiny" id="hcPtMeta"></span></div>' +
+      '<div id="hcPtSummary" class="hc-pt-sum"></div>' +
+      '<div id="hcPtCats" class="hc-seg wrap"></div>' +
+      '<div class="hc-row" id="hcPtSort" style="margin-bottom:6px"></div>' +
+      '<div id="hcPtList"></div>' +
+      '<div class="hc-fin-form" id="hcPtForm">' +
+      '<div class="hc-field"><label for="hcPtName">프로그램 이름</label>' +
+      '<input class="hc-input" id="hcPtName" placeholder="예: 네이버페이 포인트" autocomplete="off"></div>' +
+      '<div class="hc-row">' +
+      '<div class="hc-field" style="flex:1 1 120px"><label for="hcPtCat">분류</label>' +
+      '<select class="hc-sel" id="hcPtCat">' +
+      PT_CATS.map(function (c) { return '<option value="' + esc(c) + '">' + PT_CAT_E[c] + ' ' + esc(c) + '</option>'; }).join('') +
+      '</select></div>' +
+      '<div class="hc-field" style="flex:1 1 100px"><label for="hcPtBal">잔액 (P · 마일)</label>' +
+      '<input class="hc-input" id="hcPtBal" type="number" inputmode="decimal" min="0" placeholder="0"></div></div>' +
+      '<div class="hc-row">' +
+      '<div class="hc-field" style="flex:1 1 100px"><label for="hcPtRate">환산 단가 (원/1P·1마일)</label>' +
+      '<input class="hc-input" id="hcPtRate" type="number" inputmode="decimal" min="0" placeholder="1"></div>' +
+      '<div class="hc-field" style="flex:1 1 130px"><label for="hcPtExp">소멸일 (없으면 비우기)</label>' +
+      '<input class="hc-input" id="hcPtExp" type="date"></div></div>' +
+      '<div class="hc-row">' +
+      '<button type="button" class="hc-btn primary" data-act="pt-save" id="hcPtSaveBtn">＋ 추가</button>' +
+      '<button type="button" class="hc-btn ghost" data-act="pt-cancel" id="hcPtCancelBtn" hidden>취소</button></div>' +
+      '</div>' +
+      '<p class="hc-note">단가는 항공 마일리지처럼 1P≠1원인 것만 바꿔 주세요(예: 15원/마일) · 소멸일 30일 이내 빨강, 90일 이내 노랑, 여유·소멸 없음 초록 · 이 폰에만 저장돼요</p>' +
+      '</section>' +
+
+      /* 📅 월급날 현금흐름 달력 — v115 (초희 요청 12/16) */
+      '<section class="hc-card" id="hcCfCard">' +
+      '<div class="hc-card-head"><h3>📅 월급날 현금흐름 달력</h3><span class="hc-tiny" id="hcCfMeta"></span></div>' +
+      '<div class="hc-cf-nav">' +
+      '<button type="button" class="hc-btn sm ghost" data-act="cf-prev">‹ 지난달</button>' +
+      '<button type="button" class="hc-cf-month" id="hcCfMonth" data-act="cf-now" title="눌러서 이번 달로"></button>' +
+      '<button type="button" class="hc-btn sm ghost" data-act="cf-next">다음달 ›</button></div>' +
+      '<div class="hc-fin-budget">' +
+      '<label for="hcCfBase">이 달 시작 잔고 (기초 잔액, 원)</label>' +
+      '<input class="hc-input" id="hcCfBase" type="number" inputmode="numeric" min="0" placeholder="0"></div>' +
+      '<div id="hcCfSummary" class="hc-cf-sum"></div>' +
+      '<div id="hcCfCal" class="hc-cf-cal"></div>' +
+      '<div class="hc-chart-block"><div class="hc-chart-title">주차별 예상 잔고 <span>막대 길이 = 주말 잔고</span></div>' +
+      '<div id="hcCfWeeks"></div><p class="hc-chart-cap" id="hcCfWeekCap"></p></div>' +
+      '<div class="hc-fin-form" id="hcCfForm">' +
+      '<div class="hc-row">' +
+      '<div class="hc-field" style="flex:0 0 68px"><label for="hcCfDay">날짜</label>' +
+      '<input class="hc-input" id="hcCfDay" type="number" inputmode="numeric" min="1" max="31" placeholder="25"></div>' +
+      '<div class="hc-field" style="flex:1 1 120px"><label for="hcCfName">이름</label>' +
+      '<input class="hc-input" id="hcCfName" placeholder="예: 월급 / 카드값" autocomplete="off"></div>' +
+      '<div class="hc-field" style="flex:0 0 96px"><label for="hcCfKind">구분</label>' +
+      '<select class="hc-sel" id="hcCfKind"><option value="out">❤️ 지출</option><option value="in">💚 수입</option></select></div></div>' +
+      '<div class="hc-field"><label for="hcCfAmt">금액 (원)</label>' +
+      '<input class="hc-input" id="hcCfAmt" type="number" inputmode="numeric" min="0" placeholder="0"></div>' +
+      '<div class="hc-row">' +
+      '<button type="button" class="hc-btn primary" data-act="cf-save" id="hcCfSaveBtn">＋ 추가</button>' +
+      '<button type="button" class="hc-btn ghost" data-act="cf-cancel" id="hcCfCancelBtn" hidden>취소</button></div></div>' +
+      '<div id="hcCfList" style="margin-top:8px"></div>' +
+      '<p class="hc-note">수입·고정지출은 매달 같은 날 반복된다고 보고 계산해요 · 달력에 초록(수입)·빨강(지출) 칩으로 표시 · 이 폰에만 저장돼요</p>' +
+      '</section>' +
+
+      /* 📊 순자산 계산기 — v115 (초희 요청 12/16) */
+      '<section class="hc-card" id="hcNwCard">' +
+      '<div class="hc-card-head"><h3>📊 순자산 계산기</h3><span class="hc-tiny" id="hcNwMeta"></span></div>' +
+      '<div id="hcNwSummary"></div>' +
+      '<div class="hc-chart-block"><div class="hc-chart-title">최근 6개월 순자산 추이 <span>월별 스냅샷 기준</span></div>' +
+      '<div id="hcNwGraph"></div></div>' +
+      '<div class="hc-chart-block"><div class="hc-chart-title">자산 · 부채 입력 <span>금액을 바꾸면 바로 다시 계산</span></div>' +
+      '<div id="hcNwCols" class="hc-nw-cols"></div></div>' +
+      '<div class="hc-chart-block">' +
+      '<div class="hc-chart-title">월별 스냅샷 <span>이전 달 값도 여기서 고칠 수 있어요</span></div>' +
+      '<div class="hc-row" style="margin-bottom:6px">' +
+      '<button type="button" class="hc-btn primary" data-act="nw-snap" id="hcNwSnapBtn">💾 이번 달 스냅샷 저장</button></div>' +
+      '<div id="hcNwSnaps"></div>' +
+      '<div class="hc-add-row" style="margin-top:8px">' +
+      '<input class="hc-input" id="hcNwAddMonth" type="month" aria-label="기록할 연월">' +
+      '<button type="button" class="hc-btn" data-act="nw-addmonth">＋ 그 달 기록 추가</button></div>' +
+      '</div>' +
+      '<p class="hc-note">숫자는 이 폰에만 저장되고 ⚙️ 백업/이동에 함께 담겨요 · 공개 화면에는 금액을 담지 않아요</p>' +
+      '</section>' +
+
       /* 📰 매일경제 · 한국경제 신문보기 — v89 */
       '<section class="hc-card hc-paper-card">' +
       '<div class="hc-card-head"><h3>📰 매일경제 · 한국경제 신문보기</h3><span class="hc-tiny" id="hcPaperMeta"></span></div>' +
@@ -5647,6 +6374,43 @@
       if (act === 'fin-dday-add') { finAddDDay(); return; }
       if (act === 'fin-dday-del') { finDelDDay(t.getAttribute('data-fin-dday-del')); return; }
       if (act === 'fin-calc') { S.fin.calc = t.getAttribute('data-fin-calc') || 'saving'; finSave(); finCalc(); return; }
+      /* 🎫 포인트·마일리지 관리판 (v115) */
+      if (act === 'pt-sort') { S.points.sort = t.getAttribute('data-v') === 'value' ? 'value' : 'expiry'; ptSave(); renderPoints(); return; }
+      if (act === 'pt-filter') { S.points.filter = t.getAttribute('data-v') || 'all'; ptSave(); renderPoints(); return; }
+      if (act === 'pt-save') { ptSaveItem(); return; }
+      if (act === 'pt-cancel') { S.ptEdit = ''; ptFillForm(null); return; }
+      if (act === 'pt-edit') {
+        var ptid = t.getAttribute('data-id'), ptit = ptFind(ptid);
+        if (ptit) {
+          S.ptEdit = ptid; ptFillForm(ptit);
+          var ptf = $('hcPtForm');
+          if (ptf && ptf.scrollIntoView) { try { ptf.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e1) {} }
+        }
+        return;
+      }
+      if (act === 'pt-del') { ptDel(t.getAttribute('data-id')); return; }
+      /* 📅 월급날 현금흐름 달력 (v115) */
+      if (act === 'cf-prev') { S.cashflow.ym = cfShift(cfYM(), -1); cfSave(); renderCashflow(); return; }
+      if (act === 'cf-next') { S.cashflow.ym = cfShift(cfYM(), 1); cfSave(); renderCashflow(); return; }
+      if (act === 'cf-now') { S.cashflow.ym = finMonthKey(); cfSave(); renderCashflow(); return; }
+      if (act === 'cf-save') { cfSaveItem(); return; }
+      if (act === 'cf-cancel') { S.cfEdit = ''; cfFillForm(null); return; }
+      if (act === 'cf-edit') {
+        var cfid = t.getAttribute('data-id'), cfit = cfFind(cfid);
+        if (cfit) {
+          S.cfEdit = cfid; cfFillForm(cfit);
+          var cff = $('hcCfForm');
+          if (cff && cff.scrollIntoView) { try { cff.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e2) {} }
+        }
+        return;
+      }
+      if (act === 'cf-del') { cfDel(t.getAttribute('data-id')); return; }
+      /* 📊 순자산 계산기 (v115) */
+      if (act === 'nw-snap') { nwSaveSnap(); return; }
+      if (act === 'nw-add') { nwAddItem(t.getAttribute('data-side')); return; }
+      if (act === 'nw-del') { nwDelItem(t.getAttribute('data-side'), t.getAttribute('data-id')); return; }
+      if (act === 'nw-snap-del') { nwDelSnap(t.getAttribute('data-mk')); return; }
+      if (act === 'nw-addmonth') { nwAddMonth(); return; }
       if (act === 'paper-memo') { paperAddMemo(); return; }
       if (act === 'paper-reload') { S.paperData = null; paperFetch(); return; }
       if (act === 'gr-save') { grSaveToday(); return; }
@@ -5761,6 +6525,53 @@
 
   function onHomeInput(e) {
     var fid = e.target && e.target.id;
+    var htg = e.target;
+
+    /* 🎫 포인트·마일리지 — 분류를 바꾸면 단가 칸 안내(placeholder)를 맞춤 */
+    if (fid === 'hcPtCat') {
+      var prEl = $('hcPtRate');
+      if (prEl) prEl.placeholder = String(ptDefRate(htg.value));
+      return;
+    }
+
+    /* 📅 월급날 현금흐름 — 기초 잔액을 치는 대로 요약·주차 막대·달력만 다시 */
+    if (fid === 'hcCfBase') {
+      S.cashflow.base = Math.max(0, Math.round(finNum(htg.value)));
+      clearTimeout(onHomeInput._cf);
+      onHomeInput._cf = setTimeout(cfSave, 400);
+      renderCfStats(cfYM()); renderCfCal(cfYM());
+      return;
+    }
+
+    /* 📊 순자산 — 항목 금액·스냅샷 금액을 치는 대로 합계·그래프만 다시(입력 중 포커스 안 잃게) */
+    if (htg && htg.classList && htg.classList.contains('hc-nw-in')) {
+      var nws = htg.getAttribute('data-nw-side') === 'd' ? 'debt' : 'asset';
+      var nwid = htg.getAttribute('data-nw-id');
+      var nwlist = nws === 'debt' ? (S.networth.debts || []) : (S.networth.assets || []);
+      for (var nwi = 0; nwi < nwlist.length; nwi++) {
+        if (nwlist[nwi].id === nwid) nwlist[nwi].amt = Math.max(0, Math.round(finNum(htg.value)));
+      }
+      clearTimeout(onHomeInput._nw);
+      onHomeInput._nw = setTimeout(nwSave, 400);
+      nwStatsLive();
+      return;
+    }
+    if (htg && htg.getAttribute && htg.getAttribute('data-nw-snap')) {
+      var smk2 = htg.getAttribute('data-nw-snap');
+      var fld = htg.getAttribute('data-nw-field') === 'd' ? 'd' : 'a';
+      var snap = S.networth.snaps && S.networth.snaps[smk2];
+      if (snap) {
+        snap[fld] = Math.max(0, Math.round(finNum(htg.value)));
+        snap.n = (+snap.a || 0) - (+snap.d || 0);
+        var snet = document.querySelector('[data-nw-snet="' + smk2 + '"]');
+        if (snet) snet.textContent = num(snap.n) + '원';
+        clearTimeout(onHomeInput._nw);
+        onHomeInput._nw = setTimeout(nwSave, 400);
+        renderNwSummary();
+        var nwg = $('hcNwGraph'); if (nwg) nwg.innerHTML = nwGraphSvg();
+      }
+      return;
+    }
 
     /* 💰 재정 — 계산기 입력: 숫자만 저장하고 결과만 다시 그린다(입력 중 포커스 안 잃게) */
     if (e.target && e.target.classList && e.target.classList.contains('fin-cin')) {
@@ -5826,6 +6637,8 @@
     if (id === 'hcFinChartPw') { e.preventDefault(); finChartUnlock(); }
     if (id === 'hcFinBudgetIn') { e.preventDefault(); finSetBudget(); try { e.target.blur(); } catch (err) {} }
     if (id === 'hcFinDLabel') { e.preventDefault(); finAddDDay(); }
+    if (id === 'hcNwAddA') { e.preventDefault(); nwAddItem('a'); return; }
+    if (id === 'hcNwAddD') { e.preventDefault(); nwAddItem('d'); return; }
     if (id === 'hcShopInput') { e.preventDefault(); addShop(); }
     if (id === 'hcFrHeld' || id === 'hcFrPrio' || id === 'hcFrQ') {
       e.preventDefault();
