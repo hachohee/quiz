@@ -83,6 +83,7 @@
   /* 🎫 포인트 · 마일리지 관리판(v115) — 처음 열 때 담아 두는 기본 항목 틀.
      이름·분류·환산 단가만 있고 잔액은 모두 0 — 실제 잔액·금액은 폰에서만 입력한다. */
   var PT_CATS = ['항공 마일리지', '호텔 포인트', '카드 포인트', '간편결제 포인트'];
+  var PT_DEFAULT_CAT = '간편결제 포인트';
   var PT_CAT_E = { '항공 마일리지': '✈️', '호텔 포인트': '🏨', '카드 포인트': '💳', '간편결제 포인트': '📱' };
   var PT_TPL = [
     { name: '대한항공 마일리지', cat: '항공 마일리지', rate: 15 },
@@ -3267,7 +3268,7 @@
   }
   function ptFillForm(it) {
     var n = $('hcPtName'), c = $('hcPtCat'), b = $('hcPtBal'), r = $('hcPtRate'), e = $('hcPtExp');
-    var cat = it ? it.cat : PT_CATS[0];
+    var cat = it ? it.cat : PT_DEFAULT_CAT;
     if (n) n.value = it ? it.name : '';
     if (c) c.value = cat;
     if (b) b.value = (it && +it.bal) ? String(it.bal) : '';
@@ -3363,8 +3364,8 @@
     var ni = $('hcPtName'), ci = $('hcPtCat'), bi = $('hcPtBal'), ri = $('hcPtRate'), ei = $('hcPtExp');
     var name = ((ni && ni.value) || '').replace(/^\s+|\s+$/g, '');
     if (!name) { toast('프로그램 이름을 적어 주세요'); if (ni) ni.focus(); return; }
-    var cat = (ci && ci.value) || PT_CATS[0];
-    if (PT_CATS.indexOf(cat) < 0) cat = PT_CATS[0];
+    var cat = (ci && ci.value) || PT_DEFAULT_CAT;
+    if (PT_CATS.indexOf(cat) < 0) cat = PT_DEFAULT_CAT;
     var bal = Math.max(0, finNum(bi && bi.value));
     var rate = finNum(ri && ri.value);
     if (!(rate > 0)) rate = ptDefRate(cat);
@@ -5944,7 +5945,7 @@
       '<div class="hc-row">' +
       '<div class="hc-field" style="flex:1 1 120px"><label for="hcPtCat">분류</label>' +
       '<select class="hc-sel" id="hcPtCat">' +
-      PT_CATS.map(function (c) { return '<option value="' + esc(c) + '">' + PT_CAT_E[c] + ' ' + esc(c) + '</option>'; }).join('') +
+      PT_CATS.map(function (c) { return '<option value="' + esc(c) + '"' + (c === PT_DEFAULT_CAT ? ' selected' : '') + '>' + PT_CAT_E[c] + ' ' + esc(c) + '</option>'; }).join('') +
       '</select></div>' +
       '<div class="hc-field" style="flex:1 1 100px"><label for="hcPtBal">잔액 (P · 마일)</label>' +
       '<input class="hc-input" id="hcPtBal" type="number" inputmode="decimal" min="0" placeholder="0"></div></div>' +
