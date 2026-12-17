@@ -304,6 +304,13 @@
         · 금액은 새 코드가 아니라 finance_charts.enc.json 암호문 안(payload.ins)에만 있음 — 같은 4자리로 열림
         · 예전에 저장된 그래프 숫자(localStorage, v1)는 보험 항목이 없어 자동으로 버리고 다시 풀게 함
         (index.html ?v=88 · APP_VER v88 · hotcho_modes.js·css?v=88)
+   v119: 🧠 똑똑핫초 '두뇌 트레이닝' 탭 추가 (초희 요청: "뇌 활성화 게임을 해야하나" → "똑똑핫초에 넣어놔봐").
+        · 홈의 '🧠 두뇌 트레이닝 — 뇌 깨우는 미니게임 4종' 카드(#btnBrain) → #screen-brain (brain_games.js·css 새 파일)
+        · ① 스트룹 컬러 함정(전두엽) 30초 · ② 3초 빠른 암산(순발력) 45초 4지선다 점진 상승
+          · ③ 반짝 순서 기억(작업기억) 3×3→4×4 라운드 · ④ 미니 스도쿠(논리) 4×4/6×6 매번 새 퍼즐 · 힌트·초기화·오답 체크
+        · 기록은 localStorage hotcho_brain_v1 — 게임별 최고 기록·오늘 플레이 횟수·오늘의 두뇌 활성도(깬 게임 수 × 25%)
+          · 연속 일수·최근 7일 (백업·기기 옮기기 자동 포함)
+        · sw.js SHELL 에 brain_games.js·css 추가 (index.html ?v=119 · APP_VER v119 · hotcho_modes.js·css?v=119)
    v118: 🏠 2026-12-17 새벽 3시 가족 일정(hotcho_family.json) 동기화.
         · 12/17(목) 14:00~14:30 🤖 엑스로보 3·4단계 구매 (안재철 선생님) 추가
         · 12/18(금) 17:30~18:30 ✂️ 아이·엄마 머리 커트 (510헤어) 추가
@@ -478,7 +485,7 @@
         · hotcho_family.json 최신 캘린더 반영 (🧹 집 청소 12/10 → 12/11 금 09:00~12:00)
         (index.html ?v=89 · APP_VER v89 · hotcho_modes.js·css?v=89)
  */
-const CACHE = 'toeic-bts-v118';
+const CACHE = 'toeic-bts-v119';
 const SHELL = [
   './',
   './index.html',
@@ -496,6 +503,8 @@ const SHELL = [
   './hotcho_modes.js',
   './lingo.css',
   './lingo.js',
+  './brain_games.css',
+  './brain_games.js',
   './my_articles.json',
   './fridge_engine.js',
   './recipes.json'

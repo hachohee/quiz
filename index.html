@@ -1023,8 +1023,9 @@ body{padding-top:calc(54px + env(safe-area-inset-top))}
 .hc-tab:active{transform:scale(.98)}
 @media(min-width:640px){#hcBar .hc-bar-in{max-width:600px}}
 </style>
-<link rel="stylesheet" href="hotcho_modes.css?v=118">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
+<link rel="stylesheet" href="hotcho_modes.css?v=119">   <!-- 버전 올릴 때 APP_VER·sw.js 와 함께 v= 도 올립니다 -->
 <link rel="stylesheet" href="lingo.css?v=99">
+<link rel="stylesheet" href="brain_games.css?v=119">
 <style>
 /* ============ 🇬🇧 영어 허브 (v98) — 흩어져 있던 영어를 한 칸에 ============ */
 .eng-entry{
@@ -1148,6 +1149,16 @@ body{padding-top:calc(54px + env(safe-area-inset-top))}
         <span id="engHomeSub">핫초링고 · 토익 · 영어 라디오 · 전화영어</span>
       </span>
       <span class="ee-right"><span class="ee-badge" id="engLingoBadge">🦉 새 퀘스트</span><span class="ee-go">›</span></span>
+    </button>
+
+    <!-- ============ 🧠 두뇌 트레이닝 (v119) — brain_games.js 가 동작 ============ -->
+    <button id="btnBrain" class="brain-entry" type="button" aria-label="두뇌 트레이닝 열기">
+      <span class="be-emoji">🧠</span>
+      <span class="be-t">
+        <b>두뇌 트레이닝 — 뇌 깨우는 미니게임 4종</b>
+        <span id="brainEntrySub">스트룹 컬러 함정 · 3초 암산 · 반짝 순서 기억 · 미니 스도쿠 — 하루 3분</span>
+      </span>
+      <span class="be-right"><span class="be-badge" id="brainEntryBadge">🧠 4종</span><span class="be-go">›</span></span>
     </button>
 
     <button id="btnRoom" class="room-entry" type="button" data-room="open">
@@ -1475,6 +1486,20 @@ body{padding-top:calc(54px + env(safe-area-inset-top))}
 
     <p class="foot">주제를 고르면 그 주제의 워밍업 문장이 나와요 · 🔊 를 누르면 발음이 나옵니다
       <span class="app-ver" id="phoneVer">v97</span></p>
+  </section>
+
+  <!-- ================= 🧠 두뇌 트레이닝 (v119) — brain_games.js 가 그립니다 =================
+       초희 요청: "뇌 활성화 게임을 해야하나" → "똑똑핫초에 넣어놔봐"
+       스트룹 컬러 함정 · 3초 빠른 암산 · 반짝 순서 기억 · 미니 스도쿠(4×4·6×6) -->
+  <section id="screen-brain" class="screen">
+    <div class="subhead">
+      <button class="back" type="button" data-go="home" aria-label="뒤로">←</button>
+      <div class="t">
+        <h2>🧠 두뇌 트레이닝</h2>
+        <p>하루 3분 — 뇌 깨우는 미니게임 4종</p>
+      </div>
+    </div>
+    <div id="brainRoot"></div>
   </section>
 
 </div>
@@ -4473,7 +4498,7 @@ try{
 }catch(e){}
 
 /* ---------------- 화면 ---------------- */
-var SCREENS=["home","english","lingo","stages","study","battle","result","studyroom","docs","radio","phone"];
+var SCREENS=["home","english","lingo","stages","study","battle","result","studyroom","docs","radio","phone","brain"];
 function show(name){
   stopLcAudio();
   for(var i=0;i<SCREENS.length;i++){
@@ -6617,7 +6642,7 @@ var rsRafId=0, rsLineEls=[], rsBarIdx=-2;
     직접 움직이면 '내가 옮긴 위치'를 정확히 알 수 있어 오판이 없습니다.) */
 var rsScrollRAF=0, rsScrollFrom=0, rsScrollTo=-1, rsScrollT0=0, rsScrollDur=0, rsScrollCheck=0;
 var rsTouchY=0, rsTouchTop=0;
-var APP_VER="v118";
+var APP_VER="v119";
 
 function rsBodyEl(){ return $("rsBody"); }
 function rsOpenState(){ return document.body.classList.contains("script-on"); }
@@ -7255,6 +7280,8 @@ window.addEventListener("pageshow", function(){ rsResume(true); });
 /* v98: 🇬🇧 영어 허브 ↔ 🦉 핫초링고(lingo.js) — 다른 파일에서 화면을 바꿀 수 있게 열어 둡니다 */
 window.HCShowEnglish=function(){ renderEnglishHub(); show("english"); };
 window.HCOpenLingo=openLingo;
+/* v119: 🧠 두뇌 트레이닝(brain_games.js) — 화면 전환은 앱 안 show()로 */
+window.HCOpenBrain=function(){ show("brain"); };
 
 /* 시작 */
 renderHome();
@@ -7262,8 +7289,9 @@ show("home");
 })();
 </script>
 <script src="fridge_engine.js"></script>
-<script src="hotcho_modes.js?v=118"></script>
+<script src="hotcho_modes.js?v=119"></script>
 <script src="lingo.js?v=99"></script>
+<script src="brain_games.js?v=119"></script>
 <script>
 /* ================= 📅 주간 공부 스케줄 (2026-11-25 시작) =================
    초희 지시(11/24): "똑똑핫초에는 낼부터 공부 시작으로 잡고 상단에 스케쥴 주간으로 넣어줘 공부하면 체크할게."
