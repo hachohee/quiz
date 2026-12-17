@@ -1,7 +1,175 @@
 {
- "updated": "2026-12-17 06:13",
+ "updated": "2026-12-18 06:16",
  "source": "매일경제 오늘의매경 · 한국경제 지면(plus.hankyung.com) · 각 사 경제 RSS · 지면 이미지: 매경 wimg.mk.co.kr(A1·A2) · 한경 plusimg.hankyung.com(A001·A002)를 1000px WebP 로 저장",
  "days": [
+  {
+   "date": "2026-12-18",
+   "label": "12/18(금)",
+   "papers": [
+    {
+     "id": "mk",
+     "name": "매일경제",
+     "short": "매경",
+     "url": "https://www.mk.co.kr/today-paper?date=20261218",
+     "pages": [
+      {
+       "page": 1,
+       "sec": "종합",
+       "arts": [
+        {
+         "t": "삼성 180조 투자…美파운드리 승부수",
+         "u": "https://www.mk.co.kr/news/business/12237020",
+         "d": [
+          "매경 반도체 PLUS",
+          "테일러 생산시설 3곳 추가 건설",
+          "美투자 3.6배 늘려 2나노 칩·HBM·패키징 시설 구축",
+          "한미 정상회담前 통큰 결단 …TSMC·인텔도 팹 증설"
+         ],
+         "w": "이덕주,한지연 기자"
+        },
+        {
+         "t": "[포토] 통합 대한항공 이륙 준비 끝",
+         "u": "https://www.mk.co.kr/news/economy/12237021",
+         "w": "한주형 기자"
+        },
+        {
+         "t": "\"원전 늘리거나 유지\" 80% … 힘 실리는 원전 신규건설",
+         "u": "https://www.mk.co.kr/news/business/12237025",
+         "d": [
+          "공론화위 시민참여단 권고",
+          "AI·반도체발 수요 크게 늘어",
+          "2040년 원전 비중 30~50%로"
+         ],
+         "w": "최예빈,강민우 기자"
+        },
+        {
+         "t": "정상회담 하루만에…中 \"美와 무역휴전 연장\"",
+         "u": "https://www.mk.co.kr/news/world/12237023",
+         "d": [
+          "기존합의 내년 1월 10일 만료",
+          "구체적 추가연장 기한 안밝혀"
+         ],
+         "w": "송광섭 기자"
+        },
+        {
+         "t": "강남4구 집값 올해 상승분 모두 반납",
+         "u": "https://www.mk.co.kr/news/realestate/12237024",
+         "d": [
+          "서울 하락폭 1주일새 2배 확대"
+         ],
+         "w": "곽은산 기자"
+        },
+        {
+         "t": "조계종 새 종정에 해인사 대원 스님",
+         "u": "https://www.mk.co.kr/news/culture/12237022",
+         "w": "이향휘 기자"
+        }
+       ],
+       "img": "papers/2026-12-18/mk-1.webp",
+       "thumb": "papers/2026-12-18/mk-1.t.webp",
+       "iw": 1000,
+       "ih": 1371,
+       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/18/page/01_01_ORG.jpg"
+      },
+      {
+       "page": 2,
+       "sec": "공직자 재산공개 허점",
+       "arts": [
+        {
+         "t": "'100억대 예금' 신고한 공직자, 알고보니 ETF 부자",
+         "u": "https://www.mk.co.kr/news/stock/12236923",
+         "d": [
+          "시장 변화 못 따라가는",
+          "고위 공직자 재산 공개",
+          "주식은 백지신탁 대상이지만",
+          "ETF는 여전히 예금으로 분류",
+          "삼전닉스 담은 상품도 감시 밖",
+          "전문가 \"예금으로 묶지 말고",
+          "투자상품 공개하도록 개선을\""
+         ],
+         "w": "이장호,박윤균,이소연 기자"
+        },
+        {
+         "t": "고위 공무원 자녀 재산등록 때…결혼한 아들은 포함, 딸은 제외",
+         "u": "https://www.mk.co.kr/news/economy/12236924",
+         "d": [
+          "가부장 시대 기준 여전히 유지",
+          "2008년 인권위 권고에도 외면",
+          "재산신고 하한선 1천만원 기준",
+          "물가 고려 않고 33년째 제자리"
+         ],
+         "w": "이장호 기자"
+        }
+       ],
+       "img": "papers/2026-12-18/mk-2.webp",
+       "thumb": "papers/2026-12-18/mk-2.t.webp",
+       "iw": 1000,
+       "ih": 1371,
+       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/18/page/01_02_ORG.jpg"
+      }
+     ]
+    },
+    {
+     "id": "hk",
+     "name": "한국경제",
+     "short": "한경",
+     "url": "https://plus.hankyung.com/apps/newspaper.index?date=20261218",
+     "pages": [
+      {
+       "page": 1,
+       "sec": "종합",
+       "arts": [
+        {
+         "t": "건설업 최악 한파 … 일자리 16만개 증발",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261218&face=A001&orgId=YJA0000003590027&gnb=no&appinfo="
+        },
+        {
+         "t": "원전 확대 택한 시민들 “2040년 발전비중 30~50%로”",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261218&face=A001&orgId=YJA0000003589996&gnb=no&appinfo="
+        },
+        {
+         "t": "삼성전자, 美에 180조 베팅 최첨단 팹 3곳 더 짓는다",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261218&face=A001&orgId=YJA0000003590326&gnb=no&appinfo=",
+         "d": [
+          "TSMC 발표하자마자 ‘맞불’"
+         ],
+         "s": "삼성전자가 미국 텍사스주에 1000억달러(약 136조원) 규모의 추가 반도체 투자를 단행한다. 기존 370억달러에 더해 총투자 규모를 최대 1330억달러(약 181조원)로 대폭 늘렸다.",
+         "pl": "2026년 12월 18일 A1면"
+        },
+        {
+         "t": "“내년 로봇·증권·바이오주 유망”",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261218&face=A001&orgId=YJA0000003589895&gnb=no&appinfo="
+        }
+       ],
+       "img": "papers/2026-12-18/hk-1.webp",
+       "thumb": "papers/2026-12-18/hk-1.t.webp",
+       "iw": 1000,
+       "ih": 1456,
+       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261218&ftype=A&sz=myun2400&face=A001"
+      },
+      {
+       "page": 2,
+       "sec": "종합",
+       "arts": [
+        {
+         "t": "美·中 7억㎞ 달린 뒤에야 … 韓 자율주행차 시동",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261218&face=A002&orgId=YJA0000003589968&gnb=no&appinfo="
+        },
+        {
+         "t": "EU, 한국 車부품 ‘유럽산 인정’ 이틀 만에 급제동 … 수출 타격 우려",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261218&face=A002&orgId=YJA0000003589954&gnb=no&appinfo="
+        }
+       ],
+       "img": "papers/2026-12-18/hk-2.webp",
+       "thumb": "papers/2026-12-18/hk-2.t.webp",
+       "iw": 1000,
+       "ih": 1456,
+       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261218&ftype=A&sz=myun2400&face=A002"
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-17",
    "label": "12/17(목)",
@@ -313,223 +481,61 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-12-15",
-   "label": "12/15(화)",
-   "papers": [
-    {
-     "id": "mk",
-     "name": "매일경제",
-     "short": "매경",
-     "url": "https://www.mk.co.kr/today-paper?date=20261215",
-     "pages": [
-      {
-       "page": 1,
-       "sec": "종합",
-       "arts": [
-        {
-         "t": "산으로 가는 '반도체 연장근로'",
-         "u": "https://www.mk.co.kr/news/society/12233906",
-         "d": [
-          "정부 연장근로 특례 헛바퀴",
-          "R&D인력 주12시간 초과 근무",
-          "6개월 허용하는 특례 내놨지만",
-          "석달 지나면 주8시간으로 제한",
-          "기업들 외면…신청 4건 그쳐",
-          "기술 전쟁 韓만 뒤처질 우려"
-         ],
-         "w": "위지혜 기자"
-        },
-        {
-         "t": "기업은 부도, 서민은 연체…금융권으로 부실 번진다",
-         "u": "https://www.mk.co.kr/news/economy/12233903",
-         "d": [
-          "은행권 깡통대출 2.7조원",
-          "작년 대비 반년새 53% 급증",
-          "서민 대신 갚아준 빚 4.7조",
-          "금융 부실이 경기회복 발목"
-         ],
-         "w": "신유경,권선우 기자"
-        },
-        {
-         "t": "美 반도체 투자 압박에…李 \"기업이 판단할 일\"",
-         "u": "https://www.mk.co.kr/news/politics/12233908",
-         "d": [
-          "美경제방송 CNBC 인터뷰",
-          "알래스카 LNG 투자 신중론",
-          "\"韓주식 지금이 싸게 살 기회\""
-         ],
-         "w": "오수현,최승진 기자"
-        },
-        {
-         "t": "李대통령, 한준호 초고속 임명",
-         "u": "https://www.mk.co.kr/news/politics/12233909",
-         "d": [
-          "G20 순방중 美서 원격 재가",
-          "강유정, 청문회 사흘만 임명"
-         ],
-         "w": "김상준 기자"
-        }
-       ],
-       "img": "papers/2026-12-15/mk-1.webp",
-       "thumb": "papers/2026-12-15/mk-1.t.webp",
-       "iw": 1000,
-       "ih": 1371,
-       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/15/page/01_01_ORG.jpg"
-      },
-      {
-       "page": 2,
-       "sec": "종합",
-       "arts": [
-        {
-         "t": "앱 안 깔아도 OK … 전화·카톡·TV로 AI에 일 시킨다",
-         "u": "https://www.mk.co.kr/news/world/12233871",
-         "d": [
-          "'모두의 AI' 15일 10시 출시",
-          "노년층도 쉽게 AI 문턱 낮춰",
-          "카톡만으로 공공보조금 신청",
-          "AI가 내 번호로 대신 전화도",
-          "예약·결제는 이용자가 승인",
-          "피클 등보다 안전장치 강화"
-         ],
-         "w": "오찬종,박성배 기자"
-        },
-        {
-         "t": "K컬처 붐 타고 … 서울, 세계 도시경쟁력 첫 5위",
-         "u": "https://www.mk.co.kr/news/world/12233870",
-         "d": [
-          "모리재단 도시연구소 발표",
-          "연구개발·문화교류 순위 상승"
-         ],
-         "w": "이유섭 기자"
-        },
-        {
-         "t": "한은, 13년만에 金 사들였다",
-         "u": "https://www.mk.co.kr/news/economy/12233977",
-         "d": [
-          "350㎏ … 국내생산 금 첫 매입"
-         ],
-         "w": "김유신 기자"
-        }
-       ],
-       "img": "papers/2026-12-15/mk-2.webp",
-       "thumb": "papers/2026-12-15/mk-2.t.webp",
-       "iw": 1000,
-       "ih": 1371,
-       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/15/page/01_02_ORG.jpg"
-      }
-     ]
-    },
-    {
-     "id": "hk",
-     "name": "한국경제",
-     "short": "한경",
-     "url": "https://plus.hankyung.com/apps/newspaper.index?date=20261215",
-     "pages": [
-      {
-       "page": 1,
-       "sec": "종합",
-       "arts": [
-        {
-         "t": "조희대·한준호 ‘이중 덫’에 갇힌 與",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261215&face=A001&orgId=YJA0000003587435&gnb=no&appinfo="
-        },
-        {
-         "t": "李 “韓증시 여전히 저평가 지금이 가장 싸게 살 시점”",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261215&face=A001&orgId=YJA0000003587164&gnb=no&appinfo="
-        },
-        {
-         "t": "대학·연구소 통째로 이전 … 에어버스 도시 된 佛 툴루즈",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261215&face=A001&orgId=YJA0000003587353&gnb=no&appinfo="
-        },
-        {
-         "t": "전 국민 무료로 쓰는 ‘AI비서’ 출격",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261215&face=A001&orgId=YJA0000003587501&gnb=no&appinfo="
-        }
-       ],
-       "img": "papers/2026-12-15/hk-1.webp",
-       "thumb": "papers/2026-12-15/hk-1.t.webp",
-       "iw": 1000,
-       "ih": 1456,
-       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261215&ftype=A&sz=myun2400&face=A001"
-      },
-      {
-       "page": 2,
-       "sec": "종합",
-       "arts": [
-        {
-         "t": "건축 거장 프랭크 게리의 유작 … 사막에 피어난 구겐하임",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261215&face=A002&orgId=YJA0000003587529&gnb=no&appinfo="
-        },
-        {
-         "t": "“소장품 모으는데 17년 … 亞·중동, 세계 미술사 중심에 세울 것”",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261215&face=A002&orgId=YJA0000003587345&gnb=no&appinfo="
-        },
-        {
-         "t": "ETF ‘대규모 물갈이’ 예고",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261215&face=A002&orgId=YJA0000003587508&gnb=no&appinfo="
-        }
-       ],
-       "img": "papers/2026-12-15/hk-2.webp",
-       "thumb": "papers/2026-12-15/hk-2.t.webp",
-       "iw": 1000,
-       "ih": 1456,
-       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261215&ftype=A&sz=myun2400&face=A002"
-      }
-     ]
-    }
-   ]
   }
  ],
  "live": {
   "mk": [
    {
-    "t": "“둘이 벌면 더 빨리 모은다”는 착각 … 4년 가계부가 보여준 냉정한 숫자",
-    "u": "https://www.mk.co.kr/news/economy/12235617",
-    "ts": "05:50"
+    "t": "19조 선물보따리면 산타랠리 기대해도 될까요…미래기금 증시투입",
+    "u": "https://www.mk.co.kr/news/stock/12237120",
+    "ts": "20:27"
    },
    {
-    "t": "집값 꺾이자 ‘증여 폭발’… 고수들이 지금 명의를 넘기는 진짜 이유",
-    "u": "https://www.mk.co.kr/news/economy/12235603",
-    "ts": "05:30"
+    "t": "“건설사 다니는 사위, 괜찮을까요”…매출 49조·종사자 16만명 증발",
+    "u": "https://www.mk.co.kr/news/economy/12237115",
+    "ts": "20:20"
    },
    {
-    "t": "“북한도 아닌데, 고향 못갑니다”…시군구 56% 인구소멸위험",
-    "u": "https://www.mk.co.kr/news/economy/12235993",
-    "ts": "19:46"
+    "t": "한은 “세종 이전에 최소 9600억원 든다”…본점 신축에만 8년 이상",
+    "u": "https://www.mk.co.kr/news/economy/12237082",
+    "ts": "19:57"
    },
    {
-    "t": "돈 주고도 석유 못 사는 날 온다…日 40%·韓 10% 이 숫자가 위험한 이유 [딥 머니 토크]",
-    "u": "https://www.mk.co.kr/news/economy/12235944",
-    "ts": "17:52"
+    "t": "76년간 파업 없었던 한국은행…“서울 떠나라” 말에 파업 투표 추진",
+    "u": "https://www.mk.co.kr/news/economy/12237078",
+    "ts": "19:48"
    },
    {
-    "t": "\"한은 지방이전땐 국가 대외신인도 악영향\"",
-    "u": "https://www.mk.co.kr/news/economy/12235917",
-    "ts": "17:40"
+    "t": "금융위 고위직 인사 본격화…1급 안창국·박민우 면직",
+    "u": "https://www.mk.co.kr/news/economy/12237058",
+    "ts": "19:00"
    },
    {
-    "t": "유럽서 인정받은 '중국산 모델Y'… 韓시장도 테슬라 쓰나미 덮칠라",
-    "u": "https://www.mk.co.kr/news/economy/12235913",
-    "ts": "17:39"
+    "t": "결국 4대 시중은행 다 뚫렸다…금융위, 22일 비공개회의",
+    "u": "https://www.mk.co.kr/news/economy/12237057",
+    "ts": "19:00"
    },
    {
-    "t": "삼전닉스 낸 법인세 41조 … 올 대기업 납부 57% 달해",
-    "u": "https://www.mk.co.kr/news/economy/12235907",
-    "ts": "17:38"
+    "t": "“복붙”, “경위가 의심” 같은 무개념에 대처하는 우리의 자세 [논설실 Pick]",
+    "u": "https://www.mk.co.kr/news/economy/12236709",
+    "ts": "18:31"
    },
    {
-    "t": "LNG발전 준공 줄줄이 밀려 … '은퇴 못하는' 노후 석탄발전",
-    "u": "https://www.mk.co.kr/news/economy/12235908",
-    "ts": "17:38"
+    "t": "勞 정년연장 청구서에…與, 청년 의식해 머뭇",
+    "u": "https://www.mk.co.kr/news/economy/12236993",
+    "ts": "17:35"
    }
   ],
   "hk": [
    {
-    "t": "[단독] 보조금에 도로·용수까지…SK 'TSMC급 혜택' 받을까",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEQVJXXzByR0J2VFFVbUJIcTg1WWpwMzA2OS1JWVoxd0ZjNlN4bnBMUFNmYTlScVNRWTQ2TDNnWjdwUGJCdXhiZ0NaTTNVMmFtNXJGYkFIVXhBdw?oc=5",
-    "ts": "17:47"
+    "t": "[단독] 반도체 호황 꺾이나 했는데…하이닉스 사장의 반박",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3VVlIMVJFaWIxT2hEb3BlOGp5SDQ3dVpFN3RMbndmSC15cFdGU0VDZzdnNVVFQlhOYTR5U25mbEY2aUpULVJZdXhjNUxHQjg3VVJsaFUwelRYZw?oc=5",
+    "ts": "17:45"
+   },
+   {
+    "t": "[단독] '차값 비싼데 중국차 살까?'…현대차 결국 '중대 결단'",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzcE8wM2F4UEFkQWYycTR6Z0lIbGhtTFItY3dYOUdvX1dGelFUM1FnaTVvbUhKLTNwREpkYnh0S2h0c1lZcXd6dXF4Ym9Kd3d3d0g1ZGljdmd1dw?oc=5",
+    "ts": "18:09"
    },
    {
     "t": "기장이 울먹이자 터져 나온 박수…아시아나의 '마지막 비행'",
@@ -542,33 +548,28 @@
     "ts": "18:40"
    },
    {
-    "t": "60억 하던 아파트가 40억…마음 상한 집주인들 급기야 [현장+]",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56bzBpUnRMa3ZVeFJrb0JudVRKb3lMcDZJYVpnaU5yb0N0Y2swTWFSZF94Y2xqUXRvY0xfWUNOb0xrU2Y5M2ItRlFuT2laR0FiMFVsT3p5NGlGQQ?oc=5",
-    "ts": "06:00"
+    "t": "삼성, 美 텍사스 투자 3.6배로 키운다…180조 '통 큰 베팅'",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CN2JoT3JlOVdkRUcyQUJKbmVvbF9XYVpmd2lkbEdmWGJEQXJlWFNsTnBjMThONElIR3RvNHY3eWxHRXBBU0kycU9ndnNmQXdqZmFlejlkMUVHZw?oc=5",
+    "ts": "01:21"
    },
    {
-    "t": "창사 이래 최대실적 예고…이스타항공, '푸른 별' 달고 20년 만에 CI 교체",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GT2NwS29JZURYYVVXdFM5Z1JuekxoUWRQaEl0V19DZmh2aEpNRlUwamxOU2dfSmhULXdSRHJmUnItTkYyakIxVEdtSUw3NHNUYk1rOWhPTHN6QQ?oc=5",
-    "ts": "15:45"
+    "t": "[단독] 곽노정 SK하이닉스 사장 \"D램·낸드 계약가격 낮아진 건 아냐\"",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yM0dULXlQVmRRZHRoaEpGdk9NNVJ1R1QwSEVqZ0FIdkNIMDZOUzlZeEhTNmRMeENnXzhGQU9lN0NWam1LazdVSjB2N3kzWkhiclBzR3R5OXZ1dw?oc=5",
+    "ts": "16:29"
    },
    {
-    "t": "세금 10억 체납한 유튜버…숨어 살던 집 열자 명품 '우르르'",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Dc2p6RmJabm5uNVJmYW0yZ1hKNG9tZk5Ec3A3T3p0ZnE2Y0R5Q3pUbm1EM3dGTHJrLWt6ZjFaSEQyWlh4bnRjSno1MTRVMHdLZGE3UnQ0T1FGUQ?oc=5",
-    "ts": "10:33"
+    "t": "\"친구 거짓말에 '너 한준호냐'\"…아이들 농담에 학부모 탄식 [영상]",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZOVRIME9ZTzBucTlFY1VDcC1mb3NScU45Tm5rM3h6dF80Q1VocnY0YmJiUWlVeGVQQ3J0Mlc4cEdmbEtaZVZHeG54bWJQeDJTalEwT3djUWRIdw?oc=5",
+    "ts": "15:43"
    },
    {
-    "t": "통합 대한항공 '빈틈' 노리는 LCC들…노선 늘리고 공간 넓히고 마일리지 쌓아준다",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aTEhIUktmLUtvSDZNR1JJSWRMV094eThkenhtakJfckM4ZnlSRVY4SHZ5OEI1d1E1NTZxcHdwS1ZmMHNJTkwzbF9HdDJ3eHVpVDA5cDczMjgyUQ?oc=5",
-    "ts": "21:05"
-   },
-   {
-    "t": "아슬아슬 코스피…올 상승분 모두 반납한 나스닥",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLaU84SC1SblhqdGFIamJwb3h4YXpJd3hsb2didHVUWlB2SkVITlJEN2dmbFpBOUJZeDlXdDdodllIYXB0alBTanVKYW43OXFPYzV0X2FfWUFMUQ?oc=5",
-    "ts": "17:38"
+    "t": "수출업체 달러 매도 줄자 이틀 새 30원 오른 환율",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45TGF4QWRWRXhHb3VqdFpXR1RLZ0NnX1FUdzhIbDFqaTExamVZTXFtN1AwVVYwS3pZM1RxeUJqMHdkNlhRaGxzUlhXY2JPQ0h6ZnRzdGQ2N2VZQQ?oc=5",
+    "ts": "18:05"
    }
   ],
   "hk_src": "구글뉴스 경유",
-  "updated": "06:13",
+  "updated": "06:16",
   "links": {
    "mk_live": "https://www.mk.co.kr/news/economy/",
    "hk_live": "https://www.hankyung.com/economy",
