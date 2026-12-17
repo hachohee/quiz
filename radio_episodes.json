@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T06:07:12+09:00",
- "updatedLabel": "12/18 06:07",
+ "updated": "2026-12-18T07:37:42+09:00",
+ "updatedLabel": "12/18 07:37",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "Congress Overrides Trump’s Epstein Files Veto",
+     "guid": "5fb72a74-b04d-11f0-a7a7-5f6180dd23a9",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9310290556.mp3",
+     "dateISO": "2026-12-18T06:49:00+09:00",
+     "dateLabel": "12/18(금) 06:49",
+     "dateShort": "12/18(금)",
+     "durationSec": 424,
+     "durationLabel": "7분 04초"
+    },
     {
      "title": "UK Prime Minister Hopes To End Centuries-Old Tradition",
      "guid": "aaff6c9e-b04d-11f0-b754-cf3a70383ccf",
@@ -83,16 +93,6 @@
      "dateShort": "12/16(수)",
      "durationSec": 494,
      "durationLabel": "8분 14초"
-    },
-    {
-     "title": "Lawyers For Death Row Inmate Christa Pike Back In Court Today",
-     "guid": "5ddf2dbe-b04d-11f0-a7a7-8fcb924a704b",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4876202339.mp3",
-     "dateISO": "2026-12-15T21:17:00+09:00",
-     "dateLabel": "12/15(화) 21:17",
-     "dateShort": "12/15(화)",
-     "durationSec": 407,
-     "durationLabel": "6분 47초"
     }
    ],
    "ok": true,
@@ -300,6 +300,16 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/I0000-2014-goodmorningpops",
    "episodes": [
     {
+     "title": "12/18(금) Just The Way You Are - Billy Joel",
+     "guid": "gid://kbs-podcast/6b245cd29451d746eacd41d6",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b245cd29451d746eacd41d6.mp3",
+     "dateISO": "2026-12-18T07:06:30+09:00",
+     "dateLabel": "12/18(금) 07:06",
+     "dateShort": "12/18(금)",
+     "durationSec": 730,
+     "durationLabel": "12분 10초"
+    },
+    {
      "title": "12/17(목) Leave the Door Open - Anderson .Paak and Bruno Mars",
      "guid": "gid://kbs-podcast/6b230c4822c35d2cf90d62de",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b230c4822c35d2cf90d62de.mp3",
@@ -368,16 +378,6 @@
      "dateShort": "12/9(수)",
      "durationSec": 585,
      "durationLabel": "9분 45초"
-    },
-    {
-     "title": "12/8(화) Bright Blue Skies - Mitch James",
-     "guid": "gid://kbs-podcast/6b172f9008062234165ba255",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b172f9008062234165ba255.mp3",
-     "dateISO": "2026-12-08T07:13:30+09:00",
-     "dateLabel": "12/8(화) 07:13",
-     "dateShort": "12/8(화)",
-     "durationSec": 628,
-     "durationLabel": "10분 28초"
     }
    ],
    "ok": true,
