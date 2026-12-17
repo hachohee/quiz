@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T13:01:56+09:00",
- "updatedLabel": "12/17 13:01",
+ "updated": "2026-12-18T06:07:12+09:00",
+ "updatedLabel": "12/18 06:07",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,26 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "UK Prime Minister Hopes To End Centuries-Old Tradition",
+     "guid": "aaff6c9e-b04d-11f0-b754-cf3a70383ccf",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7005718415.mp3",
+     "dateISO": "2026-12-18T01:32:00+09:00",
+     "dateLabel": "12/18(금) 01:32",
+     "dateShort": "12/18(금)",
+     "durationSec": 478,
+     "durationLabel": "7분 58초"
+    },
+    {
+     "title": "Trump Issues Eleventh-Hour Veto on Epstein Records Bill",
+     "guid": "05b256e2-b04e-11f0-adaa-2fb9d747a917",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY8434134719.mp3",
+     "dateISO": "2026-12-17T22:20:00+09:00",
+     "dateLabel": "12/17(목) 22:20",
+     "dateShort": "12/17(목)",
+     "durationSec": 384,
+     "durationLabel": "6분 24초"
+    },
     {
      "title": "List of Nvidia’s Investigations Keeps Growing",
      "guid": "2c895e8c-af7c-11f0-9be7-2f258c1bd15f",
@@ -73,26 +93,6 @@
      "dateShort": "12/15(화)",
      "durationSec": 407,
      "durationLabel": "6분 47초"
-    },
-    {
-     "title": "Putin to G20: The War on Ukraine is Justified",
-     "guid": "5d9d0380-b04d-11f0-a7a7-a3c3a6604e09",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3023635675.mp3",
-     "dateISO": "2026-12-15T07:00:00+09:00",
-     "dateLabel": "12/15(화) 07:00",
-     "dateShort": "12/15(화)",
-     "durationSec": 455,
-     "durationLabel": "7분 35초"
-    },
-    {
-     "title": "Powerful Earthquake Kills More Than 60 in China",
-     "guid": "aa30468a-b04d-11f0-b754-377df5a92282",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4563949357.mp3",
-     "dateISO": "2026-12-15T01:53:00+09:00",
-     "dateLabel": "12/15(화) 01:53",
-     "dateShort": "12/15(화)",
-     "durationSec": 436,
-     "durationLabel": "7분 16초"
     }
    ],
    "ok": true,
@@ -109,6 +109,26 @@
    "desc": "하루 두 번, 세계 뉴스를 깊이 있게 (보통 25~30분)",
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
+    {
+     "title": "US Congress defies Trump veto on Epstein files",
+     "guid": "urn:bbc:podcast:p0pttr5p",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pttq85.mp3",
+     "dateISO": "2026-12-18T01:55:00+09:00",
+     "dateLabel": "12/18(금) 01:55",
+     "dateShort": "12/18(금)",
+     "durationSec": 1615,
+     "durationLabel": "26분 55초"
+    },
+    {
+     "title": "UN peacekeepers killed by Israeli artillery in Syria",
+     "guid": "urn:bbc:podcast:p0ptp7xg",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0ptp79h.mp3",
+     "dateISO": "2026-12-17T14:50:00+09:00",
+     "dateLabel": "12/17(목) 14:50",
+     "dateShort": "12/17(목)",
+     "durationSec": 1761,
+     "durationLabel": "29분 21초"
+    },
     {
      "title": "Hopes fade for Indian miners missing after blast",
      "guid": "urn:bbc:podcast:p0ptlgym",
@@ -168,26 +188,6 @@
      "dateShort": "12/14(월)",
      "durationSec": 1724,
      "durationLabel": "28분 44초"
-    },
-    {
-     "title": "The Global Story: The fake transcript that could upend the Ukraine peace talks",
-     "guid": "urn:bbc:podcast:p0psq520",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0psq4hx.mp3",
-     "dateISO": "2026-12-14T05:00:00+09:00",
-     "dateLabel": "12/14(월) 05:00",
-     "dateShort": "12/14(월)",
-     "durationSec": 1663,
-     "durationLabel": "27분 43초"
-    },
-    {
-     "title": "Serbia in mourning after deadly explosion at weapons factory",
-     "guid": "urn:bbc:podcast:p0pszkg4",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pszjm0.mp3",
-     "dateISO": "2026-12-13T13:38:00+09:00",
-     "dateLabel": "12/13(일) 13:38",
-     "dateShort": "12/13(일)",
-     "durationSec": 1606,
-     "durationLabel": "26분 46초"
     }
    ],
    "ok": true,
@@ -204,6 +204,16 @@
    "desc": "6분 안에 영단어·표현 하나 — 출퇴근·설거지용",
    "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
    "episodes": [
+    {
+     "title": "How to enjoy winter",
+     "guid": "urn:bbc:podcast:p0ptq39n",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0ptq316.mp3",
+     "dateISO": "2026-12-17T18:01:00+09:00",
+     "dateLabel": "12/17(목) 18:01",
+     "dateShort": "12/17(목)",
+     "durationSec": 411,
+     "durationLabel": "6분 51초"
+    },
     {
      "title": "The future of Vietnam’s coffee",
      "guid": "urn:bbc:podcast:p0psgn8p",
@@ -273,16 +283,6 @@
      "dateShort": "10/29(목)",
      "durationSec": 379,
      "durationLabel": "6분 19초"
-    },
-    {
-     "title": "What should you eat for a better night’s sleep?",
-     "guid": "urn:bbc:podcast:p0phz9z7",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0phyzz9.mp3",
-     "dateISO": "2026-10-22T18:56:00+09:00",
-     "dateLabel": "10/22(목) 18:56",
-     "dateShort": "10/22(목)",
-     "durationSec": 423,
-     "durationLabel": "7분 03초"
     }
    ],
    "ok": true,
@@ -585,6 +585,26 @@
    "rss": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/rss/R2018-0169-mightysuccess",
    "episodes": [
     {
+     "title": "오늘의 경제 뉴스 - 삼전닉스 레버리지 ETF, 손실투자자 비율 100%",
+     "guid": "gid://kbs-podcast/6b23641522c35d2cf90d6967",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b23641522c35d2cf90d6967.mp3",
+     "dateISO": "2026-12-17T13:24:30+09:00",
+     "dateLabel": "12/17(목) 13:24",
+     "dateShort": "12/17(목)",
+     "durationSec": 1062,
+     "durationLabel": "17분 42초"
+    },
+    {
+     "title": "12/17(목) - [투자의 민족] 조선시대는 더했다? 시대를 넘어 이어진 갑질의 역사",
+     "guid": "gid://kbs-podcast/6b23640c9451d746eacd2db6",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b23640c9451d746eacd2db6.mp3",
+     "dateISO": "2026-12-17T13:24:29+09:00",
+     "dateLabel": "12/17(목) 13:24",
+     "dateShort": "12/17(목)",
+     "durationSec": 5982,
+     "durationLabel": "1시간 39분"
+    },
+    {
      "title": "오늘의 경제 뉴스 - \"한·일·타이완 보유 미국 주식 가치 역대 최대”",
      "guid": "gid://kbs-podcast/6b2213a5bd9f148b948d49eb",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b2213a5bd9f148b948d49eb.mp3",
@@ -643,26 +663,6 @@
      "dateShort": "12/14(월)",
      "durationSec": 1174,
      "durationLabel": "19분 34초"
-    },
-    {
-     "title": "12/14(월) - [개미스쿨] 2주 연속 검은 금요일, 방향 안 잡히는 장세… 연말 투자 전략은?",
-     "guid": "gid://kbs-podcast/6b1f6e9cbd9f148b948d182d",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b1f6e9cbd9f148b948d182d.mp3",
-     "dateISO": "2026-12-14T13:20:30+09:00",
-     "dateLabel": "12/14(월) 13:20",
-     "dateShort": "12/14(월)",
-     "durationSec": 5989,
-     "durationLabel": "1시간 39분"
-    },
-    {
-     "title": "원탁의 기자들 - 연준 '물가 전쟁' 계속… 트럼프 \"금리 낮춰야”",
-     "guid": "gid://kbs-podcast/6b1b7a3eb8062ecd5b7db09a",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b1b7a3eb8062ecd5b7db09a.mp3",
-     "dateISO": "2026-12-11T13:21:30+09:00",
-     "dateLabel": "12/11(금) 13:21",
-     "dateShort": "12/11(금)",
-     "durationSec": 2273,
-     "durationLabel": "37분 53초"
     }
    ],
    "ok": true,
@@ -679,6 +679,16 @@
    "desc": "국제 정세를 기자들이 풀어 주는 45분",
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/todayworld",
    "episodes": [
+    {
+     "title": "12/17(목) - [글로벌 경제] 테슬라-스페이스X 합병 무산됐지만… '지배구조 리스크' 이제 시작?",
+     "guid": "gid://kbs-podcast/6b236057b8062ecd5b7e2644",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b236057b8062ecd5b7e2644.mp3",
+     "dateISO": "2026-12-17T13:08:30+09:00",
+     "dateLabel": "12/17(목) 13:08",
+     "dateShort": "12/17(목)",
+     "durationSec": 2865,
+     "durationLabel": "47분 45초"
+    },
     {
      "title": "12/16(수) - [글로벌 이슈 - 에너지] 남미 에너지가 뜬다… 중동의 대안 될까?",
      "guid": "gid://kbs-podcast/6b2213f5bd9f148b948d49f7",
@@ -748,16 +758,6 @@
      "dateShort": "12/8(화)",
      "durationSec": 2763,
      "durationLabel": "46분 03초"
-    },
-    {
-     "title": "12/7(월) - [글로벌 이슈] ‘세상에서 가장 쿨한 독재자' 부켈레, 종신집권 노린다?",
-     "guid": "gid://kbs-podcast/6b1632c0045adfc305c68eb1",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b1632c0045adfc305c68eb1.mp3",
-     "dateISO": "2026-12-07T13:14:30+09:00",
-     "dateLabel": "12/7(월) 13:14",
-     "dateShort": "12/7(월)",
-     "durationSec": 2750,
-     "durationLabel": "45분 50초"
     }
    ],
    "ok": true,
