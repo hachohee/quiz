@@ -304,6 +304,10 @@
         · 금액은 새 코드가 아니라 finance_charts.enc.json 암호문 안(payload.ins)에만 있음 — 같은 4자리로 열림
         · 예전에 저장된 그래프 숫자(localStorage, v1)는 보험 항목이 없어 자동으로 버리고 다시 풀게 함
         (index.html ?v=88 · APP_VER v88 · hotcho_modes.js·css?v=88)
+   v120: 📚 Day 37 (2026-12-17 목) 새 단어 15개 + Part 5 2문제 + 상식 '회전문 인사' + 트렌드 영어 'I'm here for it.' 반영.
+        · hinder revamp forfeit convene reiterate / disparity verdict outlay consortium adherence / prevalent compliant prudent / virtually allegedly
+        · STAGE_DEFS.words 에 {n:31, Day 37} 카드 추가 · BTS 육성·mp3 는 v70 그대로(오디오 변경 없음)
+        (index.html ?v=120 · APP_VER v120 · hotcho_modes.js·css?v=120)
    v119: 🧠 똑똑핫초 '두뇌 트레이닝' 탭 추가 (초희 요청: "뇌 활성화 게임을 해야하나" → "똑똑핫초에 넣어놔봐").
         · 홈의 '🧠 두뇌 트레이닝 — 뇌 깨우는 미니게임 4종' 카드(#btnBrain) → #screen-brain (brain_games.js·css 새 파일)
         · ① 스트룹 컬러 함정(전두엽) 30초 · ② 3초 빠른 암산(순발력) 45초 4지선다 점진 상승
@@ -485,7 +489,7 @@
         · hotcho_family.json 최신 캘린더 반영 (🧹 집 청소 12/10 → 12/11 금 09:00~12:00)
         (index.html ?v=89 · APP_VER v89 · hotcho_modes.js·css?v=89)
  */
-const CACHE = 'toeic-bts-v119';
+const CACHE = 'toeic-bts-v120';
 const SHELL = [
   './',
   './index.html',
