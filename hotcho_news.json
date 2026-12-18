@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-19 06:10",
+ "updated": "2026-12-19 06:35 KST",
  "daily_brief": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "context": [
-   "🌍 세계 — 일본이 18일 각의에서 안보 3문서(국가안전보장전략·국가방위전략·방위력정비계획) 개정안을 4년 만에 결정합니다. 핵추진잠수함 도입은 2028년 3월까지 결론을 미루고, 2027~2031년 방위비 66조3천억엔(기존 계획의 1.5배)으로 2031년 GDP 3%를 노립니다. '유사시 핵무기 반입'의 문서화는 불발됐습니다. 17일(현지) 뉴욕증시는 AI 반도체주 급등으로 나스닥이 4.1% 올랐고 엔비디아는 11.9% 뛰어 시가총액 3위를 되찾았습니다. 삼성전자가 미국 반도체 투자를 370억 달러에서 최대 1,330억 달러로 늘리고 TSMC도 텍사스에 226억 달러를 투자합니다. 트럼프 대통령은 미중 무역휴전 연장에 \"올바른 합의\"를 조건으로 달았고, 유엔은 차기 사무총장 선출 11차 투표도 무산돼 65년 만의 임시총장 체제가 거론됩니다.",
-   "🏛 전국 — 조희대 대법원장 탄핵심판을 둘러싼 반대 여론이 대학가·법조계로 번지며 청와대가 \"국민을 설득해야 한다\"며 여론 수렴을 요청했습니다. 고려대 학생총회는 탄핵소추안 통과 규탄 결의안을 가결했고, 헌재는 접수 후 첫 전원 평의에서 탄핵심판 논의는 하지 않아 내년 1월 본격 심리에 들어갈 전망입니다. 현직 법원장에 이어 부장판사도 탄핵 반대 사직서를 냈고 군 원로 143명도 탄핵·전작권 전환에 반대하는 성명을 냈습니다. 권익위는 한준호 행안부 장관에게 본인 관련 사건의 직무회피를 신청하라고 했고, 여당은 현금·지역화폐 '국민배당'을 거론합니다. 간호사 국가시험은 2029년부터 CBT로 바뀌고 '총점 60% 이상' 합격기준이 폐지됩니다.",
-   "🏔 강원 — 춘천~철원 고속도로 중점사업 반영, 서면~신북 국도대체 우회도로 신설, 금산~신매 국지도 70호선 확장 등 춘천 핵심 도로사업 3건이 국토부 도로정책심의위원회에서 최종 확정됐습니다. 한국은행 강원본부에 따르면 도내 중소기업 대출이 26조 원을 넘었는데 지난해 영업이익으로는 이자조차 감당하지 못했습니다. 동해 1GW AI데이터센터 건설의 강원권 생산유발효과는 19조4천억 원(전국의 56.2%)으로 추산됐습니다. 보건복지부가 상급종합병원 소요병상 감축을 예고해 도내 병원들은 지정 탈락 위기를 겪고 있습니다. 국가데이터처는 2025년 육아휴직자 27만9,499명(34.2%↑), 출생아 부모 사용률 38.9%를 공표했습니다. 18일 강원은 대체로 맑다가 밤부터 흐려지고 설악산 아침 기온은 영하 9.7도입니다."
+   "🌍 세계 — 한-페루 정상회담에서 조선·방산(잠수함 공동건조)·핵심광물 협력 확대에 합의하고 한-페루 FTA 공동위가 13년 만에 재가동됐습니다. 미 상·하원은 2042년까지 중국산 자동차 진입을 사실상 차단하는 법안을 통과시켰고, EU는 DSA 위반으로 틱톡에 2조7,361억 원 과징금을 부과했으며 ECB는 올해 세 번째 금리인상을 단행했습니다.",
+   "🇰🇷 한국 — 조희대 대법원장 탄핵심판 헌재 첫 평의(12/17)와 춘천지법 판사회의 우려 표명이 이어졌고, 서울 아파트값이 3주 연속 하락한 가운데 전국 아파트 평균 월세는 100만 원을 돌파했습니다. 국가데이터처는 2025년 기준 소비자물가지수 개편(마라탕·전기차충전료 포함, 국토부 임대차 신고자료 활용)을, 중기부는 2027년 전통시장 예산 6,389억 원(11.9%↑)을 발표했습니다."
   ],
-  "questions": [
-   "강원 중소기업이 영업이익으로 이자를 감당하지 못하는 국면입니다. 연체율이 먼저 오르는 업종부터 보면 강원 경제의 어느 고리가 끊어지고 있을까요? 은행의 대출 태도와 도의 자금 지원(이차보전·보증), 어느 쪽이 먼저 움직여야 할까요?",
-   "상급종합병원 소요병상 기준이 바뀌면 강원에서 중증 치료를 받을 수 있는 병원이 줄 수 있습니다. 지역 의료 공백을 막기 위해 정부가 인정해야 할 '최소 조건'은 무엇이고, 어떤 지표로 확인할 수 있을까요?"
+  "points": [
+   "한-페루 방산·조선 MOU 속 강원 방산 협력업체 참여 여부와 미국 중국산 차 규제 반사이익 점검",
+   "전국 평균 월세 100만 원 돌파·서울 집값 3주 연속 하락 속 강원 지역 전월세·경매 수요 비교",
+   "2025년 기준 소비자물가지수 개편에 따른 강원 품목 변동 및 임대차 신고자료 지방 신뢰도 검증"
   ]
  },
  "categories": {
@@ -22,6 +22,13 @@
      "when": "12/19 05:42",
      "ts": "2026-12-19T05:42+09:00",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11ZDNjeFFfeUtTNVplMzFUYzJDdnNzOEFYdlVERGV3NUI4cW84dE4xOW01RDNQSGpXeEl6aGVtQ3g0SzIwWE5uVnpwbl91N1lTMF82RGIxYXFYdjDSAWBBVV95cUxQbWRtWTlCOVoyTnFrcjg2QXJkRDVhLWhuVzRVYUo2Z2VWcVI1MG1zdk95U21Nb1RkUC1vaUhOWHVaenpOU1lKcmVYSWFNVGZLdmNXSFAyM1ZrOTBjc2hrZGM?oc=5"
+    },
+    {
+     "title": "쿠바, 美 경제 봉쇄 직격탄…\"올해 GDP 12% 역성장\"",
+     "source": "연합뉴스",
+     "when": "12/19 04:10",
+     "ts": "2026-12-19T04:10+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VQWxtRkdzc2sxT3RVTmJyMGgwNDY4NUE5VHFLU1V3T0oxNlRXRnlBazNIRktoZW94SFZZRU1fejFzUURRMnpRVGRXbDcyZnNuUnZrbWE0SzJQLTTSAWBBVV95cUxQd0N2dk1VY0ZrMXplWEJsVVd6RFc4cmNDc1A5eEZHMmxqTmF1ZFJkZjBQOXpyVXpDVGZVRUZhdGZuUlBxazlpd2pVVkluTHktTWFwTXZ5XzlyVlE1NUxDUkk?oc=5"
     },
     {
      "title": "우크라 공습에 ‘크림대교 철도 운행’ 일시 중단",
@@ -66,25 +73,18 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mUkJ2S2dhZm9iZEkwZzVfc3BpbzY4YTZnR0RfSDV0TThHcU02LTVWVFBPU2U1ZFVqaTdOZWF3NXJRM1BBY1hpUU9GbnQ1ZFkzMWM1djVOWmtVUTJLVmfSAWNBVV95cUxQbTVGSTlNdkFZdUYwUEpjRl9NN0lEMDBqNDRQbmlkVGRXa1ZfLWkwS2dpSW9JdW45QnFPanRGb1RjQ3hKZXNPcU5iMERmRUZtMWd6RjcwUGVyVGp5SU5aT2NjVEU?oc=5"
     },
     {
+     "title": "왕이·트럼프·김정은 영상 급소환‥공개된 '아스트라 6.3' 후폭풍",
+     "source": "MBC 뉴스",
+     "when": "12/18 18:53",
+     "ts": "2026-12-18T18:53+09:00",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LMGd2Q1RtTFk3ZHhDNjlVQnhlNUFwOFZwdTNDeVhQWE9KSzJJZkpOY2pvd3Q0WlFaRHRQUDQ1VEV2TkxRUGtZT3lIMlNuaDRMZUpoaWZmUjN3WWNqUzF6cWUxMlp0a1VzYlVXdHdFTXlESXV1SnfSAXZBVV95cUxPWnFGeHFCR0dkbU15THV5Y2oySUFQX1ZUTGVOaVVFdVB6MU5wVmQ2UWVRa2t6Y3JVU01mdWdHbVlsOVMtWjZZbWhtcEFwUXhRcTZkZWRQYUpKOUw4VmFJWjVNTXBOV2pRUGNEN1pZUnNKSVJNT21R?oc=5"
+    },
+    {
      "title": "EU, 폭발 참사 세르비아 피해 복구에 870억원 지원키로",
      "source": "연합뉴스",
      "when": "12/18 18:33",
      "ts": "2026-12-18T18:33+09:00",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aZ1QyQTJlTUZHU0NSLWQxLTAtSGZLdFhrYmtNMWpOQm5VYWJBdHF1bDJKdkY1SnFoZUh5c0dNTjZMYWg0X3hNaXdIUlFDSmRld3ZVdFJZYVpucjDSAWBBVV95cUxOVzlFUUQzZHJ5eWI5OXBnUGJLNFJuTHRDZko3NzN5dW5GT2JZOW9zLS1kcUFMUjZ1WXprcW5jeEdadnNfQWtaZ19OWHNCbUZnWkluMXZJZjhWYllMQVRxcnM?oc=5"
-    },
-    {
-     "title": "'뉴욕 지하철 폭행 살해' 10대 피고인 중 15세 소녀 석방‥'불구속 재판'",
-     "source": "MBC 뉴스",
-     "when": "12/18 18:04",
-     "ts": "2026-12-18T18:04+09:00",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Fbk5lai15dlN4Z2pWMlUxc1Vkbk9XajZvdnRUTFozOHk1Ml9aZkt1enJnWXB3TjhONldUeDhYa3hRTGlISEJJdDRjbzE5Slk3NkdpcU40VmU0aWJBMDRVNWVENE9ZcWotOV9PT0FheGs4NTdzeXfSAXZBVV95cUxNZ3V1WnVTOG92OExIcEFtTHptWlRnX1d2Vmg2aTF6cHJ5dnlEV1hJWGl4MjVncmtOdzQ3TzZKbldwMkxEYUI4X19Nb0lDVlk2ZThCVHo3NGtManZlamtGU0ZycmdaanpGeTVLbEt1VEF5TzR1STVR?oc=5"
-    },
-    {
-     "title": "인도 탄광 폭발 사망자 42명으로 늘어…매몰자 16명 수색 난항",
-     "source": "연합뉴스TV",
-     "when": "12/18 17:39",
-     "ts": "2026-12-18T17:39+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83Mjd6ZU1BU2sxaG40Nlk3QVpZangzRnJQNTJYWFIzM1hPZDFoSFM5a3NvbmR1dW9YNFd4V0Y4WHJrS3FEQUFhQTB0T0JSNjBOTHFaVElNUTJoRXh4MW1xaUdNREo2Zkk?oc=5"
     }
    ]
   },
@@ -148,11 +148,11 @@
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fUWhHNndKY1dvQl9ZZGpad0poeHVlcVdnUklIQ0hHMXIxaUxBeElfLThuUXBuVG5BdXpRend0eXRzTHh1Tmx2MDJFRHpjVng2R0V4Q0JBc09PY3dubjZuZ3RjQm9OQQ?oc=5"
     },
     {
-     "title": "서울대도 ‘탄핵 규탄’ 학생총회 소집 연서명…로스쿨 학생들은 시국선언",
-     "source": "한겨레",
-     "when": "12/18 18:10",
-     "ts": "2026-12-18T18:10+09:00",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHTW95U29RbFFoQ2VnUUFVV1dPMzVKSWYyWVFKbUstRmotMjQzNW4zeEZlWHBTLWg4RnRqbFJBeUhKcVF1dmhteHRSdzJWNTU1RUhMcFZFWVhjZElFU3VIcjVTdm14ZEJLTDRacDg0dWl4dw?oc=5"
+     "title": "범여권 과방위원, 방미통위 찾아 \"YTN 정상화 서둘러야\"",
+     "source": "연합뉴스TV",
+     "when": "12/18 18:09",
+     "ts": "2026-12-18T18:09+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0ZXZ5QlczS2pGYXhvWHI2b0ZOcmhqczNZaWtWaGtxV0JhVFdpMEllakFGVWV4cnRCSl9xUjlUby1RVldJeW8weGJXNTJjQWlseGFiamVLdWh4OFo3dWhBb2pleVh6Qkk?oc=5"
     },
     {
      "title": "[속보] 특검, 선관위 전·현직 직원 2명 구속영장 청구...장비 납품비리 관련",
@@ -209,13 +209,6 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IVWtibnNXZE5TckNfbFljVGx4UFpmMVVtMGd2b0J5MjBTRDMtNEZFd0pQS2xIR3dJZkNoZmE5NndScm5RX09hRm1FMA?oc=5"
     },
     {
-     "title": "원주 성매매 집결지 ‘희매촌’ 폐쇄…범시민 민·관 협의체 야간 순찰 돌입",
-     "source": "쿠키뉴스",
-     "when": "12/18 20:28",
-     "ts": "2026-12-18T20:28+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fSFh0RndQeW45ZGhEV0I4WEo5dTUwQWo2b3NmbTZiSDhnTmZtUm5JaXNoV0l5Sm9LUFlVd1IwM0R3RG5HQ2VyTWNvWDdSMHJOVDNqQjZFY1N2TEpMOS1kZnJOWQ?oc=5"
-    },
-    {
      "title": "원주시의회, 2026년 의정활동 마무리⋯“시민 위한 의회로 도약”",
      "source": "강원일보",
      "when": "12/18 20:13",
@@ -235,6 +228,13 @@
      "when": "12/18 19:36",
      "ts": "2026-12-18T19:36+09:00",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yTzZ4VlA1TWV0Wk42MXpwUHRHQkJGcFhZb3FPQlFfZzAxVklaQV9GRVg0bWZFMkNRdEVBNXFyTVhjUXpYRTVTR2FieWtoeDk0Q1kteUFB?oc=5"
+    },
+    {
+     "title": "정의당 \"강릉 AI데이터센터 정쟁 중단…도민 참여 공개 검증하라\"",
+     "source": "강원신문",
+     "when": "12/18 19:29",
+     "ts": "2026-12-18T19:29+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tbElnbXd4bV85bG13blN2TUtFWC1TeERhS1g1RXVYZmZyajd6M1ZsY0VIMlJsUGdJWGt0SkRZNVNwVWdvUlJQYzhiS3dvMGZISFlNNmxHUUo0dnk5NWprMFVqeWtwZ3c0?oc=5"
     }
    ]
   }
