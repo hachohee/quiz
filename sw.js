@@ -304,6 +304,10 @@
         · 금액은 새 코드가 아니라 finance_charts.enc.json 암호문 안(payload.ins)에만 있음 — 같은 4자리로 열림
         · 예전에 저장된 그래프 숫자(localStorage, v1)는 보험 항목이 없어 자동으로 버리고 다시 풀게 함
         (index.html ?v=88 · APP_VER v88 · hotcho_modes.js·css?v=88)
+   v121: 📚 Day 38 (2026-12-18 금) 새 단어 15개 + Part 5 2문제 + 상식 '스태그플레이션' + 트렌드 영어 'Let's play it by ear.' 반영.
+        · comprise accrue deter resemble perceive / inflation criterion outlook acquisition payroll / favorable affordable accountable / widely relatively
+        · STAGE_DEFS.words 에 {n:32, Day 38} 카드 추가 · BTS 육성·mp3 는 v70 그대로(오디오 변경 없음)
+        (index.html ?v=121 · APP_VER v121 · hotcho_modes.js·css?v=121)
    v120: 📚 Day 37 (2026-12-17 목) 새 단어 15개 + Part 5 2문제 + 상식 '회전문 인사' + 트렌드 영어 'I'm here for it.' 반영.
         · hinder revamp forfeit convene reiterate / disparity verdict outlay consortium adherence / prevalent compliant prudent / virtually allegedly
         · STAGE_DEFS.words 에 {n:31, Day 37} 카드 추가 · BTS 육성·mp3 는 v70 그대로(오디오 변경 없음)
@@ -489,7 +493,7 @@
         · hotcho_family.json 최신 캘린더 반영 (🧹 집 청소 12/10 → 12/11 금 09:00~12:00)
         (index.html ?v=89 · APP_VER v89 · hotcho_modes.js·css?v=89)
  */
-const CACHE = 'toeic-bts-v120';
+const CACHE = 'toeic-bts-v121';
 const SHELL = [
   './',
   './index.html',
