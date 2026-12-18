@@ -76,7 +76,7 @@ def parse_kst(text):
     """'2026-12-03 18:05' · '2026-12-03T13:04:23+09:00' · '2026-12-03' → aware datetime"""
     if not isinstance(text, str) or not text.strip():
         return None
-    s = text.strip().replace("T", " ")
+    s = re.sub(r"\s*KST$", "", text.strip()).replace("T", " ")
     s = re.sub(r"([+-]\d{2}):?(\d{2})$", r"\1\2", s)
     for fmt in ("%Y-%m-%d %H:%M:%S%z", "%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M", "%Y-%m-%d"):
         try:
