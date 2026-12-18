@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T06:09:57+09:00",
- "updatedLabel": "12/19 06:09",
+ "updated": "2026-12-19T07:34:44+09:00",
+ "updatedLabel": "12/19 07:34",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "Mangione Sentenced to 35 Years in Prison",
+     "guid": "61001be8-b04d-11f0-a7a7-fbad8b1e038d",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY6993886468.mp3",
+     "dateISO": "2026-12-19T06:58:00+09:00",
+     "dateLabel": "12/19(토) 06:58",
+     "dateShort": "12/19(토)",
+     "durationSec": 483,
+     "durationLabel": "8분 03초"
+    },
     {
      "title": "Elizabeth Holmes Makes Hail Mary Attempt for Freedom",
      "guid": "ab411694-b04d-11f0-b754-8bf2fe215d16",
@@ -83,16 +93,6 @@
      "dateShort": "12/17(목)",
      "durationSec": 466,
      "durationLabel": "7분 46초"
-    },
-    {
-     "title": "NYT Report Claims the Nvidia CEO Admitted to More Affairs",
-     "guid": "056f1bc0-b04e-11f0-adaa-0bb2442dec67",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY8685850382.mp3",
-     "dateISO": "2026-12-16T21:40:00+09:00",
-     "dateLabel": "12/16(수) 21:40",
-     "dateShort": "12/16(수)",
-     "durationSec": 440,
-     "durationLabel": "7분 20초"
     }
    ],
    "ok": true,
