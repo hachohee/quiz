@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T13:05:16+09:00",
- "updatedLabel": "12/18 13:05",
+ "updated": "2026-12-19T06:09:57+09:00",
+ "updatedLabel": "12/19 06:09",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,26 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "Elizabeth Holmes Makes Hail Mary Attempt for Freedom",
+     "guid": "ab411694-b04d-11f0-b754-8bf2fe215d16",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY8497199551.mp3",
+     "dateISO": "2026-12-19T01:18:00+09:00",
+     "dateLabel": "12/19(토) 01:18",
+     "dateShort": "12/19(토)",
+     "durationSec": 457,
+     "durationLabel": "7분 37초"
+    },
+    {
+     "title": "After 30 Years and 9 Execution Dates, Richard Glossip is a Free Man",
+     "guid": "05f0afb4-b04e-11f0-adaa-9b62dc3623fd",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2875687211.mp3",
+     "dateISO": "2026-12-18T22:35:00+09:00",
+     "dateLabel": "12/18(금) 22:35",
+     "dateShort": "12/18(금)",
+     "durationSec": 554,
+     "durationLabel": "9분 14초"
+    },
     {
      "title": "Congress Overrides Trump’s Epstein Files Veto",
      "guid": "5fb72a74-b04d-11f0-a7a7-5f6180dd23a9",
@@ -73,26 +93,6 @@
      "dateShort": "12/16(수)",
      "durationSec": 440,
      "durationLabel": "7분 20초"
-    },
-    {
-     "title": "Agent Charged in Alex Pretti Killing",
-     "guid": "aa79870a-b04d-11f0-b754-435ce2d13f3d",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3976586020.mp3",
-     "dateISO": "2026-12-16T06:42:00+09:00",
-     "dateLabel": "12/16(수) 06:42",
-     "dateShort": "12/16(수)",
-     "durationSec": 546,
-     "durationLabel": "9분 06초"
-    },
-    {
-     "title": "Police Force Resigns After 70-year-old Woman Tased",
-     "guid": "052c239c-b04e-11f0-adaa-abedead760ae",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY6051789277.mp3",
-     "dateISO": "2026-12-16T01:26:00+09:00",
-     "dateLabel": "12/16(수) 01:26",
-     "dateShort": "12/16(수)",
-     "durationSec": 494,
-     "durationLabel": "8분 14초"
     }
    ],
    "ok": true,
@@ -109,6 +109,26 @@
    "desc": "하루 두 번, 세계 뉴스를 깊이 있게 (보통 25~30분)",
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
+    {
+     "title": "Japan to overhaul its defence and security",
+     "guid": "urn:bbc:podcast:p0pv15kl",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pv13ml.mp3",
+     "dateISO": "2026-12-19T01:32:00+09:00",
+     "dateLabel": "12/19(토) 01:32",
+     "dateShort": "12/19(토)",
+     "durationSec": 1701,
+     "durationLabel": "28분 21초"
+    },
+    {
+     "title": "Intelligence failures not to blame for Bondi Beach shootings",
+     "guid": "urn:bbc:podcast:p0ptxtrv",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0ptxqvn.mp3",
+     "dateISO": "2026-12-18T15:10:00+09:00",
+     "dateLabel": "12/18(금) 15:10",
+     "dateShort": "12/18(금)",
+     "durationSec": 1841,
+     "durationLabel": "30분 41초"
+    },
     {
      "title": "US Congress defies Trump veto on Epstein files",
      "guid": "urn:bbc:podcast:p0pttr5p",
@@ -168,26 +188,6 @@
      "dateShort": "12/15(화)",
      "durationSec": 1581,
      "durationLabel": "26분 21초"
-    },
-    {
-     "title": "Woman drugged and raped by husband speaks to BBC",
-     "guid": "urn:bbc:podcast:p0pt6rqt",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pt6pnc.mp3",
-     "dateISO": "2026-12-15T01:41:00+09:00",
-     "dateLabel": "12/15(화) 01:41",
-     "dateShort": "12/15(화)",
-     "durationSec": 1581,
-     "durationLabel": "26분 21초"
-    },
-    {
-     "title": "World leaders gathering in Florida ahead of G20 summit",
-     "guid": "urn:bbc:podcast:p0pt39jq",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pt398s.mp3",
-     "dateISO": "2026-12-14T14:31:00+09:00",
-     "dateLabel": "12/14(월) 14:31",
-     "dateShort": "12/14(월)",
-     "durationSec": 1724,
-     "durationLabel": "28분 44초"
     }
    ],
    "ok": true,
@@ -585,6 +585,26 @@
    "rss": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/rss/R2018-0169-mightysuccess",
    "episodes": [
     {
+     "title": "원탁의 기자들 - 내일 한미 정상회담… 관세·대미투자 담판?",
+     "guid": "gid://kbs-podcast/6b24be34b8062ecd5b7e3ee6",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b24be34b8062ecd5b7e3ee6.mp3",
+     "dateISO": "2026-12-18T14:01:30+09:00",
+     "dateLabel": "12/18(금) 14:01",
+     "dateShort": "12/18(금)",
+     "durationSec": 2191,
+     "durationLabel": "36분 31초"
+    },
+    {
+     "title": "12/18(금) - [뿌리 깊은 제조업] 치우고 녹이고 만드는 것까지… 눈에 숨은 과학과 기술",
+     "guid": "gid://kbs-podcast/6b24bcaf9451d746eacd47f0",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b24bcaf9451d746eacd47f0.mp3",
+     "dateISO": "2026-12-18T13:55:30+09:00",
+     "dateLabel": "12/18(금) 13:55",
+     "dateShort": "12/18(금)",
+     "durationSec": 5988,
+     "durationLabel": "1시간 39분"
+    },
+    {
      "title": "오늘의 경제 뉴스 - 삼전닉스 레버리지 ETF, 손실투자자 비율 100%",
      "guid": "gid://kbs-podcast/6b23641522c35d2cf90d6967",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b23641522c35d2cf90d6967.mp3",
@@ -643,26 +663,6 @@
      "dateShort": "12/15(화)",
      "durationSec": 5983,
      "durationLabel": "1시간 39분"
-    },
-    {
-     "title": "개미스쿨 - 2주 연속 검은 금요일, 방향 안 잡히는 장세… 연말 투자 전략은?",
-     "guid": "gid://kbs-podcast/6b1f6ebbb8062ecd5b7ddd3e",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b1f6ebbb8062ecd5b7ddd3e.mp3",
-     "dateISO": "2026-12-14T13:21:30+09:00",
-     "dateLabel": "12/14(월) 13:21",
-     "dateShort": "12/14(월)",
-     "durationSec": 2787,
-     "durationLabel": "46분 27초"
-    },
-    {
-     "title": "오늘의 경제 뉴스 - 삼성 HBM 맹추격… 하이닉스와 점유율 격차 33→9%p",
-     "guid": "gid://kbs-podcast/6b1f6eb59451d746eacce452",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b1f6eb59451d746eacce452.mp3",
-     "dateISO": "2026-12-14T13:21:29+09:00",
-     "dateLabel": "12/14(월) 13:21",
-     "dateShort": "12/14(월)",
-     "durationSec": 1174,
-     "durationLabel": "19분 34초"
     }
    ],
    "ok": true,
