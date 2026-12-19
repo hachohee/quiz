@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T13:04:33+09:00",
- "updatedLabel": "12/19 13:04",
+ "updated": "2026-12-20T06:11:15+09:00",
+ "updatedLabel": "12/20 06:11",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "The Case for 'Thriftmas’",
+     "guid": "093efff4-af72-11f0-8a77-1bb2ad905f23",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9069893588.mp3",
+     "dateISO": "2026-12-19T18:30:00+09:00",
+     "dateLabel": "12/19(토) 18:30",
+     "dateShort": "12/19(토)",
+     "durationSec": 1114,
+     "durationLabel": "18분 34초"
+    },
     {
      "title": "Mangione Sentenced to 35 Years in Prison",
      "guid": "61001be8-b04d-11f0-a7a7-fbad8b1e038d",
@@ -83,16 +93,6 @@
      "dateShort": "12/17(목)",
      "durationSec": 492,
      "durationLabel": "8분 12초"
-    },
-    {
-     "title": "States Sue to Block ‘High-Risk’ AI",
-     "guid": "aabcd1cc-b04d-11f0-b754-27e623066e27",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY5956529186.mp3",
-     "dateISO": "2026-12-17T01:36:00+09:00",
-     "dateLabel": "12/17(목) 01:36",
-     "dateShort": "12/17(목)",
-     "durationSec": 466,
-     "durationLabel": "7분 46초"
     }
    ],
    "ok": true,
@@ -109,6 +109,16 @@
    "desc": "하루 두 번, 세계 뉴스를 깊이 있게 (보통 25~30분)",
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
+    {
+     "title": "The Happy Pod: The gingerbread man that ran away",
+     "guid": "urn:bbc:podcast:p0pv1dyr",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pv1b2s.mp3",
+     "dateISO": "2026-12-19T21:00:00+09:00",
+     "dateLabel": "12/19(토) 21:00",
+     "dateShort": "12/19(토)",
+     "durationSec": 1589,
+     "durationLabel": "26분 29초"
+    },
     {
      "title": "Luigi Mangione sentenced to 35 years",
      "guid": "urn:bbc:podcast:p0pv3k5v",
@@ -178,16 +188,6 @@
      "dateShort": "12/16(수)",
      "durationSec": 1779,
      "durationLabel": "29분 39초"
-    },
-    {
-     "title": "Russia and Ukraine begin largest prisoner exchange",
-     "guid": "urn:bbc:podcast:p0ptdf2t",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0ptdd5f.mp3",
-     "dateISO": "2026-12-16T00:58:00+09:00",
-     "dateLabel": "12/16(수) 00:58",
-     "dateShort": "12/16(수)",
-     "durationSec": 1866,
-     "durationLabel": "31분 06초"
     }
    ],
    "ok": true,
@@ -395,6 +395,16 @@
    "rss": "https://minicast.imbc.com/PodCast/pod.aspx?code=1000674100000100000",
    "episodes": [
     {
+     "title": "12/19(토) [GB TIMES] 벤츠 독일 공장 폐쇄 막으려... 노조, 더 일하고 상여금 반납 | “일어나 목소리 내라” 한 마디에 뛰쳐나온 네타냐후 지지자들…물대포 맞아가며 시위 (김영미, 송현서, 장휘)",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261219.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261219.mp3",
+     "dateISO": "2026-12-19T07:05:00+09:00",
+     "dateLabel": "12/19(토) 07:05",
+     "dateShort": "12/19(토)",
+     "durationSec": 2576,
+     "durationLabel": "42분 56초"
+    },
+    {
      "title": "12/18 (금) [언론어때] '조희대 탄핵 외신 기자 설명회'... \"정치 보복\" 표현에 초점 맞춘 보도들, 어떻게 평가하나? (구교형 경향신문 기자, 노지민 미디어오늘 기자)",
      "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261218_11.mp3",
      "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261218_11.mp3",
@@ -463,16 +473,6 @@
      "dateShort": "12/17(목)",
      "durationSec": 1309,
      "durationLabel": "21분 49초"
-    },
-    {
-     "title": "12/17(목) 1부 [JB TIMES] 한미정상회담 오는 19일 마라러고서 개최 | 집회서 에코백에 맞은 한동훈 - 영남대 총학 “어떠한 정치인도 부른 적 없어” | 김혜경 여사 명품설에…이 대통령 “남대문 가보시라” | 국회의원 내년 연봉 450만원 더 받는다 (더 막내작가)",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261217_1.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261217_1.mp3",
-     "dateISO": "2026-12-17T07:05:00+09:00",
-     "dateLabel": "12/17(목) 07:05",
-     "dateShort": "12/17(목)",
-     "durationSec": 1236,
-     "durationLabel": "20분 36초"
     }
    ],
    "ok": true,
