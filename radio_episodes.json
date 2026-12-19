@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T07:34:44+09:00",
- "updatedLabel": "12/19 07:34",
+ "updated": "2026-12-19T13:04:33+09:00",
+ "updatedLabel": "12/19 13:04",
  "perProgram": 8,
  "programs": [
   {
@@ -110,6 +110,16 @@
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
     {
+     "title": "Luigi Mangione sentenced to 35 years",
+     "guid": "urn:bbc:podcast:p0pv3k5v",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pv3k43.mp3",
+     "dateISO": "2026-12-19T12:52:00+09:00",
+     "dateLabel": "12/19(토) 12:52",
+     "dateShort": "12/19(토)",
+     "durationSec": 1632,
+     "durationLabel": "27분 12초"
+    },
+    {
      "title": "Japan to overhaul its defence and security",
      "guid": "urn:bbc:podcast:p0pv15kl",
      "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pv13ml.mp3",
@@ -178,16 +188,6 @@
      "dateShort": "12/16(수)",
      "durationSec": 1866,
      "durationLabel": "31분 06초"
-    },
-    {
-     "title": "G20 summit overshadowed by Putin video call",
-     "guid": "urn:bbc:podcast:p0pt9dlf",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pt94hq.mp3",
-     "dateISO": "2026-12-15T15:00:00+09:00",
-     "dateLabel": "12/15(화) 15:00",
-     "dateShort": "12/15(화)",
-     "durationSec": 1581,
-     "durationLabel": "26분 21초"
     }
    ],
    "ok": true,
