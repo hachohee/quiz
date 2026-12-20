@@ -1,10 +1,8 @@
 {
- "updated_at": "2026-12-20T06:11:34+09:00",
+ "updated_at": "2026-12-21T06:10:43+09:00",
  "source": "YouTube channel RSS (official channels)",
  "per_program": 8,
- "failed": [
-  "mbc-straight"
- ],
+ "failed": [],
  "programs": [
   {
    "id": "kbs-window",
@@ -165,169 +163,290 @@
  ],
  "episodes": [
   {
-   "v": "oZi32IxOlUY",
+   "v": "n8R7nVAz5kM",
    "pid": "kbs-docu",
    "b": "kbs",
    "cat": "edu",
    "program": "KBS 다큐",
-   "title": "수만 마리의 철새를 이웃으로 맞이한 사람들 [다큐ON-Docu ON] | KBS 261219 방송",
+   "title": "새벽 5시면 일제히 긴장! DMZ 수색대의 24시간 | KBS 수요기획 20081001 방송",
    "date": "2026-12-20",
-   "dt": "2026-12-20T01:49:11+09:00",
-   "thumb": "https://i4.ytimg.com/vi/oZi32IxOlUY/hqdefault.jpg"
+   "dt": "2026-12-20T23:00:09+09:00",
+   "thumb": "https://i3.ytimg.com/vi/n8R7nVAz5kM/hqdefault.jpg"
   },
   {
-   "v": "Qafd6NgZl50",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "개발 대신 보존, 태화강을 살리고 대숲을 지키다 [다큐ON-Docu ON] | KBS 261219 방송",
+   "v": "L41_-Y0X4nk",
+   "pid": "mbc-straight",
+   "b": "mbc",
+   "cat": "news",
+   "program": "스트레이트",
+   "title": "990원 남는 사장님의 호소…\"민생은 몇 번째입니까?\" | 스트레이트 366회 (26.12.20)",
    "date": "2026-12-20",
-   "dt": "2026-12-20T01:31:32+09:00",
-   "thumb": "https://i2.ytimg.com/vi/Qafd6NgZl50/hqdefault.jpg"
+   "dt": "2026-12-20T21:52:35+09:00",
+   "thumb": "https://i1.ytimg.com/vi/L41_-Y0X4nk/hqdefault.jpg"
   },
   {
-   "v": "qLYo2POU9is",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "죽음의 강, 1급수로 다시 흐르다 [다큐ON-Docu ON] | KBS 261219 방송",
+   "v": "9Ez9JqWpprA",
+   "pid": "mbc-straight",
+   "b": "mbc",
+   "cat": "news",
+   "program": "스트레이트",
+   "title": "'기흥 3라인'의 아픈 아이들…100조 반도체 호황의 이면 | 스트레이트 366회 (26.12.20)",
    "date": "2026-12-20",
-   "dt": "2026-12-20T01:19:08+09:00",
-   "thumb": "https://i2.ytimg.com/vi/qLYo2POU9is/hqdefault.jpg"
+   "dt": "2026-12-20T21:52:01+09:00",
+   "thumb": "https://i2.ytimg.com/vi/9Ez9JqWpprA/hqdefault.jpg"
   },
   {
-   "v": "IfrjDjQPK28",
+   "v": "LyH6t4NDrIs",
    "pid": "kbs-docu",
    "b": "kbs",
    "cat": "edu",
    "program": "KBS 다큐",
-   "title": "군화 대신 슬리퍼와 맨발로 시작한 10킬로미터 구보, 4주 뒤 15킬로미터를 달리기까지 | KBS 수요기획 20040630 방송",
-   "date": "2026-12-19",
-   "dt": "2026-12-19T23:00:39+09:00",
-   "thumb": "https://i2.ytimg.com/vi/IfrjDjQPK28/hqdefault.jpg"
+   "title": "두 물줄기가 만나도 홍수 피해가 적다? 내성천과 서천이 만나는 무섬마을을 아시나요 | KBS 취재파일 4321 20101017 방송",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T21:15:04+09:00",
+   "thumb": "https://i1.ytimg.com/vi/LyH6t4NDrIs/hqdefault.jpg"
   },
   {
-   "v": "nEEJmtOKfuA",
+   "v": "fgK8yMLi9Xo",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "허락 없인 못 들어가는 고립된 섬. 불도 전기도 물도 없는 무인도에 고립을 자처했더니｜사찰 공양간부터 동굴 냉장고까지. 세월과 정이 쌓인 시골 부엌 모음｜한국기행｜#골라듄다큐",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T21:00:30+09:00",
+   "thumb": "https://i3.ytimg.com/vi/fgK8yMLi9Xo/hqdefault.jpg"
+  },
+  {
+   "v": "RaMEL1W4hY0",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "뱃일도 서툰데 주방까지 맡은 막내. 알고보니 취업 전 선장 아버지 밥해주려고 새우잡이배 탄 26살 아들｜머리만 떨어져도 반값. 잡자마자 죽어버리는 자연산 대하｜극한직업｜#골라듄다큐",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T20:30:22+09:00",
+   "thumb": "https://i3.ytimg.com/vi/RaMEL1W4hY0/hqdefault.jpg"
+  },
+  {
+   "v": "E5am2rQGOJc",
    "pid": "kbs-docu",
    "b": "kbs",
    "cat": "edu",
    "program": "KBS 다큐",
-   "title": "지하철 물품보관소에 카드 두고 가라는 지시! 사회초년생을 옭아맨 협박의 실체 | KBS 더 보다 20251102 방송",
-   "date": "2026-12-19",
-   "dt": "2026-12-19T21:15:35+09:00",
-   "thumb": "https://i3.ytimg.com/vi/nEEJmtOKfuA/hqdefault.jpg"
+   "title": "통행료가 무려 스무 배 넘는 163만 원! 개발 바람 속 갈라진 여덟 가구 마을의 길싸움 | KBS 취재파일 4321 20100905 방송",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T20:15:15+09:00",
+   "thumb": "https://i2.ytimg.com/vi/E5am2rQGOJc/hqdefault.jpg"
   },
   {
-   "v": "Q53NEPFdrUw",
+   "v": "OG87zc-_r7A",
    "pid": "ebs-docu",
    "b": "ebs",
    "cat": "edu",
    "program": "EBS 다큐",
-   "title": "\"배곯게는 안 한다\" 그 말 하나 믿고 27년. 이 부부가 외딴섬에 들어간 이유｜다시는 요리 안 하겠다던 양식 셰프가 아내에게만 해준 음식｜어부 겸 농부의 삶｜한국기행｜#골라듄다큐",
-   "date": "2026-12-19",
-   "dt": "2026-12-19T20:30:01+09:00",
-   "thumb": "https://i2.ytimg.com/vi/Q53NEPFdrUw/hqdefault.jpg"
+   "title": "집의 크기와 행복은 비례하지 않더라. 6평 조립식 모듈러 오두막 지었더니 인생이 180도 달라진 여자의 사연｜건축탐구 집｜#골라듄다큐",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T20:00:23+09:00",
+   "thumb": "https://i4.ytimg.com/vi/OG87zc-_r7A/hqdefault.jpg"
   },
   {
-   "v": "If-tQA8tsEw",
+   "v": "VEsfoBLqv98",
+   "pid": "kbs-chu60",
+   "b": "kbs",
+   "cat": "news",
+   "program": "추적 60분",
+   "title": "물걸레 청소기라더니 빈 상자가 왔다… 쇼핑몰 구매 후기를 쓰는 알바 I 씬종범죄사전 I ep11. 온라인 마케팅",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T20:00:17+09:00",
+   "thumb": "https://i3.ytimg.com/vi/VEsfoBLqv98/hqdefault.jpg"
+  },
+  {
+   "v": "LQBv3lncua4",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "외국인들의 한국 필수 기념품 목록에 올라 인기가 폭발하면서 서울에 줄지어 생기고 있는 가게｜양말 공장｜극한직업｜#골라듄다큐",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T19:45:03+09:00",
+   "thumb": "https://i1.ytimg.com/vi/LQBv3lncua4/hqdefault.jpg"
+  },
+  {
+   "v": "HI8Nh7LzsSU",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "흉물로 방치됐던 100년 된 한옥. 범상치 않은 기운에 이끌려 샀다가 이게 웬걸｜전문가도 포기하고 도망간 폐가 살린 부부｜건축탐구 집｜#골라듄다큐",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T19:30:21+09:00",
+   "thumb": "https://i1.ytimg.com/vi/HI8Nh7LzsSU/hqdefault.jpg"
+  },
+  {
+   "v": "u_50Ns1BYwo",
    "pid": "kbs-docu",
    "b": "kbs",
    "cat": "edu",
    "program": "KBS 다큐",
-   "title": "밤샘 아르바이트 마치고 일어났더니 모든 통장이 묶였다!! 하루아침에 바뀐 일상 | KBS 더 보다 20251102 방송",
-   "date": "2026-12-19",
-   "dt": "2026-12-19T20:15:36+09:00",
-   "thumb": "https://i2.ytimg.com/vi/If-tQA8tsEw/hqdefault.jpg"
+   "title": "2008년 상주 공개 후 18년째 행방 묘연... 해례본은 과연 안전하게 보존되고 있을까 | KBS 취재파일 4321 20121007 방송",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T19:15:13+09:00",
+   "thumb": "https://i2.ytimg.com/vi/u_50Ns1BYwo/hqdefault.jpg"
   },
   {
-   "v": "68F4WQcby18",
+   "v": "2UG6eLN9YI8",
    "pid": "ebs-docu",
    "b": "ebs",
    "cat": "edu",
    "program": "EBS 다큐",
-   "title": "40 까지만 돈 모으고 산으로 가겠다는 20대 계획을 진짜 실행한 남자｜조기 은퇴 후 지리산 편백나무숲에 11년간 혼자 지은 나무집에 산다고｜한국기행｜#골라듄다큐",
-   "date": "2026-12-19",
-   "dt": "2026-12-19T20:15:31+09:00",
-   "thumb": "https://i3.ytimg.com/vi/68F4WQcby18/hqdefault.jpg"
+   "title": "수개월 동안 배달음식 시켜 먹고 음식물 쓰레기 그대로 방치, 발 디딜 틈 없는 원룸에서 어떻게 살아가고 있었을까｜극한직업｜#골라듄다큐",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T19:15:05+09:00",
+   "thumb": "https://i3.ytimg.com/vi/2UG6eLN9YI8/hqdefault.jpg"
   },
   {
-   "v": "LtiSHWahbyg",
+   "v": "Pbgd4hx1ZRg",
    "pid": "ebs-docu",
    "b": "ebs",
    "cat": "edu",
    "program": "EBS 다큐",
-   "title": "기름값도 안 나와 불까지 껐다. 2박 3일 밤새우고도 200만 원 적자 본 오징어잡이 배｜11명 몫을 5명이 버티며 밤낮없이 바다로 나갔더니｜선상 어부 먹방｜극한직업｜#골라듄다큐",
-   "date": "2026-12-19",
-   "dt": "2026-12-19T20:00:35+09:00",
-   "thumb": "https://i1.ytimg.com/vi/LtiSHWahbyg/hqdefault.jpg"
+   "title": "하루 생산량 총 15톤. 국내 어묵 생산량 30%를 책임지는 어묵 공장｜밀가루 없이 40년 베테랑의 손으로 빚어낸 개당 3천 원 고급 수제 어묵｜포장마차 어묵｜극한직업｜#골라듄다큐",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T19:00:36+09:00",
+   "thumb": "https://i1.ytimg.com/vi/Pbgd4hx1ZRg/hqdefault.jpg"
   },
   {
-   "v": "Ocnm4heLevc",
+   "v": "JR0wi5EcXHU",
    "pid": "ebs-docu",
    "b": "ebs",
    "cat": "edu",
    "program": "EBS 다큐",
-   "title": "한 해 버려지는 헌 옷만 11만 톤, 환경오염 걱정에 생각해 낸 사업 아이템｜극한직업｜#골라듄다큐",
-   "date": "2026-12-19",
-   "dt": "2026-12-19T19:45:25+09:00",
-   "thumb": "https://i4.ytimg.com/vi/Ocnm4heLevc/hqdefault.jpg"
+   "title": "수하물칸이 이렇게 생겼구나. 내가 맡긴 짐이 어디로 가나 봤더니｜공항 수하물 하역하는 과정｜PD로그｜#골라듄다큐",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T18:50:25+09:00",
+   "thumb": "https://i3.ytimg.com/vi/JR0wi5EcXHU/hqdefault.jpg"
   },
   {
-   "v": "7Roe8jb6BZA",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "이른 아침부터 1시간씩 줄 서서 사 가는 5kg 대왕 옥수수 술빵. 밀가루만 하루에 500kg 쓰는 29년 전통 시장 명물｜속초중앙시장｜극한직업｜#골라듄다큐",
-   "date": "2026-12-19",
-   "dt": "2026-12-19T19:30:30+09:00",
-   "thumb": "https://i4.ytimg.com/vi/7Roe8jb6BZA/hqdefault.jpg"
+   "v": "491tzcTgREA",
+   "pid": "kbs-sisa",
+   "b": "kbs",
+   "cat": "news",
+   "program": "KBS 시사",
+   "title": "[KBS 특집 '수출 1조 달러 MADE IN KOREA'] 대한민국 수출사 – 포스트 반도체 (26.12.8.)",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T18:00:31+09:00",
+   "thumb": "https://i1.ytimg.com/vi/491tzcTgREA/hqdefault.jpg"
   },
   {
-   "v": "ITSMK4N4hWU",
+   "v": "nHjoTqWyL4Y",
+   "pid": "mbc-pd",
+   "b": "mbc",
+   "cat": "news",
+   "program": "PD수첩",
+   "title": "[스피디(sPeeD)수첩] \"지금도 국악 입시 레슨까지 하고있어요\" 제자들이 폭로한 전 서울대 교수",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T17:00:33+09:00",
+   "thumb": "https://i3.ytimg.com/vi/nHjoTqWyL4Y/hqdefault.jpg"
+  },
+  {
+   "v": "cN1tW48uamo",
+   "pid": "mbc-straight",
+   "b": "mbc",
+   "cat": "news",
+   "program": "스트레이트",
+   "title": "[풀버전] '기흥 3라인'의 아픈 아이들 / '민생'은 몇 번째입니까? | 스트레이트 366회 (26.12.20)",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T16:49:10+09:00",
+   "thumb": "https://i4.ytimg.com/vi/cN1tW48uamo/hqdefault.jpg"
+  },
+  {
+   "v": "X_tyhLb_k6o",
    "pid": "kbs-docu",
    "b": "kbs",
    "cat": "edu",
    "program": "KBS 다큐",
-   "title": "아이들을 돈벌이 수단으로 삼는다? 억대 권리금과 보조금 횡령의 실체 | KBS 취재파일 4321 20130217 방송",
-   "date": "2026-12-19",
-   "dt": "2026-12-19T19:15:39+09:00",
-   "thumb": "https://i2.ytimg.com/vi/ITSMK4N4hWU/hqdefault.jpg"
+   "title": "방어 왔수다! - 제주 모슬포항 72시간 [하이라이트 2부] | KBS 다큐멘터리 3일 20261214 방송",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T16:10:32+09:00",
+   "thumb": "https://i1.ytimg.com/vi/X_tyhLb_k6o/hqdefault.jpg"
   },
   {
-   "v": "SJD9xVquWKQ",
-   "pid": "ebs-docu",
-   "b": "ebs",
+   "v": "BUfFr8Zlen4",
+   "pid": "kbs-3il",
+   "b": "kbs",
    "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "사람이 가장 행복을 느끼는 높이가 해발 700M라고 한다｜고지대 산골에 터 잡고 사는 사람들｜다 버리고 오지로 들어온 이유｜한국기행｜#골라듄다큐",
-   "date": "2026-12-19",
-   "dt": "2026-12-19T19:00:17+09:00",
-   "thumb": "https://i4.ytimg.com/vi/SJD9xVquWKQ/hqdefault.jpg"
+   "program": "다큐 3일",
+   "title": "방어 왔수다! - 제주 모슬포항 72시간 [하이라이트 1부] | KBS 다큐멘터리 3일 20261214 방송",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T16:00:12+09:00",
+   "thumb": "https://i3.ytimg.com/vi/BUfFr8Zlen4/hqdefault.jpg"
   },
   {
-   "v": "BHRCP1QGQ24",
-   "pid": "ebs-docu",
-   "b": "ebs",
+   "v": "WKgETpX4XmQ",
+   "pid": "kbs-docu",
+   "b": "kbs",
    "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "우리집이 말벌 본거지가 될 줄 몰랐다. 별거 아니겠지 방치하다가 전문가 불러봤더니｜장수말벌부터 땅벌까지 전부 잡는 말벌 사냥꾼｜극한직업｜#골라듄다큐",
-   "date": "2026-12-19",
-   "dt": "2026-12-19T18:30:23+09:00",
-   "thumb": "https://i3.ytimg.com/vi/BHRCP1QGQ24/hqdefault.jpg"
+   "program": "KBS 다큐",
+   "title": "여든이 다 된 나이에도 유연한 몸과 77세 근력! 음식이 곧 약이라는 식약동원의 하루 | KBS 특집 20261206 방송",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T15:15:03+09:00",
+   "thumb": "https://i4.ytimg.com/vi/WKgETpX4XmQ/hqdefault.jpg"
   },
   {
-   "v": "mCxhZOd7pls",
-   "pid": "ebs-docu",
-   "b": "ebs",
+   "v": "f3x393CEMOE",
+   "pid": "kbs-sisa",
+   "b": "kbs",
+   "cat": "news",
+   "program": "KBS 시사",
+   "title": "사건 따라 속전속결! 무한지연! 대법원장 재량 넘어섰다?",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T12:04:40+09:00",
+   "thumb": "https://i3.ytimg.com/vi/f3x393CEMOE/hqdefault.jpg"
+  },
+  {
+   "v": "N20jLkkBvZo",
+   "pid": "kbs-sisa",
+   "b": "kbs",
+   "cat": "news",
+   "program": "KBS 시사",
+   "title": "조희대 탄핵 “기각 명백” 헌법학자의 설명은?",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T12:04:38+09:00",
+   "thumb": "https://i3.ytimg.com/vi/N20jLkkBvZo/hqdefault.jpg"
+  },
+  {
+   "v": "jNqm68w6FM8",
+   "pid": "kbs-sisa",
+   "b": "kbs",
+   "cat": "news",
+   "program": "KBS 시사",
+   "title": "한준호 장관 “국민 청문회는 계속 진행 중”",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T12:04:37+09:00",
+   "thumb": "https://i3.ytimg.com/vi/jNqm68w6FM8/hqdefault.jpg"
+  },
+  {
+   "v": "ywG8dQ9rkf4",
+   "pid": "kbs-sisa",
+   "b": "kbs",
+   "cat": "news",
+   "program": "KBS 시사",
+   "title": "대학가 시국선언 “폄훼 말고 경청해야”",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T12:04:35+09:00",
+   "thumb": "https://i2.ytimg.com/vi/ywG8dQ9rkf4/hqdefault.jpg"
+  },
+  {
+   "v": "XcNFwmV_VAg",
+   "pid": "kbs-docu",
+   "b": "kbs",
    "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "이 동네선 이 일만 해도 돈 걱정 없이 살겠다, 하루 일당 30만 원 1분 컷으로 깎아버리는 양털 깎이 전문가｜극한직업｜#골라듄다큐",
-   "date": "2026-12-19",
-   "dt": "2026-12-19T18:15:29+09:00",
-   "thumb": "https://i2.ytimg.com/vi/mCxhZOd7pls/hqdefault.jpg"
+   "program": "KBS 다큐",
+   "title": "화려한 튤립 농장, 정작 진짜 돈줄은 '꽃'이 아니었다.. 네덜란드 튤립 농장의 반전 | KBS 걸어서 세계 속으로 20260404 방송",
+   "date": "2026-12-20",
+   "dt": "2026-12-20T11:00:06+09:00",
+   "thumb": "https://i1.ytimg.com/vi/XcNFwmV_VAg/hqdefault.jpg"
   },
   {
    "v": "rFUdEcRPe2s",
@@ -394,17 +513,6 @@
    "date": "2026-12-19",
    "dt": "2026-12-19T17:00:06+09:00",
    "thumb": "https://i3.ytimg.com/vi/6R3g9RAbe04/hqdefault.jpg"
-  },
-  {
-   "v": "20Bc2pZhDu8",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "작년 펀딩 목표의 10배 호응, 장인의 손길에 대학생 아이디어를 더하다 | KBS 특집 20261213 방송",
-   "date": "2026-12-19",
-   "dt": "2026-12-19T15:15:36+09:00",
-   "thumb": "https://i3.ytimg.com/vi/20Bc2pZhDu8/hqdefault.jpg"
   },
   {
    "v": "E6LR6h_5cGM",
@@ -572,17 +680,6 @@
    "thumb": "https://i3.ytimg.com/vi/ziaEJEx0Ja8/hqdefault.jpg"
   },
   {
-   "v": "UlxrjeLUnfI",
-   "pid": "kbs-sisa",
-   "b": "kbs",
-   "cat": "news",
-   "program": "KBS 시사",
-   "title": "[창 플러스] 피지컬 AI 판도의 전환...‘산업 현장에서 증명하라’ (26.12.15.)",
-   "date": "2026-12-17",
-   "dt": "2026-12-17T18:00:01+09:00",
-   "thumb": "https://i2.ytimg.com/vi/UlxrjeLUnfI/hqdefault.jpg"
-  },
-  {
    "v": "_S5DE9oAFu0",
    "pid": "sbs-dali",
    "b": "sbs",
@@ -603,17 +700,6 @@
    "date": "2026-12-17",
    "dt": "2026-12-17T16:57:58+09:00",
    "thumb": "https://i1.ytimg.com/vi/42vCfOkX1Qw/hqdefault.jpg"
-  },
-  {
-   "v": "9FmopAW4G18",
-   "pid": "mbc-pd",
-   "b": "mbc",
-   "cat": "news",
-   "program": "PD수첩",
-   "title": "BTS·비욘세와 무대에 섰지만… 뇌 조직검사만으로 빚이 생긴 미국 댄서 | [MBC 창사특집 다큐멘터리 아메리카쇼크] 20261215 방송",
-   "date": "2026-12-17",
-   "dt": "2026-12-17T07:30:18+09:00",
-   "thumb": "https://i2.ytimg.com/vi/9FmopAW4G18/hqdefault.jpg"
   },
   {
    "v": "3fxMqTgpm4k",
@@ -781,39 +867,6 @@
    "thumb": "https://i1.ytimg.com/vi/Tws4wco1IgQ/hqdefault.jpg"
   },
   {
-   "v": "ExN_9XFEWAc",
-   "pid": "mbc-straight",
-   "b": "mbc",
-   "cat": "news",
-   "program": "스트레이트",
-   "title": "[풀버전] \"돈다발로 산다\"는 '꿈의 직장'‥항구의 '60년 왕국' / 방송사에서 크루즈까지‥어느 경영학자의 '대학 왕국' | 스트레이트 365회 (26.12.13)",
-   "date": "2026-12-14",
-   "dt": "2026-12-14T09:08:15+09:00",
-   "thumb": "https://i2.ytimg.com/vi/ExN_9XFEWAc/hqdefault.jpg"
-  },
-  {
-   "v": "2RA_sFz21ZM",
-   "pid": "mbc-straight",
-   "b": "mbc",
-   "cat": "news",
-   "program": "스트레이트",
-   "title": "방송사에서 크루즈까지‥어느 경영학자의 '대학 왕국' | 스트레이트 365회 (26.12.13)",
-   "date": "2026-12-13",
-   "dt": "2026-12-13T21:43:02+09:00",
-   "thumb": "https://i3.ytimg.com/vi/2RA_sFz21ZM/hqdefault.jpg"
-  },
-  {
-   "v": "gKonS5ZsJeU",
-   "pid": "mbc-straight",
-   "b": "mbc",
-   "cat": "news",
-   "program": "스트레이트",
-   "title": "\"돈다발로 산다\"는 '꿈의 직장'‥항구의 '60년 왕국' | 스트레이트 365회 (26.12.13)",
-   "date": "2026-12-13",
-   "dt": "2026-12-13T21:41:15+09:00",
-   "thumb": "https://i4.ytimg.com/vi/gKonS5ZsJeU/hqdefault.jpg"
-  },
-  {
    "v": "fBrX-Ae7WGw",
    "pid": "kbs-chu60",
    "b": "kbs",
@@ -891,17 +944,6 @@
    "thumb": "https://i1.ytimg.com/vi/46HikcTxHcg/hqdefault.jpg"
   },
   {
-   "v": "mj9MCPbDlXw",
-   "pid": "kbs-chu60",
-   "b": "kbs",
-   "cat": "news",
-   "program": "추적 60분",
-   "title": "[금요일밤10시] 무너진 노후 도박에 빠진 노인들 | 추적60분 1484회 KBS 방송",
-   "date": "2026-12-10",
-   "dt": "2026-12-10T17:03:23+09:00",
-   "thumb": "https://i2.ytimg.com/vi/mj9MCPbDlXw/hqdefault.jpg"
-  },
-  {
    "v": "qxvnAs1n840",
    "pid": "sbs-geal",
    "b": "sbs",
@@ -966,17 +1008,6 @@
    "date": "2026-12-01",
    "dt": "2026-12-01T22:00:09+09:00",
    "thumb": "https://i1.ytimg.com/vi/h8VQeuRSsYI/hqdefault.jpg"
-  },
-  {
-   "v": "BOa9qJjkWz8",
-   "pid": "kbs-3il",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "다큐 3일",
-   "title": "살려서 돌아오라, 살아서 돌아오라 - 중앙소방학교 72시간 [하이라이트 1부] | KBS 다큐멘터리 3일 20261123 방송",
-   "date": "2026-11-26",
-   "dt": "2026-11-26T16:00:36+09:00",
-   "thumb": "https://i3.ytimg.com/vi/BOa9qJjkWz8/hqdefault.jpg"
   },
   {
    "v": "hGJV_1olPQw",
