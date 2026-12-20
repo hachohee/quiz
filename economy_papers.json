@@ -1,7 +1,154 @@
 {
- "updated": "2026-12-20 06:14",
+ "updated": "2026-12-21 06:13",
  "source": "매일경제 오늘의매경 · 한국경제 지면(plus.hankyung.com) · 각 사 경제 RSS · 지면 이미지: 매경 wimg.mk.co.kr(A1·A2) · 한경 plusimg.hankyung.com(A001·A002)를 1000px WebP 로 저장",
  "days": [
+  {
+   "date": "2026-12-21",
+   "label": "12/21(월)",
+   "papers": [
+    {
+     "id": "mk",
+     "name": "매일경제",
+     "short": "매경",
+     "url": "https://www.mk.co.kr/today-paper?date=20261221",
+     "pages": [
+      {
+       "page": 1,
+       "sec": "종합",
+       "arts": [
+        {
+         "t": "[뉴스&분석] 대미투자 보따리 풀었지만 … 끝없는 美청구서",
+         "u": "https://www.mk.co.kr/news/politics/12238780",
+         "d": [
+          "트럼프 \"무역적자에 군대까지, 이런 비즈니스 할 수 없어\"",
+          "고심 깊어진 삼전닉스…韓, LNG수입·현지투자 확대 제안"
+         ],
+         "w": "오수현,임성현 기자"
+        },
+        {
+         "t": "저금리 대출로 산 집 … 다시 토해낸 영끌족",
+         "u": "https://www.mk.co.kr/news/realestate/12238777",
+         "d": [
+          "매경, 대법원 등기정보 분석",
+          "5~6년전 싼 이자로 빌렸지만",
+          "고정기간 끝나 이자부담 급증"
+         ],
+         "w": "곽은산 기자"
+        },
+        {
+         "t": "[단독] K방산 외면했던 캐나다 …'75조 구축함사업' HD현대에 SOS",
+         "u": "https://www.mk.co.kr/news/business/12238779",
+         "d": [
+          "사업권 따낸 캐나다·英기업",
+          "인도 지연 우려에 설계 요청"
+         ],
+         "w": "박대의,김성훈 기자"
+        },
+        {
+         "t": "전국 30여개 대학 '탄핵 규탄' 공동행동",
+         "u": "https://www.mk.co.kr/news/society/12238850",
+         "d": [
+          "23일 5000여명 국회 행진"
+         ],
+         "w": "조병연 기자"
+        }
+       ],
+       "img": "papers/2026-12-21/mk-1.webp",
+       "thumb": "papers/2026-12-21/mk-1.t.webp",
+       "iw": 1000,
+       "ih": 1371,
+       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/21/page/01_01_ORG.jpg"
+      },
+      {
+       "page": 2,
+       "sec": "종합",
+       "arts": [
+        {
+         "t": "2027년 매경 명예기자가 독자 여러분을 찾아갑니다",
+         "u": "https://www.mk.co.kr/news/society/12238682",
+         "d": [
+          "前 부총리부터 혁신 CEO까지",
+          "생생한 현장 경험 지면에 담아",
+          "각계 전문가 15인의 혜안 기대"
+         ],
+         "w": "김혜순 기자"
+        },
+        {
+         "t": "내년 서울 아파트 분양 1만가구 '큰장'… 강북에 절반 몰려",
+         "u": "https://www.mk.co.kr/news/realestate/12238681",
+         "d": [
+          "10대 건설사 물량 56% 증가",
+          "노원 백사마을·신월곡·이문4",
+          "1000가구 넘는 대단지 공급",
+          "강남3구는 528가구에 그쳐"
+         ],
+         "w": "정호준 기자"
+        }
+       ],
+       "img": "papers/2026-12-21/mk-2.webp",
+       "thumb": "papers/2026-12-21/mk-2.t.webp",
+       "iw": 1000,
+       "ih": 1371,
+       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/21/page/01_02_ORG.jpg"
+      }
+     ]
+    },
+    {
+     "id": "hk",
+     "name": "한국경제",
+     "short": "한경",
+     "url": "https://plus.hankyung.com/apps/newspaper.index?date=20261221",
+     "pages": [
+      {
+       "page": 1,
+       "sec": "종합",
+       "arts": [
+        {
+         "t": "안보 물꼬 텄지만 … 통상 ‘새 청구서’",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261221&face=A001&orgId=YJA0000003591577&gnb=no&appinfo="
+        },
+        {
+         "t": "노·도·강은 팔고, 강남3구는 물려줬다",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261221&face=A001&orgId=YJA0000003591445&gnb=no&appinfo="
+        },
+        {
+         "t": "지분 60% 있어도 의결권 3% ‘합산 3%룰’에 대주주 비상",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261221&face=A001&orgId=YJA0000003591454&gnb=no&appinfo="
+        },
+        {
+         "t": "LG, 인스타그램 전용칩 개발",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261221&face=A001&orgId=YJA0000003591594&gnb=no&appinfo="
+        }
+       ],
+       "img": "papers/2026-12-21/hk-1.webp",
+       "thumb": "papers/2026-12-21/hk-1.t.webp",
+       "iw": 1000,
+       "ih": 1456,
+       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261221&ftype=A&sz=myun2400&face=A001"
+      },
+      {
+       "page": 2,
+       "sec": "종합",
+       "arts": [
+        {
+         "t": "비대면진료 횟수 제한 풀고, 연 1회 ‘한달치 처방’ 허용",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261221&face=A002&orgId=YJA0000003591663&gnb=no&appinfo="
+        },
+        {
+         "t": "양양공항 국제선 3년여 만에 재개 … “강원에 유커 몰려온다”",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261221&face=A002&orgId=YJA0000003591389&gnb=no&appinfo="
+        }
+       ],
+       "img": "papers/2026-12-21/hk-2.webp",
+       "thumb": "papers/2026-12-21/hk-2.t.webp",
+       "iw": 1000,
+       "ih": 1456,
+       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261221&ftype=A&sz=myun2400&face=A002"
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-20",
    "label": "12/20(일)",
@@ -12,7 +159,8 @@
      "short": "매경",
      "url": "https://www.mk.co.kr/today-paper?date=20261220",
      "pages": [],
-     "missing": true
+     "missing": true,
+     "stale": true
     },
     {
      "id": "hk",
@@ -20,12 +168,9 @@
      "short": "한경",
      "url": "https://plus.hankyung.com/apps/newspaper.index?date=20261220",
      "pages": [],
-     "missing": true
+     "missing": true,
+     "stale": true
     }
-   ],
-   "missing": [
-    "mk",
-    "hk"
    ]
   },
   {
@@ -190,220 +335,62 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-12-18",
-   "label": "12/18(금)",
-   "papers": [
-    {
-     "id": "mk",
-     "name": "매일경제",
-     "short": "매경",
-     "url": "https://www.mk.co.kr/today-paper?date=20261218",
-     "pages": [
-      {
-       "page": 1,
-       "sec": "종합",
-       "arts": [
-        {
-         "t": "삼성 180조 투자…美파운드리 승부수",
-         "u": "https://www.mk.co.kr/news/business/12237020",
-         "d": [
-          "매경 반도체 PLUS",
-          "테일러 생산시설 3곳 추가 건설",
-          "美투자 3.6배 늘려 2나노 칩·HBM·패키징 시설 구축",
-          "한미 정상회담前 통큰 결단 …TSMC·인텔도 팹 증설"
-         ],
-         "w": "이덕주,한지연 기자"
-        },
-        {
-         "t": "[포토] 통합 대한항공 이륙 준비 끝",
-         "u": "https://www.mk.co.kr/news/economy/12237021",
-         "w": "한주형 기자"
-        },
-        {
-         "t": "\"원전 늘리거나 유지\" 80% … 힘 실리는 원전 신규건설",
-         "u": "https://www.mk.co.kr/news/business/12237025",
-         "d": [
-          "공론화위 시민참여단 권고",
-          "AI·반도체발 수요 크게 늘어",
-          "2040년 원전 비중 30~50%로"
-         ],
-         "w": "최예빈,강민우 기자"
-        },
-        {
-         "t": "정상회담 하루만에…中 \"美와 무역휴전 연장\"",
-         "u": "https://www.mk.co.kr/news/world/12237023",
-         "d": [
-          "기존합의 내년 1월 10일 만료",
-          "구체적 추가연장 기한 안밝혀"
-         ],
-         "w": "송광섭 기자"
-        },
-        {
-         "t": "강남4구 집값 올해 상승분 모두 반납",
-         "u": "https://www.mk.co.kr/news/realestate/12237024",
-         "d": [
-          "서울 하락폭 1주일새 2배 확대"
-         ],
-         "w": "곽은산 기자"
-        },
-        {
-         "t": "조계종 새 종정에 해인사 대원 스님",
-         "u": "https://www.mk.co.kr/news/culture/12237022",
-         "w": "이향휘 기자"
-        }
-       ],
-       "img": "papers/2026-12-18/mk-1.webp",
-       "thumb": "papers/2026-12-18/mk-1.t.webp",
-       "iw": 1000,
-       "ih": 1371,
-       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/18/page/01_01_ORG.jpg"
-      },
-      {
-       "page": 2,
-       "sec": "공직자 재산공개 허점",
-       "arts": [
-        {
-         "t": "'100억대 예금' 신고한 공직자, 알고보니 ETF 부자",
-         "u": "https://www.mk.co.kr/news/stock/12236923",
-         "d": [
-          "시장 변화 못 따라가는",
-          "고위 공직자 재산 공개",
-          "주식은 백지신탁 대상이지만",
-          "ETF는 여전히 예금으로 분류",
-          "삼전닉스 담은 상품도 감시 밖",
-          "전문가 \"예금으로 묶지 말고",
-          "투자상품 공개하도록 개선을\""
-         ],
-         "w": "이장호,박윤균,이소연 기자"
-        },
-        {
-         "t": "고위 공무원 자녀 재산등록 때…결혼한 아들은 포함, 딸은 제외",
-         "u": "https://www.mk.co.kr/news/economy/12236924",
-         "d": [
-          "가부장 시대 기준 여전히 유지",
-          "2008년 인권위 권고에도 외면",
-          "재산신고 하한선 1천만원 기준",
-          "물가 고려 않고 33년째 제자리"
-         ],
-         "w": "이장호 기자"
-        }
-       ],
-       "img": "papers/2026-12-18/mk-2.webp",
-       "thumb": "papers/2026-12-18/mk-2.t.webp",
-       "iw": 1000,
-       "ih": 1371,
-       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/18/page/01_02_ORG.jpg"
-      }
-     ]
-    },
-    {
-     "id": "hk",
-     "name": "한국경제",
-     "short": "한경",
-     "url": "https://plus.hankyung.com/apps/newspaper.index?date=20261218",
-     "pages": [
-      {
-       "page": 1,
-       "sec": "종합",
-       "arts": [
-        {
-         "t": "건설업 최악 한파 … 일자리 16만개 증발",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261218&face=A001&orgId=YJA0000003590027&gnb=no&appinfo="
-        },
-        {
-         "t": "원전 확대 택한 시민들 “2040년 발전비중 30~50%로”",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261218&face=A001&orgId=YJA0000003589996&gnb=no&appinfo="
-        },
-        {
-         "t": "삼성전자, 美에 180조 베팅 최첨단 팹 3곳 더 짓는다",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261218&face=A001&orgId=YJA0000003590326&gnb=no&appinfo=",
-         "d": [
-          "TSMC 발표하자마자 ‘맞불’"
-         ],
-         "s": "삼성전자가 미국 텍사스주에 1000억달러(약 136조원) 규모의 추가 반도체 투자를 단행한다. 기존 370억달러에 더해 총투자 규모를 최대 1330억달러(약 181조원)로 대폭 늘렸다.",
-         "pl": "2026년 12월 18일 A1면"
-        },
-        {
-         "t": "“내년 로봇·증권·바이오주 유망”",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261218&face=A001&orgId=YJA0000003589895&gnb=no&appinfo="
-        }
-       ],
-       "img": "papers/2026-12-18/hk-1.webp",
-       "thumb": "papers/2026-12-18/hk-1.t.webp",
-       "iw": 1000,
-       "ih": 1456,
-       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261218&ftype=A&sz=myun2400&face=A001"
-      },
-      {
-       "page": 2,
-       "sec": "종합",
-       "arts": [
-        {
-         "t": "美·中 7억㎞ 달린 뒤에야 … 韓 자율주행차 시동",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261218&face=A002&orgId=YJA0000003589968&gnb=no&appinfo="
-        },
-        {
-         "t": "EU, 한국 車부품 ‘유럽산 인정’ 이틀 만에 급제동 … 수출 타격 우려",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261218&face=A002&orgId=YJA0000003589954&gnb=no&appinfo="
-        }
-       ],
-       "img": "papers/2026-12-18/hk-2.webp",
-       "thumb": "papers/2026-12-18/hk-2.t.webp",
-       "iw": 1000,
-       "ih": 1456,
-       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261218&ftype=A&sz=myun2400&face=A002"
-      }
-     ]
-    }
-   ]
   }
  ],
  "live": {
   "mk": [
    {
-    "t": "10만원인 주식, 권리는 고작 40원? … ELW, 주가 올라도 돈 잃는 이유",
-    "u": "https://www.mk.co.kr/news/economy/12237893",
-    "ts": "06:00"
+    "t": "정부, 전기료 우회 인상카드 만지작",
+    "u": "https://www.mk.co.kr/news/economy/12238765",
+    "ts": "17:38"
    },
    {
-    "t": "“원전도 무탄소”라던 정부…전기차 보조금 우대선 ‘쏙’ 뺐다",
-    "u": "https://www.mk.co.kr/news/economy/12238413",
-    "ts": "18:20"
+    "t": "\"세법개정으로 종부세 5년간 5.2조 증가\"",
+    "u": "https://www.mk.co.kr/news/economy/12238763",
+    "ts": "17:38"
    },
    {
-    "t": "“이게 맞나요?”…은행권 쏟아지는 AI비서 전화, AI상담원이 받을 준비",
-    "u": "https://www.mk.co.kr/news/economy/12238404",
-    "ts": "17:54"
+    "t": "기후장관 \"내년 재생에너지…최소 10GW 이상 늘리겠다\"",
+    "u": "https://www.mk.co.kr/news/economy/12238764",
+    "ts": "17:38"
    },
    {
-    "t": "여학생은 마라탕, 직장인은 챗GPT…달라진 고정지출, 소비자물가 편입",
-    "u": "https://www.mk.co.kr/news/economy/12238403",
-    "ts": "17:54"
+    "t": "청년분노 의식했나 … 정년연장 '속도조절'",
+    "u": "https://www.mk.co.kr/news/economy/12238761",
+    "ts": "17:38"
    },
    {
-    "t": "‘한국은행 지방 이전 논란’에 입장 밝힌 BIS…“정치적 간섭 없어야”",
-    "u": "https://www.mk.co.kr/news/politics/12238380",
-    "ts": "15:46"
+    "t": "공공기관 통폐합 지지부진에 '직원에 480만원 수당' 당근책",
+    "u": "https://www.mk.co.kr/news/economy/12238762",
+    "ts": "17:38"
    },
    {
-    "t": "트럼프 “미국, 한국서 무역적자…좋지만 불공정한 관계” 압박",
-    "u": "https://www.mk.co.kr/news/economy/12238347",
-    "ts": "13:31"
+    "t": "상속인, 금융사 한 곳서 신청 … 고인 자동납부 내역 한눈에",
+    "u": "https://www.mk.co.kr/news/economy/12238745",
+    "ts": "17:30"
    },
    {
-    "t": "시작부터 “적자” 거론하더니 주한미군 철수까지 카드로…트럼프 의중은",
-    "u": "https://www.mk.co.kr/news/economy/12238336",
-    "ts": "11:48"
+    "t": "5년간 적자 10조 … 내년 실손보험료 8~9% 오를 듯",
+    "u": "https://www.mk.co.kr/news/economy/12238744",
+    "ts": "17:30"
    },
    {
-    "t": "“형, 나한테 재산 주기로 한 거 맞지?”…숨지기 직전 수천만원 챙긴 동생 [어쩌다 세상이]",
-    "u": "https://www.mk.co.kr/news/economy/12238317",
-    "ts": "09:58"
+    "t": "14년만에…부산저축銀 피해자 구제 길 열려",
+    "u": "https://www.mk.co.kr/news/economy/12238741",
+    "ts": "17:30"
    }
   ],
   "hk": [
+   {
+    "t": "[단독] LG, 인스타그램 전용칩 개발",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoNkFRVGZmb1l5c0JOR2Rlb2V6QXJMeDF5a2tJUmstN0pZR2o1TFcteGpnRWZSQnc3QURPblI0cG9WVEVkLWc2LUlnS2RPdmdsN2x6OU1VQUdqQQ?oc=5",
+    "ts": "17:50"
+   },
+   {
+    "t": "[단독] 가전 넘어 반도체로… LG전자, 메타 인스타 칩 만든다",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HRFBSMWgtMEdEd3V2OUxrQWJld0gxXzhndkRFQTlhMWQwOHlYYXNLbEI5T0E4bGN5Umc3c2dZZ19YdjlSYjFzQ1RfakRZeWpZZ1p3ZHBuU0hRUQ?oc=5",
+    "ts": "16:55"
+   },
    {
     "t": "[단독] 반도체 호황 꺾이나 했는데…하이닉스 사장의 반박",
     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3VVlIMVJFaWIxT2hEb3BlOGp5SDQ3dVpFN3RMbndmSC15cFdGU0VDZzdnNVVFQlhOYTR5U25mbEY2aUpULVJZdXhjNUxHQjg3VVJsaFUwelRYZw?oc=5",
@@ -415,38 +402,28 @@
     "ts": "22:00"
    },
    {
-    "t": "반도체주 랠리에 3대 지수 상승…나스닥 1.48%↑ [뉴욕증시 브리핑]",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlbHFHYnBybWZfUmhRVDl5RWdlVnZEUkdIM3FhaVU3LVBpZTNfR2hBLXBENzQzcTBRbWIwT0Q0Z3JoS0ZSYVh4c2NoV0hGM0Y2WWhvaWFqQ3Q5dw?oc=5",
-    "ts": "07:13"
+    "t": "[단독] 메타도 인정한 가전 칩 경쟁력…LG, '맞춤형 반도체' 새 먹거리로",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FZDVLN09FLU0xLTNQc1NSZFR0U29MTXFIYzItZXRpUUw4X0dtWEY1OGplckZMVWg1akdqREc4d0VMVm1HZnNtck5ZS2p5d0xwVTJjT0pvRFNNdw?oc=5",
+    "ts": "17:51"
    },
    {
-    "t": "운전대도 페달도 없앤 머스크 야심작…서비스 확대 2주 만에 '쾅'",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSbVJQWGdoaXVUWFRUbjhwSVkzRTY5TjNuTFM5QUlaaVNEZ0dycjhmNzNBblcySUUwRTRucTIzdFd1bVJLbXBWY0IwdW5la1k5Wm9qTFRzZnZzQQ?oc=5",
-    "ts": "10:29"
+    "t": "\"18만전자 다시 보려면 30년 걸려\"…삼전닉스에 충격 전망 [종목+]",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wWDZuVHNtWVl4akRpMW9KT3pDVE9MZ0pVR3p5QzFVa1lVbjZ0QWFTT2ZUOWRWTmhRUm5PNG1Nc25IdmxDRkU4ZXV4ejg3SW9rZUF0MWN1YjR5dw?oc=5",
+    "ts": "21:13"
+   },
+   {
+    "t": "1500명 몰린 '이색 소개팅' 뭐길래…40대 솔로도 문의 폭주 [박수림의 요즘 여기]",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51N0RkV2VwdkJjTjRfeHhyT3BCRHBFcmV2YjFRWmxQZUc4MzRKMzdnaHBHMmdzTV80NlhVUGEyZWV5eEo1NVRPQ1l2ZDZsdjhJd0JpcGJoUFVBUQ?oc=5",
+    "ts": "07:30"
    },
    {
     "t": "작품 가격만 '1조'…내년 '역대급 전시' 국립현대미술관서 열린다",
     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rUXZLdDdOamxsSWJNU2dZX2lhSk9GckZDdWlBUVFuVG1ldGFvWnBsak9aYXZiQlNScXJHVlkwcWlZaWx5VFd2Y1JDcEszY2JOSi1LS05RSWNEZw?oc=5",
     "ts": "12:35"
-   },
-   {
-    "t": "압구정 36억·반포 22억 '뚝'…강남 분위기 심상치 않다 [시장톡]",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sanBrSmYtbVFrMl85T0hmUFVhYmFyTHlNN21aWHRCR1pjcmIweHh1Z0kyV0JNcXptWVVBaXFTQ0pFY2hIS0tUYVV5aWNWT0VodFN3TUxHc0VzZw?oc=5",
-    "ts": "06:30"
-   },
-   {
-    "t": "비트코인 폭락에 투자자 '비명'…평가손실 538조 넘었다",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEd2hPRmRmczNyd1Y4ZGxaMWpQdG5mMEQxSjR4a1JhWFZXRGJFWDA4SXM3bno2cTZlUTVLdEsyRW1lR0F0Q0N6NkxwMmJoeHNfLTJVVXIxUDUxZw?oc=5",
-    "ts": "18:04"
-   },
-   {
-    "t": "삼성, 美 텍사스 투자 3.6배로 키운다…180조 '통 큰 베팅'",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CN2JoT3JlOVdkRUcyQUJKbmVvbF9XYVpmd2lkbEdmWGJEQXJlWFNsTnBjMThONElIR3RvNHY3eWxHRXBBU0kycU9ndnNmQXdqZmFlejlkMUVHZw?oc=5",
-    "ts": "01:21"
    }
   ],
   "hk_src": "구글뉴스 경유",
-  "updated": "06:14",
+  "updated": "06:13",
   "links": {
    "mk_live": "https://www.mk.co.kr/news/economy/",
    "hk_live": "https://www.hankyung.com/economy",
