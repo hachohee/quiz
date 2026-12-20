@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T06:10:21+09:00",
- "updatedLabel": "12/21 06:10",
+ "updated": "2026-12-21T07:32:08+09:00",
+ "updatedLabel": "12/21 07:32",
  "perProgram": 8,
  "programs": [
   {
@@ -300,6 +300,16 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/I0000-2014-goodmorningpops",
    "episodes": [
     {
+     "title": "12/21(월) Last Train to London - Electric Light Orchestra",
+     "guid": "gid://kbs-podcast/6b28523b22c35d2cf90dabfc",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b28523b22c35d2cf90dabfc.mp3",
+     "dateISO": "2026-12-21T07:10:30+09:00",
+     "dateLabel": "12/21(월) 07:10",
+     "dateShort": "12/21(월)",
+     "durationSec": 609,
+     "durationLabel": "10분 09초"
+    },
+    {
      "title": "12/18(금) Just The Way You Are - Billy Joel",
      "guid": "gid://kbs-podcast/6b245cd29451d746eacd41d6",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b245cd29451d746eacd41d6.mp3",
@@ -368,16 +378,6 @@
      "dateShort": "12/10(목)",
      "durationSec": 751,
      "durationLabel": "12분 31초"
-    },
-    {
-     "title": "12/9(수) Changes - Charlie Puth",
-     "guid": "gid://kbs-podcast/6b188032045adfc305c6b8fd",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b188032045adfc305c6b8fd.mp3",
-     "dateISO": "2026-12-09T07:09:30+09:00",
-     "dateLabel": "12/9(수) 07:09",
-     "dateShort": "12/9(수)",
-     "durationSec": 585,
-     "durationLabel": "9분 45초"
     }
    ],
    "ok": true,
