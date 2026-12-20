@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 06:11",
+ "updated": "2026-12-21 06:32",
  "window_days": 10,
  "keywords": [
   "교육",
@@ -116,21 +116,123 @@
    "key": "donga",
    "label": "동아일보",
    "kind": "nation",
-   "ok": true,
-   "count": 25,
-   "note": ""
+   "ok": false,
+   "count": 75,
+   "note": "The read operation timed out"
   }
  ],
  "counts": {
-  "nation": 75,
+  "nation": 83,
   "gangwon": 25,
   "press": 40,
   "law": 20,
   "mods": 10,
   "local": 16
  },
- "total": 186,
+ "total": 194,
  "items": [
+  {
+   "id": "326736f0a0a4",
+   "kind": "nation",
+   "source": "연합뉴스",
+   "title": "강원 출근길 영하권 추위…빙판길 안전 유의",
+   "url": "https://www.yna.co.kr/view/AKR20261221004500062",
+   "date": "2026-12-21",
+   "org": "연합뉴스",
+   "field": "",
+   "status": "",
+   "summary": "(춘천=연합뉴스) 박영서 기자 = 월요일인 21일 강원도는 가끔 구름이 많겠다.",
+   "tags": [
+    "강원"
+   ],
+   "time": "06:18"
+  },
+  {
+   "id": "9e562ae9e3a8",
+   "kind": "nation",
+   "source": "연합뉴스",
+   "title": "◇내일의 경기(22일)",
+   "url": "https://www.yna.co.kr/view/AKR20261220008600007",
+   "date": "2026-12-21",
+   "org": "연합뉴스",
+   "field": "",
+   "status": "",
+   "summary": "◆22일(화)",
+   "tags": [],
+   "time": "06:15"
+  },
+  {
+   "id": "c805539315fd",
+   "kind": "nation",
+   "source": "연합뉴스",
+   "title": "◇오늘의 경기(21일)",
+   "url": "https://www.yna.co.kr/view/AKR20261220008500007",
+   "date": "2026-12-21",
+   "org": "연합뉴스",
+   "field": "",
+   "status": "",
+   "summary": "◆21일(월)",
+   "tags": [],
+   "time": "06:15"
+  },
+  {
+   "id": "530d0e430fb5",
+   "kind": "nation",
+   "source": "연합뉴스",
+   "title": "대전·세종·충남 대체로 맑아…낮 기온 3∼5도",
+   "url": "https://www.yna.co.kr/view/AKR20261221004100063",
+   "date": "2026-12-21",
+   "org": "연합뉴스",
+   "field": "",
+   "status": "",
+   "summary": "(세종=연합뉴스) 양영석 기자 = 월요일인 21일 대전·세종·충남은 대체로 맑겠으나 충남 북부지역은 가끔 구름이 많겠다.",
+   "tags": [],
+   "time": "06:13"
+  },
+  {
+   "id": "40a07d1533c8",
+   "kind": "nation",
+   "source": "연합뉴스",
+   "title": "AI가 대신 쇼핑하고 결제하는 시대…카드업계 공동 대응",
+   "url": "https://www.yna.co.kr/view/AKR20261219056900002",
+   "date": "2026-12-21",
+   "org": "연합뉴스",
+   "field": "",
+   "status": "",
+   "summary": "(서울=연합뉴스) 김지연 기자 = 인공지능(AI)이 사람 대신 상품을 고르고 결제까지 하는 'AI 대리결제' 시대가 다가오면서 카드업계가 공동 ...",
+   "tags": [],
+   "time": "06:13"
+  },
+  {
+   "id": "79b904075ce4",
+   "kind": "nation",
+   "source": "연합뉴스",
+   "title": "'우수 대부업자' 중복담보 의혹…캐피탈업계도 실태 파악",
+   "url": "https://www.yna.co.kr/view/AKR20261220047400002",
+   "date": "2026-12-21",
+   "org": "연합뉴스",
+   "field": "",
+   "status": "",
+   "summary": "(서울=연합뉴스) 강류나 기자 = '서민금융 우수 대부업자'인 테크메이트코리아대부와 유미캐피탈대부의 대출채권 중복담보 의혹이 불거지면서 저축은행...",
+   "tags": [
+    "의혹"
+   ],
+   "time": "06:13"
+  },
+  {
+   "id": "ef680c7acdfc",
+   "kind": "nation",
+   "source": "연합뉴스",
+   "title": "삼성전자 올해 영업익 70% 범용 D램서 번다…HBM은 한자릿수",
+   "url": "https://www.yna.co.kr/view/AKR20261219030100003",
+   "date": "2026-12-21",
+   "org": "연합뉴스",
+   "field": "",
+   "status": "",
+   "summary": "(서울=연합뉴스) 박초롱 기자 = 삼성전자가 올해 벌어들일 영업이익 가운데 70%가량을 스마트폰, PC, 서버 등에 두루 쓰이는 범용 D램에서 ...",
+   "tags": [],
+   "time": "06:09"
+  },
   {
    "id": "4509583d7b14",
    "kind": "nation",
@@ -500,20 +602,6 @@
    "time": "05:23"
   },
   {
-   "id": "a5727d4d2baf",
-   "kind": "nation",
-   "source": "연합뉴스",
-   "title": "정점식, 개혁신당과 청와대앞 회견·시위…국힘, 오후 의원총회",
-   "url": "https://www.yna.co.kr/view/AKR20261220043800001",
-   "date": "2026-12-21",
-   "org": "연합뉴스",
-   "field": "",
-   "status": "",
-   "summary": "(서울=연합뉴스) 권희원 기자 = 국민의힘 정점식 원내대표는 21일 개혁신당 이기인 비상대책위원장과 함께 청와대 앞 분수대에서 조희대 대법원장 ...",
-   "tags": [],
-   "time": "05:00"
-  },
-  {
    "id": "eef3a4744a76",
    "kind": "nation",
    "source": "조선일보",
@@ -524,6 +612,20 @@
    "field": "",
    "status": "",
    "summary": "",
+   "tags": [],
+   "time": "05:00"
+  },
+  {
+   "id": "a5727d4d2baf",
+   "kind": "nation",
+   "source": "연합뉴스",
+   "title": "정점식, 개혁신당과 청와대앞 회견·시위…국힘, 오후 의원총회",
+   "url": "https://www.yna.co.kr/view/AKR20261220043800001",
+   "date": "2026-12-21",
+   "org": "연합뉴스",
+   "field": "",
+   "status": "",
+   "summary": "(서울=연합뉴스) 권희원 기자 = 국민의힘 정점식 원내대표는 21일 개혁신당 이기인 비상대책위원장과 함께 청와대 앞 분수대에서 조희대 대법원장 ...",
    "tags": [],
    "time": "05:00"
   },
@@ -866,11 +968,11 @@
    "time": "04:30"
   },
   {
-   "id": "596c76456ef0",
+   "id": "24aeea9e2085",
    "kind": "nation",
    "source": "조선일보",
-   "title": "송년회 뒤 불어난 뱃살, 의지 탓 아닙니다… 문제는 ‘언제 먹느냐’",
-   "url": "https://www.chosun.com/national/welfare-medical/2026/12/21/3CZ5ZP2ZORDA7OWL535F7HXDE4/",
+   "title": "[굿모닝 멤버십] 감정에 흔들리는 주가… 올해 ‘산타 랠리’ 올까",
+   "url": "https://www.chosun.com/national/2026/12/21/PODWVSFWZZAL7EVLVOMFMU5HTQ/",
    "date": "2026-12-21",
    "org": "조선일보",
    "field": "",
@@ -880,11 +982,11 @@
    "time": "03:00"
   },
   {
-   "id": "24aeea9e2085",
+   "id": "596c76456ef0",
    "kind": "nation",
    "source": "조선일보",
-   "title": "[굿모닝 멤버십] 감정에 흔들리는 주가… 올해 ‘산타 랠리’ 올까",
-   "url": "https://www.chosun.com/national/2026/12/21/PODWVSFWZZAL7EVLVOMFMU5HTQ/",
+   "title": "송년회 뒤 불어난 뱃살, 의지 탓 아닙니다… 문제는 ‘언제 먹느냐’",
+   "url": "https://www.chosun.com/national/welfare-medical/2026/12/21/3CZ5ZP2ZORDA7OWL535F7HXDE4/",
    "date": "2026-12-21",
    "org": "조선일보",
    "field": "",
@@ -964,11 +1066,11 @@
    "time": "00:50"
   },
   {
-   "id": "53626e29f069",
+   "id": "a2bcf6e4963f",
    "kind": "nation",
    "source": "조선일보",
-   "title": "대학생 50% “긴 글 읽고 쓰기, 꼭 갖춰야 할 기본기”",
-   "url": "https://www.chosun.com/national/education/2026/12/21/RHEGQEIICZBG7APUQCHWNN24Z4/",
+   "title": "“자기 생각 말하는 고대생 보며 느꼈다… 마음 울리는 글은 AI가 못 써”",
+   "url": "https://www.chosun.com/national/education/2026/12/21/PXKNWPY4GNFVTKJXUYNVFXDO2M/",
    "date": "2026-12-21",
    "org": "조선일보",
    "field": "",
@@ -978,11 +1080,11 @@
    "time": "00:47"
   },
   {
-   "id": "a2bcf6e4963f",
+   "id": "53626e29f069",
    "kind": "nation",
    "source": "조선일보",
-   "title": "“자기 생각 말하는 고대생 보며 느꼈다… 마음 울리는 글은 AI가 못 써”",
-   "url": "https://www.chosun.com/national/education/2026/12/21/PXKNWPY4GNFVTKJXUYNVFXDO2M/",
+   "title": "대학생 50% “긴 글 읽고 쓰기, 꼭 갖춰야 할 기본기”",
+   "url": "https://www.chosun.com/national/education/2026/12/21/RHEGQEIICZBG7APUQCHWNN24Z4/",
    "date": "2026-12-21",
    "org": "조선일보",
    "field": "",
@@ -1048,34 +1150,6 @@
    "time": "00:46"
   },
   {
-   "id": "359e11d840b9",
-   "kind": "nation",
-   "source": "조선일보",
-   "title": "“뒤에서 잡아줄게!” 서울광장 스케이트장 개장",
-   "url": "https://www.chosun.com/national/welfare-medical/2026/12/21/KE6AX2N25BBJTN33KARQVZHLRU/",
-   "date": "2026-12-21",
-   "org": "조선일보",
-   "field": "",
-   "status": "",
-   "summary": "",
-   "tags": [],
-   "time": "00:45"
-  },
-  {
-   "id": "e1da977cacc4",
-   "kind": "nation",
-   "source": "조선일보",
-   "title": "[부음] 박용진 별세 외",
-   "url": "https://www.chosun.com/national/obituary-personnel/2026/12/21/255GI7T7L5HTHMMQAENRC63TJE/",
-   "date": "2026-12-21",
-   "org": "조선일보",
-   "field": "",
-   "status": "",
-   "summary": "",
-   "tags": [],
-   "time": "00:45"
-  },
-  {
    "id": "cf00985292a0",
    "kind": "nation",
    "source": "조선일보",
@@ -1095,6 +1169,34 @@
    "source": "조선일보",
    "title": "전공의도 AI 영향… 수술 난도 높은 과 몰린다",
    "url": "https://www.chosun.com/national/welfare-medical/2026/12/21/TPNDAOE2DRH5BCQXKB26HJWHW4/",
+   "date": "2026-12-21",
+   "org": "조선일보",
+   "field": "",
+   "status": "",
+   "summary": "",
+   "tags": [],
+   "time": "00:45"
+  },
+  {
+   "id": "359e11d840b9",
+   "kind": "nation",
+   "source": "조선일보",
+   "title": "“뒤에서 잡아줄게!” 서울광장 스케이트장 개장",
+   "url": "https://www.chosun.com/national/welfare-medical/2026/12/21/KE6AX2N25BBJTN33KARQVZHLRU/",
+   "date": "2026-12-21",
+   "org": "조선일보",
+   "field": "",
+   "status": "",
+   "summary": "",
+   "tags": [],
+   "time": "00:45"
+  },
+  {
+   "id": "e1da977cacc4",
+   "kind": "nation",
+   "source": "조선일보",
+   "title": "[부음] 박용진 별세 외",
+   "url": "https://www.chosun.com/national/obituary-personnel/2026/12/21/255GI7T7L5HTHMMQAENRC63TJE/",
    "date": "2026-12-21",
    "org": "조선일보",
    "field": "",
@@ -1151,6 +1253,20 @@
    "source": "조선일보",
    "title": "[리빙포인트] 옷걸이로 크리스마스 장식 만들기",
    "url": "https://www.chosun.com/national/national_general/2026/12/21/GG54ICODVZE2JKKBKPGM3OUI44/",
+   "date": "2026-12-21",
+   "org": "조선일보",
+   "field": "",
+   "status": "",
+   "summary": "",
+   "tags": [],
+   "time": "00:40"
+  },
+  {
+   "id": "eb4d6ada304f",
+   "kind": "nation",
+   "source": "조선일보",
+   "title": "[신문은 선생님] [뉴스 속 신화] 간절한 기도가 조각상에 생명을… 마음이 가진 놀라운 힘",
+   "url": "https://www.chosun.com/national/nie/2026/12/21/GDXN5LLNNZAJRLCAEMWSC2Z7ZU/",
    "date": "2026-12-21",
    "org": "조선일보",
    "field": "",
@@ -1570,6 +1686,19 @@
    "field": "",
    "status": "",
    "summary": "공간정보산업, 데이터·SW 날개 달고 '내실 성장' 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+   "tags": []
+  },
+  {
+   "id": "f5fa9037fad2",
+   "kind": "press",
+   "source": "정책브리핑·기후에너지환경부",
+   "title": "버려지는 플라스틱을 고품질 원료로… 순환경제 규제특례 참여기업 모집",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794617",
+   "date": "2026-12-21",
+   "org": "기후에너지환경부",
+   "field": "",
+   "status": "",
+   "summary": "▷ 폐플라스틱을 활용한 고품질 열분해유 제조, 폐섬유류 순환자원 관리방안 마련 등을 위한 규제특례(샌드박스) 추진 ▷ 기획형 과제로 정부 제안에 적합한 업체는 누구나 참여 가능기후에너지환경부(장관 김성환)는 순환경제 분야 '기획형 규제특례(샌드박스)' 2건의 과제를 추진할 사업자를 올해(2026년) 12월 21일부터 내년(2027년) 1월 31일까지 모집한다고 밝혔다.2건의 '순환경제 분야 ",
    "tags": []
   },
   {
@@ -2102,19 +2231,6 @@
    "field": "",
    "status": "",
    "summary": "황종우 해수부 장관, 겨울철 해양교통 안전관리 현황 점검- 국내 연안여객선 최다 기항지인 목포에서 연안여객선 및 터미널 현장점검 황종우 해양수산부 장관은 겨울철 해상교통 안전관리 강화를 위해 12월 18일(금) 목포 연안여객선터미널을 찾아 여객선과 터미널의 안전관리 현황을 점검하였다. 황 장관은 목포 연안여객선터미널 운항관리센터에서 겨울철 여객선 운항관리 현황에 대한 설명을 듣고 운항 관리자",
-   "tags": []
-  },
-  {
-   "id": "a8c09c3f6963",
-   "kind": "press",
-   "source": "정책브리핑·새만금개발청",
-   "title": "\"새만금 수변도시, 인공지능(AI) 특화 시범도시로 만든다\"",
-   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794518",
-   "date": "2026-12-18",
-   "org": "새만금개발청",
-   "field": "",
-   "status": "",
-   "summary": "\"새만금 수변도시, 인공지능(AI) 특화 시범도시로 만든다\" - 새만금청·전북특자도·김제시·현대차그룹·새만금공사 스마트 수변도시 지원협의체 출범 - AI 특화 시범도시 추진 과제 발굴, 개발단계를 고려한 조성 사업 개선 초안 논의□ 새만금개발청(청장 문성요)은 12월 18일 전북특별자치도, 김제시, 현대자동차그룹, 새만금개발공사와 함께 「인공지능(AI) 특화 시범도시 지원협의체｣를 출범하고 ",
    "tags": []
   },
   {

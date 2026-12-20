@@ -1,238 +1,239 @@
 {
- "updated": "2026-12-21 06:10",
- "daily_brief": {
-  "date": "2026-12-20",
-  "context": [
-   "🌏 세계 — 일본 홋카이도 동쪽 해역에서 규모 7.4 지진이 발생해 '후발지진 주의정보'가 발령됐고, 중국 신장 우루무치에서는 11년 만에 메르스 확진자 3명이 확인됐습니다.",
-   "🇰🇷 국내·정치 — 마러라고 한미정상회담에서 핵잠·방위비·전작권이 논의됐고 트럼프 대통령은 내년 북미회동 가능성을 언급했습니다. 23일 '제2차 공공기관 지방이전' 발표를 앞두고 한은 노조 반대 속 이재명 대통령은 예외가 없다고 선을 그었습니다.",
-   "⛰️ 강원 — 우상호 지사가 강릉 70조 AI데이터센터 도의회 행정사무조사에 거부권을 행사해 여야가 맞서고 있으며, 홍천 풍천리 양수발전소 벌목에 맞선 37차 반대 공동행동이 열렸습니다."
-  ]
- },
- "categories": {
-  "world": {
-   "label": "세계",
-   "items": [
-    {
-     "title": "요르단, 테러범 9명 교수형 집행…EU \"깊은 유감\"(종합)",
-     "source": "뉴스1",
-     "when": "12/21 04:58",
-     "ts": "2026-12-21T04:58+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6bmlEbUxnUXBub1dfZHB5djgxdThJNmFGa1FENkZGM2xPWDkyTnp0NzNpN05JVFV0TmhVd2ZrOFQ1ZGdqbTNTVXR3dXpPR2tvZkdnMWxBaGNaR25wdGVaNVdn?oc=5"
-    },
-    {
-     "title": "“세르비아 공장 폭발-루마니아 상선 공격 러 배후” 지목 잇달아",
-     "source": "동아일보",
-     "when": "12/21 04:30",
-     "ts": "2026-12-21T04:30+09:00",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RNDVrTkNESEJkTjRGMnN1VnpZWVNEb3c3RnlXRzJxUXd4Y0I2U2ZGVElrRnRLcWFlUV9nZTIwalhlRTZsWEVrQlBCdksxenFmRGdFUGRpQUhtd3A3ZzE4Z3FLX1c0U2JaNExFelJmbUYtZWvSAWZBVV95cUxNRU5yOWRfSXJjbXZlczZ5SUxsY0czRlBqTzBDdkhPWW1OenR5REM5NkZ1Z1FodGJHUl9KdU1VY1MtM2ZMNl9mMHFPb0MtS1dhd2hQR3NGZ1o0ZTVFalB4V0lSTGhRNUE?oc=5"
-    },
-    {
-     "title": "트럼프, '중간선거 조작설' 명분 쌓나…\"부정선거 보고서 완성\"",
-     "source": "연합뉴스",
-     "when": "12/21 01:53",
-     "ts": "2026-12-21T01:53+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uLVlPSVF0WXhMaDBORmxLTjQ0ZG1meGN1dzJGamE2R25SU2kxVjkya0tfNmVJMzhoZ0NqWUZwOUFfcXJ1V0JmS0V1UWFoSDRTSUV2bTZ2SDdQUnfSAWBBVV95cUxNWFBoalVncUJEVG45bWs2WnlwSjNPVVE3ZkxsOWRxNnl2cnZyNG43R0ltWGxXbG5wdnlOaU50MDdFRDg2QUk4RWw5YU5vRmhVOGdUVV8teWdqcElQR0h0ckY?oc=5"
-    },
-    {
-     "title": "연말 대목 시위에 “매출 40% 추락“…프랑스 상인 ’울상’",
-     "source": "연합뉴스TV",
-     "when": "12/21 01:17",
-     "ts": "2026-12-21T01:17+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IZWF6cFVHZGVTb0FZVkl2YTVnbExZa3JkNGZqRGpXR2F2RmJuaWhQTGQ4NkZ0dWJyMC1LUldwTFhrUXpTamt4YmF1Mlo2QVFxLW9ZVEh0MDk3U0p3d05JdFQyT0dfaTQ?oc=5"
-    },
-    {
-     "title": "사우디 연합군 \"후티 드론, 제다 LPG 회사 공격\"",
-     "source": "연합뉴스TV",
-     "when": "12/21 01:12",
-     "ts": "2026-12-21T01:12+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZVTJqWGFNa0w4Y1FfLUdTZXExN1MzdFhJcER0NHBhTEZCUkNsRzhYaGdwYlhjNVRSOXR2SlMycE9XRjJwT0Z4MFhab1JiTmhNY0RfRG1HLUVZTEtua1pzcV9waWJEV1k?oc=5"
-    },
-    {
-     "title": "트럼프 행정부, 소말리아 난민 4400여 명 추방 추진…\"영주권 심사 막아놓고 모순\" 반발",
-     "source": "파이낸셜뉴스",
-     "when": "12/21 01:11",
-     "ts": "2026-12-21T01:11+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RUnVORjg1cWdxTk5iVkExMDZ1UUc0WXVHMHBYaXdIbHlLYnBVQ0E3enVRaTNOaVlrSVVIbzZhQ3Jqc3hCYVQ1Mk9oOEZJeTBLYzFIUmZYN2ZJUQ?oc=5"
-    },
-    {
-     "title": "루비오 \"러·우크라 종전 합의까지 여전히 거리…휴전은 긍정적\"",
-     "source": "토큰포스트",
-     "when": "12/21 01:11",
-     "ts": "2026-12-21T01:11+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Ec1NQeVljTHpWZElmMzFya2hLQ2Q3b3BLUHBsUTdrWGVfTVdwVmhlVnVzOTJDZmZLMTB5bTVTWXVvNkdPdUxJU2hfczI5aGc5a0NOR0MtY9IBXEFVX3lxTE1uVGFrcWZFMDJVMWtGMnhydEVleEZ1UFA0aUJyTU1CZ0dOalgzZ1ZobkxkYU83Yl94dXJHQlo2SjBuVXphQlFYa01RcnZmXzJtMUFTVmdONXlqSEFK?oc=5"
-    },
-    {
-     "title": "[新중동천일야화] 민주·법치·안보의 배신, 네타냐후 19년 권력 무너뜨리다",
-     "source": "조선일보",
-     "when": "12/20 23:32",
-     "ts": "2026-12-20T23:32+09:00",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbm90dE5Pdm00QXR2QUxjMXBHUjZWTC1xMU51SUZ5aEhlNjV2Smh5eldGNGxMNjVTVUE4QUhXSzZWdlVqaVRVdlJqcjFoc3ppemZldmpEa0RlSzJsdkRwUDBGRFd1Y0I1YlM0RmtpVlBsZGdkRi03M05WR3p5cUY4cFVSQnVJNy01dV9PTXFzM1M?oc=5"
-    },
-    {
-     "title": "우산 든 사람한테 수갑까지…한국계 교사에 총 쏜 美 요원",
-     "source": "한국경제",
-     "when": "12/20 20:43",
-     "ts": "2026-12-20T20:43+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5TWV2Q1VwS2Jqc29lNDhOeDJJSXpCVXgxdTZoN0FNQWhmRlh3WndOZlE1andWTzlmazVYNnUydzF0QlA1Z2tvNWFzLTItall0TGg4NkZjMm5DQQ?oc=5"
-    },
-    {
-     "title": "[만물상] ‘인재 유출국’ 된 미국",
-     "source": "조선일보",
-     "when": "12/20 20:26",
-     "ts": "2026-12-20T20:26+09:00",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVWFhNkIwWm1LUXBFNmZuWW90RTNvekE4TXB1NlZYdHpCTF9ZcFBhYXVoMEg1WjhKSldPUWk0RS1XdUdmUmRUNDlhWGtYemt4N3ZjNWg2S2RYVWxRZ1l5Q0thMDZjWFpCdU5wY3lxc1NpbVdQb3pSdjFCZ2xHWEc2eEJWeXdHcTA?oc=5"
-    }
-   ]
+  "updated": "2026-12-21 06:30",
+  "daily_brief": {
+    "date": "2026-12-21",
+    "context": [
+      "🌏 세계 — 일본 홋카이도 동쪽 해역에서 규모 7.4 지진이 발생해 '후발지진 주의정보'가 발령됐고, 중국 신장 우루무치에서는 11년 만에 메르스 확진자 3명이 확인됐습니다.",
+      "🇰🇷 국내·정치 — 마러라고 한미정상회담에서 핵잠·방위비·전작권이 논의됐고 트럼프 대통령은 내년 북미회동 가능성을 언급했습니다. 23일 '제2차 공공기관 지방이전' 발표를 앞두고 한은 노조 반대 속 이재명 대통령은 예외가 없다고 선을 그었습니다.",
+      "⛰️ 강원 — 우상호 지사가 강릉 70조 AI데이터센터 도의회 행정사무조사에 거부권을 행사해 여야가 맞서고 있으며, 홍천 풍천리 양수발전소 벌목에 맞선 37차 반대 공동행동이 열렸습니다."
+    ],
+    "summary": "오늘(12/21) 오후 3시 헌재 조희대 대법원장 탄핵심판 2차 평의가 열리고, 4대 은행 해킹·서울 토허구역 6개월 연장이 주요 이슈입니다. 강원권은 보행자 교통사고 오후 6~8시 집중, 횡성군 민생회복지원금 예고, 양구 '금강산 옛길' 명승 지정이 핵심입니다."
   },
-  "nation": {
-   "label": "전국",
-   "items": [
-    {
-     "title": "콩팥병 예방·관리법 추진…인공신장실 인증제 도입",
-     "source": "데일리메디",
-     "when": "12/21 05:22",
-     "ts": "2026-12-21T05:22+09:00",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2UGs0MXBFWGZTekc4NHRDRU83M1p6S0tKcHRCaGUwMFdGSDNhRzVMaDBMNkppZllaSXVWaUJ5NERud1JfajFncjdwa0VaSjlTU3F2aGNjWmlPWVg0VWJsU3lESk9TTU5VdjBueUFHWQ?oc=5"
+  "categories": {
+    "world": {
+      "label": "세계",
+      "items": [
+        {
+          "title": "“세르비아 공장 폭발-루마니아 상선 공격 러 배후” 지목 잇달아",
+          "source": "동아일보",
+          "when": "12/21 04:30",
+          "ts": "2026-12-21T04:30+09:00",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RNDVrTkNESEJkTjRGMnN1VnpZWVNEb3c3RnlXRzJxUXd4Y0I2U2ZGVElrRnRLcWFlUV9nZTIwalhlRTZsWEVrQlBCdksxenFmRGdFUGRpQUhtd3A3ZzE4Z3FLX1c0U2JaNExFelJmbUYtZWvSAWZBVV95cUxNRU5yOWRfSXJjbXZlczZ5SUxsY0czRlBqTzBDdkhPWW1OenR5REM5NkZ1Z1FodGJHUl9KdU1VY1MtM2ZMNl9mMHFPb0MtS1dhd2hQR3NGZ1o0ZTVFalB4V0lSTGhRNUE?oc=5"
+        },
+        {
+          "title": "트럼프 \"부정선거 보고서 완성‥적절한 시점 기밀 해제\"",
+          "source": "MBC 뉴스",
+          "when": "12/21 04:28",
+          "ts": "2026-12-21T04:28+09:00",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsS3lwUzdyQ2JsalBhWmV4MHMtSXVpUXZHV2ZsWnNaSGNzbGZMMjRlR21BcHBYRXlZcTdJVW01QUJsMEFkMGdWQWp1c2duazMzVzg4TjlUblA2UUJkTHlCYWJSMUJ1TkpKVkhwSTIwa01wNnFxMHfSAXZBVV95cUxNZm1MSndaaVVoWDdMVTFrejhyVlRpS1E4cXB1eFRoWEY2bEhxQUVWUWgwU3RkWWZqQ1llVHlSWmlFbjJ5YlNNN0lvdWFZYm5CeUFrWEJzMWpqaTNuVHMyQ2N3Y0F4c29NcmdpYVgxRGhLVkk0VGh3?oc=5"
+        },
+        {
+          "title": "사우디 연합군 \"후티 드론, 제다 LPG 회사 공격\"",
+          "source": "연합뉴스TV",
+          "when": "12/21 01:12",
+          "ts": "2026-12-21T01:12+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZVTJqWGFNa0w4Y1FfLUdTZXExN1MzdFhJcER0NHBhTEZCUkNsRzhYaGdwYlhjNVRSOXR2SlMycE9XRjJwT0Z4MFhab1JiTmhNY0RfRG1HLUVZTEtua1pzcV9waWJEV1k?oc=5"
+        },
+        {
+          "title": "트럼프 행정부, 소말리아 난민 4400여 명 추방 추진…\"영주권 심사 막아놓고 모순\" 반발",
+          "source": "파이낸셜뉴스",
+          "when": "12/21 01:11",
+          "ts": "2026-12-21T01:11+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RUnVORjg1cWdxTk5iVkExMDZ1UUc0WXVHMHBYaXdIbHlLYnBVQ0E3enVRaTNOaVlrSVVIbzZhQ3Jqc3hCYVQ1Mk9oOEZJeTBLYzFIUmZYN2ZJUQ?oc=5"
+        },
+        {
+          "title": "루비오 \"러·우크라 종전 합의까지 여전히 거리…휴전은 긍정적\"",
+          "source": "토큰포스트",
+          "when": "12/21 01:11",
+          "ts": "2026-12-21T01:11+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Ec1NQeVljTHpWZElmMzFya2hLQ2Q3b3BLUHBsUTdrWGVfTVdwVmhlVnVzOTJDZmZLMTB5bTVTWXVvNkdPdUxJU2hfczI5aGc5a0NOR0MtY9IBXEFVX3lxTE1uVGFrcWZFMDJVMWtGMnhydEVleEZ1UFA0aUJyTU1CZ0dOalgzZ1ZobkxkYU83Yl94dXJHQlo2SjBuVXphQlFYa01RcnZmXzJtMUFTVmdONXlqSEFK?oc=5"
+        },
+        {
+          "title": "요르단 \"테러범 9명 사형 집행\"…EU, 유감 표명(종합2보)",
+          "source": "연합뉴스",
+          "when": "12/21 00:31",
+          "ts": "2026-12-21T00:31+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zNE12N1UwdWZIVmQzZFFacFNyMnRVYUUzVVZLdnExbUl2T1BxaDNnem9yZ3NjWTBGc3FLdFNRaDVnSUw3TS1nXzVEZjZ0YU8yUnhVNlA1aVYxZFXSAWBBVV95cUxPaWJKRUJHd3hibG9rX3Y1d2xMMnppRmNvcXVUSDM4elV6Z21rZjlTV1dPYXJsZjFtVm1zcGJ5NzA2MUFPT2xmWlI1ekZGeHNEQmlCRXctYkFXSDNuZ2FYRHE?oc=5"
+        },
+        {
+          "title": "[新중동천일야화] 민주·법치·안보의 배신, 네타냐후 19년 권력 무너뜨리다",
+          "source": "조선일보",
+          "when": "12/20 23:32",
+          "ts": "2026-12-20T23:32+09:00",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbm90dE5Pdm00QXR2QUxjMXBHUjZWTC1xMU51SUZ5aEhlNjV2Smh5eldGNGxMNjVTVUE4QUhXSzZWdlVqaVRVdlJqcjFoc3ppemZldmpEa0RlSzJsdkRwUDBGRFd1Y0I1YlM0RmtpVlBsZGdkRi03M05WR3p5cUY4cFVSQnVJNy01dV9PTXFzM1M?oc=5"
+        },
+        {
+          "title": "佛 시위 중 기물파손 '연대 배상' 법안, 2월 하원 심의",
+          "source": "연합뉴스",
+          "when": "12/20 21:06",
+          "ts": "2026-12-20T21:06+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ld0FrNTlLY2NrM245RkFITC01VERtajFHMGptV2dVWER2Z3FCLWRPMlNpNm9TWTd4SGI1UkpGMWs2MWY4M0RhS0JOaW1zQnVKNmxxcjJlWFNFTWfSAWBBVV95cUxOX29xQ1E0S2c1VEpwOG5nNlBDcjQ2N3JTLThtbGk4UnZlYjVFcnR5RHY3dXNiVGxYRXNPZzAyYTVIaGRSckE5SjlUeVRIeVpyajUwT0xxa2lnT0FmRDZ3T3I?oc=5"
+        },
+        {
+          "title": "우산 든 사람한테 수갑까지…한국계 교사에 총 쏜 美 요원",
+          "source": "한국경제",
+          "when": "12/20 20:43",
+          "ts": "2026-12-20T20:43+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5TWV2Q1VwS2Jqc29lNDhOeDJJSXpCVXgxdTZoN0FNQWhmRlh3WndOZlE1andWTzlmazVYNnUydzF0QlA1Z2tvNWFzLTItall0TGg4NkZjMm5DQQ?oc=5"
+        },
+        {
+          "title": "[만물상] ‘인재 유출국’ 된 미국",
+          "source": "조선일보",
+          "when": "12/20 20:26",
+          "ts": "2026-12-20T20:26+09:00",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVWFhNkIwWm1LUXBFNmZuWW90RTNvekE4TXB1NlZYdHpCTF9ZcFBhYXVoMEg1WjhKSldPUWk0RS1XdUdmUmRUNDlhWGtYemt4N3ZjNWg2S2RYVWxRZ1l5Q0thMDZjWFpCdU5wY3lxc1NpbVdQb3pSdjFCZ2xHWEc2eEJWeXdHcTA?oc=5"
+        }
+      ]
     },
-    {
-     "title": "경북 포항·경주동부에 대설주의보 해제",
-     "source": "연합뉴스",
-     "when": "12/21 01:33",
-     "ts": "2026-12-21T01:33+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHZnR2Ymp0TUNCQUgtMUoxUFNBSHNPSFhQUmNrS1d2cWxLWkc4bWtxcDd2QU9jTWIzaTNlVFNWR2lxNm4yNEZ5b1pmNmE2dmNrZDFXR1BBRy1GZHPSAWBBVV95cUxPaFhnU3lCSE9wSEFuaTJUYWxaMXFMRV9zdXFMQzR0a2pGRTlKN05PLWdPb0c0cFVPakhtOGJsTWlkd1pWbUthYy13WXgtMm50eEdMOHZfZTVUaERjd1NlUHE?oc=5"
+    "nation": {
+      "label": "전국",
+      "items": [
+        {
+          "title": "콩팥병 예방·관리법 추진…인공신장실 인증제 도입",
+          "source": "데일리메디",
+          "when": "12/21 05:22",
+          "ts": "2026-12-21T05:22+09:00",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2UGs0MXBFWGZTekc4NHRDRU83M1p6S0tKcHRCaGUwMFdGSDNhRzVMaDBMNkppZllaSXVWaUJ5NERud1JfajFncjdwa0VaSjlTU3F2aGNjWmlPWVg0VWJsU3lESk9TTU5VdjBueUFHWQ?oc=5"
+        },
+        {
+          "title": "경북 포항·경주동부에 대설주의보 해제",
+          "source": "연합뉴스",
+          "when": "12/21 01:33",
+          "ts": "2026-12-21T01:33+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHZnR2Ymp0TUNCQUgtMUoxUFNBSHNPSFhQUmNrS1d2cWxLWkc4bWtxcDd2QU9jTWIzaTNlVFNWR2lxNm4yNEZ5b1pmNmE2dmNrZDFXR1BBRy1GZHPSAWBBVV95cUxPaFhnU3lCSE9wSEFuaTJUYWxaMXFMRV9zdXFMQzR0a2pGRTlKN05PLWdPb0c0cFVPakhtOGJsTWlkd1pWbUthYy13WXgtMm50eEdMOHZfZTVUaERjd1NlUHE?oc=5"
+        },
+        {
+          "title": "귀국 앞둔 이 대통령…31% ‘최저 지지율’ 난제 풀어야",
+          "source": "한겨레",
+          "when": "12/21 01:29",
+          "ts": "2026-12-21T01:29+09:00",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuZXJpeDR1WFpTVWhJQm1RT1VfeGlrdGRZdDJDdVptWUhxVWVvSVR1S3hyTzRoZ29nZ2tNeXlGNHgwSjNFSU5md0hNRmk2Vnp6Mm40Vi1pT2I0UHN2b0REVWYzbGxyMHk3S0JISk1naG1YY1pP?oc=5"
+        },
+        {
+          "title": "[단독] 롯데리아 여성 탈의실서 7년간 불법 촬영…점주는 은폐, 본사는 손 놔",
+          "source": "한겨레",
+          "when": "12/21 01:28",
+          "ts": "2026-12-21T01:28+09:00",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZcndmT3lmOE1tVVVjU0Z2ZjZWdUFaeWtKWnJrZzhSX2JvQmFHOWF4SXV3bG9JbWw2dlk0V1BWcFQwalZpT3VjZ3pSeTE4blVTbjZ6NTBsY0psRVFRc0xNc0xqeVpPS0JLRDJobWpWdlRudw?oc=5"
+        },
+        {
+          "title": "오늘 전국법관대표회의 임시회의...'탄핵 규탄' 성명 논의",
+          "source": "YTN",
+          "when": "12/21 00:00",
+          "ts": "2026-12-21T00:00+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VeVg0MVAySWNSVXlkMW1KWm11UTI5d0NsYy1jYXlYb1gxWkdqVGMwb09rZUhRejVpZEtlYXNISmo5WENzMXZ4T3JncFQ0TlBQZ1g1dmdjbUpWcUxVbkE?oc=5"
+        },
+        {
+          "title": "전남광주 보성군 오봉산서 불…2시간 만에 주불 진화",
+          "source": "연합뉴스TV",
+          "when": "12/20 23:46",
+          "ts": "2026-12-20T23:46+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hZHFHX1hVTnN4Z2gyQUtFc2VVUldRRi1yUUl2WGpORm5WVkZHSkpoN3N5REJfMWxic3lxVWlwYTVjOGRsUE5mNzd3RkZ1cGhHWDlPM0FqZnpLLVd1UjFpZXlOTUp4RDg?oc=5"
+        },
+        {
+          "title": "고대 학생총회가 불붙인 ‘조희대 탄핵 규탄’…전국 대학가 확산",
+          "source": "한겨레",
+          "when": "12/20 22:15",
+          "ts": "2026-12-20T22:15+09:00",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LcjVGdE92N2tHZGRNcFN3SW12TFhZakJCcEVxRTU2ZzZtRUR5VlM4NFctUjNmWTcxVUMwS1RhR3Zld2RpQmxuME4yNVFNS1k5bVVyUFl3QUxaTE5rd1Z1YVk1cTZSSDJKdTJ0MG5abk1DZw?oc=5"
+        },
+        {
+          "title": "충북 밤까지 0.1cm 미만 눈…내일 아침 영하권 추위",
+          "source": "KBS 뉴스",
+          "when": "12/20 21:58",
+          "ts": "2026-12-20T21:58+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01VEdQX01xTlk5SFlNT2hRY2hQZFZ1Q00wV1M2dUU1ZVhrVWVVR0J1UXZ0SWxRd0NrUmt2VTRvMGtPNDFrZy1zbUZmX2hqcHRUWUJmY1NlbThHcTdwN2NxdllTYXdZQQ?oc=5"
+        },
+        {
+          "title": "홍준표 “트럼프 별장 소환돼 청구서 강요받는 한국 대통령…그게 정상회담인가”",
+          "source": "한겨레",
+          "when": "12/20 21:15",
+          "ts": "2026-12-20T21:15+09:00",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83VTFLX0hKTkxoa0lnRFA4WXA2and6bU5IRDB4VnRoMjh1Zm1zbTdUdk5rV3RfS2lEcHhQQldwZ1pVbmZna2FlY096Y3l1TzFYQUU2QVlOZGJFMFhyc205VWFldnBldE9uZ282ZmlVVXVIR05L?oc=5"
+        },
+        {
+          "title": "눈 드문 영남에 대설특보…출근길 눈길 주의",
+          "source": "KBS 뉴스",
+          "when": "12/20 21:13",
+          "ts": "2026-12-20T21:13+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TUlpmSzhFdlpFNDM5Y05pYWprU3Y0TkJlX2tzcnlxR0VWZjBqbExVOVBZNldkM1ZDMzBMbXdRTTBURDdEdHdSTUd1MEJYM1ZsUnpKN3RCMS03U1U?oc=5"
+        }
+      ]
     },
-    {
-     "title": "귀국 앞둔 이 대통령…31% ‘최저 지지율’ 난제 풀어야",
-     "source": "한겨레",
-     "when": "12/21 01:29",
-     "ts": "2026-12-21T01:29+09:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuZXJpeDR1WFpTVWhJQm1RT1VfeGlrdGRZdDJDdVptWUhxVWVvSVR1S3hyTzRoZ29nZ2tNeXlGNHgwSjNFSU5md0hNRmk2Vnp6Mm40Vi1pT2I0UHN2b0REVWYzbGxyMHk3S0JISk1naG1YY1pP?oc=5"
-    },
-    {
-     "title": "[단독] 롯데리아 여성 탈의실서 7년간 불법 촬영…점주는 은폐, 본사는 손 놔",
-     "source": "한겨레",
-     "when": "12/21 01:28",
-     "ts": "2026-12-21T01:28+09:00",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZcndmT3lmOE1tVVVjU0Z2ZjZWdUFaeWtKWnJrZzhSX2JvQmFHOWF4SXV3bG9JbWw2dlk0V1BWcFQwalZpT3VjZ3pSeTE4blVTbjZ6NTBsY0psRVFRc0xNc0xqeVpPS0JLRDJobWpWdlRudw?oc=5"
-    },
-    {
-     "title": "오늘 전국법관대표회의 임시회의...'탄핵 규탄' 성명 논의",
-     "source": "YTN",
-     "when": "12/21 00:00",
-     "ts": "2026-12-21T00:00+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VeVg0MVAySWNSVXlkMW1KWm11UTI5d0NsYy1jYXlYb1gxWkdqVGMwb09rZUhRejVpZEtlYXNISmo5WENzMXZ4T3JncFQ0TlBQZ1g1dmdjbUpWcUxVbkE?oc=5"
-    },
-    {
-     "title": "전남광주 보성군 오봉산서 불…2시간 만에 주불 진화",
-     "source": "연합뉴스TV",
-     "when": "12/20 23:46",
-     "ts": "2026-12-20T23:46+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hZHFHX1hVTnN4Z2gyQUtFc2VVUldRRi1yUUl2WGpORm5WVkZHSkpoN3N5REJfMWxic3lxVWlwYTVjOGRsUE5mNzd3RkZ1cGhHWDlPM0FqZnpLLVd1UjFpZXlOTUp4RDg?oc=5"
-    },
-    {
-     "title": "고대 학생총회가 불붙인 ‘조희대 탄핵 규탄’…전국 대학가 확산",
-     "source": "한겨레",
-     "when": "12/20 22:15",
-     "ts": "2026-12-20T22:15+09:00",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LcjVGdE92N2tHZGRNcFN3SW12TFhZakJCcEVxRTU2ZzZtRUR5VlM4NFctUjNmWTcxVUMwS1RhR3Zld2RpQmxuME4yNVFNS1k5bVVyUFl3QUxaTE5rd1Z1YVk1cTZSSDJKdTJ0MG5abk1DZw?oc=5"
-    },
-    {
-     "title": "충북 밤까지 0.1cm 미만 눈…내일 아침 영하권 추위",
-     "source": "KBS 뉴스",
-     "when": "12/20 21:58",
-     "ts": "2026-12-20T21:58+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01VEdQX01xTlk5SFlNT2hRY2hQZFZ1Q00wV1M2dUU1ZVhrVWVVR0J1UXZ0SWxRd0NrUmt2VTRvMGtPNDFrZy1zbUZmX2hqcHRUWUJmY1NlbThHcTdwN2NxdllTYXdZQQ?oc=5"
-    },
-    {
-     "title": "홍준표 “트럼프 별장 소환돼 청구서 강요받는 한국 대통령…그게 정상회담인가”",
-     "source": "한겨레",
-     "when": "12/20 21:15",
-     "ts": "2026-12-20T21:15+09:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83VTFLX0hKTkxoa0lnRFA4WXA2and6bU5IRDB4VnRoMjh1Zm1zbTdUdk5rV3RfS2lEcHhQQldwZ1pVbmZna2FlY096Y3l1TzFYQUU2QVlOZGJFMFhyc205VWFldnBldE9uZ282ZmlVVXVIR05L?oc=5"
-    },
-    {
-     "title": "김민석 \"반도체 초과세수 활용해 국민소득 늘릴 특단 대책 필요\"",
-     "source": "MBC 뉴스",
-     "when": "12/20 19:46",
-     "ts": "2026-12-20T19:46+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wWFdtS1lmMk05cjJMWVFER1RxTll1TVQ3S2J3Rm9qUnZLRVNzWjdZRFdfTVZDRnBTcU44Um03cmk5dEpYMGNwajJYTEcxcGlvNTZQOHBsd0YxS3IzaC1iUThDZjZlWkZBVkF4YWxEa3F2TE1JSUFNUXJB0gF6QVVfeXFMUDkzdllYd2J1cm51SkJLdnRsSlZEdGg3NGVyaGswNzNyY0NSeThEMGdzWjBUcUs1ZW9sVnc2UUtxc3ljU0h6WFlXM2wwd1BmZUtjWjR3TkE1WDd2RnpIcldvSmdycm5zTmVuQUdVVjBGLU9PQzFEWE5Ucnc?oc=5"
+    "gangwon": {
+      "label": "강원",
+      "items": [
+        {
+          "title": "강원 ‘화이트 크리스마스’ 어려울 듯⋯성탄절 연휴 영하 12도 강추위",
+          "source": "강원일보",
+          "when": "12/21 00:20",
+          "ts": "2026-12-21T00:20+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lc2JYdHc2cW5nSnBheFZ6U2hlclczRzIxVEt3cHFmWWZ6bFUtRXN1R1pBOU1tSlNRR2FaZTMzM2RtWFVSRnJucHFONHpuRFoxeFBWYk4xdTd2S1E?oc=5"
+        },
+        {
+          "title": "[강원 겨울관광 명암 2題]폭설에 웃고 이상고온에 울고⋯강원 스키장 엇갈린 겨울 특수",
+          "source": "강원일보",
+          "when": "12/21 00:20",
+          "ts": "2026-12-21T00:20+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50aUQydkJiTkNrcFV0cEV0SUhDalJiZTVDXy1ZT2U1RjczMjUzdlMxOXBqTWJ3ZldrU0hYc0VPQjNpRUJUcnRqT2g3OExRVU5QQUxhcUw0Q0ZidW8?oc=5"
+        },
+        {
+          "title": "강원도민 ‘비만·폭음·고혈압’ 전국 최고⋯건강생활실천율도 꼴찌",
+          "source": "강원일보",
+          "when": "12/21 00:17",
+          "ts": "2026-12-21T00:17+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SOUNOSEV3UXhkQWlVQ2gybm5pQlZQbWJvV3djcGVDZzI2UEJqMkcyV1FqYVNPSFlUZlltSFRrU084RDBVbXpWWUxVSVI3VGNpR2EyZXNzbXdZYnc?oc=5"
+        },
+        {
+          "title": "[자치칼럼]국제스케이트장, 강원에서 꿈을 잇자",
+          "source": "강원일보",
+          "when": "12/21 00:10",
+          "ts": "2026-12-21T00:10+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PSHh4QnBrbUp5NWZTMzR1Mml4Yi02cWhGeklVbmlxZGNlLXM2WkxiQzNoSl90b0VYQUFiVC1wNG8tZnRfQ0tNaUIwSFhNaWVLYnhJX1YzYXBZX3M?oc=5"
+        },
+        {
+          "title": "강원도교육청 “책 읽는 학생 기른다!”⋯강원 독서교육 ‘서로(書路)’ 출범",
+          "source": "강원일보",
+          "when": "12/21 00:05",
+          "ts": "2026-12-21T00:05+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCbkFMMFVJWDRvYzNwdDJ6N1hBTnowOEVHQ0pIVDZ3VXVpV2phakdQWENmcXQzUEtva3ZPRG1sZTBHTjA5SWFGeURvV0NIX25MM3BYUE5VTU5qcDA?oc=5"
+        },
+        {
+          "title": "제9회 원주 국제뷰티페스티벌 개최",
+          "source": "강원일보",
+          "when": "12/21 00:05",
+          "ts": "2026-12-21T00:05+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1Rmt1MDZmZzRCYzZZTTlsb0hEV2dPaWxHeUd1bG0ySF9aajdGa0V5RHRFWE9zSGl5VE5zQy1EM2xuMVpNbW93SlZpMUdtckEySW1MQURZWFV2dHM?oc=5"
+        },
+        {
+          "title": "고종안 원주미래산업진흥원 제2대 원장 취임",
+          "source": "강원일보",
+          "when": "12/21 00:05",
+          "ts": "2026-12-21T00:05+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTTTB0X3AwcTg0OHBaWTFZc0xidkp4eWNaSDJ1b1g2aGRRaS1IcHdLMGtyYTRFTWxXRnpiY3E5aF94Zzh6S1NkRGJIOWpmb1lfdzc4TkxJbXozQkE?oc=5"
+        },
+        {
+          "title": "원주문화재단 송년콘서트, 예매 이틀 만에 전석 매진",
+          "source": "강원일보",
+          "when": "12/21 00:05",
+          "ts": "2026-12-21T00:05+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SNktYN3h3bG95bmlyY3ZNbVRRV2N4aHc4N0Y1S1VFU29HZUJ5V2t1M0c5b2hlODRBTGN3ZXN5NTFPYjJDUndJSzVWNERWQ1N6WjN5MTlNUG94OTg?oc=5"
+        },
+        {
+          "title": "평창강 영월읍지구 하천환경정비사업 12월21일 준공",
+          "source": "강원일보",
+          "when": "12/21 00:05",
+          "ts": "2026-12-21T00:05+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3dFE2bjZVRm9tTE9WZFlybGRiTm84WWpMZjQxRTdSV3JRdVl3eWYtMVZWU2lmQndVa3pCSUdqcmwyUEdMX2ZBVG5NbXlFWlJKU0hsYU9rQjdVYzg?oc=5"
+        },
+        {
+          "title": "강원도 자치행정 분야 유공 시상",
+          "source": "강원도민일보",
+          "when": "12/21 00:02",
+          "ts": "2026-12-21T00:02+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsMFFuaXU3VzhHQTdybG9KbzA3em50LU5SXzdiSjFsU1hEUUlrRW9BZkdiY24ySXNUdFBVc2hTazNJc1NENGw5blF4NkhTTnZ6MG5ZdGx4R1k1V1NXeXJKM2RPSy1NZEk?oc=5"
+        }
+      ]
     }
-   ]
-  },
-  "gangwon": {
-   "label": "강원",
-   "items": [
-    {
-     "title": "강원 ‘화이트 크리스마스’ 어려울 듯⋯성탄절 연휴 영하 12도 강추위",
-     "source": "강원일보",
-     "when": "12/21 00:20",
-     "ts": "2026-12-21T00:20+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lc2JYdHc2cW5nSnBheFZ6U2hlclczRzIxVEt3cHFmWWZ6bFUtRXN1R1pBOU1tSlNRR2FaZTMzM2RtWFVSRnJucHFONHpuRFoxeFBWYk4xdTd2S1E?oc=5"
-    },
-    {
-     "title": "[강원 겨울관광 명암 2題]폭설에 웃고 이상고온에 울고⋯강원 스키장 엇갈린 겨울 특수",
-     "source": "강원일보",
-     "when": "12/21 00:20",
-     "ts": "2026-12-21T00:20+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50aUQydkJiTkNrcFV0cEV0SUhDalJiZTVDXy1ZT2U1RjczMjUzdlMxOXBqTWJ3ZldrU0hYc0VPQjNpRUJUcnRqT2g3OExRVU5QQUxhcUw0Q0ZidW8?oc=5"
-    },
-    {
-     "title": "강원도민 ‘비만·폭음·고혈압’ 전국 최고⋯건강생활실천율도 꼴찌",
-     "source": "강원일보",
-     "when": "12/21 00:17",
-     "ts": "2026-12-21T00:17+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SOUNOSEV3UXhkQWlVQ2gybm5pQlZQbWJvV3djcGVDZzI2UEJqMkcyV1FqYVNPSFlUZlltSFRrU084RDBVbXpWWUxVSVI3VGNpR2EyZXNzbXdZYnc?oc=5"
-    },
-    {
-     "title": "[자치칼럼]국제스케이트장, 강원에서 꿈을 잇자",
-     "source": "강원일보",
-     "when": "12/21 00:10",
-     "ts": "2026-12-21T00:10+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PSHh4QnBrbUp5NWZTMzR1Mml4Yi02cWhGeklVbmlxZGNlLXM2WkxiQzNoSl90b0VYQUFiVC1wNG8tZnRfQ0tNaUIwSFhNaWVLYnhJX1YzYXBZX3M?oc=5"
-    },
-    {
-     "title": "강원도교육청 “책 읽는 학생 기른다!”⋯강원 독서교육 ‘서로(書路)’ 출범",
-     "source": "강원일보",
-     "when": "12/21 00:05",
-     "ts": "2026-12-21T00:05+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCbkFMMFVJWDRvYzNwdDJ6N1hBTnowOEVHQ0pIVDZ3VXVpV2phakdQWENmcXQzUEtva3ZPRG1sZTBHTjA5SWFGeURvV0NIX25MM3BYUE5VTU5qcDA?oc=5"
-    },
-    {
-     "title": "제9회 원주 국제뷰티페스티벌 개최",
-     "source": "강원일보",
-     "when": "12/21 00:05",
-     "ts": "2026-12-21T00:05+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1Rmt1MDZmZzRCYzZZTTlsb0hEV2dPaWxHeUd1bG0ySF9aajdGa0V5RHRFWE9zSGl5VE5zQy1EM2xuMVpNbW93SlZpMUdtckEySW1MQURZWFV2dHM?oc=5"
-    },
-    {
-     "title": "고종안 원주미래산업진흥원 제2대 원장 취임",
-     "source": "강원일보",
-     "when": "12/21 00:05",
-     "ts": "2026-12-21T00:05+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTTTB0X3AwcTg0OHBaWTFZc0xidkp4eWNaSDJ1b1g2aGRRaS1IcHdLMGtyYTRFTWxXRnpiY3E5aF94Zzh6S1NkRGJIOWpmb1lfdzc4TkxJbXozQkE?oc=5"
-    },
-    {
-     "title": "원주문화재단 송년콘서트, 예매 이틀 만에 전석 매진",
-     "source": "강원일보",
-     "when": "12/21 00:05",
-     "ts": "2026-12-21T00:05+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SNktYN3h3bG95bmlyY3ZNbVRRV2N4aHc4N0Y1S1VFU29HZUJ5V2t1M0c5b2hlODRBTGN3ZXN5NTFPYjJDUndJSzVWNERWQ1N6WjN5MTlNUG94OTg?oc=5"
-    },
-    {
-     "title": "평창강 영월읍지구 하천환경정비사업 12월21일 준공",
-     "source": "강원일보",
-     "when": "12/21 00:05",
-     "ts": "2026-12-21T00:05+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3dFE2bjZVRm9tTE9WZFlybGRiTm84WWpMZjQxRTdSV3JRdVl3eWYtMVZWU2lmQndVa3pCSUdqcmwyUEdMX2ZBVG5NbXlFWlJKU0hsYU9rQjdVYzg?oc=5"
-    },
-    {
-     "title": "강원도 자치행정 분야 유공 시상",
-     "source": "강원도민일보",
-     "when": "12/21 00:02",
-     "ts": "2026-12-21T00:02+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsMFFuaXU3VzhHQTdybG9KbzA3em50LU5SXzdiSjFsU1hEUUlrRW9BZkdiY24ySXNUdFBVc2hTazNJc1NENGw5blF4NkhTTnZ6MG5ZdGx4R1k1V1NXeXJKM2RPSy1NZEk?oc=5"
-    }
-   ]
   }
- }
 }
