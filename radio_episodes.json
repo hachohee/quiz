@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T06:11:06+09:00",
- "updatedLabel": "12/22 06:11",
+ "updated": "2026-12-22T07:37:40+09:00",
+ "updatedLabel": "12/22 07:37",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "Welcome to the AI Wedding of the Year",
+     "guid": "5e67a572-b04d-11f0-a7a7-631f60bc8bff",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3752410795.mp3",
+     "dateISO": "2026-12-22T07:04:00+09:00",
+     "dateLabel": "12/22(화) 07:04",
+     "dateShort": "12/22(화)",
+     "durationSec": 488,
+     "durationLabel": "8분 08초"
+    },
     {
      "title": "Massive Winter Storm Threatens Millions in Holiday Travel Rush",
      "guid": "ac9429fa-b04d-11f0-b754-7faf9ca4ba3f",
@@ -83,16 +93,6 @@
      "dateShort": "12/18(금)",
      "durationSec": 554,
      "durationLabel": "9분 14초"
-    },
-    {
-     "title": "Congress Overrides Trump’s Epstein Files Veto",
-     "guid": "5fb72a74-b04d-11f0-a7a7-5f6180dd23a9",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9310290556.mp3",
-     "dateISO": "2026-12-18T06:49:00+09:00",
-     "dateLabel": "12/18(금) 06:49",
-     "dateShort": "12/18(금)",
-     "durationSec": 424,
-     "durationLabel": "7분 04초"
     }
    ],
    "ok": true,
@@ -300,6 +300,16 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/I0000-2014-goodmorningpops",
    "episodes": [
     {
+     "title": "12/22(화) Waiting on the World to Change - John Mayer",
+     "guid": "gid://kbs-podcast/6b29a23722c35d2cf90dc51b",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b29a23722c35d2cf90dc51b.mp3",
+     "dateISO": "2026-12-22T07:03:30+09:00",
+     "dateLabel": "12/22(화) 07:03",
+     "dateShort": "12/22(화)",
+     "durationSec": 691,
+     "durationLabel": "11분 31초"
+    },
+    {
      "title": "12/21(월) Last Train to London - Electric Light Orchestra",
      "guid": "gid://kbs-podcast/6b28523b22c35d2cf90dabfc",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b28523b22c35d2cf90dabfc.mp3",
@@ -368,16 +378,6 @@
      "dateShort": "12/11(금)",
      "durationSec": 713,
      "durationLabel": "11분 53초"
-    },
-    {
-     "title": "12/10(목) Cayman Islands - Kings of Convenience",
-     "guid": "gid://kbs-podcast/6b19d042faec22a01454159d",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b19d042faec22a01454159d.mp3",
-     "dateISO": "2026-12-10T07:03:30+09:00",
-     "dateLabel": "12/10(목) 07:03",
-     "dateShort": "12/10(목)",
-     "durationSec": 751,
-     "durationLabel": "12분 31초"
     }
    ],
    "ok": true,
