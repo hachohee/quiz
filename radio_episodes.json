@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T07:32:08+09:00",
- "updatedLabel": "12/21 07:32",
+ "updated": "2026-12-22T06:11:06+09:00",
+ "updatedLabel": "12/22 06:11",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,26 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "Massive Winter Storm Threatens Millions in Holiday Travel Rush",
+     "guid": "ac9429fa-b04d-11f0-b754-7faf9ca4ba3f",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY6709197114.mp3",
+     "dateISO": "2026-12-22T01:28:00+09:00",
+     "dateLabel": "12/22(화) 01:28",
+     "dateShort": "12/22(화)",
+     "durationSec": 485,
+     "durationLabel": "8분 05초"
+    },
+    {
+     "title": "Cuba Braces For Potential US Military Operation",
+     "guid": "06b370b2-b04e-11f0-adaa-e3bb285833ef",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9063608654.mp3",
+     "dateISO": "2026-12-21T21:05:00+09:00",
+     "dateLabel": "12/21(월) 21:05",
+     "dateShort": "12/21(월)",
+     "durationSec": 451,
+     "durationLabel": "7분 31초"
+    },
     {
      "title": "He Helped Execute the Maduro Operation. Prosecutors Say He Also Bet on It.",
      "guid": "2b79603c-af7c-11f0-9be7-dfa0bad268f7",
@@ -73,26 +93,6 @@
      "dateShort": "12/18(금)",
      "durationSec": 424,
      "durationLabel": "7분 04초"
-    },
-    {
-     "title": "UK Prime Minister Hopes To End Centuries-Old Tradition",
-     "guid": "aaff6c9e-b04d-11f0-b754-cf3a70383ccf",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7005718415.mp3",
-     "dateISO": "2026-12-18T01:32:00+09:00",
-     "dateLabel": "12/18(금) 01:32",
-     "dateShort": "12/18(금)",
-     "durationSec": 478,
-     "durationLabel": "7분 58초"
-    },
-    {
-     "title": "Trump Issues Eleventh-Hour Veto on Epstein Records Bill",
-     "guid": "05b256e2-b04e-11f0-adaa-2fb9d747a917",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY8434134719.mp3",
-     "dateISO": "2026-12-17T22:20:00+09:00",
-     "dateLabel": "12/17(목) 22:20",
-     "dateShort": "12/17(목)",
-     "durationSec": 384,
-     "durationLabel": "6분 24초"
     }
    ],
    "ok": true,
@@ -109,6 +109,26 @@
    "desc": "하루 두 번, 세계 뉴스를 깊이 있게 (보통 25~30분)",
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
+    {
+     "title": "European team join investigation of Serbia weapons blast",
+     "guid": "urn:bbc:podcast:p0pvgb5v",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pvg7xb.mp3",
+     "dateISO": "2026-12-22T01:51:00+09:00",
+     "dateLabel": "12/22(화) 01:51",
+     "dateShort": "12/22(화)",
+     "durationSec": 1836,
+     "durationLabel": "30분 36초"
+    },
+    {
+     "title": "Lebanon's PM pleads for unity after Hezbollah rally",
+     "guid": "urn:bbc:podcast:p0pvbfqg",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pvbfpr.mp3",
+     "dateISO": "2026-12-21T14:22:00+09:00",
+     "dateLabel": "12/21(월) 14:22",
+     "dateShort": "12/21(월)",
+     "durationSec": 1569,
+     "durationLabel": "26분 09초"
+    },
     {
      "title": "The Global Story: Why the US is betting on a controversial cancer test",
      "guid": "urn:bbc:podcast:p0ptys9j",
@@ -168,26 +188,6 @@
      "dateShort": "12/18(금)",
      "durationSec": 1841,
      "durationLabel": "30분 41초"
-    },
-    {
-     "title": "US Congress defies Trump veto on Epstein files",
-     "guid": "urn:bbc:podcast:p0pttr5p",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pttq85.mp3",
-     "dateISO": "2026-12-18T01:55:00+09:00",
-     "dateLabel": "12/18(금) 01:55",
-     "dateShort": "12/18(금)",
-     "durationSec": 1615,
-     "durationLabel": "26분 55초"
-    },
-    {
-     "title": "UN peacekeepers killed by Israeli artillery in Syria",
-     "guid": "urn:bbc:podcast:p0ptp7xg",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0ptp79h.mp3",
-     "dateISO": "2026-12-17T14:50:00+09:00",
-     "dateLabel": "12/17(목) 14:50",
-     "dateShort": "12/17(목)",
-     "durationSec": 1761,
-     "durationLabel": "29분 21초"
     }
    ],
    "ok": true,
@@ -395,6 +395,46 @@
    "rss": "https://minicast.imbc.com/PodCast/pod.aspx?code=1000674100000100000",
    "episodes": [
     {
+     "title": "12/21(월) [사회어때] 대한항공 찐댄 논란 (오찬호작가, MC장원)",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261221_11.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261221_11.mp3",
+     "dateISO": "2026-12-21T08:30:00+09:00",
+     "dateLabel": "12/21(월) 08:30",
+     "dateShort": "12/21(월)",
+     "durationSec": 1674,
+     "durationLabel": "27분 54초"
+    },
+    {
+     "title": "12/21(월) 3부 [여야어때] 만민공동회, 한동훈 출정식? / 흔들리는 김민석 리더십 (곽우신,김은지)",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_3/LOOK_20261221_3.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_3/LOOK_20261221_3.mp3",
+     "dateISO": "2026-12-21T08:00:00+09:00",
+     "dateLabel": "12/21(월) 08:00",
+     "dateShort": "12/21(월)",
+     "durationSec": 1448,
+     "durationLabel": "24분 08초"
+    },
+    {
+     "title": "12/21(월) 2부 [이슈인터뷰1] 한미정상회담 평가는? (최종건 연세대 정치외교학과 교수) [6분집중] 밈으로 소비되는 성인 ADHD (유승민 작가)",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_2/LOOK_20261221_2.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_2/LOOK_20261221_2.mp3",
+     "dateISO": "2026-12-21T07:30:00+09:00",
+     "dateLabel": "12/21(월) 07:30",
+     "dateShort": "12/21(월)",
+     "durationSec": 1340,
+     "durationLabel": "22분 20초"
+    },
+    {
+     "title": "12/21(월) [JB TIMES] (더 막내작가)",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261221_1.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261221_1.mp3",
+     "dateISO": "2026-12-21T07:05:00+09:00",
+     "dateLabel": "12/21(월) 07:05",
+     "dateShort": "12/21(월)",
+     "durationSec": 1241,
+     "durationLabel": "20분 41초"
+    },
+    {
      "title": "12/20 (일) 인문학으로 읽는 세계 인.문.계. | 애트워터&루지우",
      "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261220.mp3",
      "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261220.mp3",
@@ -433,46 +473,6 @@
      "dateShort": "12/18(금)",
      "durationSec": 1478,
      "durationLabel": "24분 38초"
-    },
-    {
-     "title": "12/18 (금) 2부 [이슈인터뷰1] 20%대 찍은 국정지지율, 핵심 요인은? (윤희웅 오피니언즈 대표) [6분집중] 폭설에 열흘째 갇혀있어요! (유승민 작가)",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_2/LOOK_20261218_2.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_2/LOOK_20261218_2.mp3",
-     "dateISO": "2026-12-18T07:30:00+09:00",
-     "dateLabel": "12/18(금) 07:30",
-     "dateShort": "12/18(금)",
-     "durationSec": 1309,
-     "durationLabel": "21분 49초"
-    },
-    {
-     "title": "12/18 (금) [JB TIMES] 이해충돌 논란 속 한준호 “수사기관 공정성 보장” | 권익위 “한준호, 14일 내 회피 신청해야” | 민주당 曺탄핵 청년 민심 간담회, 쓴소리 쏟아졌다 | 최길수 특감 홀로 두 달…8명 중 7명 ‘공석’ | ‘수능 AI 커닝’ 6명, 10년간 응시 제한 | ‘공직선거법 위반’ 전광훈 1심 집행유예 | “찐댄인 척 역겹다” 대한항공 직원들 막말 파장 (더 막내작가)",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261218_1.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261218_1.mp3",
-     "dateISO": "2026-12-18T07:05:00+09:00",
-     "dateLabel": "12/18(금) 07:05",
-     "dateShort": "12/18(금)",
-     "durationSec": 1242,
-     "durationLabel": "20분 42초"
-    },
-    {
-     "title": "12/17(목) [경제어때] 기업과 국가의 밀착 | 주 52시간제 | 가계부채 줄어들고 있다? (김원장 경제학전 대표, 우석진 명지대 교수)",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261217_11.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261217_11.mp3",
-     "dateISO": "2026-12-17T08:30:00+09:00",
-     "dateLabel": "12/17(목) 08:30",
-     "dateShort": "12/17(목)",
-     "durationSec": 1856,
-     "durationLabel": "30분 56초"
-    },
-    {
-     "title": "12/17(목) 3부 탄핵 반대 대국민보고서 공개, 핵심은? (박형수 국민의힘 의원) | 국악계 성폭력 고발 그 이후...(박지영 변호사 전통공연예술인反성폭력연대 법률대리인)",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_3/LOOK_20261217_3.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_3/LOOK_20261217_3.mp3",
-     "dateISO": "2026-12-17T08:00:00+09:00",
-     "dateLabel": "12/17(목) 08:00",
-     "dateShort": "12/17(목)",
-     "durationSec": 1473,
-     "durationLabel": "24분 33초"
     }
    ],
    "ok": true,
@@ -489,6 +489,56 @@
    "desc": "아침 7시 30분, 뉴스 뒤 이야기",
    "rss": "https://www.omnycontent.com/d/playlist/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/b28168e2-c100-4ce4-92b3-af56000e0f7a/podcast.rss",
    "episodes": [
+    {
+     "title": "[2026/12/21] [뉴스쇼 방송 전체듣기]",
+     "guid": "74839cad-978b-411a-bcbd-b527001da10a",
+     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/74839cad-978b-411a-bcbd-b527001da10a/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
+     "dateISO": "2026-12-21T10:55:13+09:00",
+     "dateLabel": "12/21(월) 10:55",
+     "dateShort": "12/21(월)",
+     "durationSec": 7091,
+     "durationLabel": "1시간 58분"
+    },
+    {
+     "title": "[2026/12/21] \"전관예우 넘치는 조희대\" 김기표가 직격한 변호인단! | 김기표 더불어민주당 의원",
+     "guid": "1bff713a-3f5d-46c4-ac72-b527000e64bf",
+     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/1bff713a-3f5d-46c4-ac72-b527000e64bf/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
+     "dateISO": "2026-12-21T10:46:26+09:00",
+     "dateLabel": "12/21(월) 10:46",
+     "dateShort": "12/21(월)",
+     "durationSec": 1536,
+     "durationLabel": "25분 36초"
+    },
+    {
+     "title": "[2026/12/21] \"톨게이트비도 우리가 내주는데\" 트럼프는 왜 주한미군 흔들까? | 조용근 한국군사문제연구원 군사전략연구실장",
+     "guid": "ab1e066d-e20c-4569-a750-b527000e64c6",
+     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/ab1e066d-e20c-4569-a750-b527000e64c6/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
+     "dateISO": "2026-12-21T10:45:42+09:00",
+     "dateLabel": "12/21(월) 10:45",
+     "dateShort": "12/21(월)",
+     "durationSec": 2417,
+     "durationLabel": "40분 17초"
+    },
+    {
+     "title": "[2026/12/21] [뉴스 연구소 2부] \"고려대는 23일 국회로 갑니다\" 선배 김준일 감동받은 인터뷰 | 박원석 윤희석 김준일 박순봉",
+     "guid": "368620ed-c391-4cfa-994d-b52601856737",
+     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/368620ed-c391-4cfa-994d-b52601856737/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
+     "dateISO": "2026-12-21T08:58:18+09:00",
+     "dateLabel": "12/21(월) 08:58",
+     "dateShort": "12/21(월)",
+     "durationSec": 1402,
+     "durationLabel": "23분 22초"
+    },
+    {
+     "title": "[2026/12/21] [뉴스 연구소 1부] \"민주당은 맞을 수밖에 없다!\" 박원석 실망한 김민석 회견 | 박원석 윤희석 김준일 박순봉",
+     "guid": "b7636536-70fc-4f93-96c2-b5260185673a",
+     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/b7636536-70fc-4f93-96c2-b5260185673a/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
+     "dateISO": "2026-12-21T08:55:20+09:00",
+     "dateLabel": "12/21(월) 08:55",
+     "dateShort": "12/21(월)",
+     "durationSec": 1609,
+     "durationLabel": "26분 49초"
+    },
     {
      "title": "[2026/12/18] [뉴스쇼 방송 전체듣기]",
      "guid": "f24cd96f-5609-4c4f-a359-b5240017e26f",
@@ -518,56 +568,6 @@
      "dateShort": "12/18(금)",
      "durationSec": 1797,
      "durationLabel": "29분 57초"
-    },
-    {
-     "title": "[2026/12/18] [뉴스락 2부] “한동훈 창당? 민주당 영구집권 열어주는 것” 김종혁·서정욱 충돌 | 현근택 김종혁 하헌기 서정욱",
-     "guid": "45069fc6-8b20-43c4-8f18-b524000843cf",
-     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/45069fc6-8b20-43c4-8f18-b524000843cf/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
-     "dateISO": "2026-12-18T09:31:32+09:00",
-     "dateLabel": "12/18(금) 09:31",
-     "dateShort": "12/18(금)",
-     "durationSec": 1256,
-     "durationLabel": "20분 56초"
-    },
-    {
-     "title": "[2026/12/18] [뉴스락 1부] “고대 학생총회만도 못해\" 민주당 부끄러운 하헌기 | 현근택 김종혁 하헌기 서정욱",
-     "guid": "0a15cbae-8d05-42a4-a6c9-b52400034f2c",
-     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/0a15cbae-8d05-42a4-a6c9-b52400034f2c/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
-     "dateISO": "2026-12-18T09:14:00+09:00",
-     "dateLabel": "12/18(금) 09:14",
-     "dateShort": "12/18(금)",
-     "durationSec": 1710,
-     "durationLabel": "28분 30초"
-    },
-    {
-     "title": "[2026/12/17] [뉴스쇼 방송 전체듣기]",
-     "guid": "b01b922b-6978-4e83-9df7-b523001ab9af",
-     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/b01b922b-6978-4e83-9df7-b523001ab9af/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
-     "dateISO": "2026-12-17T10:46:33+09:00",
-     "dateLabel": "12/17(목) 10:46",
-     "dateShort": "12/17(목)",
-     "durationSec": 6536,
-     "durationLabel": "1시간 48분"
-    },
-    {
-     "title": "[2026/12/17] [여의도 사자후 2부] \"유튜버 과잉이 낳은 폭행\" 한동훈 폭행 우려한 김근식 | 김용남 김근식 박성민 김성열",
-     "guid": "e1e3ce48-273e-4e3a-9ae1-b52300064e35",
-     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/e1e3ce48-273e-4e3a-9ae1-b52300064e35/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
-     "dateISO": "2026-12-17T09:50:58+09:00",
-     "dateLabel": "12/17(목) 09:50",
-     "dateShort": "12/17(목)",
-     "durationSec": 1406,
-     "durationLabel": "23분 26초"
-    },
-    {
-     "title": "[2026/12/17] [뉴스 연구소] \"정청래! 탄핵이 장난이야?\" 김준일 분노한 매불쇼 발언 | 김준일 평론가, 박순봉 경향신문 기자",
-     "guid": "3c4ad70e-7047-4e30-afd7-b52201809370",
-     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/3c4ad70e-7047-4e30-afd7-b52201809370/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
-     "dateISO": "2026-12-17T09:43:52+09:00",
-     "dateLabel": "12/17(목) 09:43",
-     "dateShort": "12/17(목)",
-     "durationSec": 1866,
-     "durationLabel": "31분 06초"
     }
    ],
    "ok": true,
@@ -584,6 +584,36 @@
    "desc": "돈·일·창업 이야기를 사례로 (보통 30~40분)",
    "rss": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/rss/R2018-0169-mightysuccess",
    "episodes": [
+    {
+     "title": "개미스쿨 - 반등했지만 아직 바닥 아니다? 경기 둔화 국면 속 연말·연초 투자 전략",
+     "guid": "gid://kbs-podcast/6b28a9bdb8062ecd5b7e6ce0",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b28a9bdb8062ecd5b7e6ce0.mp3",
+     "dateISO": "2026-12-21T13:23:30+09:00",
+     "dateLabel": "12/21(월) 13:23",
+     "dateShort": "12/21(월)",
+     "durationSec": 2771,
+     "durationLabel": "46분 11초"
+    },
+    {
+     "title": "오늘의 경제 뉴스 - 대통령 연이어 한은 이전 메시지… 노조는 반대 집회",
+     "guid": "gid://kbs-podcast/6b28a9b69451d746eacd75f6",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b28a9b69451d746eacd75f6.mp3",
+     "dateISO": "2026-12-21T13:23:29+09:00",
+     "dateLabel": "12/21(월) 13:23",
+     "dateShort": "12/21(월)",
+     "durationSec": 1109,
+     "durationLabel": "18분 29초"
+    },
+    {
+     "title": "12/21(월) - [개미스쿨] 반등했지만 아직 바닥 아니다? 경기 둔화 국면 속 연말·연초 투자 전략",
+     "guid": "gid://kbs-podcast/6b28a9a3bd9f148b948da966",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b28a9a3bd9f148b948da966.mp3",
+     "dateISO": "2026-12-21T13:22:30+09:00",
+     "dateLabel": "12/21(월) 13:22",
+     "dateShort": "12/21(월)",
+     "durationSec": 5991,
+     "durationLabel": "1시간 39분"
+    },
     {
      "title": "원탁의 기자들 - 내일 한미 정상회담… 관세·대미투자 담판?",
      "guid": "gid://kbs-podcast/6b24be34b8062ecd5b7e3ee6",
@@ -633,36 +663,6 @@
      "dateShort": "12/16(수)",
      "durationSec": 1166,
      "durationLabel": "19분 26초"
-    },
-    {
-     "title": "12/16(수) - [심층 인터뷰] 통합 대한항공·LCC 지각변동… 판 바뀌는 항공 시장",
-     "guid": "gid://kbs-podcast/6b221395b8062ecd5b7e0eb8",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b221395b8062ecd5b7e0eb8.mp3",
-     "dateISO": "2026-12-16T13:29:29+09:00",
-     "dateLabel": "12/16(수) 13:29",
-     "dateShort": "12/16(수)",
-     "durationSec": 5973,
-     "durationLabel": "1시간 39분"
-    },
-    {
-     "title": "원탁의 기자들K - 재벌집 자녀들 잇단 승진… 경영 책임은?",
-     "guid": "gid://kbs-podcast/6b20c04222c35d2cf90d38ba",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b20c04222c35d2cf90d38ba.mp3",
-     "dateISO": "2026-12-15T13:21:30+09:00",
-     "dateLabel": "12/15(화) 13:21",
-     "dateShort": "12/15(화)",
-     "durationSec": 2060,
-     "durationLabel": "34분 20초"
-    },
-    {
-     "title": "12/15(화) - [심층 인터뷰] \"수백억 몸값, 제값일까?\" 스토브리그 머니 게임 완벽 분석",
-     "guid": "gid://kbs-podcast/6b20c039b8062ecd5b7df5cb",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b20c039b8062ecd5b7df5cb.mp3",
-     "dateISO": "2026-12-15T13:21:29+09:00",
-     "dateLabel": "12/15(화) 13:21",
-     "dateShort": "12/15(화)",
-     "durationSec": 5983,
-     "durationLabel": "1시간 39분"
     }
    ],
    "ok": true,
@@ -679,6 +679,16 @@
    "desc": "국제 정세를 기자들이 풀어 주는 45분",
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/todayworld",
    "episodes": [
+    {
+     "title": "12/21(월) - [글로벌 이슈] 일본 '안보 3문서' 개정안 의결, 방위비 늘리고 핵잠수함 검토",
+     "guid": "gid://kbs-podcast/6b28a612b8062ecd5b7e6c62",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b28a612b8062ecd5b7e6c62.mp3",
+     "dateISO": "2026-12-21T13:07:30+09:00",
+     "dateLabel": "12/21(월) 13:07",
+     "dateShort": "12/21(월)",
+     "durationSec": 2816,
+     "durationLabel": "46분 56초"
+    },
     {
      "title": "12/18(금) - [수상한 GPS] \"아시아인은 성실하다\"… 사실은 인종주의? 뉴욕 지하철의 비극, '모범 소수자' 신화를 깨다",
      "guid": "gid://kbs-podcast/6b24af7fbd9f148b948d7ae5",
@@ -748,16 +758,6 @@
      "dateShort": "12/10(목)",
      "durationSec": 2802,
      "durationLabel": "46분 42초"
-    },
-    {
-     "title": "12/9(수) - [글로벌 이슈] 반도체는 막혀도 제조업은 버틴다 : 중국 AI경제의 두 얼굴",
-     "guid": "gid://kbs-podcast/6b18d56908062234165bbe24",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b18d56908062234165bbe24.mp3",
-     "dateISO": "2026-12-09T13:13:30+09:00",
-     "dateLabel": "12/9(수) 13:13",
-     "dateShort": "12/9(수)",
-     "durationSec": 2773,
-     "durationLabel": "46분 13초"
     }
    ],
    "ok": true,
