@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-22 06:11",
+ "updated": "2026-12-22 06:37",
  "daily_brief": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "context": [
-   "🌏 세계 — 일본 홋카이도 동쪽 해역에서 규모 7.4 지진이 발생해 '후발지진 주의정보'가 발령됐고, 중국 신장 우루무치에서는 11년 만에 메르스 확진자 3명이 확인됐습니다.",
-   "🇰🇷 국내·정치 — 마러라고 한미정상회담에서 핵잠·방위비·전작권이 논의됐고 트럼프 대통령은 내년 북미회동 가능성을 언급했습니다. 23일 '제2차 공공기관 지방이전' 발표를 앞두고 한은 노조 반대 속 이재명 대통령은 예외가 없다고 선을 그었습니다.",
-   "⛰️ 강원 — 우상호 지사가 강릉 70조 AI데이터센터 도의회 행정사무조사에 거부권을 행사해 여야가 맞서고 있으며, 홍천 풍천리 양수발전소 벌목에 맞선 37차 반대 공동행동이 열렸습니다."
+   "🌏 세계 — 러·우 성탄절·신정 휴전 합의에도 키이우 탄도미사일 공격이 이어졌고, 벨라루스에서 양측 500명씩 포로 교환이 시작됐습니다.",
+   "🇰🇷 국내·정치 — 헌재가 조희대 대법원장 탄핵심판 평의에 본격 착수했고, 오늘 14시 국회 본회의와 소통관 기자회견 공방이 이어집니다.",
+   "⛰️ 강원 — 향로봉 61.3cm·설악산 50.7cm 대설로 제설 총력전이 벌어졌고, 상급종합병원 강원권 병상 10.98% 축소안에 강원대·강릉아산병원이 반발하고 있습니다."
   ],
-  "summary": "오늘(12/21) 오후 3시 헌재 조희대 대법원장 탄핵심판 2차 평의가 열리고, 4대 은행 해킹·서울 토허구역 6개월 연장이 주요 이슈입니다. 강원권은 보행자 교통사고 오후 6~8시 집중, 횡성군 민생회복지원금 예고, 양구 '금강산 옛길' 명승 지정이 핵심입니다."
+  "summary": "오늘(12/22) 춘천~철원 고속도로 등 3건 국가도로망 반영, 인제군 장학금 41.8억원, 화천 햇빛소득마을 특교세 확보가 강원권 주요 소식이며, 행안부 전입세대정보 지방은행 확대·복지부 모바일 장애인등록증 무정차 감면이 시행됩니다."
  },
  "categories": {
   "world": {
@@ -42,18 +42,18 @@
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42TnY2ZllPOWN6bnRtR3NSVWdDTF8wdGNBVFhVbHRvU2h2b3NLMWIyMHNXb3ZOWDV4YlUxcTRYNzBtZ2hvUGYxZ1lOZDk3Zl850gFTQVVfeXFMTURMcGJKd1pQcHRvY3hHNVY0bTFWNmljc2MzZ3JKNjJaQXliT1pNVk9MSEt4RWMwWGliaXVJN1YtRkNWSHItY0NXZmN3Q2g3UG5xcTQ?oc=5"
     },
     {
+     "title": "멕시코 대통령, 美 쿠바 군사 개입 반대…\"쿠바 미래는 국민이 결정\"",
+     "source": "뉴스1",
+     "when": "12/22 03:34",
+     "ts": "2026-12-22T03:34+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Vel9YeU1QY0lZZW04R3dwNS1FYjFBTmxsbTh1VEdFaGZJQk5TQ3FJNVROZW5KYjluQ1pld2tCdDJvU2QzbnpCN2k1RkVnMGJXUXcxb3lha3NtTDNT?oc=5"
+    },
+    {
      "title": "우크라이나 공격으로 크림대교 철도 운행 전면 중단",
      "source": "VOA 한국어 홈페이지",
      "when": "12/22 03:11",
      "ts": "2026-12-22T03:11+09:00",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56Z3lsUHVvSm83TDd2cTlQVkFMWnZXRVZCNUdCRF9vWjhmbjF6eFM0M1dwYXZ6VFFtTGtRRlpmZ1Y0eTRDSWI4TVhaQ0h2UjV2SjNyWjBUVnc0SjF3eWU1ZjBBNG8wZ19l0gFrQVVfeXFMTzNnZVdlN0xMZ0tCblhmSnpuWDNRdVVDTzBXYmhMLWVtZk9xSHU1VHBteVFMa0JZcTQwV29PQW1qeDIwZ0lZb2ZCX0JIX0IwT0ZwNHdPRVdPS2dlQlNmdkpvUW9UdzlLZWg1VkU?oc=5"
-    },
-    {
-     "title": "러, 세르비아 폭발물 공장 폭발 배후설 일축…조사 참여 요구",
-     "source": "동아일보",
-     "when": "12/22 02:27",
-     "ts": "2026-12-22T02:27+09:00",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRcTIxc2Y3TXhPdDFPb3V0Z1VFZWpCa3AyTTY0RXpra0hLdDR4NFNnaUZuXzNtc1FlaEV3c0tFLXBMU0VNUkZUY2NNT3NsZFNPRnFMRV9kQllXemhTaFNlTVdSNVRUUlZCN2pEbUtSR0pYTm_SAWZBVV95cUxPREFFWnRRRm5vcV9LNDRaSm5Od29ocHVkZ2c2c1BsbE0xOUwzT0xpdkczdjd0QnNOOWZVV2RYNFRPWXM5OHZ4UXpJanYwQWJrM2xQaDVUN2RYUzFOaV9ERDR6OEVtWVE?oc=5"
     },
     {
      "title": "케임브리지대 명예총장, ‘학생과 부적절 관계’ 의혹에 일부 직무 중단",
@@ -70,24 +70,31 @@
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uejJCQ1F3UENlZ0o5dGpDVzdtc1FKOUFnN3N5UzFMdXpiVVJPZ3JKeDN3bmhRT1VMSEp5NFdsd2FmNlVMQVRmQWljMW5HOGt6azlvSG1kU1c0T1nSAWBBVV95cUxOalExS3MtNjEtTkpZX1lmaFpPX3pQaVFsTk1aZ1l3dVRONFdJb3h2bDZTbW4tRWNjeWcwQjNSdjBkOF9WcFNkTUpCaVJwS2swRGlIOHdlSFZMSk94Zlpwb0s?oc=5"
     },
     {
-     "title": "가자 유엔 구호기구 창고에 이스라엘군 폭격…어린이 등 3명 사망",
-     "source": "뉴스1",
-     "when": "12/21 22:50",
-     "ts": "2026-12-21T22:50+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MUVRkYXFUV1FaQU8tSW9JQ05zVWdhMW90aHgxR0RiZWJHMlM5RjJELUJ4SXlsRTRLSDR3WjlxZW5jSHBOWVVuRmIxcEdwVU8xemZVbDR0T01NVDFMdUZjaXV3?oc=5"
+     "title": "레바논, 헤즈볼라에 칼 빼들자 20만명 시위",
+     "source": "조선일보",
+     "when": "12/22 00:41",
+     "ts": "2026-12-22T00:41+09:00",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdnpTQk9TRlQ1WVFiM2k2NWl4LXV6emE4WjI3d19yanJpUFAyODhVM1huVmgwV0VDcjUwQ1FGY0cwTkxRQWpnemR1YTY1bU9GdzlnYlpqUFMwUkRMYlg2QjYyaW85TkM0N1RDbllIc2t4UnF3ek9HY3NUNGs2TDI4RlJKeDZnSTl1RVVtbl9xbWhpUlZUc0xTRTY2OUY?oc=5"
     },
     {
-     "title": "[이슈&논란] 中 구이저우 상공 정체불명 단발 스텔스기…LDMF 실기냐 '중국판 F-35B'냐",
-     "source": "뉴스스페이스",
-     "when": "12/21 20:18",
-     "ts": "2026-12-21T20:18+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CaU5sMWdxUEJtajQ5TDJ0U08wa2VBRUI5YjBOa2ttU2ptUE1XNWMtb0dHOUpaZGc1QW9pVVhxdmp3anp0TXVON3BMOEUtQXhSUlNLWHNqRWo0UzQ?oc=5"
+     "title": "트럼프 먼 친척들 나치 당원이었다…입당기록 확인",
+     "source": "연합뉴스",
+     "when": "12/22 00:12",
+     "ts": "2026-12-22T00:12+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HQ2hlZVExUVJMdU9FX3JhcDFmSmYtZjRUZnVvVnc3TnN1azk0a0xvRHdyX0FTdFN1aDBMcTZDbVkxbXExZWFlOXpwNVJWenQxcEl5eVYySnVzb0HSAWBBVV95cUxOTjBwUXhwTnZ0M25idGlVU3gzRm93WTJVRnlYMVgwYjhtdndpbkhJV0gzT21MOTZBSXF2VldlSG9wc2NRaGxTZU5ib3RIY0NJNG1DcV9QQ19ZdmJSdk9yb3k?oc=5"
     }
    ]
   },
   "nation": {
    "label": "전국",
    "items": [
+    {
+     "title": "[날씨] 동짓날 수도권·제주 가끔 구름 많아‥출근길 영하권 추위",
+     "source": "MBC 뉴스",
+     "when": "12/22 05:09",
+     "ts": "2026-12-22T05:09+09:00",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1MU8zdUFJWW5LTmJhOWxXNlNpc1RsWW9VR3oteXJqRHlDeVpRR3JXUjhWNzMyOWE3bWhNcy1rdGxaVU1oQnVFUzE4MXdEYVZWY3lfb0xHVnlrS01QeDB4OTZycUtNQldaOGdIZUJMYzNJM0dvR25XNNIBeEFVX3lxTE1GNXEwbUowbWppWkJLVVFzYWRkc1RXY210NHR1VHdENU5CY3NtOFVJNVl0MEZ4andiQTF0b2hIZ25CZHhEdUFLbnZzTzRFa3VhbkxlWVFkVmNUN2ZQazlNNlB1UFBtY25udENYNEViT1lrTGg3UXZvNg?oc=5"
+    },
     {
      "title": "‘이 대통령 모교’ 중앙대 학생총회 개의…조희대 탄핵 논의",
      "source": "한겨레",
@@ -96,11 +103,18 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hZFBCYWZSb3RCZ1VJZG9ncEg3Z0U3YU5CMGt3WnNPYkFEMUNGdEFFYkFmcF9GREFlZlRIY2dsYUFaOU43SERxQ1Z3Y000QWx6TjJkeGFMMnNYVUk5Njg1bHFlVTExT0hvSXR6UzNiTVZHdw?oc=5"
     },
     {
-     "title": "이 대통령, 김규하 합참의장 임명안 재가",
+     "title": "李 대통령, 김규하 합참의장 임명안 재가",
+     "source": "연합뉴스TV",
+     "when": "12/21 23:23",
+     "ts": "2026-12-21T23:23+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16aGQ5bnNxNi1GNUlfUjJIZkMtZzd2ckZUUHJQRE1pUVk1anBZLVZFRVhzLUdMZUJOQU9CNERlemxwYy1BSnVxMUEzSFE0SUhORDBDY3NldEU2WlBOVlRWZkQ5aUNJM2c?oc=5"
+    },
+    {
+     "title": "‘검은 넥타이’ 법관 대표들 “대법원장 탄핵소추 유감”…3주 만에 또 입장문",
      "source": "한겨레",
-     "when": "12/21 22:17",
-     "ts": "2026-12-21T22:17+09:00",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50Nk02aF9HUDdVeEpQaUJVeXpmV29uVmhNTUJJMEZKcDd5UzNkekE1SEpMMU1TTzlNR2U2ZzJSbThIUG45SEVqTG5PNUZ5VnZiRlJPLTVsWFFjMGdES19OR0FlWEh0bnJPcUtr?oc=5"
+     "when": "12/21 20:09",
+     "ts": "2026-12-21T20:09+09:00",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12LUV5R01XNjdoaTJFbFZVQWgxNEE4aGhXWnNkQlJiQkxaM2xEcmpNZ0VDM29GT3pfMzA3V01sOERycEpEbTh1UXRPNFZ0UF8xdkJVMzIyYlFKMzBZWVhZb0lHazZrNXJ3akdDQ2E4UndXZw?oc=5"
     },
     {
      "title": "삼성서울병원, 미세먼지 예보 응급의료 이용 영향 연구 자마 헬스 포럼 발표",
@@ -138,25 +152,11 @@
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52NDc1UUtBNTdhalpfUVF1eU1xOGtTSVFhalphb3BwUzhrYjF1Ym9JaWFLZnZhRU9sM184eGdtWk1OR0VvYWxUWU1yZnY2NGJ5aEJrZENwWVdpSVFkYlFuelZkelFpd1g5dWxySTR5Nmk0VmMzZzVyTmtn0gF6QVVfeXFMT3plN2RiWkxWcTE5YWJxa2NVWTVvMnktaHJBQmE1TF9CRDRITmdQSDBfVDF2cDhxVTdSSVg1VnJFYldwX19MU04wZ1ZEUm1ZVnVoZzJvRVN6YjkzWS1VSHNYX0xORjBxQTNwWTlRYjB3Z1lkMUU1WGdpdnc?oc=5"
     },
     {
-     "title": "“어제 마신 술인데”…출근길 음주운전 단속 줄줄이 적발",
-     "source": "KBS 뉴스",
-     "when": "12/21 19:12",
-     "ts": "2026-12-21T19:12+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkTEQ2UW9uTC1fMVRQY1FlNzF0N1RBbXpSbWpMSHRBV01BcjlqS0czS2lTUFVuS0paaDZuX3JWc3FOVExmSDVWWEJFNVNFejc1aG42N1ZpVUlucjNHYnV2bXoyTUU3QQ?oc=5"
-    },
-    {
-     "title": "최민희 당원권 정지 2년 확정…與윤리심판원, 재심신청 기각",
-     "source": "연합뉴스",
-     "when": "12/21 18:31",
-     "ts": "2026-12-21T18:31+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GdTJTS3J5Nlg3RUk2ZVI4Z1luV3NZdEhYTUxHZGlhb05LUVlHbUM5STB5cXNrR0Z4dmtRRGViMWxkWVZqN0RZMUV4WjZMWE12enExV29aZTRnS0HSAWBBVV95cUxPX3RTZFVLMFd3R1QwZndTa0VkQkp0S3dLZnlhMmlNRzhXRzZleW5Mc3pmci1oRElycWJJRC1pU0hhV0Z2ZERqZzNTZXd5SUFQMHlOSnpkZkJTQ2RKQmtKaDg?oc=5"
-    },
-    {
-     "title": "조작기소 특검에 파견 검사 지원자 0명…“특별수사관 중심 운용”",
-     "source": "한겨레",
-     "when": "12/21 18:20",
-     "ts": "2026-12-21T18:20+09:00",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96ejRCanlrR0NVamlvakxRR3RqX2JqQmhPZlZkSmJ1aW14SWhlV29XTU5JTlVvN1N1d21fY1lYOFFkVWNyV3VGRVlXS1FXTWlTcmhqajNQTkxXbFFXbTZKazlqV29kVi1WUkJhRjltU1BzQQ?oc=5"
+     "title": "與 윤리심판원, 최민희 재심신청 기각…당원권 정지 2년 확정",
+     "source": "연합뉴스TV",
+     "when": "12/21 18:38",
+     "ts": "2026-12-21T18:38+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUbUpVVTU1dEFsSXROcDJ1WXpmMEtkLUNqc01FMXdlR3ZKUlQ0VG1NLTc2LTNzSGVheDdhelVkek95czRVUnFTZWtYN0VURmpPR3kxQ2R1dFljRFAtUG43SS1SSDZjTU0?oc=5"
     }
    ]
   },
@@ -182,7 +182,7 @@
      "source": "라디오코리아",
      "when": "12/22 02:18",
      "ts": "2026-12-22T02:18+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56M0I0SmVxTTM3Y0dscE9sZFJGZmV6VkpXcEtRSGtVeWozejdubHZyRk5UZklsNHVpQURkNThnWXNsUWlkT0F4YnlST1FjcS1NTFg3ZHd4SHoxQlVWM0k0?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5QWJZSFJFRUdBNWY2ZFU0aWo1enF0OEhaeEswVEUtVGdEY2h5QVVHcmVrV2pZdGRPM2ZxT192eXkyWFBkNGNpUzZIYmlDOU9vZ3A0SUR5TGdiRUpvTUxLU1FSaW0?oc=5"
     },
     {
      "title": "원주국민체육센터, 50억 원 투입 대규모 시설 개보수",
