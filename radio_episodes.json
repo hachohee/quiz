@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T06:09:36+09:00",
- "updatedLabel": "12/23 06:09",
+ "updated": "2026-12-23T07:35:00+09:00",
+ "updatedLabel": "12/23 07:35",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "How Long Will It Take to Re-Eliminate Measles?",
+     "guid": "5e23f12e-b04d-11f0-a7a7-336ec8bc93e9",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9006290427.mp3",
+     "dateISO": "2026-12-23T06:22:00+09:00",
+     "dateLabel": "12/23(수) 06:22",
+     "dateShort": "12/23(수)",
+     "durationSec": 445,
+     "durationLabel": "7분 25초"
+    },
     {
      "title": "Dems Vow to Block $25M Red Cross HQ Sale",
      "guid": "ac50d0ec-b04d-11f0-b754-d7a7694dd672",
@@ -83,16 +93,6 @@
      "dateShort": "12/19(토)",
      "durationSec": 1114,
      "durationLabel": "18분 34초"
-    },
-    {
-     "title": "Mangione Sentenced to 35 Years in Prison",
-     "guid": "61001be8-b04d-11f0-a7a7-fbad8b1e038d",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY6993886468.mp3",
-     "dateISO": "2026-12-19T06:58:00+09:00",
-     "dateLabel": "12/19(토) 06:58",
-     "dateShort": "12/19(토)",
-     "durationSec": 483,
-     "durationLabel": "8분 03초"
     }
    ],
    "ok": true,
@@ -300,6 +300,16 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/I0000-2014-goodmorningpops",
    "episodes": [
     {
+     "title": "12/23(수) Christmas Time Is Here - Norah Jones",
+     "guid": "gid://kbs-podcast/6b2af32d22c35d2cf90ddeb3",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b2af32d22c35d2cf90ddeb3.mp3",
+     "dateISO": "2026-12-23T07:01:30+09:00",
+     "dateLabel": "12/23(수) 07:01",
+     "dateShort": "12/23(수)",
+     "durationSec": 638,
+     "durationLabel": "10분 38초"
+    },
+    {
      "title": "12/22(화) Waiting on the World to Change - John Mayer",
      "guid": "gid://kbs-podcast/6b29a23722c35d2cf90dc51b",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b29a23722c35d2cf90dc51b.mp3",
@@ -368,16 +378,6 @@
      "dateShort": "12/14(월)",
      "durationSec": 606,
      "durationLabel": "10분 06초"
-    },
-    {
-     "title": "12/11(금) Here If You Want (Pale Blue) - MOSSS",
-     "guid": "gid://kbs-podcast/6b1b2190b8062ecd5b7daac7",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b1b2190b8062ecd5b7daac7.mp3",
-     "dateISO": "2026-12-11T07:02:30+09:00",
-     "dateLabel": "12/11(금) 07:02",
-     "dateShort": "12/11(금)",
-     "durationSec": 713,
-     "durationLabel": "11분 53초"
     }
    ],
    "ok": true,
