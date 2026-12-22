@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-23 06:09",
+ "updated": "2026-12-23 06:48",
  "daily_brief": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "context": [
-   "🌏 세계 — 러·우 성탄절·신정 휴전 합의에도 키이우 탄도미사일 공격이 이어졌고, 벨라루스에서 양측 500명씩 포로 교환이 시작됐습니다.",
-   "🇰🇷 국내·정치 — 헌재가 조희대 대법원장 탄핵심판 평의에 본격 착수했고, 오늘 14시 국회 본회의와 소통관 기자회견 공방이 이어집니다.",
-   "⛰️ 강원 — 향로봉 61.3cm·설악산 50.7cm 대설로 제설 총력전이 벌어졌고, 상급종합병원 강원권 병상 10.98% 축소안에 강원대·강릉아산병원이 반발하고 있습니다."
+   "🌏 세계 — 미중 정상이 G20 계기 반도체 수출 협력에 공감대를 이뤘고, 우크라이나 종전협상도 급물살을 타고 있습니다(12/15~17 보도). 중동 무력충돌 격화로 국제유가는 3%대 급등했고 브렌트유는 5일 연속 올랐습니다.",
+   "🇰🇷 국내·정치 — 헌재가 조희대 대법원장 탄핵심판 심리에 들어가 29일 첫 변론준비기일을 잡았고, 밤사이 충남 서천에서 규모 3.6 지진이 나 중대본 1단계가 가동됐습니다. 서울대·서강대·경희대 등 9개 대학이 탄핵소추 규탄 결의를 가결했습니다.",
+   "⛰️ 강원 — 강원도의회가 2027년 예산 22개 사업 68억3천만원을 삭감했고, 강원 일자리 'AI 한파'로 3년 새 구인이 절반 줄었습니다. 내년 4월 산업용 전기요금 지역 차등으로 석탄산업전환지역은 최대 13.5원 인하됩니다."
   ],
-  "summary": "오늘(12/22) 춘천~철원 고속도로 등 3건 국가도로망 반영, 인제군 장학금 41.8억원, 화천 햇빛소득마을 특교세 확보가 강원권 주요 소식이며, 행안부 전입세대정보 지방은행 확대·복지부 모바일 장애인등록증 무정차 감면이 시행됩니다."
+  "summary": "오늘(12/23) 강원 일자리 'AI 한파', 내년 4월 산업용 전기료 지역 차등(강원 최대 13.5원 인하), 강릉 AIDC 특위를 둘러싼 도의회 여야 갈등이 강원권 주요 소식이며, 정부는 3대 민생 프로젝트에 내년 50조원을 투입하고 국가데이터처가 생애단계별 행정통계·운수업조사·북한 주요통계지표를 발표했습니다."
  },
  "categories": {
   "world": {
    "label": "세계",
    "items": [
     {
-     "title": "러시아, 쿠르스크에 북한군 참전 기념물 설치",
+     "title": "세르비아 폭발 사망 20명으로 증가…러시아, 배후설 거듭 부인",
      "source": "연합뉴스TV",
-     "when": "12/23 05:03",
-     "ts": "2026-12-23T05:03+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51OG9DeVljbVZZckpkVzNobk1QanN5SnhrSDVMU2kwVUpoWnhhSDdxU1NTMDZPa2FDTUZHWU9VcmczMlFySTVwSGhuRDBvOFZCOGJZWmpZTy04ME1tVVhNOC02MGpidjg?oc=5"
+     "when": "12/23 06:16",
+     "ts": "2026-12-23T06:16+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51U1hkWU5wZFpVRGhzanV6NXdPVW1VX0M4TDZZaFZBc0xJZl84SUJQNWwtbVhQZDBJaWl6Yml1eDhNUzlFa0swd3hFekRnVEVGTUpCZG9ZRjJMRVczZ3NFTmtOcWNUX00?oc=5"
     },
     {
-     "title": "아이젠코트, 트럼프에 '하마스 로켓' 올리브나무 조형물 선물",
-     "source": "MBC 뉴스",
-     "when": "12/23 04:43",
-     "ts": "2026-12-23T04:43+09:00",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56SHpVZk9KU1l3amZvVjdWTGlkbUZLYmY0SVFyU3poT20wWDZQb1VndnZNaFYxZDlaMldhdFVwM3BBSi15S0E1NkFHOTBHaF9pbmQ1WDcyQ29SdHdFUFRwOHowR0tHcFFRMEdiWmk0WDVmejdMNlHSAXZBVV95cUxPajgwa3Q3cF9zMTZQYW1Tek1vVlhMZE5vdmdraVAtN2dxOVMzcFhmZlpaLTFWai1mMTh1S0J6UF94R19hWHVoZ1d5ZzVvX25sX0RrRC1ETGcwNGVhZm9TVU5POE02WmNUcTlscjhGRnJCQ3ItT1ln?oc=5"
+     "title": "이스라엘 새 총리와 첫 회담 앞둔 트럼프 “네타냐후, 새 정부 흔들려 해”",
+     "source": "한겨레",
+     "when": "12/23 04:33",
+     "ts": "2026-12-23T04:33+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQTRhcDVPQ3J2UkRvTWVUTzc2QkNmdEZWNndXYWVqdUFObk9VeUk3a3lyUkFoa3ppQjRnZGp1bTRmckNwVk1wWGtGUUhTZEdkSGhrNXpkdVNCSkh5ZlE2bDhRNkpkakM4TEJwbWlJVXZGbjdrNElURjltWTdnOFdvU2lR?oc=5"
     },
     {
      "title": "네타냐후 “美 없이 이란 공습 준비, 아이젠코트가 취소” 진실 공방",
@@ -40,6 +40,13 @@
      "when": "12/23 04:30",
      "ts": "2026-12-23T04:30+09:00",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1d3J0X2g5bmF6MTR6QmZlR05pbHRXR2xZd3kwMUNyUlpKNGhieVhfUzAwbWl2aUdMWFRlc0U3U3gtd3Y4TzB3SEczVEZGMUtjLWl6YWxCanA2Y0hqUkx3TGJJLVpXZXpEOWMyZ0ZkU3dkNDQ?oc=5"
+    },
+    {
+     "title": "러, 쿠르스크에 북한군 참전 기념물…\"전략적 동맹 확인\"",
+     "source": "연합뉴스",
+     "when": "12/23 04:13",
+     "ts": "2026-12-23T04:13+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jaFlsVHNJUHNnTFdBUlVKVU1uNy1rRlRwczVTOGU1dFJEal9RRjJOTmJ2VnFVanQxbjJWZTBta3FmZVJvMnRINVQ5VF9wcG5OTEF3d2oxakZZS3fSAWBBVV95cUxQaWNleHdmQUVZZi1STThKVFNCX29hbjA4aHo1RTZoZ1E1akQ0RWF0MkkwWl8wS0NYM1pUSTEtUDFuOTg2SjBxaWxlcmxPYVZyX1JydmNOZzVrQ1lyWFpRY1I?oc=5"
     },
     {
      "title": "후티 반군 \"사우디 리야드 아람코·지잔항 등 3곳 보복 타격\"",
@@ -70,13 +77,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkNjh0SGtRRnhhUm9xUEw4MDdFUUUtMTZ6ZldNX2dJMDBUZ2NHc0FQZzhKOXNMYmJHX1BLa2pibnA1d1ZkN3QyMmZySlpETWZEMHNsQXRiNWVFWW5m?oc=5"
     },
     {
-     "title": "세르비아 군수 공장 연쇄 폭발 사고 사망자 20명으로 늘어",
-     "source": "뉴스1",
-     "when": "12/22 23:19",
-     "ts": "2026-12-22T23:19+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NUm9zeW9rQ05QQjVVQktabWQzT3ZKdTBpM2tqM0pwTU81amdqNEkwT1ZEYk1fZXdzY0tpRjFMeEpyWnNZaXVZZXhhU09xSUpqV3Jz?oc=5"
-    },
-    {
      "title": "유엔 65년 만에 '임시 사무총장' 체제… 안보리 상임이사국, 차기 총장 합의 무산",
      "source": "뉴스핌",
      "when": "12/22 21:26",
@@ -89,6 +89,13 @@
    "label": "전국",
    "items": [
     {
+     "title": "캄보디아 마약왕-422억 사기총책 등 46명 국내 송환",
+     "source": "동아일보",
+     "when": "12/23 04:30",
+     "ts": "2026-12-23T04:30+09:00",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoZnVjU0N6OWFvWE5kTzJBN3JPVlVyX1MwOVZVYzJjMzFxVVRMOWQ1MXRBRDEybzNaWHhiQk4tNXRVS1hYZm5XSGNUc2pWcEdOaVZtRjdWYzBXY2oyYmNScmpxd2I1akhKaV9hYkRtZ2l1LXlhdUHSAWZBVV95cUxPVzYxTGdfRXlRUTlQOElSVDNGbW5aYXdvcnlHU0RsUmI5VFN2MFQ4RXhNTldhZnpMR04tLS1fNERQek9RQmpDZ0I2by1iREtNSmNkZ05FTm5JSmdhVEpsNl9kUTR5YUE?oc=5"
+    },
+    {
      "title": "강원대병원, 건강보험 빅데이터 분석센터 개소",
      "source": "MEDI:GATE NEWS",
      "when": "12/23 03:47",
@@ -96,11 +103,11 @@
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDNHlONl9zMkltQnBMMlB1TURNOXpBUDZEYjJ3NG5aa041bHphWndxZUhjemhGZFBPd19pdHFoTnZiZGlPQ0NxVzF5dW10bUQwV2t2ZDVlQQ?oc=5"
     },
     {
-     "title": "충남 서천 규모 3.6 지진…올해 한반도 최대 규모 지진",
-     "source": "연합뉴스TV",
-     "when": "12/23 01:24",
-     "ts": "2026-12-23T01:24+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84bzBMdWdvOUliVm0wdXo0akVnQ1FiYkZTNlY3dnJTeUJkejlIdkFfOHZNWGJPMjFWOGdlal80T0cxTG9YX0ZObDRfSUFKLUg2cXJsQzhvYUg1NlNSb3F3R0c2Y0w0YkU?oc=5"
+     "title": "충남 서천서 규모 3.6 지진‥중대본 '비상 1단계' 발령",
+     "source": "MBC 뉴스",
+     "when": "12/23 01:40",
+     "ts": "2026-12-23T01:40+09:00",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rVmpoczd0emtPNUFzVFpzLVo1dDdVVTN3UnJEeVJDQXpGSXk0N09JSHFpdnNGcW9pMXk5YzdXOXpZRDA0eV9MUHNLenRjbUtfT0FFTV9SbXdhdk40UDVOdXdZWXJOU3ctd0Y2WTdjQnpyZUtySkp6RNIBeEFVX3lxTE5adHZub01ZbW0zN3dEamxyQU12UGF2Mkt1RlJrWUpxZXhrWF9sRjNQUDVEX1JpczlfUGtXbmdXZkVyMHlEb2lyNVgybzU2TWRhYVdMM0I5Tl9OMkxJYkFmNkx2SUhTcnNtemtiX3Mxa3l5U3plM1dpTQ?oc=5"
     },
     {
      "title": "연명의료 중단 시기 '임종 직전'서 '말기'로 앞당기나…국가생명윤리심의위 권고",
@@ -108,6 +115,13 @@
      "when": "12/23 01:22",
      "ts": "2026-12-23T01:22+09:00",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MY3l6dmpWb2NjUzFrbVczYUUxeVhHNGxhNmdtREFaLVhJTEVnbnNuRGxkSTYxazIxUVRyTER0S1N1UjF3WnpEbVVzc01xOFZDaFpTWkxjWQ?oc=5"
+    },
+    {
+     "title": "‘투표록 사후 변조’ 선관위 공무원 1명 구속…2명은 기각",
+     "source": "한겨레",
+     "when": "12/23 01:19",
+     "ts": "2026-12-23T01:19+09:00",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CNGRJWGxreTFDWkpzY3pnOWJ4b1hKMVZ3REJuTGhOelBZTmhTWFBvNjJOb0FaeklUeVY1end0RDV3NFlvR3FoTVJQS0IzUlp5cC12enNNR2pFc2kwbEdhOGR0NjQxMzBtWGtPU0RzeXd0Zw?oc=5"
     },
     {
      "title": "서울대도 ‘대법원장 탄핵 규탄’ 결의안 통과…이대 등도 밤새 논의중",
@@ -131,32 +145,18 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzUTZFbkpKTW04OVhrNmFKY1E1M3VIdC1hWTA0bFI4VkJ3Wkk5b3JsOXhvMHo1YndIeFBHRm9nOEx1UHRGQ0NUaUp0Q2w2Skd4bmVLeE1WU0lCWFhzWUJDWTRyQl9Zd00?oc=5"
     },
     {
-     "title": "‘투표록 조작’ 선관위 직원 1명 구속…2명은 기각",
-     "source": "조선일보",
-     "when": "12/22 23:36",
-     "ts": "2026-12-22T23:36+09:00",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdkZRWFZkZDNOeDJfemg3SkY5dVl0X1IxZ0NTMnhvaTZZNkxmd0VzZExMdU8yTDBucDFYWkplZEhRZWpkcEsyOFQ2MjdlU201SFd3SlFZSF9LT3FqMXdsMlRtblJhZC0xSVo1bXRtMkF6dXVBTVF4VGIzUkk3OVlmdDdLekdtTXM?oc=5"
-    },
-    {
-     "title": "한준호 등장하자 “거짓말장관!”…국힘 고성에 본회의 아수라장",
-     "source": "한겨레",
-     "when": "12/22 22:09",
-     "ts": "2026-12-22T22:09+09:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEOGh3MjNic1RNV3ZBQXBnN0lyU3RYNDlBaUp2SGQwUVFUTVdCM1U5U3E1ZDg5N3BpbEhFNTRhQ3B2LWtzLTVqdDVZQWVjQ3h1eG1XV24yOXpKNlBSZzhkWlBCUkpMeF9TRGRsWmFNcVNYbVZ6?oc=5"
-    },
-    {
      "title": "사기 피해자, 소송 이겨도…구제까지 산 넘어 산",
      "source": "KBS 뉴스",
-     "when": "12/22 19:26",
-     "ts": "2026-12-22T19:26+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92SjRibzYzYVczSHdvUlJtREs3cEQ2cV9hcWR0eGUtaFBDb21oeWRRdWlnU0ZrZGFUN3Brb0g0NHF1S2UyM1lGMkFnb2F3bW90WnB1U09LR1dUVE1DeVhtaTR2dHowZw?oc=5"
+     "when": "12/22 19:23",
+     "ts": "2026-12-22T19:23+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfM0pLSkVLdTdRRVVZTnVxQWJLUWhreHcyRmtFdldycUo2TEQ0b0ZHWUF2MmhJRXc0eXozY1dQeUh5eVc5XzBaMV9Wd3dmNVlObDAtNF9LVWN6cXVqbGZidmI2QktxQQ?oc=5"
     },
     {
-     "title": "국방부 “한-미, 전작권 목표연도까지 반드시 전환”…시기는 미공개",
-     "source": "한겨레",
-     "when": "12/22 19:20",
-     "ts": "2026-12-22T19:20+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04bjNJQzdNMGdJaExib0pjbkdIdGxSV0t6LUZLNENVT21QTGprWXBVRFZOYU1lczBEOVQ4Q3JQMEhSZ09BM0xoQXdjbWR5Z1V0a1RqTU9TenZaMlBVZUVoU3ZYMXNFSTV6?oc=5"
+     "title": "여객기 참사 2주기…“2년 새 세 번째 장례 참담”",
+     "source": "KBS 뉴스",
+     "when": "12/22 19:22",
+     "ts": "2026-12-22T19:22+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53eFh1QlBXR2hhRUNVd1B4RlZFT190YjhNN3g0anZHbTh3TzFzZUN5VVMwc1kzbEhkTjZVanF3R3FYNTQyRjF4X2h6bC1FcnZHVFY5dU9aN3VNSVVuVkJLbF9oUk5Gdw?oc=5"
     }
    ]
   },
