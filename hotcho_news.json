@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 03:05",
+ "updated": "2026-12-23 06:09",
  "daily_brief": {
   "date": "2026-12-22",
   "context": [
@@ -14,11 +14,53 @@
    "label": "세계",
    "items": [
     {
+     "title": "러시아, 쿠르스크에 북한군 참전 기념물 설치",
+     "source": "연합뉴스TV",
+     "when": "12/23 05:03",
+     "ts": "2026-12-23T05:03+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51OG9DeVljbVZZckpkVzNobk1QanN5SnhrSDVMU2kwVUpoWnhhSDdxU1NTMDZPa2FDTUZHWU9VcmczMlFySTVwSGhuRDBvOFZCOGJZWmpZTy04ME1tVVhNOC02MGpidjg?oc=5"
+    },
+    {
+     "title": "아이젠코트, 트럼프에 '하마스 로켓' 올리브나무 조형물 선물",
+     "source": "MBC 뉴스",
+     "when": "12/23 04:43",
+     "ts": "2026-12-23T04:43+09:00",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56SHpVZk9KU1l3amZvVjdWTGlkbUZLYmY0SVFyU3poT20wWDZQb1VndnZNaFYxZDlaMldhdFVwM3BBSi15S0E1NkFHOTBHaF9pbmQ1WDcyQ29SdHdFUFRwOHowR0tHcFFRMEdiWmk0WDVmejdMNlHSAXZBVV95cUxPajgwa3Q3cF9zMTZQYW1Tek1vVlhMZE5vdmdraVAtN2dxOVMzcFhmZlpaLTFWai1mMTh1S0J6UF94R19hWHVoZ1d5ZzVvX25sX0RrRC1ETGcwNGVhZm9TVU5POE02WmNUcTlscjhGRnJCQ3ItT1ln?oc=5"
+    },
+    {
+     "title": "네타냐후 “美 없이 이란 공습 준비, 아이젠코트가 취소” 진실 공방",
+     "source": "동아일보",
+     "when": "12/23 04:30",
+     "ts": "2026-12-23T04:30+09:00",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wanFfVS1hTzdRcDFNNWY4bk5OSUpXOURBTEVacktVdE4yTWo4VktqbWFEOWJPa2xadV8yUHJvdVA2UEtRWTNReDJXV3JOaXNXNTJFdU9ZSUpBaV9sV1pTejRyQ0ZCWWYxYVMzaUNlbGQwYjjSAWZBVV95cUxNNHE5anFwNTZwWl9KM3ZrcGN3dGt4R2lHZ2xwTl92ZTJ2c19ud09zNENhMVpFcDJXQ3JMbFM1SUJVOUMydEhXcnlNUlZFbElzMVlGQTB6azFlZDVnWlVjTDlRUkdPTnc?oc=5"
+    },
+    {
+     "title": "中 첫 항모 랴오닝, 서태평양-남중국해 훈련 마치고 복귀",
+     "source": "동아일보",
+     "when": "12/23 04:30",
+     "ts": "2026-12-23T04:30+09:00",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1d3J0X2g5bmF6MTR6QmZlR05pbHRXR2xZd3kwMUNyUlpKNGhieVhfUzAwbWl2aUdMWFRlc0U3U3gtd3Y4TzB3SEczVEZGMUtjLWl6YWxCanA2Y0hqUkx3TGJJLVpXZXpEOWMyZ0ZkU3dkNDQ?oc=5"
+    },
+    {
+     "title": "후티 반군 \"사우디 리야드 아람코·지잔항 등 3곳 보복 타격\"",
+     "source": "MBC 뉴스",
+     "when": "12/23 03:49",
+     "ts": "2026-12-23T03:49+09:00",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XZU1EdmZaMWhnRUlra2JYbHdzVDU4eWNGdVl2TnBfRmJHYlltM212bndxcldaYXF6akJRWG5YUmFBRDcwbl9pUGJPWGFYanEyMkdxaDJUdDR3ZG9SSzcxbHc4ZjF5NEFqdC1XRzRFWHItV0phMXfSAXZBVV95cUxPY0xCM2dyLWlIRmJ1ZkZwdjZld2QwSjF1Z3FDSVpmUng4YWtLTG1SSUhxOHpUVklXcFNrbFh6UWJRNzhmRGotV3ZiNDhYMC1kd1B0MHA0OWlKU0EzNGtiM0c3MG5Ndm9sNkJvcjhiQkoyeXRHa0F3?oc=5"
+    },
+    {
      "title": "신압록강대교 개통 첫 달, 랴오닝성 교역 14.6% 반등",
      "source": "VOA 한국어 홈페이지",
      "when": "12/23 01:36",
      "ts": "2026-12-23T01:36+09:00",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kWE5xYm5GYmplcTgzWWt6Wnd3dnRXTXhzLTltOVlCdnFCSXV2cEkzMklrMDhsSmJzaFFBOTQ4NVZsb2hHd09MbFMyOEhwWjRXTS1yR0xxWnFKUDFReno4VElOaGVlTVM5VXRWaFNablY1Y1BJTWpwUDB2Z1jSAX9BVV95cUxNV1BoaWx3NFFmS3pTbDlzVzZ5OHpKcm9UYnFHTzVlSW9BbWRKbzJKYTczVnoxLVJDUXhsel9EV0lkdU1XTm9PQ2hETVN5dmdicEZqM3ZLbmJXbmtLb3J4Tm1lMDZKNHpGNmVFam5xemFHSDFKYlpNeEtDaUQwNUZN?oc=5"
+    },
+    {
+     "title": "젤렌스키 \"트럼프와 통화…요격미사일 조만간 도착할 것\"",
+     "source": "연합뉴스TV",
+     "when": "12/23 01:25",
+     "ts": "2026-12-23T01:25+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NRThFYkowWmhJWmdIUnJfNk40N0JtUFNVOWxVV2hBbnhFSUxQR2xaMzhkVlM2TXJPYXJwMmhoYTlaSnFtb0lPZU9QSk0xRDRGYjg1YlhTYkJudkR2MENoeVFiaHhWcGc?oc=5"
     },
     {
      "title": "우크라 '전쟁 영웅' 잘루즈니 전 총사령관, 주영 대사 사임… 젤렌스키 최대 대항마 될까",
@@ -28,11 +70,11 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkNjh0SGtRRnhhUm9xUEw4MDdFUUUtMTZ6ZldNX2dJMDBUZ2NHc0FQZzhKOXNMYmJHX1BLa2pibnA1d1ZkN3QyMmZySlpETWZEMHNsQXRiNWVFWW5m?oc=5"
     },
     {
-     "title": "후티 반군 \"사우디 리야드 아람코·지잔항 등 3곳 보복 타격\"",
-     "source": "연합뉴스",
-     "when": "12/22 23:13",
-     "ts": "2026-12-22T23:13+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEZzZBWVZpcUw4RnVCNWR3LWRZXzNhOGlaVkZUQjRUMi05UTRnNFFkaVpXWHlocVBMdkc1emU4UHIxb2E3Y1AtemRUMXM0cXdfSkVnakZEMTE0eU3SAWBBVV95cUxORzFGdFkybWlIb0E5bFd1RlM0ZFNscGRVMFBKSURZV0xzOFBpM2NDcVpkc2xFdWpzeEJoNldTN0xZUm1JUDFuTDA3VjN0SlI3R3o1R1ltNnBNcm5NWE5tQzI?oc=5"
+     "title": "세르비아 군수 공장 연쇄 폭발 사고 사망자 20명으로 늘어",
+     "source": "뉴스1",
+     "when": "12/22 23:19",
+     "ts": "2026-12-22T23:19+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NUm9zeW9rQ05QQjVVQktabWQzT3ZKdTBpM2tqM0pwTU81amdqNEkwT1ZEYk1fZXdzY0tpRjFMeEpyWnNZaXVZZXhhU09xSUpqV3Jz?oc=5"
     },
     {
      "title": "유엔 65년 만에 '임시 사무총장' 체제… 안보리 상임이사국, 차기 총장 합의 무산",
@@ -40,54 +82,19 @@
      "when": "12/22 21:26",
      "ts": "2026-12-22T21:26+09:00",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tYXhtQ1dwZUtsRUs4RHAyTHZUUDhvcU9pOGpJeGx5OG4xZ2g3bElrVE5wUzcydWphajhCNHdKa3J1a0k0R0VRTXpDX2FPMDVZdldaTVI4amdLZ3V5?oc=5"
-    },
-    {
-     "title": "마두로처럼 한밤중 잡혀갈라… 그린란드 총리 \"납치 대비했다\"",
-     "source": "조선일보",
-     "when": "12/22 21:03",
-     "ts": "2026-12-22T21:03+09:00",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN2Y5WEJjTFZmN19kbHFsdjFVSUJkcEtQRnpyNmQ0SW9IUF9oNzFYUVE4cDVkOVBnenpsa3UwU3R6RHZ6Z2l2R1JXekFNNEdVcnhSMEJLaWhzeXRUbnlnM3hRekxjMzFQZWVUS3J1ZlNmNmlFVWZzaUlTOGcwOTI4bkVJRWZEZEhITDNqYU1kU3J0a1ZWTzR4VVptdWtJUQ?oc=5"
-    },
-    {
-     "title": "네타냐후 “독자적 대이란 공격 준비했는데 새 정부가 취소”",
-     "source": "경향신문",
-     "when": "12/22 20:29",
-     "ts": "2026-12-22T20:29+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03bnVsTVozUndvajdaRjduNTdkc29VRzU2ZGxWWGtUSzJFa1VmX0NVQWQ4NS1JaENnSUxWb25XV3BGTlhIRDE4YzF2aU1oSDF5R1REYXNGWWNNQdIBX0FVX3lxTE1BWlpsOXhkTk1zWmY5MGVhMVJWMWcxbFFCWHJNWTVHNUkxVkpuNHctZm0wMkpscjdpMTJ5Ykw1U0Q5TTJ5REdqcHBtZDZoejhBUFNkOGR6Tk81Z25ieGtv?oc=5"
-    },
-    {
-     "title": "트럼프, 쿠바 정권도 무너뜨리려 하나",
-     "source": "경향신문",
-     "when": "12/22 20:28",
-     "ts": "2026-12-22T20:28+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoZnlYTzZBV2Z0WGRzMVJuX05hai0xQzFvcW9WREpqd3pBTGIxcUpQbHMwVzUwWVJzYmJnNjhxR3VTamhaSlN2ZE1JdVNzSHdTbnlHY2tvVjhZQQ?oc=5"
-    },
-    {
-     "title": "크렘린궁 \"우크라 크림대교 공격에도 성탄·새해 휴전 그대로\"",
-     "source": "연합뉴스",
-     "when": "12/22 20:02",
-     "ts": "2026-12-22T20:02+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XMENFUUdmbnJwTEpYMmtqQkJfVXFNcGd1NUJ0R3ltdGZPSGd0Zk5yQlJXTDdlaGF6SFAtNVZqWUNuWHh6U1dOT1BGZzdnbWtYc1RJNnFJT05wNVXSAWBBVV95cUxQVExMSF9oaTlqeURDRU42RGg3UEI2eC1PYmdDaHlfQVNfZzcySDZmRmw1aXp4OHJKV1NDcThqNERfT29odTkzV1ZlQ2lzVm81VzVFOFpsekp6eTZIZk03cG8?oc=5"
-    },
-    {
-     "title": "젤렌스키 \"자체 개발 탄도미사일, 러 실전 타격 첫 성공\"",
-     "source": "파이낸셜뉴스",
-     "when": "12/22 19:45",
-     "ts": "2026-12-22T19:45+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VM1F2aUwzX3ktSkxqbUZWdHowNF9rYmtUZ01lRkQxeDdUVS1vbWc1LXRrWFRSaWFqekt5WmJzc2NKLW5ld0FoOG5mYk1qVnV4RVF1TElRaTlHZw?oc=5"
-    },
-    {
-     "title": "트럼프·아이젠코트 첫 정상회담…“이란 440㎏ 농축우라늄 최우선 논의”",
-     "source": "한겨레",
-     "when": "12/22 19:14",
-     "ts": "2026-12-22T19:14+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZlUxOU9NRndBLU8tbk1DNGhtN0hMaFROdDVRRnVwUHM1V3NzSFp5bmxMOFdjSjU4Z1E2eXVyRnJMN3VYb3Nrdk1XbXdGQW5tVzBKTllYd1J2ZXpXcHZHWVhNTk8tYzJMVW1GRGZnREpiYkk2NjJydjZlVlJEX2ZKYUd3?oc=5"
     }
    ]
   },
   "nation": {
    "label": "전국",
    "items": [
+    {
+     "title": "강원대병원, 건강보험 빅데이터 분석센터 개소",
+     "source": "MEDI:GATE NEWS",
+     "when": "12/23 03:47",
+     "ts": "2026-12-23T03:47+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDNHlONl9zMkltQnBMMlB1TURNOXpBUDZEYjJ3NG5aa041bHphWndxZUhjemhGZFBPd19pdHFoTnZiZGlPQ0NxVzF5dW10bUQwV2t2ZDVlQQ?oc=5"
+    },
     {
      "title": "충남 서천 규모 3.6 지진…올해 한반도 최대 규모 지진",
      "source": "연합뉴스TV",
@@ -96,11 +103,25 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84bzBMdWdvOUliVm0wdXo0akVnQ1FiYkZTNlY3dnJTeUJkejlIdkFfOHZNWGJPMjFWOGdlal80T0cxTG9YX0ZObDRfSUFKLUg2cXJsQzhvYUg1NlNSb3F3R0c2Y0w0YkU?oc=5"
     },
     {
-     "title": "서울대·서강대 학생총회서 '대법원장 탄핵소추 규탄 결의안' 가결",
-     "source": "MBC 뉴스",
-     "when": "12/23 00:08",
-     "ts": "2026-12-23T00:08+09:00",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kRnlGSXJjWC0yZFg0akd4ZXp5S25CSHMwLU51T0tIM2lSRDJDM1FkN1BIUTNFZXlMcGdSdllmTExMdjNoTEEtSVk2dEI5bk5rZVFxaFA5bnVUUmpfZll6d0RoZUlwZERsVWYyd25NbksySzQzc1FQQtIBeEFVX3lxTFBEYUdyQU9VS2t2aUF4UTZmVnRZbHlxZThVZXppbVpXSVVLRjhHU2ZrUmFXUDM5NnpuOS1BZXRia1NaRWxwWFdwNFppT25oeGZ6WXVUYnlXeDVqMExLSG9pdU1fcnZlQWhsbUZMYjBRR1pGVllDNGFvZA?oc=5"
+     "title": "연명의료 중단 시기 '임종 직전'서 '말기'로 앞당기나…국가생명윤리심의위 권고",
+     "source": "MEDI:GATE NEWS",
+     "when": "12/23 01:22",
+     "ts": "2026-12-23T01:22+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MY3l6dmpWb2NjUzFrbVczYUUxeVhHNGxhNmdtREFaLVhJTEVnbnNuRGxkSTYxazIxUVRyTER0S1N1UjF3WnpEbVVzc01xOFZDaFpTWkxjWQ?oc=5"
+    },
+    {
+     "title": "서울대도 ‘대법원장 탄핵 규탄’ 결의안 통과…이대 등도 밤새 논의중",
+     "source": "한겨레",
+     "when": "12/23 01:17",
+     "ts": "2026-12-23T01:17+09:00",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vVjQxRTMtRk9ZLXZtQV9tbTRiRWJ1TndOYjd3UEdMQ3dDeVgybVZjZ1dxTmVjVVBKNGxXRVVmdTN0amtwNWNpa3JuOXU5T3VyQmFCX2p2TmU2UDI4cHNxNXlQcndLaXpSSFh2d2hqVXR0QQ?oc=5"
+    },
+    {
+     "title": "[속보] 기상청 \"충남 서천 동쪽서 규모 4.2 지진 발생\"",
+     "source": "JTBC",
+     "when": "12/23 00:01",
+     "ts": "2026-12-23T00:01+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51cjhiNlo4X1pTMHRhWFVYTU1vWnFwTThRYU9uT2JkX3AwRWhlZENhNmV2c2pOMEJIc2RWZ1VINDZvdlQ4SVZvZC1BZ3NvOEhIMmR3ZA?oc=5"
     },
     {
      "title": "강상희 한국전기연구원장 재산 69억…김성완 靑대변인 9억",
@@ -110,59 +131,59 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzUTZFbkpKTW04OVhrNmFKY1E1M3VIdC1hWTA0bFI4VkJ3Wkk5b3JsOXhvMHo1YndIeFBHRm9nOEx1UHRGQ0NUaUp0Q2w2Skd4bmVLeE1WU0lCWFhzWUJDWTRyQl9Zd00?oc=5"
     },
     {
-     "title": "[속보]‘투표록 조작’ 선관위 직원 1명 구속…이번에도 2명은 기각",
-     "source": "경향신문",
-     "when": "12/22 22:56",
-     "ts": "2026-12-22T22:56+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90RVhEaW5SVmk1SVhXMktUNE5jQ09MTy04RzdzVmR0V2ZjVzd0bnFoeUFzVVRMSEo4X05MUjU1ZUNheGsxeDVZUEY2UmNOaTEzQkxQTjZTYnVpZ9IBX0FVX3lxTE1NVTRrdS1vTGlSV1gtd2toZ3A5Sy1YYXpEOXZSYnhBYmgtTHAwSTlMQVVpT08xYmg5bGRHQ1RQcVNoZUVYZ1BHd3NJWnVMQV92aWd0WWZESjE0Wkc5MTQw?oc=5"
-    },
-    {
-     "title": "이언주, 의총서 첫 \"탄핵 철회\"… 與 강경파 \"그만하라\" 제지했다",
+     "title": "‘투표록 조작’ 선관위 직원 1명 구속…2명은 기각",
      "source": "조선일보",
-     "when": "12/22 21:42",
-     "ts": "2026-12-22T21:42+09:00",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQkxrUHlYaTVfTjk1NURSRmpRUGlmUDBDTWtFQUhBMmh3MmtweWJXY1NNVE9FTS1Ld2twUzhyUVNZS0lJTmRRRmduS0Njb09hXzhkeDhvM1ZDeS1YcjBhWUJxSWlseEl4X3YzUlh0cVp1YXlkTElOYmd2TnJtMEVRT0ozTjFFdw?oc=5"
+     "when": "12/22 23:36",
+     "ts": "2026-12-22T23:36+09:00",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdkZRWFZkZDNOeDJfemg3SkY5dVl0X1IxZ0NTMnhvaTZZNkxmd0VzZExMdU8yTDBucDFYWkplZEhRZWpkcEsyOFQ2MjdlU201SFd3SlFZSF9LT3FqMXdsMlRtblJhZC0xSVo1bXRtMkF6dXVBTVF4VGIzUkk3OVlmdDdLekdtTXM?oc=5"
     },
     {
-     "title": "연명의료 중단 ‘임종 직전’→‘말기’로…존엄한 임종 가능할까?",
-     "source": "KBS 뉴스",
-     "when": "12/22 21:20",
-     "ts": "2026-12-22T21:20+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oWDVxR3AtN2swVHZuYzFJTEUxWE1QUm5pY2ZQSzlCdlBscTYwSWJtbnZnTjlONVVScExhWjNsMkppek5tNGwwczlldXVxRWhhTlc4M3ptbHJCRGFZZnZxay0tdHFmZw?oc=5"
+     "title": "한준호 등장하자 “거짓말장관!”…국힘 고성에 본회의 아수라장",
+     "source": "한겨레",
+     "when": "12/22 22:09",
+     "ts": "2026-12-22T22:09+09:00",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEOGh3MjNic1RNV3ZBQXBnN0lyU3RYNDlBaUp2SGQwUVFUTVdCM1U5U3E1ZDg5N3BpbEhFNTRhQ3B2LWtzLTVqdDVZQWVjQ3h1eG1XV24yOXpKNlBSZzhkWlBCUkpMeF9TRGRsWmFNcVNYbVZ6?oc=5"
     },
     {
-     "title": "[뉴스초대석] 대구 돔구장 유치 추진 배경과 필요성은?",
+     "title": "사기 피해자, 소송 이겨도…구제까지 산 넘어 산",
      "source": "KBS 뉴스",
-     "when": "12/22 19:49",
-     "ts": "2026-12-22T19:49+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TX3JjVVAtTkxFeWpNUUF1cV9RSHBOaHk3bFJPa0N5LXdUS1NTVk05bGZQRHhyUUFWYnFrSjI5N3BObk5SMnc0VWdEa29oZmUya1lZak1zMXBOcEFCcUlzanRpS2JxZw?oc=5"
+     "when": "12/22 19:26",
+     "ts": "2026-12-22T19:26+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92SjRibzYzYVczSHdvUlJtREs3cEQ2cV9hcWR0eGUtaFBDb21oeWRRdWlnU0ZrZGFUN3Brb0g0NHF1S2UyM1lGMkFnb2F3bW90WnB1U09LR1dUVE1DeVhtaTR2dHowZw?oc=5"
     },
     {
-     "title": "부산 산업용 전기 최대 8% 인하…“효과 미미”",
-     "source": "KBS 뉴스",
-     "when": "12/22 19:33",
-     "ts": "2026-12-22T19:33+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MelY1bnVJZXEzdHc4OVQ5eHFET19wR2VqdjRTS3NqYXdwVnpWQXMxY0pqamNVT2RYQnVTU0VXU3RISlRVWmhYM3VSYjRla2hLUWphSDlsajJSaHBlUzFpUGlwMUhndw?oc=5"
-    },
-    {
-     "title": "“볏짚 수거도 조사료 파종도 차질”…잦은 비 축산농가 ‘울상’",
-     "source": "KBS 뉴스",
-     "when": "12/22 19:25",
-     "ts": "2026-12-22T19:25+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaVXBtY0NVODg3SEVWSXEtajlPTWxDcGtLa3FTUnk2Qkk2MWUtUndYVi1rQmo0NmgycmQ0VnJTNXNPM1NvT2E2cWZGZDlQelRqX3l5U2JPU0NUQl91NWFtUnZkcVhiUQ?oc=5"
-    },
-    {
-     "title": "어선 2척서 화재·선장 실종…“겨울철 사고 주의”",
-     "source": "KBS 뉴스",
-     "when": "12/22 19:08",
-     "ts": "2026-12-22T19:08+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HZ1RaLVFGaDFsa2NpUUtzTGNHTG9QRkxEVWdxVy02VWkwS3dVQjJmMHk3TXV3ejlyTTJYWF9WQlQ4Wlh6RWhEX3BhSXJKcHhNWUxGOHMxbENFZWpDLUlTNl9fODhzZw?oc=5"
+     "title": "국방부 “한-미, 전작권 목표연도까지 반드시 전환”…시기는 미공개",
+     "source": "한겨레",
+     "when": "12/22 19:20",
+     "ts": "2026-12-22T19:20+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04bjNJQzdNMGdJaExib0pjbkdIdGxSV0t6LUZLNENVT21QTGprWXBVRFZOYU1lczBEOVQ4Q3JQMEhSZ09BM0xoQXdjbWR5Z1V0a1RqTU9TenZaMlBVZUVoU3ZYMXNFSTV6?oc=5"
     }
    ]
   },
   "gangwon": {
    "label": "강원",
    "items": [
+    {
+     "title": "혁신도시 놓친 강릉, 21년 만에 공공기관 유치 재도전…23일 분수령",
+     "source": "뉴스1",
+     "when": "12/23 06:00",
+     "ts": "2026-12-23T06:00+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tbUNmT28zeWxTY29kSF93XzJSWnNLWkh2WWdVQVRSSHM2a1VEa3FhRlh5STlFcE56R2NZXy1NeFBGaFlLZGVsSDhvLVZKVlpVS3B3Ng?oc=5"
+    },
+    {
+     "title": "강릉국유림관리소 신속대응 소나무재선충병 확산 차단 총력",
+     "source": "강원타임즈",
+     "when": "12/23 03:05",
+     "ts": "2026-12-23T03:05+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yaTRHYk1KVDA0bnNZcVlQM2M5d0dVSEtEMW4wODFRQkhTZHkwYVJyZ245bFM3bGFZdWhwNXJET2ltTXZBZFhnbVlxVGJDSFVkTEtyVV94bENIM3NK?oc=5"
+    },
+    {
+     "title": "‘1GW 강릉 AI센터 유치 확정’의 진실은…우상호 지사 공소장에 담긴 쟁점",
+     "source": "서울경제TV",
+     "when": "12/23 03:05",
+     "ts": "2026-12-23T03:05+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvbW90OFh4MlRrZG9Xbld2aWRrZm5hRXdUS0xVcmxESWlCVm1oVkJTS2s4OTJzaHI0WjFfVjFNb29DZnMxWHA5Zy1vUmlYVWFZWEV4YmNINHRYTWdfV3Jna0JzRTU?oc=5"
+    },
     {
      "title": "[여론조사] 강릉 국회의원 보궐선거, 민주당 후보 지지 25.9%에 그쳐",
      "source": "굿모닝충청",
@@ -206,32 +227,11 @@
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVVNBYmdRYUdscjhXQkhaeW90T2R5dXh1NDlkR0Nua1V5LXpyeGNTa0pVX3NyZVZHdS1YZkhUUkFuMzQ4cEVCZ2o4NXZ1S3dZVUplUWtzQWo4TVU?oc=5"
     },
     {
-     "title": "채수남 원주예총 회장, 강원예총 제30대 회장 후보 단독 등록",
-     "source": "강원일보",
-     "when": "12/23 00:05",
-     "ts": "2026-12-23T00:05+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjckN3dGZDa1dnSXlOaDkzcGVJOXJkRGplS2thVWwwa0xRU1d5YmNtUlIzdVQ0aldpZ3ZoanRqVWRUeXJhQTdndUVnaHh0aGRORFFlT25JNlBPYzg?oc=5"
-    },
-    {
      "title": "[특집]구자열 원주시장 “시민 제안에 행정이 책임 있게 응답⋯시민주권 실현”",
      "source": "강원일보",
      "when": "12/23 00:05",
      "ts": "2026-12-23T00:05+09:00",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ycEF4R1pxeElVSnBNZGoybUhzbHRVOEJPeGtjYzRsN2s3a2VpUEV1WHBzeWlLb0l4QlhSS2xMREY3OTQ0V3o2ejY1RDItUEYtMGdsVE44aGQtRUk?oc=5"
-    },
-    {
-     "title": "[수요광장] 공공기관 이전·첨복단지, 원주 미래 30년 이끌 쌍두마차",
-     "source": "강원도민일보",
-     "when": "12/23 00:02",
-     "ts": "2026-12-23T00:02+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1ekFsLXpLaXZ6cDF0SE1jNHNVQTIwYjJYSlgyamJfSE94QjdlWGhBbDdGSWJ1ZTduY0l1WnhvRHRlanBRRHpQeXcxc3A0UnlYaGdOS0ZNdEFqSFJxTFQ3UEJ0by1ldTg?oc=5"
-    },
-    {
-     "title": "새강릉새마을금고 주차장 개방 협약",
-     "source": "강원도민일보",
-     "when": "12/23 00:02",
-     "ts": "2026-12-23T00:02+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtcnVNSDdVNExUNGoxRlVsakdzdGhkV09iNE5Uc0dNX2JhZ2JMeFRuenNpckZBWHJ2XzQ1YVo4NVFpLUp3UWJ2YllvNXFQZDY4amlET3duajB3MUZ4WlgzcUNUUnZhbHc?oc=5"
     }
    ]
   }
