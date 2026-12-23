@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T06:09:02+09:00",
- "updatedLabel": "12/24 06:09",
+ "updated": "2026-12-24T07:34:21+09:00",
+ "updatedLabel": "12/24 07:34",
  "perProgram": 8,
  "programs": [
   {
@@ -300,6 +300,16 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/I0000-2014-goodmorningpops",
    "episodes": [
     {
+     "title": "12/24(목) Jingle Bell Rock - Bobby Helms",
+     "guid": "gid://kbs-podcast/6b2c4585b8062ecd5b7eb3ee",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b2c4585b8062ecd5b7eb3ee.mp3",
+     "dateISO": "2026-12-24T07:04:30+09:00",
+     "dateLabel": "12/24(목) 07:04",
+     "dateShort": "12/24(목)",
+     "durationSec": 675,
+     "durationLabel": "11분 15초"
+    },
+    {
      "title": "12/23(수) Christmas Time Is Here - Norah Jones",
      "guid": "gid://kbs-podcast/6b2af32d22c35d2cf90ddeb3",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b2af32d22c35d2cf90ddeb3.mp3",
@@ -368,16 +378,6 @@
      "dateShort": "12/15(화)",
      "durationSec": 786,
      "durationLabel": "13분 06초"
-    },
-    {
-     "title": "12/14(월) Come and Get Your Love - The Star-Lord's",
-     "guid": "gid://kbs-podcast/6b1f16bab8062ecd5b7dd81e",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b1f16bab8062ecd5b7dd81e.mp3",
-     "dateISO": "2026-12-14T07:05:30+09:00",
-     "dateLabel": "12/14(월) 07:05",
-     "dateShort": "12/14(월)",
-     "durationSec": 606,
-     "durationLabel": "10분 06초"
     }
    ],
    "ok": true,
