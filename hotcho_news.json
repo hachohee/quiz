@@ -1,18 +1,25 @@
 {
- "updated": "2026-12-24 06:09",
+ "updated": "2026-12-24 06:48",
  "daily_brief": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "context": [
-   "🌏 세계 — 미중 정상이 G20 계기 반도체 수출 협력에 공감대를 이뤘고, 우크라이나 종전협상도 급물살을 타고 있습니다(12/15~17 보도). 중동 무력충돌 격화로 국제유가는 3%대 급등했고 브렌트유는 5일 연속 올랐습니다.",
-   "🇰🇷 국내·정치 — 헌재가 조희대 대법원장 탄핵심판 심리에 들어가 29일 첫 변론준비기일을 잡았고, 밤사이 충남 서천에서 규모 3.6 지진이 나 중대본 1단계가 가동됐습니다. 서울대·서강대·경희대 등 9개 대학이 탄핵소추 규탄 결의를 가결했습니다.",
-   "⛰️ 강원 — 강원도의회가 2027년 예산 22개 사업 68억3천만원을 삭감했고, 강원 일자리 'AI 한파'로 3년 새 구인이 절반 줄었습니다. 내년 4월 산업용 전기요금 지역 차등으로 석탄산업전환지역은 최대 13.5원 인하됩니다."
+   "🌏 세계 — 유엔이 창설 81년 만에 첫 여성 수장(캐서린 폴라드 임시 사무총장)을 맞았지만 임기는 두 달입니다. 미·중은 무역휴전을 내년 7월 10일까지 6개월 연장했고, 국제유가는 트럼프의 '이란 공격 계획 없다' 발언에 3%대 급락했습니다.",
+   "🇰🇷 국내·정치 — 헌재가 조희대 대법원장 탄핵심판에서 국회와 대법원장 측에 28일까지 반론을 제출하라고 명령했습니다. 전국 33개 대학이 30일까지 탄핵소추 규탄 학생총회를 소집하고, 정부는 철도안전 강화 종합대책과 제6기 상급종합병원 47곳 지정을 발표했습니다.",
+   "⛰️ 강원 — 2차 공공기관 지방이전에서 강원 18곳이 모두 원주에 배정돼 춘천·강릉·속초가 반발했습니다. 제6기 상급종합병원에서는 강릉아산병원이 탈락해 강원권은 원주세브란스 1곳만 남았고, 강원도는 내년 소상공인 경영안정자금을 2,500억원으로 늘렸습니다."
   ],
-  "summary": "오늘(12/23) 강원 일자리 'AI 한파', 내년 4월 산업용 전기료 지역 차등(강원 최대 13.5원 인하), 강릉 AIDC 특위를 둘러싼 도의회 여야 갈등이 강원권 주요 소식이며, 정부는 3대 민생 프로젝트에 내년 50조원을 투입하고 국가데이터처가 생애단계별 행정통계·운수업조사·북한 주요통계지표를 발표했습니다."
+  "summary": "오늘(12/24) 강원의 최대 이슈는 2차 공공기관 이전 18곳의 원주 쏠림과 강릉아산병원 상급종합병원 탈락(영동권 0곳)입니다. 강원도는 소상공인 경영안정자금을 역대 최대인 2,500억원으로 확대했고, 정부는 철도안전 강화 종합대책과 제6기 상급종합병원 47곳 지정, 공공앱 76개 폐기 권고를 발표했습니다."
  },
  "categories": {
   "world": {
    "label": "세계",
    "items": [
+    {
+     "title": "백악관 바로 옆 땅 헐값 매입 논란…트럼프 가족, 또 ‘대통령 찬스’",
+     "source": "매일경제",
+     "when": "12/24 06:05",
+     "ts": "2026-12-24T06:05+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRUMxVmJ5V2xvQU5idDJ1YS05QlM2VHM5cVRsdnZVbkxReXRXNkRXYUxIVG9LdW1FTUQxdjQ2aFNLSjBOckdSMTVNQXZjMmVYZTdvOWVEX1h1ZmswcVBoT2dZVjNORWFqcGp5ZU92dGpLUW5sbnNLVHpfdW1hdlp5T0w4ckItLVgz?oc=5"
+    },
     {
      "title": "공항 진입로 봉쇄에 성탄트리 방화까지…헤즈볼라 반정부 시위 격화",
      "source": "연합뉴스TV",
@@ -42,18 +49,25 @@
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fZVJ1d0dKbGpjMXg2bFhTRkNCSWhzUTJYU2lZSEJmcDRDMG4tdFR5SUd3Nm02V0RKY3hkbjhwLVRScmY0Q2JrTW9xYmFpTERQV1NjdVFXaWlyUVHSAWBBVV95cUxQbThLM2o5ZTgyTUdMVFNYUmp6MFIza29yOVZUQUx4emFTTXRnNl9lcFFrOUpYYmt4eF9nM3I2TFlzZF9LOEpZNExXam1kdXNHOFJ2SGt3WDdQS1VHaGFiWDI?oc=5"
     },
     {
-     "title": "이라크, 유조선 피격 조사단 이란 파견 지시…'배후 우회 지목'(종합)",
-     "source": "연합뉴스",
-     "when": "12/24 03:05",
-     "ts": "2026-12-24T03:05+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFWld2VnNWSW1fckpPbUNIMTZJaVhSczFGaklfUTZsZ3RrRzV5QUN0b0RiZlNCNFEyaFdQdWZTQUJJU3pubVNzWFhwa3EtRG1YTkZzMUVuNnBkenPSAWBBVV95cUxQYVNDN0F5eVlQUmhfcUdjLW5yN01tSzFESzhLR1JRbDUtNkdZbjNnTkNKcThJZElVSnFEa0VZWUczRmVHdlUxVkJ3Uktkd2JNRm0yazR0RHNKSGJQRVJUVE0?oc=5"
-    },
-    {
      "title": "이란 혁명수비대 \"호르무즈서 유조선 4척 기뢰 충돌 폭발\"",
      "source": "연합뉴스",
      "when": "12/24 02:43",
      "ts": "2026-12-24T02:43+09:00",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PcTRkUnhJbjhGNVUxSkJDTS1idGNjemQ4RHdleXRZNnhrOXJqOW15MldzOVY5bW9ydjM4VXJsTGNIc1VjV0pxYmRfTGEyRHVhLUxGcFhzdGJybEXSAWBBVV95cUxPZjZGb01WajJmMldsWThfWE0wV0ZKdERKb3pmdnRBRXV1UzVIWFRHYXQwVUpvUnlkOEEtT1MwMjctTkVGRlpDRjlnYmlmaGoxMWpydWs1QlZIckEtaW85bFM?oc=5"
+    },
+    {
+     "title": "핀란드, 영공 침범한 비행체 격추…\"러시아 쪽서 날아와\"(종합)",
+     "source": "연합뉴스",
+     "when": "12/24 01:47",
+     "ts": "2026-12-24T01:47+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JZ2NTNkw4T28wZF9HWDA2ZkQyUzVqUzI4dng5ZVRKdzd6QlpRQ2s4bjNRcHZJTVROajctQlNVOVYydVctallZWXFCdTJmMDA3WFMxMHlFMHEzVDTSAWBBVV95cUxPNEdNTkwwcEhDNEpCVkphR3NwRHNxZ0xYalpkQ2NXMFpkZGNHenVGWkVDNnBFQkRGWE96YnhfZEx1N2l6cW4xOXAwVHU1LWRuUWhfb0wtMHFWMmp3cUwxUS0?oc=5"
+    },
+    {
+     "title": "이라크, 유조선 피격 조사 착수…공격 배후로 이란 우회 지목",
+     "source": "뉴스1",
+     "when": "12/24 00:09",
+     "ts": "2026-12-24T00:09+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmOXpwdzBtbHZRTTZCcXM4ZHgwWldkVDVmZWlEZURYZVh2ZC1NdHpuQnNTVUlxRkx0U2tXRWk2aWdUQU40bXVjMXp0bEVRX3V4MW9Mb1d5bE92T2dENnk0aGJB?oc=5"
     },
     {
      "title": "이스라엘서 아랍계 버스기사 집단 폭행…운전사들, 파업 경고",
@@ -63,25 +77,11 @@
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tUk5QWE5LQy0xUFRUN09tSC1zWDNyeEFqbXZBNmVxS0lPanNnYXF0OXNWN3R1cnU3U1hjMTBseHpyMi1lOHlZM1Y5MWRSV2J4YTdWN3FnMFA0bktkMjZsNW5n?oc=5"
     },
     {
-     "title": "러시아와 국경 맞닿은 핀란드, 영공 침범 드론 비행체 격추",
-     "source": "경향신문",
-     "when": "12/23 22:42",
-     "ts": "2026-12-23T22:42+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KNnlqMC1XcVBPZVBROXBkYVV1eWJiQTVvdURQRzBVb2ltZEE5MFhtOEpBZV8zN3ZwTFB3SDJBMkJrdHBLa3RzUWN2NkdIQlhvOHlQTXM4LWY3UdIBX0FVX3lxTE1veWZEbFA4N09GbnFuVzhrZlVMT0VibFdIQlgwUThoWWsyV3oxakE1VDhJQTJqWnNxczBGSmczNGVTRFZRMHBGYUdJSTJYNFB3SmYxMkk3YWhMZDl3UGNZ?oc=5"
-    },
-    {
      "title": "[2026 연말기획] 2. 북러 군사협력과 북중 밀착…한반도 안보 환경 변화",
      "source": "VOA 한국어 홈페이지",
      "when": "12/23 22:09",
      "ts": "2026-12-23T22:09+09:00",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzNmFsNFZneUJ4N3U1QWdrWllsWF9ZTEE5S05qUjV0VGI5UzFzdjBGLVFpVTBpTzl1WnhtZDdQZ3J5TlRrVU9xU0NuOXVYdEls0gFTQVVfeXFMUDZhMk42cG9MejZLYWh6clByUVI3UmNpSjVsU09kamtyVW04REhPbEk0TXZ2bXY3TFFLZE5SSDA0d0FkR0p2cHRGeG5kc0Vwcmk5Y0U?oc=5"
-    },
-    {
-     "title": "일본 중의원 비례의석만 31석 감축…여성·신인 문턱 높아져",
-     "source": "한겨레",
-     "when": "12/23 20:35",
-     "ts": "2026-12-23T20:35+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORjRlbXZURkN6emJQYVlxd3lfdHUwdE5WZzFtSWRIUjhpVlZfS0hVZUhYNUpueng3N0NjWWpuSDVHUnU4d1F0WVZabHJfdHlyM2lIRkxTdXVJS0xVMXVlWHZndG5BQnlIcTgwU3hJSmFQRzBMd0xDNzlfWnJIYVhIbkxB?oc=5"
     }
    ]
   },
@@ -145,18 +145,18 @@
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAyX0R4YXp2RHZZNURjV3hpbzl1RjV3TV9iY2pRdnFfMEljV2xURE9qaGR1bXZQVUZWQlJ0SHRsNGtqWlA5ekpFRGVURWptMHB2N1BST2U4MjUySEdCbkNyV3BPXzY0TGN2VVVOTkpwSXZTM3g2?oc=5"
     },
     {
+     "title": "1급 응급구조사 아나필락시스 쇼크에 앰플 주사, 중증외상 진료체계 개편 방안 등 논의",
+     "source": "보건복지부 대표홈페이지",
+     "when": "12/23 18:08",
+     "ts": "2026-12-23T18:08+09:00",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZUdXd1hpSnBZUkxUSGZmYlZWTWp6bzNkdFlqREVIaTdmd0xNd3JvVllUYmtOdlVGNDIwRVhJMUs0OXIzYlN4dE0xdUNFeVM3Qk5nX3UxdWN2WE9ybDA0ZnllNXNkZ2k0T3FCQllJbXhfQkhtZ1VCbUY4VGdTMFlNbHE2SURld2JKd0pULWRDWjJUMDJwNU9OeWxaMA?oc=5"
+    },
+    {
      "title": "국힘, 조희대 대법원장 탄핵소추 취소 결의안 제출",
      "source": "연합뉴스TV",
      "when": "12/23 17:50",
      "ts": "2026-12-23T17:50+09:00",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wUFVSMkFhU2pWLTlMU3RDSkJlc2ZhY2RQcXlYdzRVR0IxS2Z3T200ajlJSm10VXc3SGVCQnNLS3hpWVVmOG11aTNZOUp5UHVQb2swVVZpVFBfM0sydWh0SmpzRHpmS1k?oc=5"
-    },
-    {
-     "title": "경북도, 내년 통합돌봄 285억 5,600만 원…올해보다 47.4% 늘려 12개 사업 추진",
-     "source": "데일리대구경북뉴스",
-     "when": "12/23 17:38",
-     "ts": "2026-12-23T17:38+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04akRRTlkteTBGQ1pKN1lENmdXWWpiQjZBbFRlX3N4X3VBaVFYWk9HdHk5SWh3eHJaV1c2WHc4TTNKM0xOa0tWT2NVdlZveEtQczVnSzJvaGFHUDBhSWc4bVI4S1V6QQ?oc=5"
     }
    ]
   },
