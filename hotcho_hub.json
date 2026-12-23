@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-24 06:09",
+ "updated": "2026-12-24 06:37",
  "cartelwatch": {
-  "updated": "2026-12-23 06:32",
-  "collected": 25519,
-  "total_amount": 2272594395466,
+  "updated": "2026-12-24 06:35",
+  "collected": 26331,
+  "total_amount": 2353182072806,
   "period": {
    "from": "2026-08-10",
    "to": "2027-01-01"
   },
-  "anomaly_count": 698,
+  "anomaly_count": 738,
   "by_type": {
-   "CONCENTRATION": 15,
-   "SPLIT": 656,
-   "YEAR_END": 2,
+   "CONCENTRATION": 14,
+   "SPLIT": 694,
+   "YEAR_END": 5,
    "NEWCOMER": 25
   },
   "recent": [
@@ -20,8 +20,8 @@
     "type_label": "일감 몰아주기",
     "severity": "상",
     "agency": "횡성군",
-    "title": "관리담당 · (주)현대철거 점유율 79.6%",
-    "summary": "관리담당 계약 32.4억 원 중 (주)현대철거가 25.8억 원 (79.6%, 3건 / 모집단 23건)",
+    "title": "관리담당 · (주)현대철거 점유율 78.9%",
+    "summary": "관리담당 계약 32.7억 원 중 (주)현대철거가 25.8억 원 (78.9%, 3건 / 모집단 25건)",
     "amount": 2575596280,
     "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02221675&ctrtChgOrd=03&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y"
    },
