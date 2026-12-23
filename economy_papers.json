@@ -1,7 +1,174 @@
 {
- "updated": "2026-12-23 06:17",
+ "updated": "2026-12-24 06:15",
  "source": "매일경제 오늘의매경 · 한국경제 지면(plus.hankyung.com) · 각 사 경제 RSS · 지면 이미지: 매경 wimg.mk.co.kr(A1·A2) · 한경 plusimg.hankyung.com(A001·A002)를 1000px WebP 로 저장",
  "days": [
+  {
+   "date": "2026-12-24",
+   "label": "12/24(목)",
+   "papers": [
+    {
+     "id": "mk",
+     "name": "매일경제",
+     "short": "매경",
+     "url": "https://www.mk.co.kr/today-paper?date=20261224",
+     "pages": [
+      {
+       "page": 1,
+       "sec": "종합",
+       "arts": [
+        {
+         "t": "\"헌법정신 수호\" 청춘의 물결, 국회로 향하다",
+         "u": "https://www.mk.co.kr/news/society/12241689",
+         "d": [
+          "대법원장 탄핵 규탄 행진",
+          "전국대학 공동 시국선언 발표",
+          "\"누구라도 민주주의 파괴하면",
+          "대학은 맞서고 책임 물을것\"",
+          "국회 앞 대학생 8500명 모여"
+         ],
+         "w": "박윤균,조병연 기자"
+        },
+        {
+         "t": "[뉴스&분석] 한은 세종, 산은 서울 … '지방이전 기준' 논란",
+         "u": "https://www.mk.co.kr/news/economy/12241544",
+         "d": [
+          "공공기관 174곳 지방 이전 후폭풍",
+          "금융시장 접근성 따졌다면서",
+          "중앙은행은 행정도시로 옮겨",
+          "한은 노조 \"정부와의 전면전\""
+         ],
+         "w": "김명환,박소은 기자"
+        },
+        {
+         "t": "[단독] 공장 넘어 일상으로 … 정의선, CES서 '로봇 청사진'",
+         "u": "https://www.mk.co.kr/news/business/12241543",
+         "d": [
+          "2년 연속 미 CES 참석할듯",
+          "현대차 그룹 경영진 총출동",
+          "자율주행 등 성장동력 모색"
+         ],
+         "w": "추동훈,우제윤 기자"
+        },
+        {
+         "t": "美반도체 '빗장'에 日·EU도 반발",
+         "u": "https://www.mk.co.kr/news/world/12241542",
+         "d": [
+          "동맹국들 \"주권 침해 말라\"",
+          "中, 희토류 보복 카드 만지작"
+         ],
+         "w": "김제관 기자"
+        }
+       ],
+       "img": "papers/2026-12-24/mk-1.webp",
+       "thumb": "papers/2026-12-24/mk-1.t.webp",
+       "iw": 1000,
+       "ih": 1371,
+       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/24/page/01_01_ORG.jpg"
+      },
+      {
+       "page": 2,
+       "sec": "2차 공공기관 지방이전",
+       "arts": [
+        {
+         "t": "공공기관도 아닌데 … 새마을금고·신복위 지방行 불똥",
+         "u": "https://www.mk.co.kr/news/economy/12241523",
+         "d": [
+          "공공기관 174곳 지방 이전…고무줄 잣대에 대혼란",
+          "금감원·국책은행 서울 잔류",
+          "한은·예보·서금원은 세종行",
+          "같은 금융기관 거취 엇갈려",
+          "시행령상 이전 대상 제외된",
+          "공제회·농협도 전북 이전"
+         ],
+         "w": "김유신,위지혜 기자"
+        },
+        {
+         "t": "예보 \"금융안전망 최후 보루 흔들어\"…KIC \"지방이전땐 직원 87% 떠날 것\"",
+         "u": "https://www.mk.co.kr/news/economy/12241522",
+         "d": [
+          "이전 대상 기관들 거센 반발",
+          "한은, 총파업·소송전 등 예고",
+          "공영홈쇼핑 \"방송차질 불가피\""
+         ],
+         "w": "연규욱,위지혜,서정원,우수민,최원석 기자"
+        }
+       ],
+       "img": "papers/2026-12-24/mk-2.webp",
+       "thumb": "papers/2026-12-24/mk-2.t.webp",
+       "iw": 1000,
+       "ih": 1371,
+       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/24/page/01_02_ORG.jpg"
+      }
+     ]
+    },
+    {
+     "id": "hk",
+     "name": "한국경제",
+     "short": "한경",
+     "url": "https://plus.hankyung.com/apps/newspaper.index?date=20261224",
+     "pages": [
+      {
+       "page": 1,
+       "sec": "종합",
+       "arts": [
+        {
+         "t": "한은 → 세종, 농협 → 전북 … 174곳 지방 이전",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261224&face=A001&orgId=YJA0000003594067&gnb=no&appinfo="
+        },
+        {
+         "t": "격동의 투자시장 … 올해 승자는 원유·대두",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261224&face=A001&orgId=YJA0000003593893&gnb=no&appinfo="
+        },
+        {
+         "t": "빚내 빚 갚는 골목 사장들 기업은 5곳 중 1곳이 ‘좀비’",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261224&face=A001&orgId=YJA0000003594126&gnb=no&appinfo="
+        },
+        {
+         "t": "헌재, 재판소원 첫 인용 … 대법 판결 뒤집었다",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261224&face=A001&orgId=YJA0000003594102&gnb=no&appinfo="
+        }
+       ],
+       "img": "papers/2026-12-24/hk-1.webp",
+       "thumb": "papers/2026-12-24/hk-1.t.webp",
+       "iw": 1000,
+       "ih": 1456,
+       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261224&ftype=A&sz=myun2400&face=A001"
+      },
+      {
+       "page": 2,
+       "sec": "종합",
+       "arts": [
+        {
+         "t": "금감원·산은 남기고 한은은 옮기고 … 정부 선정기준 논란 확산",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261224&face=A002&orgId=YJA0000003594460&gnb=no&appinfo=",
+         "d": [
+          "“기준 모호하다” 곳곳서 파열음",
+          "정부 지분 없는 새마을금고",
+          "공공기관 아닌데 이전 대상",
+          "금융기관 이전 엇갈린 잣대 … 노조는 반발"
+         ],
+         "s": "한국은행과 교직원·군인·행정공제회, 새마을금고중앙회 등 지방 이전 대상에 포함된 공공기업이 일제히 반발하고 나섰다. 이들 공공기업은 지방 이전 기관 선정 기준과 절차, 법적 근거 등을 문제 삼고 있다.",
+         "pl": "2026년 12월 24일 A2면"
+        },
+        {
+         "t": "세종·전북 웃고, 경남·제주 울고",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261224&face=A002&orgId=YJA0000003594005&gnb=no&appinfo="
+        },
+        {
+         "t": "與 “생존 전략” 野 “근거 실종”",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261224&face=A002&orgId=YJA0000003594030&gnb=no&appinfo="
+        }
+       ],
+       "img": "papers/2026-12-24/hk-2.webp",
+       "thumb": "papers/2026-12-24/hk-2.t.webp",
+       "iw": 1000,
+       "ih": 1456,
+       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261224&ftype=A&sz=myun2400&face=A002"
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-23",
    "label": "12/23(수)",
@@ -165,8 +332,7 @@
           "쇼핑 관문, 포털서 AI 비서로",
           "보도자료·상품설명까지 AI 맞춤"
          ],
-         "s": "편의점 세븐일레븐은 신상품을 알리는 보도자료를 쓸 때 기자뿐 아니라 인공지능(AI)이 읽을 것까지 고려하기로 했다. 삼성물산 패션부문은 온라인몰 SSF샵의 상품 설명을 소비자가 AI에 던질 만한 질문에 답하는 방식으…",
-         "pl": "2026년 12월 23일 A2면"
+         "s": "편의점 세븐일레븐은 신상품을 알리는 보도자료를 쓸 때 기자뿐 아니라 인공지능(AI)이 읽을 것까지 고려하기로 했다. 삼성물산 패션부문은 온라인몰 SSF샵의 상품 설명을 소비자가 AI에 던질 만한 질문에 답하는 방식으…"
         },
         {
          "t": "점입가경 AI … 시 쓰고 가상결혼식 열고 딸도 만들어",
@@ -342,242 +508,54 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-12-21",
-   "label": "12/21(월)",
-   "papers": [
-    {
-     "id": "mk",
-     "name": "매일경제",
-     "short": "매경",
-     "url": "https://www.mk.co.kr/today-paper?date=20261221",
-     "pages": [
-      {
-       "page": 1,
-       "sec": "종합",
-       "arts": [
-        {
-         "t": "[뉴스&분석] 대미투자 보따리 풀었지만 … 끝없는 美청구서",
-         "u": "https://www.mk.co.kr/news/politics/12238780",
-         "d": [
-          "트럼프 \"무역적자에 군대까지, 이런 비즈니스 할 수 없어\"",
-          "고심 깊어진 삼전닉스…韓, LNG수입·현지투자 확대 제안"
-         ],
-         "w": "오수현,임성현 기자"
-        },
-        {
-         "t": "저금리 대출로 산 집 … 다시 토해낸 영끌족",
-         "u": "https://www.mk.co.kr/news/realestate/12238777",
-         "d": [
-          "매경, 대법원 등기정보 분석",
-          "5~6년전 싼 이자로 빌렸지만",
-          "고정기간 끝나 이자부담 급증"
-         ],
-         "w": "곽은산 기자"
-        },
-        {
-         "t": "[단독] K방산 외면했던 캐나다 …'75조 구축함사업' HD현대에 SOS",
-         "u": "https://www.mk.co.kr/news/business/12238779",
-         "d": [
-          "사업권 따낸 캐나다·英기업",
-          "인도 지연 우려에 설계 요청"
-         ],
-         "w": "박대의,김성훈 기자"
-        },
-        {
-         "t": "전국 30여개 대학 '탄핵 규탄' 공동행동",
-         "u": "https://www.mk.co.kr/news/society/12238850",
-         "d": [
-          "23일 5000여명 국회 행진"
-         ],
-         "w": "조병연 기자"
-        }
-       ],
-       "img": "papers/2026-12-21/mk-1.webp",
-       "thumb": "papers/2026-12-21/mk-1.t.webp",
-       "iw": 1000,
-       "ih": 1371,
-       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/21/page/01_01_ORG.jpg"
-      },
-      {
-       "page": 2,
-       "sec": "종합",
-       "arts": [
-        {
-         "t": "2027년 매경 명예기자가 독자 여러분을 찾아갑니다",
-         "u": "https://www.mk.co.kr/news/society/12238682",
-         "d": [
-          "前 부총리부터 혁신 CEO까지",
-          "생생한 현장 경험 지면에 담아",
-          "각계 전문가 15인의 혜안 기대"
-         ],
-         "w": "김혜순 기자"
-        },
-        {
-         "t": "내년 서울 아파트 분양 1만가구 '큰장'… 강북에 절반 몰려",
-         "u": "https://www.mk.co.kr/news/realestate/12238681",
-         "d": [
-          "10대 건설사 물량 56% 증가",
-          "노원 백사마을·신월곡·이문4",
-          "1000가구 넘는 대단지 공급",
-          "강남3구는 528가구에 그쳐"
-         ],
-         "w": "정호준 기자"
-        }
-       ],
-       "img": "papers/2026-12-21/mk-2.webp",
-       "thumb": "papers/2026-12-21/mk-2.t.webp",
-       "iw": 1000,
-       "ih": 1371,
-       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/21/page/01_02_ORG.jpg"
-      }
-     ]
-    },
-    {
-     "id": "hk",
-     "name": "한국경제",
-     "short": "한경",
-     "url": "https://plus.hankyung.com/apps/newspaper.index?date=20261221",
-     "pages": [
-      {
-       "page": 1,
-       "sec": "종합",
-       "arts": [
-        {
-         "t": "안보 물꼬 텄지만 … 통상 ‘새 청구서’",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261221&face=A001&orgId=YJA0000003591577&gnb=no&appinfo="
-        },
-        {
-         "t": "노·도·강은 팔고, 강남3구는 물려줬다",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261221&face=A001&orgId=YJA0000003591445&gnb=no&appinfo="
-        },
-        {
-         "t": "지분 60% 있어도 의결권 3% ‘합산 3%룰’에 대주주 비상",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261221&face=A001&orgId=YJA0000003591454&gnb=no&appinfo="
-        },
-        {
-         "t": "LG, 인스타그램 전용칩 개발",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261221&face=A001&orgId=YJA0000003591594&gnb=no&appinfo="
-        }
-       ],
-       "img": "papers/2026-12-21/hk-1.webp",
-       "thumb": "papers/2026-12-21/hk-1.t.webp",
-       "iw": 1000,
-       "ih": 1456,
-       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261221&ftype=A&sz=myun2400&face=A001"
-      },
-      {
-       "page": 2,
-       "sec": "종합",
-       "arts": [
-        {
-         "t": "비대면진료 횟수 제한 풀고, 연 1회 ‘한달치 처방’ 허용",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261221&face=A002&orgId=YJA0000003591663&gnb=no&appinfo="
-        },
-        {
-         "t": "양양공항 국제선 3년여 만에 재개 … “강원에 유커 몰려온다”",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261221&face=A002&orgId=YJA0000003591389&gnb=no&appinfo="
-        }
-       ],
-       "img": "papers/2026-12-21/hk-2.webp",
-       "thumb": "papers/2026-12-21/hk-2.t.webp",
-       "iw": 1000,
-       "ih": 1456,
-       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261221&ftype=A&sz=myun2400&face=A002"
-      }
-     ]
-    }
-   ]
   }
  ],
  "live": {
   "mk": [
    {
-    "t": "“로또 1등 됐는데 은행 가기 무섭네요”…이제 온라인 수령도 가능해진다",
-    "u": "https://www.mk.co.kr/news/economy/12240850",
-    "ts": "06:12"
+    "t": "“소득 60%가 이자로 빠져”…집값 낮추는 금리인상, 취약 자영업자는 비명",
+    "u": "https://www.mk.co.kr/news/economy/12241817",
+    "ts": "06:06"
    },
    {
-    "t": "“세금, 안 내고 버티면 되는 건가요?”…1만명 넘는 체납자, 7.2조 밀렸다",
-    "u": "https://www.mk.co.kr/news/economy/12240834",
-    "ts": "05:48"
+    "t": "피치, 반도체 호황에도 韓신용등급 'AA-' 유지",
+    "u": "https://www.mk.co.kr/news/economy/12241777",
+    "ts": "23:07"
    },
    {
-    "t": "“1억 이상 버는 친구, 열 명 중 한 명”…중장년 절반은 3천만원 못 번다",
-    "u": "https://www.mk.co.kr/news/economy/12240833",
-    "ts": "05:47"
+    "t": "“중앙은행 독립 지켜라”…‘세종 이전’ 결정에 한은 노조, 삭발하고 청와대 행진",
+    "u": "https://www.mk.co.kr/news/economy/12241757",
+    "ts": "22:28"
    },
    {
-    "t": "“알바보다 못 번다” 위기의 자영업자들 … 이달에 꼭 챙겨야 할 혜택은",
-    "u": "https://www.mk.co.kr/news/economy/12240440",
-    "ts": "05:00"
+    "t": "하나금융, ‘3총괄’ 체제 도입…이호성 행장, 지주 부회장으로 시너지총괄 맡는다",
+    "u": "https://www.mk.co.kr/news/economy/12241720",
+    "ts": "21:08"
    },
    {
-    "t": "신탁 전문가가 뜯어본 버핏의 유언장 … “한국선 절대 안 되는 게 있네” [버핏의 유언장②]",
-    "u": "https://www.mk.co.kr/news/economy/12240488",
-    "ts": "05:00"
+    "t": "피치 “한국신용등급 ‘AA-’ 유지…2028년 성장률은 2.5% 전망”",
+    "u": "https://www.mk.co.kr/news/economy/12241696",
+    "ts": "20:17"
    },
    {
-    "t": "美, 한국 등 동맹국에 방산 기술이전 문턱 낮춘다…내년 2월 시행",
-    "u": "https://www.mk.co.kr/news/business/12240747",
-    "ts": "22:02"
+    "t": "“표 얻으려 공공기관 쪼개나”…이창용, 한은 세종 이전에 작심 비판",
+    "u": "https://www.mk.co.kr/news/economy/12241694",
+    "ts": "20:15"
    },
    {
-    "t": "\"석유 최고가격 할수만 있다면 빨리 종료할 것\"",
-    "u": "https://www.mk.co.kr/news/economy/12240680",
-    "ts": "19:31"
+    "t": "이세훈 금감원 수석부원장 NH농협금융 차기회장 내정",
+    "u": "https://www.mk.co.kr/news/economy/12241685",
+    "ts": "20:09"
    },
    {
-    "t": "반도체로 번 돈, 50조 풀어 양극화 해소",
-    "u": "https://www.mk.co.kr/news/economy/12240627",
-    "ts": "17:45"
+    "t": "금감원 현직 2인자의 농협금융行?…이해충돌 논란 피할까",
+    "u": "https://www.mk.co.kr/news/economy/12241595",
+    "ts": "19:00"
    }
   ],
-  "hk": [
-   {
-    "t": "금요일엔 27만원, 월요일엔 31만원…현대차에 무슨 일이",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95X21yY2J5Y2ItOGU3NFNpT3VieGtxeXpFOTZCakY3ajk0MmZSR0RoTHo5dUxYZFBHbkxIb2Z5RjJfN2JsMVo4UG1NLTFCWEI2YjZOaE1PUmpTZw?oc=5",
-    "ts": "17:54"
-   },
-   {
-    "t": "유재석, 반찬 매주 50만원어치 사 갔다…뒤늦게 알려진 미담",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ndTk3anFlME40Z1JlOU10SDJmZHNqYUpNMm9iRTd6Mk40Z3ExeFJ0dnNhdlZoT0tKSHl3WmFwX1E0MzBRanRnZVA4TUZOWUFSQjk2R05zUEd6UQ?oc=5",
-    "ts": "08:36"
-   },
-   {
-    "t": "[단독] 삼성, 내년 HBM4E용 D램 '월 16만장' 확충한다",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pTDhTNUZZd2ZMek1Gb3BBdkgxcDNxb0lwTVNOSDFpQUppc2RVM3V3MzRjU1M3S2c2VTJUTjdvYmxnenhJOXp6azhGWDhLMFdycTdOdFNlLXZzQQ?oc=5",
-    "ts": "15:23"
-   },
-   {
-    "t": "[단독] HBM에 20조+α…삼성, 물량 총공세",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wdlRSYm5sWVZyV19xRHB1cV9zN1MwQW04ejhldW5SRUJOM1F1YmpSRzVrS2tDeWRpcVV4cjFjZGZ5YjV4QnVXYlM4b282U2ZRdDhGcmFwaTF1Zw?oc=5",
-    "ts": "17:51"
-   },
-   {
-    "t": "[단독] LG, 인스타그램 전용칩 개발",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoNkFRVGZmb1l5c0JOR2Rlb2V6QXJMeDF5a2tJUmstN0pZR2o1TFcteGpnRWZSQnc3QURPblI0cG9WVEVkLWc2LUlnS2RPdmdsN2x6OU1VQUdqQQ?oc=5",
-    "ts": "17:50"
-   },
-   {
-    "t": "[단독] 가전 넘어 반도체로… LG전자, 메타 인스타 칩 만든다",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HRFBSMWgtMEdEd3V2OUxrQWJld0gxXzhndkRFQTlhMWQwOHlYYXNLbEI5T0E4bGN5Umc3c2dZZ19YdjlSYjFzQ1RfakRZeWpZZ1p3ZHBuU0hRUQ?oc=5",
-    "ts": "16:55"
-   },
-   {
-    "t": "개미 83명이 뭉쳤더니…최대주주 자리까지 꿰찼다",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ucUI5VU9FRmdLdlJNakIxbkwtbklrVDJEbTUwTS15YldkMHpHYW40QTRIWEtRMW5Xdk1NU3QwUWprOE5nemJqR2FEV0VaaUo2eVQ0bnZmbEZPdw?oc=5",
-    "ts": "17:33"
-   },
-   {
-    "t": "\"비트코인 다 팔았다\" 결단에…주가 30% 폭등한 '이 종목'",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JcGZldndQbktXX3IxRzVmMTFhSjM2dzNWblNZNW1WVndsbENjcG81NWFJTmczb1hqS25XUUJnaGRLOU9mOXBqZ3pWQUJhS1RkbW1zVFNBTkpvUQ?oc=5",
-    "ts": "09:27"
-   }
-  ],
-  "hk_src": "구글뉴스 경유",
-  "updated": "06:18",
+  "hk": [],
+  "hk_src": "",
+  "updated": "06:15",
   "links": {
    "mk_live": "https://www.mk.co.kr/news/economy/",
    "hk_live": "https://www.hankyung.com/economy",
