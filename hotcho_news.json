@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-25 06:11",
+ "updated": "2026-12-25 06:53",
  "daily_brief": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "context": [
-   "🌏 세계 — 유엔이 창설 81년 만에 첫 여성 수장(캐서린 폴라드 임시 사무총장)을 맞았지만 임기는 두 달입니다. 미·중은 무역휴전을 내년 7월 10일까지 6개월 연장했고, 국제유가는 트럼프의 '이란 공격 계획 없다' 발언에 3%대 급락했습니다.",
-   "🇰🇷 국내·정치 — 헌재가 조희대 대법원장 탄핵심판에서 국회와 대법원장 측에 28일까지 반론을 제출하라고 명령했습니다. 전국 33개 대학이 30일까지 탄핵소추 규탄 학생총회를 소집하고, 정부는 철도안전 강화 종합대책과 제6기 상급종합병원 47곳 지정을 발표했습니다.",
-   "⛰️ 강원 — 2차 공공기관 지방이전에서 강원 18곳이 모두 원주에 배정돼 춘천·강릉·속초가 반발했습니다. 제6기 상급종합병원에서는 강릉아산병원이 탈락해 강원권은 원주세브란스 1곳만 남았고, 강원도는 내년 소상공인 경영안정자금을 2,500억원으로 늘렸습니다."
+   "🌏 세계 — 러시아와 우크라이나가 24일 0시(모스크바 시간)부터 48시간 성탄 휴전에 들어갔습니다. 미·중 무역휴전 연장에 뉴욕증시 3대 지수가 상승 마감했고, 트럼프 대통령은 쿠바 공격 여부를 몇 주 안에 판단하겠다고 했습니다.",
+   "🇰🇷 국내·정치 — 한준호 행정안전부 장관이 직무회피를 신청해 직무수행 일시 중지 명령을 받았고, 헌재는 조희대 대법원장 탄핵심판 양측에 28일까지 의견 제출을 명령했습니다. 29일 첫 변론준비기일을 앞두고 있습니다.",
+   "⛰️ 강원 — 강원도와 춘천시가 봉의산 둘레길 조성 TF를 출범하고 2년간 48억원으로 3.9km 무장애 숲길을 만듭니다. 강원도의회는 상급종합병원이 1곳으로 줄어든 데 유감을 표했고, 원주시는 1조9,478억원 본예산을 확정했습니다."
   ],
-  "summary": "오늘(12/24) 강원의 최대 이슈는 2차 공공기관 이전 18곳의 원주 쏠림과 강릉아산병원 상급종합병원 탈락(영동권 0곳)입니다. 강원도는 소상공인 경영안정자금을 역대 최대인 2,500억원으로 확대했고, 정부는 철도안전 강화 종합대책과 제6기 상급종합병원 47곳 지정, 공공앱 76개 폐기 권고를 발표했습니다."
+  "summary": "오늘(12/25)은 성탄절 공휴일로 정부 발표가 적은 가운데, 행안부가 공공부문 AI 활용 서비스 1,118건 첫 전수조사 결과를, 기후에너지환경부가 댐 안전성 강화 예산 81% 증액(소양강댐 포함)을 내놨습니다. 강원에서는 봉의산 둘레길(48억원·3.9km 무장애 숲길) TF 출범과 상급종합병원 1곳 축소에 대한 도의회 유감 표명, 원주시 본예산 1조9,478억원 확정이 주요 소식입니다."
  },
  "categories": {
   "world": {
@@ -26,6 +26,13 @@
      "when": "12/25 04:07",
      "ts": "2026-12-25T04:07+09:00",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04Tkh0V0c1MVZZYXRKbzdTQ0VudnVCUENaeWJjYlRrWTFtZVB3V2FQcDdmYktqY3RXdlo5eVdPT2lpYmRqRm5jWnRPajlMTkx1WlUxY1NRUFB3bTl5?oc=5"
+    },
+    {
+     "title": "이스라엘서 아랍계 겨냥 폭력 잇따라… 네타냐후 ‘편가르기’ 탓",
+     "source": "동아일보",
+     "when": "12/25 01:40",
+     "ts": "2026-12-25T01:40+09:00",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yZFNkaDBZMEQ1cF93MTF5dmNPTTZjOWd4b0FSeWY0LUZGV21ONWpxckxac1BkZy1OZF91S2d2UTRrbFQ1b0xyaHlGSmhER19fWDlpMDN2OElWSHphQkV4UmJob0VTVE1jMElBNHhrcEVSeFXSAWZBVV95cUxPZGR3S2VGUUpoX0ZQQndMX2Z5S3JTNkJkV2c4NEp3eFd0UVdBY3VaeUlMV1FFR3Zxc2JYeERBdFJqUXJteklpSFFYUzhEeDRiU2VZQU9XZFJtdUxxbHZTVUYtS05aakE?oc=5"
     },
     {
      "title": "크리스마스이브의 미국…산타에게 남기는 우유와 쿠키, NORAD의 산타 추적",
@@ -75,13 +82,6 @@
      "when": "12/24 17:59",
      "ts": "2026-12-24T17:59+09:00",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zaDNQWEtsekNucklDcTJ0dkN2NjdoejBJaGJaOTYwVEU4MDk5OGpXU2hGVWxlVzAza3V0S0tHaEw5UkdjX0ZpLWUyQ0NKSzV6YU1J?oc=5"
-    },
-    {
-     "title": "싱가포르 버스 기사, 차 45대 충돌…2시간여 폭주끝 경찰에 사살",
-     "source": "연합뉴스",
-     "when": "12/24 17:57",
-     "ts": "2026-12-24T17:57+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GbHNJNnZlMVhNMzlIS3ZLUGhlR3dBSmtTNXRodW1SM01WTmVtbjdMNS1BaVozRTJYaVN6cVhWdVpaYXU0ekU4RjVaVE5NMEhyZEhTa1NwNHJnV2_SAWBBVV95cUxPeTdlOURleERVWWhkRUFDbTFLTDdVaHljX2V4OF82bzZqMXpTZXJkYV9NRTdTbHQzazhuWkNBeDFoem9WX0hySUc1UXJSNWxiZzRhUERvMDBFRTJmWUpsMWY?oc=5"
     }
    ]
   },
@@ -103,18 +103,18 @@
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1kyZ0RuQWJnWndhQkNyb2FPWmNDcmNDN0JwR1Zxa1VOSVhYOGpkdEp2MlRLTmtaUDNhLUpMNDhLdFNzblZneTNBMXdsWUJyYi1nSVpDM2dGWXhpa3diUFZDMml0WDV5LTMtUUN0Wi1BX2MtWUFPRjU4R2lTUXdIWDBmdklUc1h0VUp3?oc=5"
     },
     {
-     "title": "한강 물에 뛰어든 사람 ‘풍덩’ 소리로 구해낸다",
-     "source": "조선일보",
-     "when": "12/24 23:06",
-     "ts": "2026-12-24T23:06+09:00",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjRVWF9QLTFfTEVKSDhISTRkcGNOOFBSS0w2UW9nd1ZHaXFzcGcxRl8ycmp5WkhDNXpNYVNaRERMVDJlTWlpdUhUSFZxWGc3MUwwWGRrZ3o2QjdHOFQwM0lFNlZrYWJwRlVnZGVUQmgzU0dZM1o0cWlya29PS2dGRGJiT3UtNk9oSGJaZTFpSUk?oc=5"
-    },
-    {
      "title": "충북도약 \"안전상비약 품목 확대는 국민안전 포기 선언\"",
      "source": "데일리팜",
      "when": "12/24 22:22",
      "ts": "2026-12-24T22:22+09:00",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkUWVTM0dkaklZTjNlMXYtYU5BZ2ZFQUYyc0hKWlQtXzc3YVdzNDNKSTBBUW9ieG9Ya1RWR281NHlhRTl3dFZJbkdHX3RsbDZhZXVnNlR3?oc=5"
+    },
+    {
+     "title": "이 대통령 “기득권 저항·부당한 압력에 주저 말고 정책 추진”",
+     "source": "한겨레",
+     "when": "12/24 22:14",
+     "ts": "2026-12-24T22:14+09:00",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56aXpoejlENVVlVEhfZV94NzZNT2Fqa290MG01ai1NN1I2YlhWeVMtODdhbGNGbkVCV2huaEtUNUI0aUJ4Tmx3dkpYdHM4S08yeUZ3OFNIWndqU0tKZTRTRzV3cU1wcDhSLUdZ?oc=5"
     },
     {
      "title": "[영상] “루돌프 출근하네~” 유유히 길 건너는 순천 꽃사슴",
@@ -185,6 +185,13 @@
      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lR2Iza1FVYlVuT0VNNWNmTVZabUpoVWVmWHdOekhiRmU4OHlkNDVaUUp2M1RZVkdaR3d0VTUtTDAwb3NBWGMxem92X2NNcEtVY0xqWVVQOU5ydFpwRlRDeDVXZW4wSnByVE16Uno3aHloMWlOa3pNU9IBeEFVX3lxTE9NZkpHczNFcTRIaDBpMTlGQ3lwMnM3Z0VpOUZQN1FsTjREXzMxbU5hTWdkUjU4UEltTzBZUmZKWlFFN21SWmF5MkE0eHcxdHYxM0RtTUpybVNCNFo3dmEzVFQtWXJSNVl0OEExbUdQWDRoTzhqQWtQcw?oc=5"
     },
     {
+     "title": "한림대춘천성심병원 최윤호 연구교수, 위암 병리 선별 AI로 국제학회 금상",
+     "source": "메디포뉴스",
+     "when": "12/25 00:17",
+     "ts": "2026-12-25T00:17+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yX0JqeExKQ3BEZUIzeFNqb1Z4Q2k3a3JQWVBKMkQ0ejdnNjgxWnpPSW1EUGVaVDlneUIzNzRvYVhWV2VrTzM2cEhveGFlME5sMjU0b1VQN05nQlFaUWsxTm9LYXA?oc=5"
+    },
+    {
      "title": "구자열 원주시장, 일일 산타 변신…아이들에게 동화로 전한 성탄 선물",
      "source": "강원신문",
      "when": "12/25 00:06",
@@ -225,13 +232,6 @@
      "when": "12/24 21:27",
      "ts": "2026-12-24T21:27+09:00",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02SkhnSnhJekRTOHFja1hreWN6eTdTdjN6LTdwb2ppMUxoXzRtcTNkeDBBWFhzNVBtWXBGV2dMZlVHSHVWOXVXdGtUUC1qclQxOE16UUpMbm5kQk5GY0hkSXpUOHI?oc=5"
-    },
-    {
-     "title": "보건복지부, 원주기독병원 등 상급종합병원 발표",
-     "source": "G1방송",
-     "when": "12/24 21:27",
-     "ts": "2026-12-24T21:27+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MOVJiNTY4QktINW5aMHJqcWpUQ2ltU1htU2Y1NUxaczVFdG80dmp5cmVjYnNrQ0I4N1AxOEdKdU9tWVp3d0FHWDhCNTVfMUk0MHVzbUdsZWprTVR4VzFvUnhESzU?oc=5"
     }
    ]
   }
