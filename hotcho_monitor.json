@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 06:12",
+ "updated": "2026-12-26 06:13",
  "window_days": 10,
  "keywords": [
   "교육",
@@ -944,34 +944,6 @@
    "time": "00:37"
   },
   {
-   "id": "acd222f8135d",
-   "kind": "nation",
-   "source": "조선일보",
-   "title": "“1분 숏폼에 375만원, 인플루언서 모십니다”",
-   "url": "https://www.chosun.com/national/national_general/2026/12/26/FSODIEH335E7HJTVINNSLAYRAA/",
-   "date": "2026-12-26",
-   "org": "조선일보",
-   "field": "",
-   "status": "",
-   "summary": "",
-   "tags": [],
-   "time": "00:35"
-  },
-  {
-   "id": "461f81e79056",
-   "kind": "nation",
-   "source": "조선일보",
-   "title": "반도체 주52시간 규제 풀어주는 ‘초광역 특구법’ 결국 해 넘길 듯",
-   "url": "https://www.chosun.com/national/labor/2026/12/26/IA54GNH2RZG6TICC2T7HOUMPZY/",
-   "date": "2026-12-26",
-   "org": "조선일보",
-   "field": "",
-   "status": "",
-   "summary": "",
-   "tags": [],
-   "time": "00:35"
-  },
-  {
    "id": "484e69ca6d25",
    "kind": "nation",
    "source": "조선일보",
@@ -1000,11 +972,11 @@
    "time": "00:35"
   },
   {
-   "id": "dafeaadbff1b",
+   "id": "9712ba4ca79e",
    "kind": "nation",
    "source": "조선일보",
-   "title": "산타도 무심하시지…",
-   "url": "https://www.chosun.com/national/regional/honam/2026/12/26/ZLS5LQWGZFGAVDIQYX2KIR2DG4/",
+   "title": "주말 덮친 북극 한파",
+   "url": "https://www.chosun.com/national/transport-environment/2026/12/26/PWVBIYRXSRHUJKE4GWUTU65IEQ/",
    "date": "2026-12-26",
    "org": "조선일보",
    "field": "",
@@ -1014,11 +986,39 @@
    "time": "00:35"
   },
   {
-   "id": "9712ba4ca79e",
+   "id": "acd222f8135d",
    "kind": "nation",
    "source": "조선일보",
-   "title": "주말 덮친 북극 한파",
-   "url": "https://www.chosun.com/national/transport-environment/2026/12/26/PWVBIYRXSRHUJKE4GWUTU65IEQ/",
+   "title": "“1분 숏폼에 375만원, 인플루언서 모십니다”",
+   "url": "https://www.chosun.com/national/national_general/2026/12/26/FSODIEH335E7HJTVINNSLAYRAA/",
+   "date": "2026-12-26",
+   "org": "조선일보",
+   "field": "",
+   "status": "",
+   "summary": "",
+   "tags": [],
+   "time": "00:35"
+  },
+  {
+   "id": "461f81e79056",
+   "kind": "nation",
+   "source": "조선일보",
+   "title": "반도체 주52시간 규제 풀어주는 ‘초광역 특구법’ 결국 해 넘길 듯",
+   "url": "https://www.chosun.com/national/labor/2026/12/26/IA54GNH2RZG6TICC2T7HOUMPZY/",
+   "date": "2026-12-26",
+   "org": "조선일보",
+   "field": "",
+   "status": "",
+   "summary": "",
+   "tags": [],
+   "time": "00:35"
+  },
+  {
+   "id": "dafeaadbff1b",
+   "kind": "nation",
+   "source": "조선일보",
+   "title": "산타도 무심하시지…",
+   "url": "https://www.chosun.com/national/regional/honam/2026/12/26/ZLS5LQWGZFGAVDIQYX2KIR2DG4/",
    "date": "2026-12-26",
    "org": "조선일보",
    "field": "",
@@ -1098,20 +1098,6 @@
    "time": "00:30"
   },
   {
-   "id": "01c2c617250c",
-   "kind": "nation",
-   "source": "조선일보",
-   "title": "지혜·지훈→유진·민준→서윤·도윤… 그 다음은?",
-   "url": "https://www.chosun.com/national/weekend/2026/12/26/VMC2R5FNC5GM7G2VSSQUX6TDOA/",
-   "date": "2026-12-26",
-   "org": "조선일보",
-   "field": "",
-   "status": "",
-   "summary": "",
-   "tags": [],
-   "time": "00:30"
-  },
-  {
    "id": "69ccd8febcde",
    "kind": "nation",
    "source": "조선일보",
@@ -1126,11 +1112,11 @@
    "time": "00:30"
   },
   {
-   "id": "72d7459b9581",
+   "id": "5dac856561a5",
    "kind": "nation",
    "source": "조선일보",
-   "title": "쿠크다스 주며 수사했다고 검사 면직… 판사도 ‘제2의 박상용’ 나온다",
-   "url": "https://www.chosun.com/national/weekend/2026/12/26/LHQ2MTOEP5AFRHLTX63X5EFNQ4/",
+   "title": "2026년, 대한민국의 영광과 상처",
+   "url": "https://www.chosun.com/national/weekend/2026/12/26/C32UFMB7NFDFPBICU57S4Y5SUA/",
    "date": "2026-12-26",
    "org": "조선일보",
    "field": "",
@@ -1140,11 +1126,11 @@
    "time": "00:30"
   },
   {
-   "id": "5239be2c48b0",
+   "id": "87d1ce18946d",
    "kind": "nation",
    "source": "조선일보",
-   "title": "사랑의 향기",
-   "url": "https://www.chosun.com/national/weekend/2026/12/26/TOQY5IOXQNEJHPCNF4AIDFPMBU/",
+   "title": "“산을 만나면 길을 낸다”",
+   "url": "https://www.chosun.com/national/weekend/2026/12/26/OWAWEJJQ5JDOVAAHADK2SGKCEU/",
    "date": "2026-12-26",
    "org": "조선일보",
    "field": "",
@@ -1154,11 +1140,25 @@
    "time": "00:30"
   },
   {
-   "id": "5986aebd4e3a",
+   "id": "ecb821a9ec91",
    "kind": "nation",
    "source": "조선일보",
-   "title": "까르띠에 대신 ‘까르띠에맛’ 산다",
-   "url": "https://www.chosun.com/national/weekend/2026/12/26/3E5SKB76PBCTDE3FKSXBX2N5IU/",
+   "title": "로마와 중세의 흔적 너머, 스페인의 진짜 일상을 만나다",
+   "url": "https://www.chosun.com/national/education/2026/12/26/FKFPAMJQEZFJVFPRNYE47IB4AU/",
+   "date": "2026-12-26",
+   "org": "조선일보",
+   "field": "",
+   "status": "",
+   "summary": "",
+   "tags": [],
+   "time": "00:30"
+  },
+  {
+   "id": "9aad5dd48811",
+   "kind": "nation",
+   "source": "조선일보",
+   "title": "당선의 대가",
+   "url": "https://www.chosun.com/national/weekend/2026/12/26/42CHPLWCPVANRIRTSQHJFFFU4Q/",
    "date": "2026-12-26",
    "org": "조선일보",
    "field": "",
