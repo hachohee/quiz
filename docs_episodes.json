@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T06:11:32+09:00",
+ "updated_at": "2026-12-27T06:08:45+09:00",
  "source": "YouTube channel RSS (official channels)",
  "per_program": 8,
  "failed": [
@@ -165,147 +165,235 @@
  ],
  "episodes": [
   {
-   "v": "I35dCoCoD-M",
-   "pid": "ebs-docu",
-   "b": "ebs",
+   "v": "K991YTPXN6A",
+   "pid": "kbs-docu",
+   "b": "kbs",
    "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "참 좋은 인연을 다시 만난 기쁨, '가을'?!ㅣ어느새 가을ㅣ한국기행ㅣTV로 보는 #골라듄다큐",
+   "program": "KBS 다큐",
+   "title": "이제 하나의 팀, 새로운 출발선으로 시작한다 [다큐ON-Docu ON] | KBS 261226 방송",
    "date": "2026-12-26",
-   "dt": "2026-12-26T02:00:00+09:00",
-   "thumb": "https://i2.ytimg.com/vi/I35dCoCoD-M/hqdefault.jpg"
+   "dt": "2026-12-26T23:40:09+09:00",
+   "thumb": "https://i4.ytimg.com/vi/K991YTPXN6A/hqdefault.jpg"
   },
   {
-   "v": "KNnN7Bgm1Qk",
+   "v": "08RVp_c-uVI",
    "pid": "kbs-docu",
    "b": "kbs",
    "cat": "edu",
    "program": "KBS 다큐",
-   "title": "양식산이라고는 믿기 어려울 정도! 거친 물살 헤쳐 자연산에 가까운 맛과 쫄깃함 만든 비결 | KBS 수요기획 20090805 방송",
-   "date": "2026-12-25",
-   "dt": "2026-12-25T23:00:31+09:00",
-   "thumb": "https://i4.ytimg.com/vi/KNnN7Bgm1Qk/hqdefault.jpg"
+   "title": "세계 항공업계는 생존을 위해 끊임없이 변화를 맞이한다 [다큐ON-Docu ON] | KBS 261226 방송",
+   "date": "2026-12-26",
+   "dt": "2026-12-26T23:25:00+09:00",
+   "thumb": "https://i1.ytimg.com/vi/08RVp_c-uVI/hqdefault.jpg"
   },
   {
-   "v": "ZLFoK1zc0fA",
+   "v": "41fvmGtj_tI",
    "pid": "kbs-docu",
    "b": "kbs",
    "cat": "edu",
    "program": "KBS 다큐",
-   "title": "150년 역사의 프랑스 수녀원을 지키는 한국인 수녀 다섯 명, 그녀들의 헌신적인 삶 🎄KBS 다큐 인사이트 - 헌신에 대하여 - 생폴드방스의 수녀들 261224 방송",
-   "date": "2026-12-25",
-   "dt": "2026-12-25T21:00:10+09:00",
-   "thumb": "https://i3.ytimg.com/vi/ZLFoK1zc0fA/hqdefault.jpg"
+   "title": "세계를 뻗어나간 대한민국 하늘길 [다큐ON-Docu ON] | KBS 261226 방송",
+   "date": "2026-12-26",
+   "dt": "2026-12-26T23:09:28+09:00",
+   "thumb": "https://i1.ytimg.com/vi/41fvmGtj_tI/hqdefault.jpg"
   },
   {
-   "v": "F2ll2VQpkA0",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "화려한 불빛 없어도 이토록 따뜻하다🎄 안도전 마을 유일한 아이들의 기특한 선물과 30년 가마솥 메주 빚는 겨울밤｜한국기행｜#골라듄다큐",
-   "date": "2026-12-25",
-   "dt": "2026-12-25T20:30:08+09:00",
-   "thumb": "https://i3.ytimg.com/vi/F2ll2VQpkA0/hqdefault.jpg"
-  },
-  {
-   "v": "uprP3ccKjWo",
+   "v": "nMInMpJRiyc",
    "pid": "kbs-docu",
    "b": "kbs",
    "cat": "edu",
    "program": "KBS 다큐",
-   "title": "접경지에 버려진 탈북 2세들의 생활 실태! | KBS 취재파일 4321 20110220 방송",
-   "date": "2026-12-25",
-   "dt": "2026-12-25T20:15:35+09:00",
-   "thumb": "https://i2.ytimg.com/vi/uprP3ccKjWo/hqdefault.jpg"
+   "title": "재앙과도 같은 물의 역습! 도시를 아수라장으로 마비시킨 폭우와 가뭄의 경고 | KBS 수요기획 20091021 방송",
+   "date": "2026-12-26",
+   "dt": "2026-12-26T23:00:03+09:00",
+   "thumb": "https://i3.ytimg.com/vi/nMInMpJRiyc/hqdefault.jpg"
   },
   {
-   "v": "p0ZCPOT3FEs",
+   "v": "2TeGtRYzcW8",
    "pid": "ebs-docu",
    "b": "ebs",
    "cat": "edu",
    "program": "EBS 다큐",
-   "title": "60년 동안 한결같은 맛과 양. 직접 지은 윤기도는 쌀밥부터 홍어회까지! 아침부터 굶고 가는 정통 한식집 ｜한국기행｜#골라듄다큐",
-   "date": "2026-12-25",
-   "dt": "2026-12-25T20:00:19+09:00",
-   "thumb": "https://i1.ytimg.com/vi/p0ZCPOT3FEs/hqdefault.jpg"
+   "title": "고개 쓱 들었더니 발견한 돈 되는 귀한 놈! 20년 베테랑이 해발 1,500m의 겨울 산에서 발견했다. 귀중한 산골 버섯의 정체｜극한직업｜#골라듄다큐",
+   "date": "2026-12-26",
+   "dt": "2026-12-26T21:15:26+09:00",
+   "thumb": "https://i3.ytimg.com/vi/2TeGtRYzcW8/hqdefault.jpg"
   },
   {
-   "v": "L6E2gwDru3E",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "순둥이인 줄 알았던 양들의 반전｜문 덜 닫아 탈출 사고 친 첫날부터 100kg 과체중 양과 범인 체포극까지｜영어만 알아듣는 보더콜리와 양치기 하는 날｜PD로그｜#골라듄다큐",
-   "date": "2026-12-25",
-   "dt": "2026-12-25T19:30:30+09:00",
-   "thumb": "https://i1.ytimg.com/vi/L6E2gwDru3E/hqdefault.jpg"
-  },
-  {
-   "v": "dcClRC0zSHY",
+   "v": "BOUbeKb4wTw",
    "pid": "kbs-docu",
    "b": "kbs",
    "cat": "edu",
    "program": "KBS 다큐",
-   "title": "수술 걱정돼 소형 녹음기 들고 들어갔는데, 집도한다던 원장 목소리가 없었다 | KBS 시사기획 창 20191214 방송",
-   "date": "2026-12-25",
-   "dt": "2026-12-25T19:15:34+09:00",
-   "thumb": "https://i1.ytimg.com/vi/dcClRC0zSHY/hqdefault.jpg"
+   "title": "수십 년간 도살해 생긴 피 웅덩이와 분뇨, 법 테두리 밖에 놓인 개농장의 충격 실태 | KBS 취재파일 K 20170514 방송",
+   "date": "2026-12-26",
+   "dt": "2026-12-26T21:15:04+09:00",
+   "thumb": "https://i3.ytimg.com/vi/BOUbeKb4wTw/hqdefault.jpg"
   },
   {
-   "v": "RrB4DsLEAV0",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "실제 성경에 기록된 곳들 가보니 깜짝. 예수 출생지부터 광야까지 감탄할 수밖에 없는 이유｜성탄절｜세계테마기행｜#골라듄다큐",
-   "date": "2026-12-25",
-   "dt": "2026-12-25T19:00:34+09:00",
-   "thumb": "https://i3.ytimg.com/vi/RrB4DsLEAV0/hqdefault.jpg"
-  },
-  {
-   "v": "RKDZ1WNYSp0",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "남들 다 은퇴하고 교수직 택할 때 혼자 청소업계 뛰어든 전직 파일럿. 지금은 전국서 찾는 대박 업체 사장 됐다｜극한직업｜#골라듄다큐",
-   "date": "2026-12-25",
-   "dt": "2026-12-25T18:45:39+09:00",
-   "thumb": "https://i3.ytimg.com/vi/RKDZ1WNYSp0/hqdefault.jpg"
-  },
-  {
-   "v": "gdwMVqXgHg8",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "마지막 배로 퇴근하는 섬 식당 사장님 알고 보니｜25년째 욕지도 바다에서 키운 고등어, 수조에서 바로 건져 통째로 조렸다｜욕지도 25년 차 고등어 양식장｜한국기행｜#골라듄다큐",
-   "date": "2026-12-25",
-   "dt": "2026-12-25T18:30:10+09:00",
-   "thumb": "https://i4.ytimg.com/vi/gdwMVqXgHg8/hqdefault.jpg"
-  },
-  {
-   "v": "PZIoK9HO_1w",
-   "pid": "ebs-docu",
-   "b": "ebs",
-   "cat": "edu",
-   "program": "EBS 다큐",
-   "title": "일찍 돌아가신 엄마 대신 자식처럼 키워준 이모를 위한 통 큰 선물! 카페인 줄 알 정도. 세련된 감성으로 가득한 전원주택｜건축탐구 집｜#골라듄다큐",
-   "date": "2026-12-25",
-   "dt": "2026-12-25T18:15:36+09:00",
-   "thumb": "https://i1.ytimg.com/vi/PZIoK9HO_1w/hqdefault.jpg"
-  },
-  {
-   "v": "fbV9-qmvtkE",
+   "v": "6fVq8TaZU38",
    "pid": "kbs-docu",
    "b": "kbs",
    "cat": "edu",
    "program": "KBS 다큐",
-   "title": "돌집 지어주던 목수와 사랑에 빠져 마당에서 전통 혼례까지, 해남 '목신의 숲' 부부 | KBS 자연의 철학자들 20211231 방송",
-   "date": "2026-12-25",
-   "dt": "2026-12-25T18:15:33+09:00",
-   "thumb": "https://i3.ytimg.com/vi/fbV9-qmvtkE/hqdefault.jpg"
+   "title": "우연이 아닌, 모두 함께 이끌어 낸 승리 [특집 다큐 - 두 명의 충무공, 하나의 전술] | KBS 261226 방송",
+   "date": "2026-12-26",
+   "dt": "2026-12-26T21:11:47+09:00",
+   "thumb": "https://i3.ytimg.com/vi/6fVq8TaZU38/hqdefault.jpg"
+  },
+  {
+   "v": "QiR7OIwfO04",
+   "pid": "kbs-docu",
+   "b": "kbs",
+   "cat": "edu",
+   "program": "KBS 다큐",
+   "title": "이순신 장군, 김시민 장군 두 충무공의 전술 공통점 [특집 다큐 - 두 명의 충무공, 하나의 전술] | KBS 261226 방송",
+   "date": "2026-12-26",
+   "dt": "2026-12-26T21:05:32+09:00",
+   "thumb": "https://i2.ytimg.com/vi/QiR7OIwfO04/hqdefault.jpg"
+  },
+  {
+   "v": "cPHjgOy6rpo",
+   "pid": "kbs-docu",
+   "b": "kbs",
+   "cat": "edu",
+   "program": "KBS 다큐",
+   "title": "외로운 성을 지켜 낸 김시민 장군 [특집 다큐 - 두 명의 충무공, 하나의 전술] | KBS 261226 방송",
+   "date": "2026-12-26",
+   "dt": "2026-12-26T20:58:17+09:00",
+   "thumb": "https://i4.ytimg.com/vi/cPHjgOy6rpo/hqdefault.jpg"
+  },
+  {
+   "v": "iYirL3VRLV4",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "주꾸미 잡자마자 라면 끓여먹는 부자(父子). 찬바람 맞으면서 먹는 푸짐하고 칼칼한 맛에 배 탄다｜한국기행｜#골라듄다큐",
+   "date": "2026-12-26",
+   "dt": "2026-12-26T20:45:14+09:00",
+   "thumb": "https://i2.ytimg.com/vi/iYirL3VRLV4/hqdefault.jpg"
+  },
+  {
+   "v": "CkypERkuoYI",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "한겨울 산꼭대기가 서울보다 따뜻한 이유🍠 불 피우는 김에 모락모락 꿀고구마까지 먹었더니 이보다 좋을 수 없다. 지리산 꼭대기 화목난로로 산골 겨울 나는 법｜한국기행｜#골라듄다큐",
+   "date": "2026-12-26",
+   "dt": "2026-12-26T20:30:24+09:00",
+   "thumb": "https://i4.ytimg.com/vi/CkypERkuoYI/hqdefault.jpg"
+  },
+  {
+   "v": "T3w8udfnjLU",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "\"이래 봬도 건축가가 지은 집\" 단돈 1억에 집 완성. 디자인 욕심 버리고 딱 세 가족이 살 집 만들었더니┃건축탐구 집┃#골라듄다큐",
+   "date": "2026-12-26",
+   "dt": "2026-12-26T20:15:30+09:00",
+   "thumb": "https://i1.ytimg.com/vi/T3w8udfnjLU/hqdefault.jpg"
+  },
+  {
+   "v": "KEveHAUZqa8",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "김포공항 앞 서울의 마지막 습지. 탄소를 수만 년간 가둬온 습지의 마지막 기록｜김포공항 뒤 100만㎡ 14년 전 치열했던 김포공항 논쟁의 결말｜하나뿐인 지구｜#골라듄다큐",
+   "date": "2026-12-26",
+   "dt": "2026-12-26T20:00:13+09:00",
+   "thumb": "https://i4.ytimg.com/vi/KEveHAUZqa8/hqdefault.jpg"
+  },
+  {
+   "v": "dizrBR7i7uE",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "하루 딱 10명만 대접하는 숲속 비밀 밥상｜고기 잡으려 굴착기까지 떴다. 흙탕물 그물 한 번에 1만 마리｜ 논 파서 연못 만들더니 하루 메기 3톤씩 퍼 올린다｜한국기행｜#골라듄다큐",
+   "date": "2026-12-26",
+   "dt": "2026-12-26T19:30:21+09:00",
+   "thumb": "https://i1.ytimg.com/vi/dizrBR7i7uE/hqdefault.jpg"
+  },
+  {
+   "v": "NkIpa4QvtrE",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "세차가 하루 종일 해도 안 끝나 기름때 범벅 포크레인과 트럭 출장세차｜극한직업｜#골라듄다큐",
+   "date": "2026-12-26",
+   "dt": "2026-12-26T19:15:06+09:00",
+   "thumb": "https://i3.ytimg.com/vi/NkIpa4QvtrE/hqdefault.jpg"
+  },
+  {
+   "v": "wIRd8moCdQs",
+   "pid": "ebs-docu",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "EBS 다큐",
+   "title": "못도 접착제 쓰지 않고 100년 거뜬히 버틴다. 국내에 몇 안 되는 전통 가구 공장의 장롱 제작 과정｜극한직업｜#골라듄다큐",
+   "date": "2026-12-26",
+   "dt": "2026-12-26T19:00:22+09:00",
+   "thumb": "https://i4.ytimg.com/vi/wIRd8moCdQs/hqdefault.jpg"
+  },
+  {
+   "v": "Ff_vHtW6vD4",
+   "pid": "ebs-jisik",
+   "b": "ebs",
+   "cat": "edu",
+   "program": "지식채널e",
+   "title": "땀 흘리고 줄 서면서도 페스티벌을 끊을 수 없는 이유 | 평범하던 일상을 특별하게 바꾸는 순간 | #지식채널e",
+   "date": "2026-12-26",
+   "dt": "2026-12-26T18:00:06+09:00",
+   "thumb": "https://i3.ytimg.com/vi/Ff_vHtW6vD4/hqdefault.jpg"
+  },
+  {
+   "v": "EWF-5xZ3lp0",
+   "pid": "sbs-geal",
+   "b": "sbs",
+   "cat": "news",
+   "program": "그것이 알고싶다",
+   "title": "잘못된 믿음이 불러온 비극 | 스캔",
+   "date": "2026-12-26",
+   "dt": "2026-12-26T17:00:36+09:00",
+   "thumb": "https://i2.ytimg.com/vi/EWF-5xZ3lp0/hqdefault.jpg"
+  },
+  {
+   "v": "mty3FBuPjQw",
+   "pid": "sbs-dali",
+   "b": "sbs",
+   "cat": "edu",
+   "program": "SBS 교양",
+   "title": "손가락 비벼 만든 풀실이 최첨단 기술이라고? 궤도, 주우재도 벙찐 연구 #빵터지는노벨상 #달리 #SBS스페셜",
+   "date": "2026-12-26",
+   "dt": "2026-12-26T17:00:35+09:00",
+   "thumb": "https://i2.ytimg.com/vi/mty3FBuPjQw/hqdefault.jpg"
+  },
+  {
+   "v": "jiqT7kV87mQ",
+   "pid": "sbs-dali",
+   "b": "sbs",
+   "cat": "edu",
+   "program": "SBS 교양",
+   "title": "\"밖에 붉은 별이 달린 비행기가 있어요\" 대한항공 902편에 날라온 정체불명의 미사일 #꼬꼬무 #달리",
+   "date": "2026-12-26",
+   "dt": "2026-12-26T17:00:15+09:00",
+   "thumb": "https://i3.ytimg.com/vi/jiqT7kV87mQ/hqdefault.jpg"
+  },
+  {
+   "v": "OpmZQibdCAM",
+   "pid": "mbc-pd",
+   "b": "mbc",
+   "cat": "news",
+   "program": "PD수첩",
+   "title": "[스피디(sPeeD)수첩] 세계 기타 점유율 30%, 흑자 기업의 뜻밖의 선택",
+   "date": "2026-12-26",
+   "dt": "2026-12-26T12:00:10+09:00",
+   "thumb": "https://i4.ytimg.com/vi/OpmZQibdCAM/hqdefault.jpg"
   },
   {
    "v": "rhXCxFzovdk",
@@ -339,39 +427,6 @@
    "date": "2026-12-25",
    "dt": "2026-12-25T17:00:03+09:00",
    "thumb": "https://i2.ytimg.com/vi/1ue9Y3wGqvk/hqdefault.jpg"
-  },
-  {
-   "v": "5UIkzfcywP8",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "딸의 시한부 3개월 선고에 빈몸으로 욕지도 섬 들어간 모녀의 생존기 | KBS 세상사는 이야기 20110408 방송",
-   "date": "2026-12-25",
-   "dt": "2026-12-25T15:15:27+09:00",
-   "thumb": "https://i2.ytimg.com/vi/5UIkzfcywP8/hqdefault.jpg"
-  },
-  {
-   "v": "YsonekD_L58",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "한국에서 발견된 1500년 전 아파트형 고대 무덤.. DNA 분석하자 나온 충격적인 결과 | KBS 역사추적 20090511 방송",
-   "date": "2026-12-25",
-   "dt": "2026-12-25T14:00:12+09:00",
-   "thumb": "https://i2.ytimg.com/vi/YsonekD_L58/hqdefault.jpg"
-  },
-  {
-   "v": "MnYoHi8uvpc",
-   "pid": "kbs-docu",
-   "b": "kbs",
-   "cat": "edu",
-   "program": "KBS 다큐",
-   "title": "동에 번쩍 서에 번쩍! 차 없는 이주여성들 태워주는 100바퀴 아지매의 하루 | KBS 세상사는 이야기 20110408 방송",
-   "date": "2026-12-25",
-   "dt": "2026-12-25T13:15:15+09:00",
-   "thumb": "https://i2.ytimg.com/vi/MnYoHi8uvpc/hqdefault.jpg"
   },
   {
    "v": "HMMlT1iR_f8",
@@ -471,28 +526,6 @@
    "date": "2026-12-24",
    "dt": "2026-12-24T17:00:20+09:00",
    "thumb": "https://i2.ytimg.com/vi/IXsb_fk6auQ/hqdefault.jpg"
-  },
-  {
-   "v": "Tf8Q8H9u0bE",
-   "pid": "sbs-dali",
-   "b": "sbs",
-   "cat": "edu",
-   "program": "SBS 교양",
-   "title": "얘가 나보다 키 큼 #달리 #DALI",
-   "date": "2026-12-24",
-   "dt": "2026-12-24T17:00:20+09:00",
-   "thumb": "https://i1.ytimg.com/vi/Tf8Q8H9u0bE/hqdefault.jpg"
-  },
-  {
-   "v": "3yeDwAuq-5w",
-   "pid": "sbs-dali",
-   "b": "sbs",
-   "cat": "edu",
-   "program": "SBS 교양",
-   "title": "상당히 긍정적인 주인 #달리 #DALI",
-   "date": "2026-12-24",
-   "dt": "2026-12-24T17:00:12+09:00",
-   "thumb": "https://i4.ytimg.com/vi/3yeDwAuq-5w/hqdefault.jpg"
   },
   {
    "v": "42C1VYH0m_Y",
@@ -737,17 +770,6 @@
    "thumb": "https://i3.ytimg.com/vi/VEsfoBLqv98/hqdefault.jpg"
   },
   {
-   "v": "nHjoTqWyL4Y",
-   "pid": "mbc-pd",
-   "b": "mbc",
-   "cat": "news",
-   "program": "PD수첩",
-   "title": "[스피디(sPeeD)수첩] \"지금도 국악 입시 레슨까지 하고있어요\" 제자들이 폭로한 전 서울대 교수",
-   "date": "2026-12-20",
-   "dt": "2026-12-20T17:00:33+09:00",
-   "thumb": "https://i3.ytimg.com/vi/nHjoTqWyL4Y/hqdefault.jpg"
-  },
-  {
    "v": "BUfFr8Zlen4",
    "pid": "kbs-3il",
    "b": "kbs",
@@ -911,17 +933,6 @@
    "date": "2026-12-12",
    "dt": "2026-12-12T18:00:17+09:00",
    "thumb": "https://i4.ytimg.com/vi/KzQeXsJ4hQc/hqdefault.jpg"
-  },
-  {
-   "v": "bKJj_1PGSv4",
-   "pid": "sbs-geal",
-   "b": "sbs",
-   "cat": "news",
-   "program": "그것이 알고싶다",
-   "title": "침묵 속에 묻힌 죽음들 | 스캔",
-   "date": "2026-12-12",
-   "dt": "2026-12-12T17:00:00+09:00",
-   "thumb": "https://i3.ytimg.com/vi/bKJj_1PGSv4/hqdefault.jpg"
   },
   {
    "v": "46HikcTxHcg",
