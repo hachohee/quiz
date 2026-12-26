@@ -1,24 +1,31 @@
 {
- "updated": "2026-12-27 06:09",
+ "updated": "2026-12-27 06:48",
  "daily_brief": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "context": [
-   "🌏 세계 — 러시아가 성탄절 휴전 발효 몇 시간 전까지 우크라이나 키이우·자포리자 등에 공습을 가해 최소 17명이 숨졌습니다. 미국에는 성탄 연휴 폭풍으로 항공기 7,700편이 결항·지연됐고, 이스라엘은 가자지구를 공습했습니다.",
-   "🇰🇷 국내·정치 — 정부가 한국은행(세종)·농협중앙회(전북)·코트라(부산) 등 174개 공공기관의 2차 지방이전 계획을 발표했고, 같은 날 헌재는 '재판소원'을 처음 인용했습니다. 23일 국회는 기촉법 개정안을 통과시켜 유효기간을 2030년까지 연장했습니다.",
-   "⛰️ 강원 — 2차 공공기관 이전에서 원주에 3곳(지방공기업평가원·한국지방세연구원·전국재해구호협회)이 확정됐고, 태백 초교 졸업생의 54.7%가 황지초에 쏠렸습니다. 제6기 상급종합병원은 원주세브란스만 남고 강릉아산은 탈락해 영동권 의료 공백 우려가 커졌습니다."
+   "🌏 세계 — 우크라이나·러시아가 성탄절 48시간 휴전에 돌입했지만 양국이 서로 합의 위반을 주장하며 설전을 이어갔습니다. 북한은 김정일 기록영화에서 '조국통일'과 한반도·남한 지도 장면을 삭제했고, 미국 플로리다에서는 여성 1명과 어린이 3명이 흉기에 숨졌습니다.",
+   "🇰🇷 국내·정치 — 29일 조희대 대법원장 탄핵심판 첫 변론준비기일을 앞두고 국회 탄핵소추단이 대법관 증인신청에 \"조희대가 성역이냐\"며 법원의 협조를 촉구했습니다. 서울대에 이어 서강대·경희대·이화여대·동국대 학생총회도 탄핵 규탄 결의안을 가결했고, 여야는 29일 일몰법 8건을 두고 필리버스터 대치를 예고했습니다.",
+   "⛰️ 강원 — 보건복지부의 제6기 상급종합병원 병상 축소 고시안(강원권 10.98% 감축)을 두고 허영 의원이 국회에서 산출 근거 공개를 요구했고 강원도·도의회도 행정예고 철회를 요구했습니다. 강원은 27일 오후부터 내륙·산지에 2~7㎝의 눈이 내리겠고 아침 기온은 춘천 -13.5도까지 떨어졌습니다."
   ],
-  "summary": "오늘(12/26)은 주말·연휴로 새 발표가 적은 가운데, 정부가 2차 공공기관 지방이전(174개 기관)과 기촉법 연장을 확정했고 교육부는 2027년 '대학생 첫 경력 지원'(4,650억원·6만명)을 신설했습니다. 강원에서는 원주 공공기관 3곳 이전 확정, 태백 황지초 쏠림, 강릉아산병원 상급종합병원 탈락이 핵심이고, 행안부는 한파 위기경보를 '주의'로 올리고 12월 초 호우·우박 피해 복구에 133억원을 투입했습니다."
+  "summary": "오늘(12/27)은 일요일로 새 정부 발표가 없는 가운데, 조희대 대법원장 탄핵심판 첫 변론준비기일(29일)과 검찰총장 후보추천위(28일), 일몰법 필리버스터 대치가 예고됐습니다. 정부는 22일 2027년 경제정책방향에서 내년 성장률 3.9%와 3대 민생 프로젝트 50조원을 제시했고, 강원에서는 상급종합병원 병상 축소 고시안을 둘러싼 국회·도의회 반발과 오후부터 내륙·산지에 2~7㎝ 눈이 핵심입니다."
  },
  "categories": {
   "world": {
    "label": "세계",
    "items": [
     {
-     "title": "성탄 구호식량 받으려다 20명 압사…나이지리아서 연이틀 참사",
-     "source": "SBS 뉴스",
-     "when": "12/27 04:24",
-     "ts": "2026-12-27T04:24+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xbmxDWUF0VW1DWFpoZ1dUaVk0Vm1MSmY5S0Y1cHAwRS1kYmstUmtYRnhZaWJ0UVF6V3lNZlNPNGRkMGxreFJCTi1UWm81UmN5b3ZiVDVMbUdWMmYwY2F4VWhnQk53RE5aV2c?oc=5"
+     "title": "핀란드, 미사일 격추 이어 러 수송기 영공 침범 의심…나토 동부 긴장 고조",
+     "source": "한겨레",
+     "when": "12/27 06:03",
+     "ts": "2026-12-27T06:03+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbnZobXRWb1lRWWpvZnUzcGppaGdKdmRQejFvRjlfQW5rMG5KUkNHbzlTYTlYcXVCLTFCNl9zczRLejBkMDVISjcyU2pXLUVrNkQzWDZTcU9IaUJ3MW5XRjdnM0FSSVE5ODhtVzRKY2Zwd0pxUHR4SlBVQ28tdURneWlB?oc=5"
+    },
+    {
+     "title": "네타냐후 \"새 정부 북한·이란 같아\"…이스라엘 시위대·경찰 또 충돌",
+     "source": "뉴스1",
+     "when": "12/27 05:56",
+     "ts": "2026-12-27T05:56+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtaFRQTmd5bk9fNHhUTmhobjBGbkhLbUhRUko4YlJRVGVhMl81Y0MwY0NyY3pmNzd3Q0loQjB0MFdlS3RHNWN5NnY4Nko3dHd5UDVtUlZ5ek5MUXgxVUxSd1RR?oc=5"
     },
     {
      "title": "주유엔 미 대사 \"쿠바 정권 고립돼‥존립 기반 붕괴\"",
@@ -70,13 +77,6 @@
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NOEc2SUJNaVN3dXVTQjNHTVl4Q0g4VENkUnpqZUJ5dVlPcmpBcTN4V0todE1JdW83Y09zX3ExaVVXNVR1ZVJfYkRQb2wtYVg5X2c?oc=5"
     },
     {
-     "title": "이스라엘 경찰은 시위에 대응하여 보안을 강화했습니다.",
-     "source": "Vietnam.vn",
-     "when": "12/26 22:17",
-     "ts": "2026-12-26T22:17+09:00",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2IwYndVLWRoWllaWm5KdlNhQXpwNVY3U3pBdzM1TmdrN3g0R05TU1RCaUYtX2YwMTZsUzFQNVV4NnUxZGZ5WGZFYmRkNnVxQUNjUGoyTmR6c3o1R1hxc2tLU2RUcDdlVHFhdVNqWUh3NDR1dFAtZlhGcnJsR05sWGxqOFk?oc=5"
-    },
-    {
      "title": "이란군 \"호르무즈 해협서 유조선 4척 기뢰 충돌…화재 발생\"",
      "source": "파이낸셜뉴스",
      "when": "12/26 22:10",
@@ -110,11 +110,11 @@
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95VXh4TjVsbV9GVTBJZzVjRTdjV2xfZDRHZ2toYWgwaVF1eTRTQ0tSWktFbGg5U0MwdXV5MHRiYTE1X3VsdXRzbzE3ZXJJdURveTFfNGp0Z0F3UTZld0FYZ3d2QTd4Tk1Zck04?oc=5"
     },
     {
-     "title": "여, ‘변론 준비’ 박차…야, 한파 속 ‘탄핵 반대’ 여론 결집",
+     "title": "끊어진 다리 ‘뚝딱’ 연결…K-2 전차도 무사통과",
      "source": "KBS 뉴스",
-     "when": "12/26 21:08",
-     "ts": "2026-12-26T21:08+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1meHE0OHZnang2RWl4RmxLYmlndzZlVkw2U0tHS3U3dXAzUDFKZVNyaVRQamF5Y3d2X29hclZXTUdDbWNQeVVrWFNHYU9xdjRQQmdtVFlaQXNZWlUxc3lDanpoZFZJZw?oc=5"
+     "when": "12/26 21:20",
+     "ts": "2026-12-26T21:20+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5dTR1b3hVZ1oyN3hNTERGWnRnc3Zfc0s0NENwMGVlRFpDVHZMQ2o3anY0WENFc3dVUTRqS294QmktVG9OY1k5YzY5SmlQbXhfMUhaMW5LTUUwQUE?oc=5"
     },
     {
      "title": "[속보] 1256회 로또 1등 15명 각 20.1억원씩…‘9, 10, 15, 21, 23, 40’",
@@ -163,6 +163,20 @@
   "gangwon": {
    "label": "강원",
    "items": [
+    {
+     "title": "강원 오후부터 내륙·산지 최대 7㎝ 눈…빙판길 유의",
+     "source": "연합뉴스",
+     "when": "12/27 06:14",
+     "ts": "2026-12-27T06:14+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44b0c1YUZCV3FoQW5qR3RKVHU0WWtaRy16cy1XSDV3cVh3LUY2Z2Rsc1drZnh3ZURMQURkV3pnRWZYdTY1QnRMd3lpbTFhZ1hPM1hFeDB0X0FWVEHSAWBBVV95cUxQdkc4U29DQ2tLZEdBSXc1Ym0wb25UOC1yY3N5ZGxwWWJxUnFHQmRVSnpXWnNSa2JTTE5YSVZ2WXJEMmVMUW5SME5GQURBbEk5Ukw1VDRQR3NqMmZMQ3k1Mk0?oc=5"
+    },
+    {
+     "title": "강릉 보선 주자들 연말 잰걸음…민주당 내부선 '공천 늑장' 불만",
+     "source": "뉴스1",
+     "when": "12/27 06:10",
+     "ts": "2026-12-27T06:10+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SaG8wVkNqUVJzWmd1NjQzS21VYS14b2pVT2w1M0E3Q0lUMVljeDYwdHVURzVqUUdCcFc2SjZ4VnN0aXRFbnRrU1ZfOWVkOC10bUNWcQ?oc=5"
+    },
     {
      "title": "이 대통령, 국민의힘에 \"한은 이전, 춘천은 되고 세종은 왜 안 되나\"",
      "source": "YTN",
@@ -218,20 +232,6 @@
      "when": "12/26 20:17",
      "ts": "2026-12-26T20:17+09:00",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSSmxkUERpRjVZejlVdUxnam1RNVIwYk50MEVQalFKbnBJenYwWUlRbGl4alBDaW94OVhlYU9NdDFXT2NZYzB2a0JhREhBRS13Zm45NGFtWjJtdDNrZTl6bS1CMVhScDV5?oc=5"
-    },
-    {
-     "title": "강릉교회, 취약계층 10가구에 난방비 200만원 전달",
-     "source": "강원신문",
-     "when": "12/26 20:07",
-     "ts": "2026-12-26T20:07+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05UTFLM2x0Qzk3VmR4dlFQR3hIZlZjNzVObldyazVPSUdVMEQtaHBGWUtYekE1Z0hnX25SSGMxT2VZWi0wWDNjd0xZWkJEZ1ItWjdwS2RkZk1sb2N3a3VUVmd0dklBMzBT?oc=5"
-    },
-    {
-     "title": "\"한은 이전, 춘천은 되고 세종은 안 되나\" 하루 SNS 8건 올린 李…曺 탄핵 언급은 안 해",
-     "source": "아주경제",
-     "when": "12/26 20:07",
-     "ts": "2026-12-26T20:07+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91S1JYOTEtY29OV2xHRVE5al9BS1RlazY0YVpheUM2U1ZOTDV6ZWVTSmJ1NnhDZXZjaFRBeHRKWEFDRWZuZ2lhVzdiU2RBSWFMVEZLMGpHR1ZzQQ?oc=5"
     }
    ]
   }
