@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-26 06:22",
+ "updated": "2026-12-27 06:16",
  "source": "매일경제 오늘의매경 · 한국경제 지면(plus.hankyung.com) · 각 사 경제 RSS · 지면 이미지: 매경 wimg.mk.co.kr(A1·A2) · 한경 plusimg.hankyung.com(A001·A002)를 1000px WebP 로 저장",
  "days": [
+  {
+   "date": "2026-12-27",
+   "label": "12/27(일)",
+   "papers": [
+    {
+     "id": "mk",
+     "name": "매일경제",
+     "short": "매경",
+     "url": "https://www.mk.co.kr/today-paper?date=20261227",
+     "pages": [],
+     "missing": true
+    },
+    {
+     "id": "hk",
+     "name": "한국경제",
+     "short": "한경",
+     "url": "https://plus.hankyung.com/apps/newspaper.index?date=20261227",
+     "pages": [],
+     "missing": true
+    }
+   ],
+   "missing": [
+    "mk",
+    "hk"
+   ]
+  },
   {
    "date": "2026-12-26",
    "label": "12/26(토)",
@@ -330,216 +356,49 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-12-24",
-   "label": "12/24(목)",
-   "papers": [
-    {
-     "id": "mk",
-     "name": "매일경제",
-     "short": "매경",
-     "url": "https://www.mk.co.kr/today-paper?date=20261224",
-     "pages": [
-      {
-       "page": 1,
-       "sec": "종합",
-       "arts": [
-        {
-         "t": "\"헌법정신 수호\" 청춘의 물결, 국회로 향하다",
-         "u": "https://www.mk.co.kr/news/society/12241689",
-         "d": [
-          "대법원장 탄핵 규탄 행진",
-          "전국대학 공동 시국선언 발표",
-          "\"누구라도 민주주의 파괴하면",
-          "대학은 맞서고 책임 물을것\"",
-          "국회 앞 대학생 8500명 모여"
-         ],
-         "w": "박윤균,조병연 기자"
-        },
-        {
-         "t": "[뉴스&분석] 한은 세종, 산은 서울 … '지방이전 기준' 논란",
-         "u": "https://www.mk.co.kr/news/economy/12241544",
-         "d": [
-          "공공기관 174곳 지방 이전 후폭풍",
-          "금융시장 접근성 따졌다면서",
-          "중앙은행은 행정도시로 옮겨",
-          "한은 노조 \"정부와의 전면전\""
-         ],
-         "w": "김명환,박소은 기자"
-        },
-        {
-         "t": "[단독] 공장 넘어 일상으로 … 정의선, CES서 '로봇 청사진'",
-         "u": "https://www.mk.co.kr/news/business/12241543",
-         "d": [
-          "2년 연속 미 CES 참석할듯",
-          "현대차 그룹 경영진 총출동",
-          "자율주행 등 성장동력 모색"
-         ],
-         "w": "추동훈,우제윤 기자"
-        },
-        {
-         "t": "美반도체 '빗장'에 日·EU도 반발",
-         "u": "https://www.mk.co.kr/news/world/12241542",
-         "d": [
-          "동맹국들 \"주권 침해 말라\"",
-          "中, 희토류 보복 카드 만지작"
-         ],
-         "w": "김제관 기자"
-        }
-       ],
-       "img": "papers/2026-12-24/mk-1.webp",
-       "thumb": "papers/2026-12-24/mk-1.t.webp",
-       "iw": 1000,
-       "ih": 1371,
-       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/24/page/01_01_ORG.jpg"
-      },
-      {
-       "page": 2,
-       "sec": "2차 공공기관 지방이전",
-       "arts": [
-        {
-         "t": "공공기관도 아닌데 … 새마을금고·신복위 지방行 불똥",
-         "u": "https://www.mk.co.kr/news/economy/12241523",
-         "d": [
-          "공공기관 174곳 지방 이전…고무줄 잣대에 대혼란",
-          "금감원·국책은행 서울 잔류",
-          "한은·예보·서금원은 세종行",
-          "같은 금융기관 거취 엇갈려",
-          "시행령상 이전 대상 제외된",
-          "공제회·농협도 전북 이전"
-         ],
-         "w": "김유신,위지혜 기자"
-        },
-        {
-         "t": "예보 \"금융안전망 최후 보루 흔들어\"…KIC \"지방이전땐 직원 87% 떠날 것\"",
-         "u": "https://www.mk.co.kr/news/economy/12241522",
-         "d": [
-          "이전 대상 기관들 거센 반발",
-          "한은, 총파업·소송전 등 예고",
-          "공영홈쇼핑 \"방송차질 불가피\""
-         ],
-         "w": "연규욱,위지혜,서정원,우수민,최원석 기자"
-        }
-       ],
-       "img": "papers/2026-12-24/mk-2.webp",
-       "thumb": "papers/2026-12-24/mk-2.t.webp",
-       "iw": 1000,
-       "ih": 1371,
-       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/24/page/01_02_ORG.jpg"
-      }
-     ]
-    },
-    {
-     "id": "hk",
-     "name": "한국경제",
-     "short": "한경",
-     "url": "https://plus.hankyung.com/apps/newspaper.index?date=20261224",
-     "pages": [
-      {
-       "page": 1,
-       "sec": "종합",
-       "arts": [
-        {
-         "t": "한은 → 세종, 농협 → 전북 … 174곳 지방 이전",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261224&face=A001&orgId=YJA0000003594067&gnb=no&appinfo="
-        },
-        {
-         "t": "격동의 투자시장 … 올해 승자는 원유·대두",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261224&face=A001&orgId=YJA0000003593893&gnb=no&appinfo="
-        },
-        {
-         "t": "빚내 빚 갚는 골목 사장들 기업은 5곳 중 1곳이 ‘좀비’",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261224&face=A001&orgId=YJA0000003594126&gnb=no&appinfo="
-        },
-        {
-         "t": "헌재, 재판소원 첫 인용 … 대법 판결 뒤집었다",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261224&face=A001&orgId=YJA0000003594102&gnb=no&appinfo="
-        }
-       ],
-       "img": "papers/2026-12-24/hk-1.webp",
-       "thumb": "papers/2026-12-24/hk-1.t.webp",
-       "iw": 1000,
-       "ih": 1456,
-       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261224&ftype=A&sz=myun2400&face=A001"
-      },
-      {
-       "page": 2,
-       "sec": "종합",
-       "arts": [
-        {
-         "t": "금감원·산은 남기고 한은은 옮기고 … 정부 선정기준 논란 확산",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261224&face=A002&orgId=YJA0000003594460&gnb=no&appinfo=",
-         "d": [
-          "“기준 모호하다” 곳곳서 파열음",
-          "정부 지분 없는 새마을금고",
-          "공공기관 아닌데 이전 대상",
-          "금융기관 이전 엇갈린 잣대 … 노조는 반발"
-         ],
-         "s": "한국은행과 교직원·군인·행정공제회, 새마을금고중앙회 등 지방 이전 대상에 포함된 공공기업이 일제히 반발하고 나섰다. 이들 공공기업은 지방 이전 기관 선정 기준과 절차, 법적 근거 등을 문제 삼고 있다.",
-         "pl": "2026년 12월 24일 A2면"
-        },
-        {
-         "t": "세종·전북 웃고, 경남·제주 울고",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261224&face=A002&orgId=YJA0000003594005&gnb=no&appinfo="
-        },
-        {
-         "t": "與 “생존 전략” 野 “근거 실종”",
-         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261224&face=A002&orgId=YJA0000003594030&gnb=no&appinfo="
-        }
-       ],
-       "img": "papers/2026-12-24/hk-2.webp",
-       "thumb": "papers/2026-12-24/hk-2.t.webp",
-       "iw": 1000,
-       "ih": 1456,
-       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261224&ftype=A&sz=myun2400&face=A002"
-      }
-     ]
-    }
-   ]
   }
  ],
  "live": {
   "mk": [
    {
-    "t": "HRCap, AI 채용 엔진 美 특허 따냈다",
-    "u": "https://www.mk.co.kr/news/economy/12243072",
-    "ts": "21:51"
+    "t": "“보험 설계사 바뀌더니 신경을 안쓰네요”…수수료 바꾸면 ‘고아계약’ 줄어들까",
+    "u": "https://www.mk.co.kr/news/economy/12243213",
+    "ts": "17:02"
    },
    {
-    "t": "350만원·밤 9시 출근에 새벽 6시 퇴근…라면공장 정규직에 6500명 몰려",
-    "u": "https://www.mk.co.kr/news/economy/12243070",
-    "ts": "21:14"
+    "t": "李 대통령, 국힘 향해 “춘천은 되고 세종은 안되는 이유 궁금”",
+    "u": "https://www.mk.co.kr/news/economy/12243196",
+    "ts": "15:48"
    },
    {
-    "t": "“노후, 지방 살며 월 463만원 받는다”…새해부터 주택연금 ‘확’ 바뀐다 [배짱 편한 은퇴]",
-    "u": "https://www.mk.co.kr/news/economy/12243050",
-    "ts": "17:45"
+    "t": "AI 확산 땐 2035년 GDP 최대 6.94% ‘쑥’…금융업 고용은 감소",
+    "u": "https://www.mk.co.kr/news/economy/12243189",
+    "ts": "15:19"
    },
    {
-    "t": "올 경제 3.8% 성장해도 고용창출 뚝",
-    "u": "https://www.mk.co.kr/news/economy/12243035",
-    "ts": "17:34"
+    "t": "현실 깨우는 청년의 말, 동화 같은 권력의 말 [논설실 Pick]",
+    "u": "https://www.mk.co.kr/news/economy/12243179",
+    "ts": "14:41"
    },
    {
-    "t": "공공기관 2차 이전 발표했지만 지원법 늦어져 '고용공백' 우려",
-    "u": "https://www.mk.co.kr/news/economy/12242997",
-    "ts": "17:15"
+    "t": "“이자 장사 쏠쏠했는데”…금리 상승에 마진 줄고 연체 늘자 은행권 한숨",
+    "u": "https://www.mk.co.kr/news/economy/12243112",
+    "ts": "09:05"
    },
    {
-    "t": "AI 해킹에 잇단 정보유출 … 사이버보험 찾는 기업 급증",
-    "u": "https://www.mk.co.kr/news/economy/12242998",
-    "ts": "17:15"
+    "t": "매경이 전하는 세상의 지식 (매-세-지, 12월 26일)",
+    "u": "https://www.mk.co.kr/news/economy/12243061",
+    "ts": "07:00"
    },
    {
-    "t": "카드사 중금리대출 늘리니 … 고신용자 금리만 올랐다",
-    "u": "https://www.mk.co.kr/news/economy/12242995",
-    "ts": "17:15"
+    "t": "“한국은 인구감소 걱정할 필요 없다”…닥터둠의 ‘장미빛 전망’",
+    "u": "https://www.mk.co.kr/news/economy/12243086",
+    "ts": "06:23"
    },
    {
-    "t": "\"은행·증권 시너지 높이고 AI·보안 강화\"",
-    "u": "https://www.mk.co.kr/news/economy/12242996",
-    "ts": "17:15"
+    "t": "“신용점수는 낮은 게 좋은 겁니까”…고신용자가 이자 더 내는 카드론",
+    "u": "https://www.mk.co.kr/news/economy/12243082",
+    "ts": "06:22"
    }
   ],
   "hk": [
@@ -549,19 +408,24 @@
     "ts": "10:28"
    },
    {
+    "t": "회 4점 남기고 \"환불해달라\"…사장님들 속 터지는 '거지 소비' [권용훈의 트렌드워치]",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGaTNEOE9ndDlNVkJoYmpoRG1qLVNQRk9sRFN6bVZtYnlLbDBpcXY0c1g4UjdGQUU3YXUxZVY2eElKdHB1SDRlNUJYc2xsMkgxRGNzVU5VT1lkZw?oc=5",
+    "ts": "06:00"
+   },
+   {
     "t": "\"여자들 다 망쳐놓는다\" 비난에도…걸치는 족족 '인기 폭발'",
     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zcGpSQS14RXJyVjR5aFg4cXpYcTNrWFJaWGtaVVIzbFViZ1dlcnNXWUhUWXVqNV9mRUpNNjd2TmgyZlRpdGZFX3BaZjl0MC03eEhraEx5ZmNpQQ?oc=5",
     "ts": "17:11"
    },
    {
-    "t": "\"비트코인 다 팔았다\" 결단에…주가 30% 폭등한 '이 종목'",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JcGZldndQbktXX3IxRzVmMTFhSjM2dzNWblNZNW1WVndsbENjcG81NWFJTmczb1hqS25XUUJnaGRLOU9mOXBqZ3pWQUJhS1RkbW1zVFNBTkpvUQ?oc=5",
-    "ts": "09:27"
+    "t": "\"결혼자금 날리고 빚만 1억\"…29세 예비신부 울린 '빚투'",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByLXhsQXphVkc4SXR6TWdpck5HU3d6MHpuVndiQXIzZExhS2FXOWdJMlNwTW16eUk5VWRwU3Z6c2RMbUNJbEdZMUV0N2xCc2Q5a0R6VDV5M2ZkZw?oc=5",
+    "ts": "09:31"
    },
    {
-    "t": "\"월세로 날린 돈만 6000만원\"…중국인들이 몰려든 韓 동네는 [차이나 워치]",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fcXlhb2ZxQS02TUhUWUNaS05yUUdZQkJ6eW10VUhuaFRYWmxlTW5GTlZDaUZqSi10YWNCQnBRNFpiSEhFWGRMUE9IUS1RVno1RHJqMENWUGdlUQ?oc=5",
-    "ts": "05:59"
+    "t": "[단독] 삼성전기, 부산 MLCC 라인에 8000억 투입",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JS09GeWV2enNybHhqQ0Z3dWVJS1h2dVNXQlcySDJabWJneDhSTjN4cTZnRWg3SVRKMHJBc1ZOQTItUWxBTlRUUGZqN3d3RGZTOUYycEZIT3V1UQ?oc=5",
+    "ts": "17:59"
    },
    {
     "t": "불닭 먹는 걸로는 모자랐나…\"여기가 본사야?\" 외국인들 북적 [현장+]",
@@ -569,23 +433,18 @@
     "ts": "14:09"
    },
    {
-    "t": "美의회 '대만 지위' NATO급 격상",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aLXJUQmdPQkxyWTFmNUxBaUV2SXlDYkNuTTVDQ3NHM3pZQWNoSXFNOUl3T2VMWWxZMjRVUFpMYUh1TTQtYnVaTmlMMkczbDRyQzR4MkZzQWx5QQ?oc=5",
-    "ts": "18:08"
+    "t": "\"10만엔짜리 가방에 11만엔 내라니…\" 日 여행객들 '당혹'",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuYllJdXpMYXo0UXZqZW5HZ2RVek44TUFXMFp6cHBxajNncVM3UVVqNkE1Z2NLVDBGRkpDU2ljWkJmRGMzT2dveURXMkxzaE1ZeVBsR25ERFBfUQ?oc=5",
+    "ts": "11:00"
    },
    {
-    "t": "[단독] 삼성, 내년 HBM4E용 D램 '월 16만장' 확충한다",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pTDhTNUZZd2ZMek1Gb3BBdkgxcDNxb0lwTVNOSDFpQUppc2RVM3V3MzRjU1M3S2c2VTJUTjdvYmxnenhJOXp6azhGWDhLMFdycTdOdFNlLXZzQQ?oc=5",
-    "ts": "15:23"
-   },
-   {
-    "t": "사이버 고속도로 깔린 한국…\"해커들에게 최적의 먹잇감\"",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5veW9kRC13b1Y1cmR0bkZIa2s1azJDb0hRRWVSeTN4cTh0RVVaNVoxSUNaVWpsQ1EyNVoyM0VFOXRYVk4yeWY2V3Q0TGZBcGtLVUI2SHFhZzdOZw?oc=5",
-    "ts": "18:11"
+    "t": "새 상가 말고 돈으로 달라니…은마 재건축 덮친 '9000억 복병' [이슬기의 새집다오]",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tZ2FLZUJvNk11cVpYS2dBVGFRVU1NR3FSdWpSNkx3bXZFN21sRFhPQ1dodWVOXzFEV1RXWkJNLXJDcThVdUpDRnJOTkhNY0VlMGd6WUVtOUhHUQ?oc=5",
+    "ts": "10:00"
    }
   ],
   "hk_src": "구글뉴스 경유",
-  "updated": "06:22",
+  "updated": "06:16",
   "links": {
    "mk_live": "https://www.mk.co.kr/news/economy/",
    "hk_live": "https://www.hankyung.com/economy",
