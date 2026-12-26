@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T06:11:07+09:00",
- "updatedLabel": "12/26 06:11",
+ "updated": "2026-12-27T06:08:35+09:00",
+ "updatedLabel": "12/27 06:08",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,16 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "This Alaska Pilot Is Airdropping Christmas Cheer",
+     "guid": "09846eae-af72-11f0-8a77-af80c8a34b30",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY5568478160.mp3",
+     "dateISO": "2026-12-26T18:30:00+09:00",
+     "dateLabel": "12/26(토) 18:30",
+     "dateShort": "12/26(토)",
+     "durationSec": 783,
+     "durationLabel": "13분 03초"
+    },
     {
      "title": "Engagement Party's 2026 Superlatives",
      "guid": "063389c4-b04e-11f0-adaa-cf5e7b507ed9",
@@ -83,16 +93,6 @@
      "dateShort": "12/23(수)",
      "durationSec": 470,
      "durationLabel": "7분 50초"
-    },
-    {
-     "title": "Tennessee Judge Delivers Speech to Wrongfully Convicted Man",
-     "guid": "06f459ba-b04e-11f0-adaa-eb3a384d9996",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY8594820040.mp3",
-     "dateISO": "2026-12-22T21:29:00+09:00",
-     "dateLabel": "12/22(화) 21:29",
-     "dateShort": "12/22(화)",
-     "durationSec": 504,
-     "durationLabel": "8분 24초"
     }
    ],
    "ok": true,
@@ -109,6 +109,16 @@
    "desc": "하루 두 번, 세계 뉴스를 깊이 있게 (보통 25~30분)",
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
+    {
+     "title": "Explosions in Kyiv as ceasefire ends",
+     "guid": "urn:bbc:podcast:p0pw4rbc",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pw4r8c.mp3",
+     "dateISO": "2026-12-26T13:27:00+09:00",
+     "dateLabel": "12/26(토) 13:27",
+     "dateShort": "12/26(토)",
+     "durationSec": 1686,
+     "durationLabel": "28분 06초"
+    },
     {
      "title": "The Happy Pod: The best stories of 2026",
      "guid": "urn:bbc:podcast:p0pvm25h",
@@ -178,16 +188,6 @@
      "dateShort": "12/23(수)",
      "durationSec": 1820,
      "durationLabel": "30분 20초"
-    },
-    {
-     "title": "Interim head chosen to lead United Nations",
-     "guid": "urn:bbc:podcast:p0pvjqzw",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pvjqpd.mp3",
-     "dateISO": "2026-12-22T14:40:00+09:00",
-     "dateLabel": "12/22(화) 14:40",
-     "dateShort": "12/22(화)",
-     "durationSec": 1717,
-     "durationLabel": "28분 37초"
     }
    ],
    "ok": true,
@@ -395,6 +395,16 @@
    "rss": "https://minicast.imbc.com/PodCast/pod.aspx?code=1000674100000100000",
    "episodes": [
     {
+     "title": "12/26(토) [GB Times] AI 통제불능될까 | 외국인한테 가격 달리 받는 일본 식당들 (김영미, 송현서, 장휘)",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261226.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261226.mp3",
+     "dateISO": "2026-12-26T07:05:00+09:00",
+     "dateLabel": "12/26(토) 07:05",
+     "dateShort": "12/26(토)",
+     "durationSec": 2596,
+     "durationLabel": "43분 16초"
+    },
+    {
      "title": "12/25(금) [언론어때] 헌재, 대법원 판결 취소.. 언론 반응은 두 갈래로 (구교형 경향신문 기자, 노지민 미디어오늘 기자)",
      "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261225_11.mp3",
      "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261225_11.mp3",
@@ -463,16 +473,6 @@
      "dateShort": "12/24(목)",
      "durationSec": 1326,
      "durationLabel": "22분 06초"
-    },
-    {
-     "title": "12/24(목) 1부 [JB TIMES] (더 막내작가)",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261224_1.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261224_1.mp3",
-     "dateISO": "2026-12-24T07:05:00+09:00",
-     "dateLabel": "12/24(목) 07:05",
-     "dateShort": "12/24(목)",
-     "durationSec": 1237,
-     "durationLabel": "20분 37초"
     }
    ],
    "ok": true,
