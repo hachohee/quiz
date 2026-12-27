@@ -194,6 +194,7 @@
     brief: null,
     workSec: 'news',
     homeSec: 'events',
+    prCat: 'all',   /* 🤖 나만의 AI 프롬프트 — 고른 갈래(v127) */
     newsSub: 'live',   /* 📰 뉴스·언론모니터 하위 탭 — live(실시간 뉴스) | daily(일일브리핑) | acc(누적·추가취재) */
     polTab: 'today',
     briefDate: '',
@@ -206,7 +207,7 @@
   /* 지난번에 보던 메뉴를 그대로 열어 준다 */
   (function () {
     var u = load(K.ui, null) || {};
-    ['workSec', 'homeSec', 'newsSub', 'polTab', 'trendKind'].forEach(function (k) {
+    ['workSec', 'homeSec', 'newsSub', 'polTab', 'trendKind', 'prCat'].forEach(function (k) {
       if (typeof u[k] === 'string' && u[k]) S[k] = u[k];
     });
     /* v37에서 '언론·정책 모니터'(monitor)를 뉴스 쪽으로 합쳤어요 → 저장돼 있던 자리는 뉴스 화면으로 */
@@ -215,7 +216,7 @@
   function saveUi() {
     save(K.ui, {
       workSec: S.workSec, homeSec: S.homeSec, newsSub: S.newsSub,
-      polTab: S.polTab, trendKind: S.trendKind
+      polTab: S.polTab, trendKind: S.trendKind, prCat: S.prCat
     });
   }
   /* 관심 키워드는 이 폰에만 저장(hotcho_ 로 시작 → 백업·기기 옮기기에도 함께 감) */
@@ -805,7 +806,7 @@
 
   /* ============================================================ 메뉴 버튼 전환 */
   var WORK_SECS = ['news', 'policy', 'cartel', 'items', 'article', 'myart'];
-  var HOME_SECS = ['events', 'kids', 'money', 'fridge', 'gratitude', 'clean'];
+  var HOME_SECS = ['events', 'kids', 'money', 'fridge', 'gratitude', 'clean', 'prompts'];
   /* ⚙️ 백업/이동은 11/24부터 세 모드 공통 맨 아래 바(#hcShared)로 나갔습니다.
      예전에 저장된 homeSec 이 'backup' 이어도 그 바를 열어 주기만 하게 처리. */
 
@@ -849,6 +850,7 @@
     if (sec === 'money') renderMoney();
     if (sec === 'fridge') { renderShop(); frEnter(); }
     if (sec === 'clean') renderClean();
+    if (sec === 'prompts') renderPrompts();
     if (sec === 'gratitude') { grFill(); grRender(); grOpen(); }
     if (jumpSync) { openSyncPanel(true); return; }
     try { window.scrollTo(0, 0); } catch (e) {}
@@ -5865,6 +5867,110 @@
     else { renderCleanNow(); renderCleanFast(); renderCleanChecks(); }
   }
 
+  /* 🤖 나만의 AI 프롬프트 (v127) — 눌러서 복사해 비서에게 바로 시키는 문장 모음.
+     공개 저장소라 이름·학교·주소 같은 개인정보는 넣지 않고 '초1'·'아이'·'비서' 같은 말만 쓴다. */
+  var PR_CATS = [
+    { k: 'kid', label: '🎒 초1 학습·독서·일기' },
+    { k: 'home', label: '🏠 살림·식단·장보기' },
+    { k: 'write', label: '📝 글쓰기·기사·콘텐츠' },
+    { k: 'money', label: '💰 돈·일정·미루기 방지' }
+  ];
+  var PR_TAG = { kid: '🎒 초1 학습', home: '🏠 살림·식단', write: '📝 글쓰기', money: '💰 돈·일정' };
+  var PROMPTS = [
+    /* 🎒 초1 학습·독서·일기 (6) */
+    { id: 'k1', cat: 'kid', text: "책 표지 사진을 보낼 테니 줄거리 확인은 빼고, '내가 주인공이라면?' 독후감 질문 3개를 만들어 줘. 초1이 답할 수 있는 쉬운 말로." },
+    { id: 'k2', cat: 'kid', text: "오늘 있었던 일을 한 줄로 말할 테니, 초1이 바로 3줄 일기를 쓸 수 있는 시작 문장 5개를 만들어 줘." },
+    { id: 'k3', cat: 'kid', text: "초1이 자주 헷갈리는 받아쓰기·맞춤법 단어 15개를 뽑아 주고, 불러주기 순서와 정답표까지 만들어 줘." },
+    { id: 'k4', cat: 'kid', text: "집에 있는 재료로 위험하지 않고 20분 안에 끝나는 간단한 과학실험 5가지와, 왜 그런지 1줄 설명을 만들어 줘." },
+    { id: 'k5', cat: 'kid', text: "영어 단어장 사진을 보낼 테니, 원어민 발음으로 '단어 → 뜻 → 다시 단어'를 3번씩 들려주는 mp3를 만들어 줘." },
+    { id: 'k6', cat: 'kid', text: "아이가 수학 문제를 틀린 사진을 보낼 테니, 틀린 이유 1줄 설명과 같은 유형의 쌍둥이 문제 3개를 만들어 줘." },
+    /* 🏠 살림·식단·장보기 (4) */
+    { id: 'h1', cat: 'home', text: "냉장고 재료 사진을 보낼 테니, 지금 있는 걸로 20분 안에 뚝딱 만들 수 있는 메뉴 3개를 골라 줘." },
+    { id: 'h2', cat: 'home', text: "클린 식단 기준으로 이 식품(링크·성분표)을 먹어도 되는지 바로 판정해 줘. 안 되면 대신 먹을 수 있는 것도 하나 알려 줘." },
+    { id: 'h3', cat: 'home', text: "이번 주 외출·행사 일정을 보고, 챙길 준비물과 이동 동선을 미리 정리해 줘." },
+    { id: 'h4', cat: 'home', text: "주말에 아이와 갈 만한 근교 나들이 코스 딱 1곳만, 동선과 식사까지 묶어서 추천해 줘." },
+    /* 📝 글쓰기·기사·콘텐츠 (4) */
+    { id: 'w1', cat: 'write', text: "오늘 브리핑·뉴스 중에서 내 월급·살림·노후에 바로 닿는 핵심만 3줄로 풀어서 써 줘." },
+    { id: 'w2', cat: 'write', text: "이 링크(릴스)의 핵심만 뽑아서, 내 여행 노트와 앱에 중복 없이 정리해 줘." },
+    { id: 'w3', cat: 'write', text: "내가 쓴 글(초고)을 읽고 어색한 문장을 다듬어 줘. 독자 눈높이에 맞는 제목 3개도 뽑아 줘." },
+    { id: 'w4', cat: 'write', text: "이 기사·보도자료를 초1도 알아듣는 3문장으로 바꿔 줘. 어려운 낱말은 쉬운 말로 바꾸고, 마지막에 어른에게 물어볼 질문 1개를 붙여 줘." },
+    /* 💰 돈·일정·미루기 방지 (3) */
+    { id: 'm1', cat: 'money', text: "보유한 쿠폰·기프티콘 중에 이번 주 안에 꼭 써야 할 것만 짚어 줘." },
+    { id: 'm2', cat: 'money', text: "새로 온 메일·공지 중에 내가 직접 확인하거나 답장해야 할 것만 1줄로 추려 줘." },
+    { id: 'm3', cat: 'money', text: "방금 찍은 영수증·안내문 사진에서 날짜·금액·해야 할 일만 뽑아서 캘린더에 넣어 줘." }
+  ];
+
+  function promptsHTML() {
+    return '' +
+      '<div class="hc-sec" id="hcHSec-prompts" hidden>' +
+      '<section class="hc-card hc-pr-wrap">' +
+      '<div class="hc-card-head"><h3>🤖 나만의 AI 프롬프트</h3><span class="hc-tiny" id="hcPrCount"></span></div>' +
+      '<p class="hc-pr-lead">카드를 누르면 문장이 통째로 복사돼요. 비서에게 붙여넣고 <b>[사진]</b>·<b>[링크]</b> 자리만 내 것으로 바꿔 보내면 돼요.</p>' +
+      '<div class="hc-seg wrap" id="hcPrCats" role="tablist" aria-label="프롬프트 갈래"></div>' +
+      '<div class="hc-pr-list" id="hcPrList"></div>' +
+      '<p class="hc-note">문장은 내 말투로 살짝 바꿔 보내도 그대로 돼요 · 공개 화면이라 이름·학교·주소 같은 개인정보는 넣지 않았어요</p>' +
+      '</section></div>';
+  }
+
+  function prFind(id) {
+    for (var i = 0; i < PROMPTS.length; i++) if (PROMPTS[i].id === id) return PROMPTS[i];
+    return null;
+  }
+  function prCatOk(k) {
+    if (k === 'all') return true;
+    for (var i = 0; i < PR_CATS.length; i++) if (PR_CATS[i].k === k) return true;
+    return false;
+  }
+  function prCountOf(k) {
+    if (k === 'all') return PROMPTS.length;
+    var n = 0;
+    for (var i = 0; i < PROMPTS.length; i++) if (PROMPTS[i].cat === k) n++;
+    return n;
+  }
+  function renderPrompts() {
+    var cur = prCatOk(S.prCat) ? S.prCat : 'all';
+    var cats = $('hcPrCats');
+    if (cats) {
+      var h = '<button type="button" role="tab" data-act="pr-cat" data-pr-cat="all" class="' + (cur === 'all' ? 'on' : '') + '">전체<span class="n">' + prCountOf('all') + '</span></button>';
+      for (var i = 0; i < PR_CATS.length; i++) {
+        var c = PR_CATS[i];
+        h += '<button type="button" role="tab" data-act="pr-cat" data-pr-cat="' + c.k + '" class="' + (cur === c.k ? 'on' : '') + '">' + c.label + '<span class="n">' + prCountOf(c.k) + '</span></button>';
+      }
+      cats.innerHTML = h;
+    }
+    var list = $('hcPrList');
+    if (list) {
+      var out = '';
+      for (var j = 0; j < PROMPTS.length; j++) {
+        var p = PROMPTS[j];
+        if (cur !== 'all' && p.cat !== cur) continue;
+        out += '<button type="button" class="hc-pr-item" data-act="pr-copy" data-pr-id="' + p.id + '">' +
+          '<span class="hc-pr-top"><span class="hc-pr-tag c-' + p.cat + '">' + esc(PR_TAG[p.cat] || p.cat) + '</span><span class="hc-pr-cp">📋 복사</span></span>' +
+          '<span class="hc-pr-tx">' + esc(p.text) + '</span></button>';
+      }
+      list.innerHTML = out || '<div class="hc-empty">이 갈래에 맞는 프롬프트가 없어요</div>';
+    }
+    var cnt = $('hcPrCount');
+    if (cnt) cnt.textContent = (cur === 'all' ? '전체 ' : '') + prCountOf(cur) + '개 · 누르면 복사';
+  }
+  function prCopy(id, btn) {
+    var p = prFind(id);
+    if (!p) return;
+    copyText(p.text).then(function (ok) {
+      if (!ok) { toast('복사가 안 됐어요 — 카드 문장을 길게 눌러 복사해 주세요'); return; }
+      toast('복사됨! 비서에게 붙여넣고 [사진] 자리만 바꿔 보내');
+      if (!btn) return;
+      btn.classList.add('copied');
+      var cp = btn.querySelector('.hc-pr-cp');
+      if (cp) cp.textContent = '✓ 복사됨!';
+      clearTimeout(btn._prT);
+      btn._prT = setTimeout(function () {
+        btn.classList.remove('copied');
+        if (cp) cp.textContent = '📋 복사';
+      }, 1500);
+    });
+  }
+
   /* ------------------------------------------------------------ 뼈대 그리기 */
   /* 상단 서브메뉴는 '버튼'으로만 두고, 고른 메뉴 한 칸만 화면에 남긴다.
      (길게 나열하면 폰에서 스크롤 지옥이 된다 — 초희 요청) */
@@ -5989,6 +6095,7 @@
       menuBtn('home', 'money', '💰', '재정') +
       menuBtn('home', 'fridge', '🍳', '냉파') +
       menuBtn('home', 'clean', '🥗', '클린 하루') +
+      menuBtn('home', 'prompts', '🤖', 'AI 프롬프트') +
       '<button type="button" class="wide" data-act="sync-jump" aria-label="내 기록 백업 · 기기 옮기기 (전체) — 화면 맨 아래로"><span class="e">⚙️</span>백업/이동 ↓</button>' +
       '</nav>' +
 
@@ -6239,7 +6346,10 @@
       '<button type="button" data-act="fin-calc" data-fin-calc="tax">ISA·연금</button></div>' +
       '<div id="hcFinCalcBody"></div>' +
       '<p class="hc-note">숫자만 넣으면 바로 다시 계산해요 · 결과는 어림값이라 실제 상품 약관을 한 번 더 확인하세요</p>' +
-      '</section></div>';
+      '</section></div>' +
+
+      /* 🤖 나만의 AI 프롬프트 (v127) — 눌러서 복사해 비서에게 바로 시키는 문장 모음 */
+      promptsHTML();
   }
 
   /* ------------------------------------------------------------ 공통 맨 아래 백업 바 */
@@ -6529,6 +6639,8 @@
       var pmd = t.getAttribute('data-paper-memodel');
       if (pmd) { paperDelMemo(pmd); return; }
       if (act && act.indexOf('fr-') === 0) { frAct(act, t); return; }
+      if (act === 'pr-cat') { S.prCat = t.getAttribute('data-pr-cat') || 'all'; saveUi(); renderPrompts(); return; }
+      if (act === 'pr-copy') { prCopy(t.getAttribute('data-pr-id'), t); return; }
       if (act === 'refresh') { refreshData(false, t); return; }
       if (act === 'memo-add') { addMemo(); return; }
       if (act === 'shop-add') { addShop(); return; }
