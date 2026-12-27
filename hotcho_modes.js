@@ -80,9 +80,12 @@
       v123(12/24): CU 5천원 할인권(12/30 만료 · 롯데카드 6,000원 이상 결제)을 넣었다(→ v128 에서 사용 완료로 빠짐).
       v125(12/27): 신세계상품권 5천원(2027-02-25 만료 · 청정하남 독자퀴즈 · 신세계백화점/이마트 상품권 교환 KIOSK)을 넣었다 — 쿠폰번호·바코드는 넣지 않음.
       v126(12/27): 맘스북 무료출판 쿠폰 4장(① 2027-02-05 연장함 · ② 2027-04-15 · ③ 2027-07-25 · ④ 2027-11-18 만료 · 각 4.5만원)을 넣었다 — 쿠폰번호·코드는 넣지 않음).
-      v128(12/27): CU 5천원 할인권(12/30 만료)을 초희가 오늘(12/27) 사용 완료해서 기본 목록에서 뺐다 — 이미 켜 둔 폰은 그 항목을 '완료'로 표시해 D-day 알림에서 빠지게 한다. */
+      v128(12/27): CU 5천원 할인권(12/30 만료)을 초희가 오늘(12/27) 사용 완료해서 기본 목록에서 뺐다 — 이미 켜 둔 폰은 그 항목을 '완료'로 표시해 D-day 알림에서 빠지게 한다.
+      v129(12/27): 컴포즈커피 스탬프 쿠폰 1,800원 2장(① 2027-01-05 · ② 2027-01-20 만료)을 넣었다 — 쿠폰번호·바코드는 넣지 않음. */
   var FIN_SEED_DDAY = [
     { d: '2026-12-24', label: '이마트 상품권' },
+    { d: '2027-01-05', label: '컴포즈커피 스탬프 쿠폰 1,800원 (1)' },
+    { d: '2027-01-20', label: '컴포즈커피 스탬프 쿠폰 1,800원 (2)' },
     { d: '2027-02-05', label: '맘스북 무료출판 쿠폰 ① (연장함·4.5만원)' },
     { d: '2027-02-25', label: '신세계상품권 5천원 (청정하남)' },
     { d: '2027-04-15', label: '맘스북 무료출판 쿠폰 ② (4.5만원)' },
@@ -325,6 +328,26 @@
         if (!msbHave) f.ddays.push({ id: uid(), d: msbCoupons[msbi].d, label: msbCoupons[msbi].label, done: false });
       }
       f.mamsbookSeeded = 1;
+      try { localStorage.setItem(K.fin, JSON.stringify(f)); } catch (e) {}
+    }
+    /* v129(12/27): 이미 켜 둔 폰에도 컴포즈커피 스탬프 쿠폰 1,800원 2장(① 2027-01-05 · ② 2027-01-20 만료)을
+       한 번만 넣는다. 만료일이 지난 쿠폰은 넣지 않고, 같은 날짜·이름의 마감일이 이미 있으면 건너뛴다.
+       넣은 뒤에는 composeCouponSeeded 로 다시 넣지 않는다. 쿠폰번호·바코드는 넣지 않고 날짜와 이름만. */
+    if (!f.composeCouponSeeded) {
+      var cmpToday = kstToday();
+      var cmpCoupons = [
+        { d: '2027-01-05', label: '컴포즈커피 스탬프 쿠폰 1,800원 (1)' },
+        { d: '2027-01-20', label: '컴포즈커피 스탬프 쿠폰 1,800원 (2)' }
+      ];
+      for (var cmpi = 0; cmpi < cmpCoupons.length; cmpi++) {
+        if (cmpToday > cmpCoupons[cmpi].d) continue;
+        var cmpHave = false;
+        for (var q4 = 0; q4 < f.ddays.length; q4++) {
+          if (String(f.ddays[q4].d) === cmpCoupons[cmpi].d && String(f.ddays[q4].label) === cmpCoupons[cmpi].label) cmpHave = true;
+        }
+        if (!cmpHave) f.ddays.push({ id: uid(), d: cmpCoupons[cmpi].d, label: cmpCoupons[cmpi].label, done: false });
+      }
+      f.composeCouponSeeded = 1;
       try { localStorage.setItem(K.fin, JSON.stringify(f)); } catch (e) {}
     }
     /* v89: 사흘 넘게 지난 마감일(diff ≤ -4)은 화면에서만 숨기는 게 아니라 저장 데이터에서도 지운다.

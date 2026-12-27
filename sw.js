@@ -304,6 +304,11 @@
         · 금액은 새 코드가 아니라 finance_charts.enc.json 암호문 안(payload.ins)에만 있음 — 같은 4자리로 열림
         · 예전에 저장된 그래프 숫자(localStorage, v1)는 보험 항목이 없어 자동으로 버리고 다시 풀게 함
         (index.html ?v=88 · APP_VER v88 · hotcho_modes.js·css?v=88)
+   v129: 🎟️ 💰 마감일 기본 목록에 컴포즈커피 스탬프 쿠폰 1,800원 2장(① 2027-01-05 · ② 2027-01-20 만료) 추가.
+        · 이미 켜 둔 폰에도 composeCouponSeeded 플래그로 한 번만 자동 추가(같은 날짜·이름의 마감일이 이미 있으면 건너뜀).
+          만료일이 지난 쿠폰은 넣지 않음.
+        · 쿠폰번호·바코드는 넣지 않음(날짜와 이름만).
+        (index.html ?v=129 · APP_VER v129 · hotcho_modes.js·css?v=129)
    v128: 🎟️ 💰 마감일 D-day 에서 CU 5천원 할인권(2026-12-30 만료 · 롯데카드 6,000원 이상 결제)을 사용 완료로 정리.
         · 초희가 12/27 사용 완료 → 기본 목록(FIN_SEED_DDAY)에서 빼고, v123 의 자동 추가 블록(cu1230Seeded)도 없앰.
           새로 여는 폰에는 다시 들어가지 않음.
@@ -528,7 +533,7 @@
         · hotcho_family.json 최신 캘린더 반영 (🧹 집 청소 12/10 → 12/11 금 09:00~12:00)
         (index.html ?v=89 · APP_VER v89 · hotcho_modes.js·css?v=89)
  */
-const CACHE = 'toeic-bts-v128';
+const CACHE = 'toeic-bts-v129';
 const SHELL = [
   './',
   './index.html',
