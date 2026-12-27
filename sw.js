@@ -304,6 +304,11 @@
         · 금액은 새 코드가 아니라 finance_charts.enc.json 암호문 안(payload.ins)에만 있음 — 같은 4자리로 열림
         · 예전에 저장된 그래프 숫자(localStorage, v1)는 보험 항목이 없어 자동으로 버리고 다시 풀게 함
         (index.html ?v=88 · APP_VER v88 · hotcho_modes.js·css?v=88)
+   v125: 🎟️ 💰 마감일 기본 목록에 신세계상품권 5천원(2027-02-25 만료 · 청정하남 독자퀴즈 · 신세계백화점/이마트 상품권 교환 KIOSK) 추가.
+        · 이미 켜 둔 폰에도 ssg0225Seeded 플래그로 한 번만 자동 추가(2027-02-25 같은 날짜 마감일이 이미 있으면 건너뜀).
+          2027-02-26이 지난 뒤 처음 열면 만료된 쿠폰이라 넣지 않음.
+        · 쿠폰번호·바코드는 넣지 않음(날짜와 이름만).
+        (index.html ?v=125 · APP_VER v125 · hotcho_modes.js·css?v=125)
    v124: 🏠 행복핫초 가족일정 최신 캘린더 동기화(12/27 03:04) — 12/23 일정 3건은 D+4가 되어 자동 제외
         (12/24 뚜레한우·12/26 엘베 상자 수거는 D+1~D+3 회색 유지), 오늘의 주제 Day 37.
         · 💰 마감일 기본 목록 변화 없음(12/24 이마트 상품권 D+3 유지 · 12/30 CU 5천원 할인권 D-3).
@@ -506,7 +511,7 @@
         · hotcho_family.json 최신 캘린더 반영 (🧹 집 청소 12/10 → 12/11 금 09:00~12:00)
         (index.html ?v=89 · APP_VER v89 · hotcho_modes.js·css?v=89)
  */
-const CACHE = 'toeic-bts-v124';
+const CACHE = 'toeic-bts-v125';
 const SHELL = [
   './',
   './index.html',
