@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-28 06:12",
+ "updated": "2026-12-28 06:58",
  "daily_brief": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "context": [
-   "🌏 세계 — 우크라이나·러시아가 성탄절 48시간 휴전에 돌입했지만 양국이 서로 합의 위반을 주장하며 설전을 이어갔습니다. 북한은 김정일 기록영화에서 '조국통일'과 한반도·남한 지도 장면을 삭제했고, 미국 플로리다에서는 여성 1명과 어린이 3명이 흉기에 숨졌습니다.",
-   "🇰🇷 국내·정치 — 29일 조희대 대법원장 탄핵심판 첫 변론준비기일을 앞두고 국회 탄핵소추단이 대법관 증인신청에 \"조희대가 성역이냐\"며 법원의 협조를 촉구했습니다. 서울대에 이어 서강대·경희대·이화여대·동국대 학생총회도 탄핵 규탄 결의안을 가결했고, 여야는 29일 일몰법 8건을 두고 필리버스터 대치를 예고했습니다.",
-   "⛰️ 강원 — 보건복지부의 제6기 상급종합병원 병상 축소 고시안(강원권 10.98% 감축)을 두고 허영 의원이 국회에서 산출 근거 공개를 요구했고 강원도·도의회도 행정예고 철회를 요구했습니다. 강원은 27일 오후부터 내륙·산지에 2~7㎝의 눈이 내리겠고 아침 기온은 춘천 -13.5도까지 떨어졌습니다."
+   "🌏 세계 — 러시아가 48시간 성탄절 휴전이 끝나자마자 우크라이나 수도 키이우 공격을 재개했고 양국이 서로 휴전 위반을 주장하며 설전을 이어갔습니다. 미국 밴스 부통령과 베선트 재무장관이 이란에 직접 협상을 제안하는 서한을 보냈지만 이란은 응답하지 않았고, 카메룬 야운데에서는 프랑스 래퍼 공연을 앞두고 압사 사고로 21명이 숨졌습니다.",
+   "🇰🇷 국내·정치 — 29일 조희대 대법원장 탄핵심판 첫 변론준비기일을 앞두고 헌법재판소가 28일 국회 측 입증계획과 조 대법원장 측 답변서를 종합 검토합니다. 전국 25개 대학이 탄핵 규탄 결의안을 채택했고 28일 전국 80여 곳에서 학생총회가 소집됐으며, 여야는 29일 본회의 일몰법 8건을 두고 필리버스터 대치를 이어갑니다.",
+   "⛰️ 강원 — 이재명 대통령의 '춘천 이전 공약' 공개질의로 한국은행 이전 공방이 재점화됐고, 정부의 2차 공공기관 지방이전에서 강원은 원주 18개 기관을 받았습니다. 제6기 상급종합병원 지정에서 강원은 원주세브란스 1곳만 남아 도가 진료권역 재조정을 요구했고, 고성군은 강원 1호 분산에너지 특화지역으로 지정됐습니다."
   ],
-  "summary": "오늘(12/27)은 일요일로 새 정부 발표가 없는 가운데, 조희대 대법원장 탄핵심판 첫 변론준비기일(29일)과 검찰총장 후보추천위(28일), 일몰법 필리버스터 대치가 예고됐습니다. 정부는 22일 2027년 경제정책방향에서 내년 성장률 3.9%와 3대 민생 프로젝트 50조원을 제시했고, 강원에서는 상급종합병원 병상 축소 고시안을 둘러싼 국회·도의회 반발과 오후부터 내륙·산지에 2~7㎝ 눈이 핵심입니다."
+  "summary": "오늘(12/28)은 월요일로, 29일 조희대 대법원장 탄핵심판 첫 변론준비기일과 일몰법 8건 처리·필리버스터 대치가 예고된 가운데 전국 80여 곳에서 탄핵 규탄 학생총회가 소집됩니다. 정책으로는 고용노동부의 50인 이상 사업장 위험성평가 과태료(1/1 시행)와 의무관리대상 아파트 종이팩 분리배출(1/1 시행), 국토부의 자율주행 실증도시 확대·무인 DRT 공모, 춘천~화천 등 국도 4개 사업 개통이 핵심이며, 강원에서는 한국은행 이전 공방과 상급종합병원 1곳 지정 파장, 춘천 4조원 규모 AI데이터센터 코람코 컨소시엄 선정, 고성 분산에너지 특구 지정이 눈에 띕니다."
  },
  "categories": {
   "world": {
@@ -33,6 +33,13 @@
      "when": "12/28 04:30",
      "ts": "2026-12-28T04:30+09:00",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2dUJWVVBvNkM3SXpITFVUYVNhbktJY3Y1NFFXWktBX01aNjBtTGN5aS1WaWxjMXgwRE14QTZyUnJ1V3VkOFRhaUF2UlpoSzZiQjlaX1prN2ZSUlhwWE5lNV9pWE1zQVltTGpBOVhUWlFPZmfSAWZBVV95cUxNczlnLWpFcHpGZGM5ZTktMzF5QjdHRkx2cDBvR3ozVy0wRHB1aFppRnM4ZUZBWlZ6cW8xODdqN0JnbzN5RzBZaUVWdGN6d2ZFSHB5SzdTVndhQ3lFZzRKcHlpMVVraUE?oc=5"
+    },
+    {
+     "title": "“인간애는 코드로 작성 못해” 찰스 3세의 ‘AI위험’ 경고",
+     "source": "동아일보",
+     "when": "12/28 04:30",
+     "ts": "2026-12-28T04:30+09:00",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41MnZhOVFGNExPVDNHVDBYS1gweno2UFlCbFVyNDlGUkVLQlpEbi1hNjlOMm40V0ZqQWVzQXZINzhQek1RdVpVMDhlU0M4UmpoYWl4bmQtVENkX2xEVHZsZ3lUeE9ZNFhYb0l2SWdMaG5zTExV0gFmQVVfeXFMTTlTRVlLUkppUE0yNG80b1FmWk4xUXZfYTRab18wTjNmMGU1SWNQcy1OLWdmb3ZzelZqR2dDLWpZVU1QMi1XQXRSMVJCenBlWW1HOTZsekFNdDV3WFJDcms2QU00SGFR?oc=5"
     },
     {
      "title": "트럼프 \"소말리아로 송금 금지\"…행정명령 예고",
@@ -63,31 +70,45 @@
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNWVaYTdtZGZ5VnYySG5YWnhpeTVEX2V4dC0xdlRpVkFuSXZId3FnblBoX2JVTC10dGp2S2ZUcHE4NnY4TS1HbjlXVy1lOTZUMElVcTIyOEpUa0dDYWhKZ2s0OGkxOHk4eHp6ZHZFXzlaSUV6c3J4bDNUSmk4eHpZVl93?oc=5"
     },
     {
+     "title": "카메룬서 프랑스 래퍼 공연 시작 전 압사 참사…“최소 21명 사망”",
+     "source": "한겨레",
+     "when": "12/28 01:07",
+     "ts": "2026-12-28T01:07+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdTZpWEtmSkFFNFU3eGc2UVZMZnE3Y0RUWjFBalJjTVYzYWJfbl9GLVdsWWxibWFZR0xPVWZSdllqdm8yMGR5WDB1QjQzdWNtSlVMSkVfZGkwSWNCQ3VLZEttWlg3RTQyV0ZrQXcxanM0dy05d3MzMFFjbG9tVjE1Mll3?oc=5"
+    },
+    {
      "title": "쌀 받으려다 수십명 압사… 나이지리아, 2년 만에 또 ‘성탄절 비극’",
      "source": "조선일보",
      "when": "12/28 00:39",
      "ts": "2026-12-28T00:39+09:00",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZmpDbTdxX1E4ZXRfSV9mcUdJTmNrWmpia2d3MlA4elJkNGV1eWd3My1yUVpXeEZIZlpwTFV1d1Atc0FzMkNScUtVZDA4WC1ZRm0zVHdNUUZFYjIyNF9QRkV2Q3JjUGJkU2s3WTdUa3MyejRud0l5RHJ3QXBQUHVHN2FPUlppYlpKeml3cnlISmVhUkVXN2NhU19Bckc?oc=5"
-    },
-    {
-     "title": "이스라엘, 헤즈볼라 고위 지휘관 제거 이어 레바논 동부 공습",
-     "source": "VOA 한국어 홈페이지",
-     "when": "12/27 23:53",
-     "ts": "2026-12-27T23:53+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCWU1yRUNOY3k4R0ZvVkRETHFTa3BsWkdJSFlWbE4tMF9VejNfbThIcDJCY2dTNGdiX2lJTkROVTVaSlp6WG0zbWhmWWpZYmMw0gFTQVVfeXFMTVFkczV3bHdERTVKQ1hhYm4yWE1SSldaQkQwdEVHVFpxZFNlcDc4RXo3WjBveWs2MnU1N1l6U3h0eTBWekhUMURGc1V4N0pDTWVlMTg?oc=5"
-    },
-    {
-     "title": "젤렌스키 \"우크라산 미사일만으로 러시아 본토 첫 타격\"",
-     "source": "MBC 뉴스",
-     "when": "12/27 23:40",
-     "ts": "2026-12-27T23:40+09:00",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2VHk5d0pHVDItNkxBd3ZRUzgwX2ZlY2tVcVJyUzJfNmNyNTFVNkc3QTR5dzZ1T05IcG92MjRRVlpfOXU1b3pSUkhyckluTzBITnNGcFV6SHU0TzFtVHJ4eGtzd2hBUXdmc1p0ZXFIeWt5Ml9wMHfSAXZBVV95cUxQc0tuMHREVVFEcWxaWmYzSlhYVFJxQzBqQnphQmZVNS1RODRiazBBc1pWSGNjMU9NbFFneml4OExfcmlsTHU5WWp4b1dqbUxlbEc5NjQyZmNhT1A4MXlRbTVVaVpXRjJ1clJYRmhHRzFsMHgtUmpB?oc=5"
     }
    ]
   },
   "nation": {
    "label": "전국",
    "items": [
+    {
+     "title": "복지부, ‘의료혁신 2045 녹서’로 사회적 대화 시동… “내년 백서·보건의료발전계획에 직결”",
+     "source": "약업닷컴",
+     "when": "12/28 06:01",
+     "ts": "2026-12-28T06:01+09:00",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xa0tNZzZ6WkgwbjVCTThLREZnM19ZbXZ4MUVGbm9kNWRtbGJ5QmRQcUYwaXV5T21hb3VFVkdGWlFsNEVTTWk5eGxqMFQ5YnVfRTliRlowbHM4RERLb2dtMW8yZ3lmVXRvT2FNdmhEMk5FUQ?oc=5"
+    },
+    {
+     "title": "유통협회장 선거 내년 2월 16일 확정…박호영·남상규 2파전",
+     "source": "데일리팜",
+     "when": "12/28 06:00",
+     "ts": "2026-12-28T06:00+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IbUl5NEpqR2lfUTBpX2pleTdkRlZva3U4N2dmWGtnWnhoX19oNFdyV1BJN0czanFkb2ptZnRiVmZIa0w5ZVFZMkNqOXR0RFgzMTdlc09n?oc=5"
+    },
+    {
+     "title": "32개 대학 시국선언… 소통 강조하던 대통령 왜 침묵하나",
+     "source": "조선일보",
+     "when": "12/28 03:00",
+     "ts": "2026-12-28T03:00+09:00",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd2ZRSVI2a1RBNGRuNlduSE43ZTd6QlhQOFZURE84VVJScHBFSWNKUmtGZjBRRU5jZ01qQV9ySmp0MFB6UkdfQzloR0VtUmhHX0NPb2RrVkFHNjNqeHJWVXhiMlh0bUFra3lNUHNlZGhhTUxTNmFoT1JHaFYxdlB6M3I1Mk9tMGttU2tLVDJSSWQ?oc=5"
+    },
     {
      "title": "이 대통령 “권한은 의사 반해 강제할 수 있는 힘”…국힘 “독재 선언”",
      "source": "한겨레",
@@ -103,6 +124,13 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZamxXS00tUUc0U2Y5Sm55QWd6NENoaEJPM2ZGeDQ5Y1pfdW84ZUFVbFJMeDBpMkUzTVJPRkROa2dZRjFFdWYya0pNeWNaRnJnRDdkZWJqSVRyb2ROYXNKQXFrV0ZLcHhGXy0tZ0Q4Z1ZlQQ?oc=5"
     },
     {
+     "title": "주진우, 전광훈 집회서 “여러분이 대학생 깨워” 황당 주장",
+     "source": "한겨레",
+     "when": "12/28 01:05",
+     "ts": "2026-12-28T01:05+09:00",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54ZXg5SFFsa0t0X0dyZmxncTRLcGE5N0lfOFZ2WlVNUHMxM3ZvRmhYU1NvMWNRYmI4UW1WSF8tTW5JN3ZiUF8wQ2lLblNSSEdVZTRnOUJiZ3d5VEROeGp2bUVCenNIN1hDd0lzeTlueUQ4SENN?oc=5"
+    },
+    {
      "title": "우유팩, 새해부터 따로 배출해야…납작하게만 해도 된다",
      "source": "한겨레",
      "when": "12/28 01:04",
@@ -110,11 +138,11 @@
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwS2tXc3NuQnV4eTBSRXQtQ1A3NVRxRVlxeERYMnhtR3F4TmFlN3dic2NlOEZqMnEtcHN2cjdsVXNwRUE3UXJ6dURoV3Rnc0RhWEJ6R1NXc2tLVG5JOWNueU9wTzNqWEw4LUNHVA?oc=5"
     },
     {
-     "title": "이 대통령 “핵연료 필요한 건 2030년대 중반…핵잠 서둘러 건조”",
+     "title": "캄보디아 계절노동자 데리러 간 경주시 공무원 구금…인신매매 혐의",
      "source": "한겨레",
-     "when": "12/28 00:19",
-     "ts": "2026-12-28T00:19+09:00",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wckUwN05lUXJQdXZfdEtGZjNzT0JjR09xUU54STFINDU2c2FFbldsMDNQNmNBZTg1bjBoeW1JRDRjSzF5Wnkya2RqdDZZbmVDd21rcktKTWVGNHhiVzhZRWtGV1ZCc2hvQnhr?oc=5"
+     "when": "12/28 00:20",
+     "ts": "2026-12-28T00:20+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QZjJMNHVMc0Z6dndlNFNMMTNYRGtwX2psSURkUEQ2YWRRY2d6MHcwbThzOU9BZ0pVWWZObWVuM3c3cnBVVTFmeUR3V1djZ0Q1ZGM4emtJeU16bVZXZUVhX3k5WDE?oc=5"
     },
     {
      "title": "[언중언]시민주권시대의 조건",
@@ -129,40 +157,19 @@
      "when": "12/27 22:40",
      "ts": "2026-12-27T22:40+09:00",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52RVRiTWRnOWh3QVlZel9BVWlrNHVxb3dsUkpXSDJzXy04a2RRaUJXSU1MWVJfZ1FXcGN2OVFia09wMUZwdFFNN0xibUpvaFBVeDNBLVlHZ2pNQnpSRHF3aUNVcEFIdw?oc=5"
-    },
-    {
-     "title": "고성·거제…겨울 철새 ‘독수리’ 명소로",
-     "source": "KBS 뉴스",
-     "when": "12/27 21:20",
-     "ts": "2026-12-27T21:20+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SelJUX1A0Z28wQ25jMEdRRGhhZjE1XzBJNUxlOGo5bTlCOF9PNXRXdzVVYTJmOUtVZVVRNU9LdlZhZElXV0thNm9NdmI1UDJSQ2hzVWxXbmxocEI0YkRLUDhnYmt6QQ?oc=5"
-    },
-    {
-     "title": "李대통령 \"한은 노조위원장, 선비정신으로 지방 이전 앞장서길\"",
-     "source": "연합뉴스",
-     "when": "12/27 20:46",
-     "ts": "2026-12-27T20:46+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SUnhxeU8yYTFaaUYyUHQwbmVCaE9pM01RZHUyUVp2MlNYQ2RQSGZoVGtrZTBENloxenJ6UlZVMW5CZmg2bExoVUJQS3Y2Tk05VXNmOWtVaWRQc0XSAWBBVV95cUxOXzBGc3l0Y2w1WlRVQTMxSzhwNVZZZlpyNXVWNTNqdXpGWlExZDUyUWpyQm9Lc2R5NFFoS2tneHV3cV9hZmdyNDFXYndGZTVvTVFIenlESzZ2Nk9kUDgzanI?oc=5"
-    },
-    {
-     "title": "이 대통령 “일각서 집값 폭락 걱정···경착륙해도 시장 개입 안 할 것”",
-     "source": "경향신문",
-     "when": "12/27 20:13",
-     "ts": "2026-12-27T20:13+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ET1V3S19Lem5WSDdwcGhvMmhLM0M5SlNULWd0Tk1mZmdxaFc2SnZzSm4wWDEyTG1TcGpkREpVTHg1U0w3NjhzS2RPMjBTb29hUURzc1YzVDl6d9IBX0FVX3lxTE5tRkh6MjNGaFAtcFQ0U0tfQ0ZHZmxFMFBRLVNFcFJPRjlrSGVzZWREM3RDTzViSXBTdkdzMGlmNDVJN2FwQ044MXUzVGZCRGlNaEdSYU9yRHo2NFNOVzZn?oc=5"
-    },
-    {
-     "title": "지지자 '한동훈 위협'에 장동혁 주먹 쥔 손‥\"테러 조장하나\" 반발",
-     "source": "MBC 뉴스",
-     "when": "12/27 19:59",
-     "ts": "2026-12-27T19:59+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4dDQ3b0xQd24yVnh6N25rN3BMNXJVc2h0SGQ1UWRsUE5ienFMR05xd25ucUE0VnVNLUpDSFJsZXpLVThnX0J2Y1hSMU9HcGl4cGZlU1prLUxZd2lvUWZZOUZITzF2eVNtUC1wZ05Fcm04VGFxYjV1NTFB0gF6QVVfeXFMT2UwQmVJS1BFMXBwVHh3eGwxTkZ5Z0NRRXppWHB5clJxVEZtazFGcUdRd0I5M2g3ZkJqaDYzRzN0TEF1M2sxYkZlN1haS1M5Q0d4MUVOcndtUVhBeGlXbktXTEZnM1BqbHVtNXFIOXlrcF81ai13SVc2WXc?oc=5"
     }
    ]
   },
   "gangwon": {
    "label": "강원",
    "items": [
+    {
+     "title": "양구 방산 18.5㎝·화천 평화 16.1㎝…강원 아침까지 1∼5㎝ 눈",
+     "source": "연합뉴스",
+     "when": "12/28 06:26",
+     "ts": "2026-12-28T06:26+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RVzVPV201clNQaTk2a3cyRHkzNUctcnhEMDBJNXVoQldadloxWnNGWWs4b1VSU09ySF9NSWF1Z3RfcmtrRkFiaHJJS1c0SkhGb0duV1NlX1VQMzjSAWBBVV95cUxPaTN5NGZPSjRRY053TWthcXVGRFIxVGUxcV9mYXN5SmNGazIyX09OcHVrRFFBM2M3WVU0MzEtUFdaMW0xdWFlTHVZSjJlaFNCbWw1ajliMzl4cE5leU5TSzE?oc=5"
+    },
     {
      "title": "[아이랑GO] 강원도 철원, 재두루미의 새로운 ‘겨울 낙원’ 되나…‘오늘의 한 컷’으로 떠나는 시간 여행",
      "source": "중앙일보",
@@ -190,13 +197,6 @@
      "when": "12/28 00:26",
      "ts": "2026-12-28T00:26+09:00",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51c1ZtZzQyeTJkc1AwODE0UUhyQ0VSWlNNN0ttZFRaZzVTNWxkNmcwNHg0R3BKV3VwSTJYWWRiaGxYeFVhWmFjbzM2bzFacURKQkZsLVV3c2xNYUk?oc=5"
-    },
-    {
-     "title": "병오년 마지막 해넘이 ‘흐림’⋯정미년 첫 해맞이 ‘맑음’",
-     "source": "강원일보",
-     "when": "12/28 00:20",
-     "ts": "2026-12-28T00:20+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkSl9QY1BkSmgyZ3VQazNMbnl0Y3p1SUJTWjRnWlNoeWt3SGl0c1NTdzhMNm52S003d3FoTjFRWjhKdnhtazhaRWJJbTlwemtNUF9zdHI2SjFNd00?oc=5"
     },
     {
      "title": "[이슈현장]“춘천~원주 철도 KTX횡성역 반드시 경유”",
