@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T06:10:44+09:00",
- "updatedLabel": "12/28 06:10",
+ "updated": "2026-12-28T07:37:39+09:00",
+ "updatedLabel": "12/28 07:37",
  "perProgram": 8,
  "programs": [
   {
@@ -300,7 +300,17 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/I0000-2014-goodmorningpops",
    "episodes": [
     {
-     "title": "12/25(금) Do You Hear What I Hear? - Andrea Bocelli and Matteo Bocelli",
+     "title": "12/28(월) Honey, There's The Door - Haley Reinhart",
+     "guid": "gid://kbs-podcast/6b318bdfb8062ecd5b7ef928",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b318bdfb8062ecd5b7ef928.mp3",
+     "dateISO": "2026-12-28T07:06:30+09:00",
+     "dateLabel": "12/28(월) 07:06",
+     "dateShort": "12/28(월)",
+     "durationSec": 584,
+     "durationLabel": "9분 44초"
+    },
+    {
+     "title": "12/25(금) Do You Hear What I Hear? - Andrea, Matteo and Virginia Bocelli",
      "guid": "gid://kbs-podcast/6b2da61322c35d2cf90e12bd",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b2da61322c35d2cf90e12bd.mp3",
      "dateISO": "2026-12-25T08:09:30+09:00",
@@ -368,16 +378,6 @@
      "dateShort": "12/17(목)",
      "durationSec": 626,
      "durationLabel": "10분 26초"
-    },
-    {
-     "title": "12/16(수) You're the One That I Want - John Travolta and Olivia Newton-John",
-     "guid": "gid://kbs-podcast/6b21b95722c35d2cf90d4adc",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b21b95722c35d2cf90d4adc.mp3",
-     "dateISO": "2026-12-16T07:04:30+09:00",
-     "dateLabel": "12/16(수) 07:04",
-     "dateShort": "12/16(수)",
-     "durationSec": 612,
-     "durationLabel": "10분 12초"
     }
    ],
    "ok": true,
