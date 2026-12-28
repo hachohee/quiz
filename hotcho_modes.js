@@ -46,7 +46,9 @@
     points: 'hotcho_points_v1',   /* 🎫 포인트·마일리지 관리판 — 항목·소멸일(이 폰에만) */
     cashflow: 'hotcho_cashflow_v1', /* 📅 월급날 현금흐름 달력 — 기초 잔액·수입·고정지출(이 폰에만) */
     networth: 'hotcho_networth_v1', /* 📊 순자산 계산기 — 자산·부채·월별 스냅샷(이 폰에만) */
-    gratitude: 'hotcho_gratitude_v1'    /* 🙏 감사일기 — 날짜별 세 줄(이 폰 + 서버) */
+    gratitude: 'hotcho_gratitude_v1',   /* 🙏 감사일기 — 날짜별 세 줄(이 폰 + 서버) */
+    aiOrders: 'hotcho_ai_orders_v1',    /* 🤖 AI협업 발주 — 새 발주 목록(이 폰 + 서버) */
+    aiBoss: 'hotcho_ai_boss_v1'         /* 🤖 AI협업 — 대장님 중간 끼어들기(이 폰 + 서버) */
   };
 
   /* 언론·정책 모니터 — 갈래 표시용(JSON에 kinds가 없을 때 대신 씀) */
@@ -207,7 +209,15 @@
     accTopic: '',
     accQ: '',
     ai: null,
-    aiTab: 'talk'
+    aiTab: 'talk',
+    /* 🤖 AI협업 발주·실시간(v131) — 이 폰 저장 + Supabase ai_collab_events(5초 폴링) */
+    aiOrders: load(K.aiOrders, []) || [],
+    aiBoss: load(K.aiBoss, []) || [],
+    aiEvents: [],
+    aiDb: true,            /* ai_collab_events 표가 없으면(404) false */
+    aiChecked: false,      /* 서버 확인을 한 번이라도 했는지 */
+    aiPulling: false,
+    aiViewSig: ''
   };
   /* 지난번에 보던 메뉴를 그대로 열어 준다 */
   (function () {
@@ -583,17 +593,25 @@
     } catch (e) {}
   }
 
-  /* ------------------------------------------------------------ 🤖 AI협업 (v130) */
-  var AI_TABS = ['talk', 'plan', 'board'];
+  /* ------------------------------------------------------------ 🤖 AI협업 (v130 · 발주/실시간 v131) */
+  var AI_TABS = ['talk', 'plan', 'board', 'order'];
+  var AI_ORDER_TYPES = ['실용·업무 기획 & 이행', '토론·비교 분석', '일상·생활 해결', '조사·요약 정리'];
+  var AI_EV_TABLE = '/rest/v1/ai_collab_events';
+  var AI_POLL_MS = 5000;
+  var AI_WHO_LABEL = { boss: '대장님', dots: 'Dots (ChatGPT)', claude: 'Claude (Claude Pro)', pickle: '비서 준혁 (Pickle)' };
+  var AI_ST_LABEL = { open: '📬 접수', picked: '🛠 진행 중', done: '✅ 완료' };
+  var aiPollTimer = 0;
+  var aiFlushAt = 0;
 
   function aiHTML() {
-    return '<div class="hc-head"><div><h2>🤖 AI협업</h2><p class="hc-sub">드림팀 실제 토론 · 최고 비서 기획안 · 이행 보드</p></div>' +
+    return '<div class="hc-head"><div><h2>🤖 AI협업</h2><p class="hc-sub">드림팀 실제 토론 · 최고 비서 기획안 · 이행 보드 · 새 발주</p></div>' +
       '<button type="button" class="hc-refresh" data-act="ai-refresh">↻ 새로고침</button></div>' +
       '<div id="hcAiSummary"></div>' +
       '<div class="hc-seg hc-ai-seg" id="hcAiSeg" role="tablist" aria-label="AI협업 보기">' +
       '<button type="button" data-ai-tab="talk">💬 토론방</button>' +
       '<button type="button" data-ai-tab="plan">📋 기획안</button>' +
-      '<button type="button" data-ai-tab="board">✅ 이행 보드</button></div>' +
+      '<button type="button" data-ai-tab="board">✅ 이행 보드</button>' +
+      '<button type="button" data-ai-tab="order">📝 새 발주</button></div>' +
       '<div id="hcAiBody"><div class="hc-empty">불러오는 중…</div></div>' +
       '<p class="hc-note">2026-12-28 실제 계정(ChatGPT · Claude Pro) 대화를 토대로 정리 · 개인 정보 없음</p>';
   }
@@ -609,6 +627,13 @@
     }
     var d = S.ai;
     if (!d || !d.rounds) {
+      if (tab === 'order') {
+        var sum0 = $('hcAiSummary'); if (sum0) sum0.innerHTML = '';
+        el.innerHTML = aiOrderHTML(null);
+        aiRefreshLiveViews(true);
+        aiStartPoll();
+        return;
+      }
       el.innerHTML = '<div class="hc-empty">토론 자료를 불러오지 못했어요.<br>위의 <b>↻ 새로고침</b>을 눌러 보세요.</div>';
       return;
     }
@@ -622,7 +647,10 @@
     }
     if (tab === 'plan') el.innerHTML = aiPlanHTML(d);
     else if (tab === 'board') el.innerHTML = aiBoardHTML(d);
+    else if (tab === 'order') el.innerHTML = aiOrderHTML(d);
     else el.innerHTML = aiTalkHTML(d);
+    aiRefreshLiveViews(true);
+    aiStartPoll();
   }
 
   function aiTalkHTML(d) {
@@ -643,6 +671,14 @@
           '</div>';
       }
     }
+    h += '<div class="hc-ai-live-head"><span class="dot" aria-hidden="true"></span><b>🔴 실시간 토론 · 발주</b><span class="hc-tiny" id="hcAiLiveState"></span></div>' +
+      '<div id="hcAiLiveList">' + aiLiveListHTML() + '</div>' +
+      '<div class="hc-card hc-ai-boss">' +
+      '<div class="hc-card-head"><h3>🙋‍♀️ 대장님 중간 끼어들기</h3><span class="hc-tiny">바로 말풍선에 떠요</span></div>' +
+      '<textarea class="hc-ta" id="hcAiBossText" rows="2" maxlength="1000" placeholder="토론 중간에 한마디… (예: 그건 일단 빼고 실제 비용만 따져 줘)"></textarea>' +
+      '<div class="hc-row" style="margin-top:8px"><button type="button" class="hc-btn primary" data-act="ai-boss-send">💬 토론방에 보내기</button></div>' +
+      '<p class="hc-note" id="hcAiBossNote"></p>' +
+      '</div>';
     return h;
   }
 
@@ -679,6 +715,370 @@
       '<div class="hc-card"><div class="hc-card-head"><h3>⏳ 대장님 확인 후 실행</h3><span class="hc-tiny">' + ((b.pending || []).length) + '건</span></div>' + lst(b.pending, 'pend', '⏳') + '</div>';
   }
 
+  /* ---------- 📝 발주 · 실시간 토론 (v131) ----------
+     저장 경로: ① 이 폰(localStorage hotcho_ai_orders_v1 / hotcho_ai_boss_v1)에 먼저 100%
+     ② Supabase ai_collab_events 표가 있으면 그대로 올려 실시간 공유(5초 폴링).
+     표가 아직 없으면(404) 이 폰 저장 + 피클에 보낼 문구 복사로 그대로 동작한다. */
+  function aiFmtKst(iso) {
+    var t = iso ? new Date(iso) : new Date();
+    if (isNaN(t.getTime())) return '';
+    t = new Date(t.getTime() + 9 * 3600 * 1000);
+    return (t.getUTCMonth() + 1) + '/' + t.getUTCDate() + ' ' + pad(t.getUTCHours()) + ':' + pad(t.getUTCMinutes());
+  }
+  function aiFindOrder(id) {
+    for (var i = 0; i < S.aiOrders.length; i++) if (S.aiOrders[i].id === id) return S.aiOrders[i];
+    return null;
+  }
+  function aiOrderCopyText(o) {
+    return ['[드림팀 발주]',
+      '· 성격: ' + (o.type || AI_ORDER_TYPES[0]),
+      '· 요청: ' + String(o.text || ''),
+      '· 보낸 때: ' + aiFmtKst(o.at) + ' · 초희'].join('\n');
+  }
+  function aiBossCopyText(m) {
+    return '[드림팀 한마디] ' + String(m.text || '') + ' (' + aiFmtKst(m.at) + ' · 대장님)';
+  }
+  function aiSaveOrders() { save(K.aiOrders, S.aiOrders); }
+  function aiSaveBoss() { save(K.aiBoss, S.aiBoss); }
+
+  /* 서버에서 받은 발주 행까지 합친 목록 — 이 폰에서 보낸 것이 먼저, 다른 기기에서 보낸 것은 뒤에 */
+  function aiOrderRows() {
+    var out = [], seen = {}, i;
+    for (i = 0; i < S.aiOrders.length; i++) { out.push(S.aiOrders[i]); seen[S.aiOrders[i].id] = 1; }
+    for (i = S.aiEvents.length - 1; i >= 0; i--) {
+      var ev = S.aiEvents[i];
+      if (ev.kind !== 'order') continue;
+      if (ev.client_id && seen[ev.client_id]) continue;
+      out.push({ id: ev.client_id || ('srv-' + ev.id), srv: true, text: (ev.body && ev.body[0]) || '', type: ev.output_type || ev.headline || AI_ORDER_TYPES[0], at: ev.created_at, synced: true, status: ev.status || 'open' });
+    }
+    return out;
+  }
+  function aiOrderById(id) {
+    var all = aiOrderRows();
+    for (var i = 0; i < all.length; i++) if (all[i].id === id) return all[i];
+    return null;
+  }
+
+  function aiOrderListHTML() {
+    var list = aiOrderRows();
+    if (!list.length) return '<div class="hc-empty">아직 넣은 발주가 없어요.<br>위 칸에 하고 싶은 일을 적고 <b>📤 저장 및 발주</b>를 눌러 보세요.</div>';
+    var h = '';
+    for (var i = 0; i < list.length; i++) {
+      var o = list[i];
+      var st = o.synced ? '☁️ 전송됨' : '📱 이 폰에만';
+      h += '<div class="hc-ai-ord" data-oid="' + esc(o.id) + '">' +
+        '<div class="oh"><span class="ty">' + esc(o.type) + '</span><span class="tm">' + esc(aiFmtKst(o.at)) + '</span></div>' +
+        '<p class="ot">' + esc(o.text) + '</p>' +
+        '<div class="of"><span class="os' + (o.synced ? ' ok' : '') + '">' + st + (o.synced && o.status ? ' · ' + esc(AI_ST_LABEL[o.status] || o.status) : '') + '</span>' +
+        '<button type="button" class="hc-btn ghost sm" data-act="ai-order-copy" data-id="' + esc(o.id) + '">📋 피클에 보낼 문구 복사</button>' +
+        (o.srv ? '' : '<button type="button" class="hc-btn ghost sm danger" data-act="ai-order-del" data-id="' + esc(o.id) + '">🗑</button>') +
+        '</div></div>';
+    }
+    return h;
+  }
+
+  function aiOrderHTML(d) {
+    var opts = '';
+    for (var i = 0; i < AI_ORDER_TYPES.length; i++) {
+      opts += '<option value="' + esc(AI_ORDER_TYPES[i]) + '"' + (i === 0 ? ' selected' : '') + '>' + esc(AI_ORDER_TYPES[i]) + '</option>';
+    }
+    return '<section class="hc-card hc-ai-form">' +
+      '<div class="hc-card-head"><h3>📝 새 발주 넣기</h3><span class="hc-tiny" id="hcAiDbState"></span></div>' +
+      '<div class="hc-field"><label for="hcAiOrdType">출력 성격</label>' +
+      '<select class="hc-sel" id="hcAiOrdType">' + opts + '</select></div>' +
+      '<div class="hc-field"><label for="hcAiOrdText">주제 · 지시</label>' +
+      '<textarea class="hc-ta" id="hcAiOrdText" rows="4" maxlength="2000" placeholder="예: 이번 주 다낭 짐싸기 동선을 가족 일정에 맞춰 실용적으로 짜 줘. 꼭 챙길 것 체크리스트까지."></textarea></div>' +
+      '<div class="hc-row"><button type="button" class="hc-btn primary" data-act="ai-order-save">📤 저장 및 발주</button>' +
+      '<button type="button" class="hc-btn ghost" data-act="ai-order-clear">🧹 비우기</button></div>' +
+      '<p class="hc-note">저장하면 이 폰에 먼저 담기고, Supabase 표(ai_collab_events)가 준비되면 자동으로 올라가요. 피클이 새 발주를 보고 토론을 시작해요.</p>' +
+      '<p class="hc-note">⚠️ 주민번호·계좌·병명처럼 사적인 내용은 적지 마세요 — 공개 키로 읽고 쓰는 표예요.</p>' +
+      (!S.aiDb ? '<details class="hc-ai-sql"><summary>☁️ 실시간 연결 켜는 법 (SQL 1회)</summary>' +
+        '<p class="hc-note">Supabase 대시보드 → SQL Editor 에서 <a href="supabase_ai_events.sql" target="_blank" rel="noopener">supabase_ai_events.sql</a> 내용을 붙여넣고 RUN 하면 5초마다 실시간으로 바뀌어요.</p></details>' : '') +
+      '</section>' +
+      '<section class="hc-card">' +
+      '<div class="hc-card-head"><h3>📥 내 발주 목록</h3><span class="hc-tiny" id="hcAiOrdCnt"></span></div>' +
+      '<div id="hcAiOrderList">' + aiOrderListHTML() + '</div>' +
+      '<p class="hc-note" id="hcAiOrdNote"></p>' +
+      '</section>';
+  }
+
+  function aiLiveListHTML() {
+    var rows = [], seen = {}, i;
+    for (i = 0; i < S.aiEvents.length; i++) {
+      var ev = S.aiEvents[i];
+      rows.push({ src: 'srv', ev: ev, at: ev.created_at || '', id: ev.id });
+      if (ev.client_id) seen[ev.client_id] = 1;
+    }
+    for (i = 0; i < S.aiOrders.length; i++) {
+      var o = S.aiOrders[i];
+      if (seen[o.id]) continue;
+      rows.push({ src: 'loc', ev: { kind: 'order', author: 'boss', speaker: '대장님', headline: o.type, body: [o.text], output_type: o.type, status: o.status || 'open', created_at: o.at, client_id: o.id }, at: o.at, id: o.id });
+    }
+    for (i = 0; i < S.aiBoss.length; i++) {
+      var m = S.aiBoss[i];
+      if (seen[m.id]) continue;
+      rows.push({ src: 'loc', ev: { kind: 'boss', author: 'boss', speaker: '대장님', body: [m.text], created_at: m.at, client_id: m.id }, at: m.at, id: m.id });
+    }
+    /* hotcho_ai.json 의 live(선택) — 서버가 없어도 정적 말풍선을 함께 보여 줄 수 있다 */
+    var live = (S.ai && S.ai.live && S.ai.live.length) ? S.ai.live : [];
+    for (i = 0; i < live.length; i++) rows.push({ src: 'json', ev: live[i], at: live[i].created_at || live[i].at || '', id: 'json-' + i });
+    rows.sort(function (x, y) { return ((new Date(x.at || 0)).getTime() || 0) - ((new Date(y.at || 0)).getTime() || 0); });
+    if (!rows.length) return '<div class="hc-empty">아직 실시간 말풍선이 없어요.<br>아래 <b>🙋‍♀️ 대장님 중간 끼어들기</b>로 한마디 남겨 보세요.</div>';
+    var h = '';
+    for (i = 0; i < rows.length; i++) h += aiLiveEvHTML(rows[i]);
+    return h;
+  }
+
+  function aiLiveEvHTML(row) {
+    var ev = row.ev || {};
+    var kind = ev.kind || 'bubble';
+    var paras = (ev.body && ev.body.length != null) ? ev.body : (ev.p || []);
+    if (typeof paras === 'string') paras = [paras];
+    var body = '';
+    for (var i = 0; i < paras.length; i++) body += '<p>' + esc(paras[i]) + '</p>';
+    var when = esc(aiFmtKst(ev.created_at || ev.at));
+    var pend = (row.src === 'loc') ? ' <span class="pend">📱 전송 대기</span>' : '';
+    if (kind === 'order') {
+      return '<div class="hc-ai-ev ord">' +
+        '<div class="evh">📝 대장님 발주 <span class="ty">' + esc(ev.output_type || ev.headline || '') + '</span><span class="tm">' + when + pend + '</span></div>' +
+        '<div class="evb">' + body + '</div>' +
+        '<div class="evf"><span class="st">' + esc(AI_ST_LABEL[ev.status] || '📬 접수') + '</span>' +
+        ((row.src === 'loc' && ev.client_id) ? '<button type="button" class="hc-btn ghost sm" data-act="ai-live-copy" data-kind="order" data-id="' + esc(ev.client_id) + '">📋 복사</button>' : '') +
+        '</div></div>';
+    }
+    if (kind === 'boss') {
+      return '<div class="hc-ai-bubble who-boss">' +
+        '<div class="bh">🙋‍♀️ 대장님 한마디<span class="tm">' + when + pend + '</span></div>' + body +
+        ((row.src === 'loc' && ev.client_id) ? '<div class="evf"><button type="button" class="hc-btn ghost sm" data-act="ai-live-copy" data-kind="boss" data-id="' + esc(ev.client_id) + '">📋 복사</button></div>' : '') +
+        '</div>';
+    }
+    var who = ev.author || 'pickle';
+    var spk = ev.speaker || AI_WHO_LABEL[who] || who;
+    var rn = ev.round_no || '';
+    return '<div class="hc-ai-round who-' + esc(who) + '">' +
+      (rn ? '<span class="no">' + esc(rn) + '</span>' : '') +
+      '<span class="who">' + esc(spk) + '</span><span class="tm">' + when + '</span></div>' +
+      (ev.headline ? '<div class="hc-ai-head who-' + esc(who) + '">' + esc(ev.headline) + '</div>' : '') +
+      '<div class="hc-ai-bubble who-' + esc(who) + '">' + body + '</div>';
+  }
+
+  function aiUpdateStateLabels() {
+    var ok = S.aiDb && S.aiChecked;
+    var wait = !S.aiChecked;
+    var stTxt = wait ? '☁️ 서버 확인 중…' : (ok ? '🟢 실시간 · 5초마다 새 말풍선' : '📱 기기 저장 — 서버 표 연결 대기');
+    var ls = $('hcAiLiveState');
+    if (ls) { ls.textContent = stTxt; ls.className = 'hc-tiny ' + (ok ? 'ok' : 'off'); }
+    var ds = $('hcAiDbState');
+    if (ds) { ds.textContent = stTxt; ds.className = 'hc-tiny ' + (ok ? 'ok' : 'off'); }
+    var cnt = $('hcAiOrdCnt');
+    if (cnt) cnt.textContent = aiOrderRows().length + '건';
+    var bn = $('hcAiBossNote');
+    if (bn) bn.textContent = ok ? '누르면 토론방 말풍선에 바로 뜨고 Supabase(ai_collab_events)로 전해져요.' : '지금은 이 폰에만 저장돼요. 표가 생기면 자동으로 올라가요 · [📋 복사]로 피클에 바로 전할 수 있어요.';
+    var on = $('hcAiOrdNote');
+    if (on) on.textContent = ok ? '☁️ 서버와 연결돼 있어요 — 피클이 새 발주를 바로 볼 수 있어요.' : '📱 이 폰에만 저장 중이에요. Supabase 표(ai_collab_events)가 생기면 자동으로 올라가요. 지금도 [📋 피클에 보낼 문구 복사]로 전할 수 있어요.';
+  }
+
+  function aiRefreshLiveViews(force) {
+    var sig = '';
+    try { sig = JSON.stringify(S.aiEvents) + JSON.stringify(S.aiOrders) + JSON.stringify(S.aiBoss) + (S.aiDb ? '1' : '0'); } catch (e) {}
+    if (!force && sig === S.aiViewSig) { aiUpdateStateLabels(); return; }
+    S.aiViewSig = sig;
+    var live = $('hcAiLiveList');
+    if (live) live.innerHTML = aiLiveListHTML();
+    var ord = $('hcAiOrderList');
+    if (ord) ord.innerHTML = aiOrderListHTML();
+    aiUpdateStateLabels();
+  }
+
+  /* 이 폰에서 보낸 기록과 서버 행을 client_id 로 맞춰 '전송됨' 표시 */
+  function aiSyncLocalFlags() {
+    var seenC = {}, i;
+    for (i = 0; i < S.aiEvents.length; i++) if (S.aiEvents[i].client_id) seenC[S.aiEvents[i].client_id] = S.aiEvents[i];
+    var ch = false;
+    for (i = 0; i < S.aiOrders.length; i++) {
+      var o = S.aiOrders[i], ev = seenC[o.id];
+      if (ev) {
+        if (!o.synced) { o.synced = true; ch = true; }
+        if (ev.status && ev.status !== o.status) { o.status = ev.status; ch = true; }
+      }
+    }
+    if (ch) aiSaveOrders();
+    var cb = false;
+    for (i = 0; i < S.aiBoss.length; i++) {
+      var m = S.aiBoss[i];
+      if (!m.synced && seenC[m.id]) { m.synced = true; cb = true; }
+    }
+    if (cb) aiSaveBoss();
+  }
+
+  function aiPull() {
+    if (S.aiPulling || !S.aiDb || typeof fetch !== 'function') return Promise.resolve(false);
+    S.aiPulling = true;
+    var q = AI_EV_TABLE + '?select=id,client_id,kind,author,speaker,round_no,headline,body,output_type,status,created_at&order=id.desc&limit=200';
+    try {
+      return sbReq(q, {}).then(function (res) {
+        if (res && res.status === 404) { S.aiDb = false; S.aiChecked = true; throw new Error('no-table'); }
+        if (!res || !res.ok) throw new Error('HTTP ' + (res ? res.status : '?'));
+        return res.json();
+      }).then(function (rows) {
+        S.aiPulling = false;
+        S.aiChecked = true;
+        if (!Array.isArray(rows)) rows = [];
+        rows.reverse();   /* 오래된 것 → 새 것 */
+        S.aiEvents = rows;
+        aiSyncLocalFlags();
+        aiRefreshLiveViews();
+        aiFlushPending();
+        return true;
+      }, function () {
+        S.aiPulling = false;
+        S.aiChecked = true;
+        aiRefreshLiveViews();
+        return false;
+      });
+    } catch (e) {
+      S.aiPulling = false;
+      return Promise.resolve(false);
+    }
+  }
+
+  function aiPushRow(payload) {
+    if (!S.aiDb || typeof fetch !== 'function') return Promise.resolve(false);
+    try {
+      return sbReq(AI_EV_TABLE + '?on_conflict=client_id', {
+        method: 'POST',
+        prefer: 'resolution=merge-duplicates,return=representation',
+        body: [payload]
+      }).then(function (res) {
+        if (res && res.status === 404) { S.aiDb = false; throw new Error('no-table'); }
+        if (!res || !res.ok) throw new Error('HTTP ' + (res ? res.status : '?'));
+        return res.json();
+      }).then(function (rows) {
+        if (Array.isArray(rows) && rows[0]) {
+          /* 방금 올린 행을 목록에 바로 반영 */
+          var found = false;
+          for (var i = 0; i < S.aiEvents.length; i++) if (S.aiEvents[i].id === rows[0].id) { S.aiEvents[i] = rows[0]; found = true; break; }
+          if (!found) S.aiEvents.push(rows[0]);
+          aiSyncLocalFlags();
+        }
+        aiRefreshLiveViews();
+        return true;
+      }, function () {
+        aiRefreshLiveViews();
+        return false;
+      });
+    } catch (e) {
+      return Promise.resolve(false);
+    }
+  }
+
+  /* 연결이 끊겼거나 표가 없던 동안 이 폰에만 쌓인 발주·한마디를 올려준다(15초에 한 번) */
+  function aiFlushPending() {
+    if (!S.aiDb || typeof fetch !== 'function') return;
+    var now = Date.now();
+    if (now - aiFlushAt < 15000) return;
+    var pend = 0, i;
+    for (i = 0; i < S.aiOrders.length; i++) if (!S.aiOrders[i].synced) pend++;
+    for (i = 0; i < S.aiBoss.length; i++) if (!S.aiBoss[i].synced) pend++;
+    if (!pend) return;
+    aiFlushAt = now;
+    var chain = Promise.resolve();
+    S.aiOrders.forEach(function (o) {
+      if (o.synced) return;
+      chain = chain.then(function () {
+        return aiPushRow({ client_id: o.id, kind: 'order', author: 'boss', speaker: '대장님', round_no: '', headline: o.type, body: [o.text], output_type: o.type, status: o.status || 'open' }).then(function (ok) {
+          if (ok) { o.synced = true; aiSaveOrders(); aiRefreshLiveViews(); }
+        });
+      });
+    });
+    S.aiBoss.forEach(function (m) {
+      if (m.synced) return;
+      chain = chain.then(function () {
+        return aiPushRow({ client_id: m.id, kind: 'boss', author: 'boss', speaker: '대장님', round_no: '', headline: '', body: [m.text], output_type: '', status: 'open' }).then(function (ok) {
+          if (ok) { m.synced = true; aiSaveBoss(); aiRefreshLiveViews(); }
+        });
+      });
+    });
+  }
+
+  function aiStartPoll() {
+    aiPull();
+    if (aiPollTimer) return;
+    aiPollTimer = setInterval(function () {
+      try {
+        var aiEl = $('hcAi');
+        if (!aiEl || aiEl.hidden) return;
+        if (document.visibilityState && document.visibilityState !== 'visible') return;
+        if (!S.aiDb) return;
+        aiPull();
+      } catch (e) {}
+    }, AI_POLL_MS);
+  }
+
+  function aiSaveOrder() {
+    var ta = $('hcAiOrdText'), sel = $('hcAiOrdType');
+    if (!ta) return;
+    var text = String(ta.value || '').replace(/\s+$/, '');
+    if (!text.replace(/\s/g, '')) { toast('발주 내용을 먼저 적어 주세요'); try { ta.focus(); } catch (e) {} return; }
+    if (text.length > 2000) text = text.slice(0, 2000);
+    var type = (sel && sel.value) ? sel.value : AI_ORDER_TYPES[0];
+    var o = { id: 'o-' + uid(), text: text, type: type, at: new Date().toISOString(), synced: false, status: 'open' };
+    S.aiOrders.unshift(o);
+    aiSaveOrders();
+    ta.value = '';
+    toast('📥 발주를 담았어요' + (S.aiDb && S.aiChecked ? ' — 피클에 전달 중' : ' — 이 폰에 저장했어요'));
+    aiRefreshLiveViews(true);
+    aiPushRow({ client_id: o.id, kind: 'order', author: 'boss', speaker: '대장님', round_no: '', headline: type, body: [text], output_type: type, status: 'open' }).then(function (ok) {
+      if (ok) { o.synced = true; aiSaveOrders(); toast('☁️ 발주를 보냈어요 — 피클이 확인해요'); aiRefreshLiveViews(); }
+    });
+  }
+
+  function aiSendBoss() {
+    var ta = $('hcAiBossText');
+    if (!ta) return;
+    var text = String(ta.value || '').replace(/\s+$/, '');
+    if (!text.replace(/\s/g, '')) { toast('끼어들 말을 먼저 적어 주세요'); try { ta.focus(); } catch (e) {} return; }
+    if (text.length > 1000) text = text.slice(0, 1000);
+    var m = { id: 'b-' + uid(), text: text, at: new Date().toISOString(), synced: false };
+    S.aiBoss.push(m);
+    aiSaveBoss();
+    ta.value = '';
+    toast('🙋‍♀️ 토론방에 한마디 띄웠어요');
+    aiRefreshLiveViews(true);
+    aiPushRow({ client_id: m.id, kind: 'boss', author: 'boss', speaker: '대장님', round_no: '', headline: '', body: [text], output_type: '', status: 'open' }).then(function (ok) {
+      if (ok) { m.synced = true; aiSaveBoss(); aiRefreshLiveViews(); }
+    });
+  }
+
+  function aiDelOrder(id) {
+    var o = aiFindOrder(id);
+    if (!o) return;
+    if (typeof confirm === 'function' && !confirm('이 발주를 목록에서 지울까요?')) return;
+    S.aiOrders = S.aiOrders.filter(function (x) { return x.id !== id; });
+    aiSaveOrders();
+    for (var i = S.aiEvents.length - 1; i >= 0; i--) if (S.aiEvents[i].client_id === id) S.aiEvents.splice(i, 1);
+    aiRefreshLiveViews(true);
+    if (S.aiDb && o.synced && typeof fetch === 'function') {
+      try { sbReq(AI_EV_TABLE + '?client_id=eq.' + encodeURIComponent(id), { method: 'DELETE', prefer: 'return=minimal' }).then(function () {}, function () {}); } catch (e) {}
+    }
+    toast('발주를 지웠어요');
+  }
+
+  function aiCopyOrder(id) {
+    var o = aiOrderById(id);
+    if (!o) return;
+    copyText(aiOrderCopyText(o)).then(function (ok) { toast(ok ? '📋 발주 문구를 복사했어요 — 피클에 붙여넣기' : '복사가 안 됐어요 — 길게 눌러 복사해 주세요'); });
+  }
+  function aiCopyBoss(id) {
+    for (var i = 0; i < S.aiBoss.length; i++) {
+      if (S.aiBoss[i].id === id) {
+        var t = aiBossCopyText(S.aiBoss[i]);
+        copyText(t).then(function (ok) { toast(ok ? '📋 한마디를 복사했어요 — 피클에 붙여넣기' : '복사가 안 됐어요 — 길게 눌러 복사해 주세요'); });
+        return;
+      }
+    }
+  }
+
   function onAiClick(e) {
     var t = e.target.closest ? e.target.closest('[data-ai-tab]') : null;
     if (t) {
@@ -691,8 +1091,20 @@
       }
       return;
     }
+    var actEl = e.target.closest ? e.target.closest('[data-act]') : null;
+    var act = actEl ? actEl.getAttribute('data-act') : '';
+    if (act === 'ai-order-save') { aiSaveOrder(); return; }
+    if (act === 'ai-order-clear') { var ta = $('hcAiOrdText'); if (ta) { ta.value = ''; try { ta.focus(); } catch (errC) {} } return; }
+    if (act === 'ai-order-copy') { aiCopyOrder(actEl.getAttribute('data-id')); return; }
+    if (act === 'ai-order-del') { aiDelOrder(actEl.getAttribute('data-id')); return; }
+    if (act === 'ai-boss-send') { aiSendBoss(); return; }
+    if (act === 'ai-live-copy') {
+      var ck = actEl.getAttribute('data-kind'), cid = actEl.getAttribute('data-id');
+      if (ck === 'boss') aiCopyBoss(cid); else if (ck === 'order') aiCopyOrder(cid);
+      return;
+    }
     var r = e.target.closest ? e.target.closest('[data-act="ai-refresh"]') : null;
-    if (r) refreshData(false, r);
+    if (r) { refreshData(false, r); aiPull(); }
   }
 
   /* ------------------------------------------------------------ 뉴스 */
@@ -7090,6 +7502,9 @@
       var le = $('hcAccList');
       if (le) le.innerHTML = accListHTML();
     }
+    /* 🤖 AI협업 — Ctrl/⌘+Enter 로 바로 보내기 */
+    if (id === 'hcAiOrdText' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); aiSaveOrder(); }
+    if (id === 'hcAiBossText' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); aiSendBoss(); }
   }
 
   /* ------------------------------------------------------------ 시작 */
@@ -7156,7 +7571,7 @@
       if (hs === 'ai' || hs.indexOf('ai-') === 0) {
         mode = 'ai';
         var sub = hs.indexOf('ai-') === 0 ? hs.slice(3) : '';
-        if (sub === 'talk' || sub === 'plan' || sub === 'board') S.aiTab = sub;
+        if (sub === 'talk' || sub === 'plan' || sub === 'board' || sub === 'order') S.aiTab = sub;
       }
     } catch (e) {}
     setMode(mode, false);
@@ -7165,7 +7580,7 @@
         var hs = (location.hash || '').replace(/^#/, '');
         if (hs === 'ai' || hs.indexOf('ai-') === 0) {
           var sub = hs.indexOf('ai-') === 0 ? hs.slice(3) : '';
-          if (sub === 'talk' || sub === 'plan' || sub === 'board') S.aiTab = sub;
+          if (sub === 'talk' || sub === 'plan' || sub === 'board' || sub === 'order') S.aiTab = sub;
           setMode('ai');
           renderAi();
         }
@@ -7177,6 +7592,7 @@
     var last = Date.now();
     document.addEventListener('visibilitychange', function () {
       if (document.visibilityState !== 'visible') return;
+      try { var aiNow = $('hcAi'); if (aiNow && !aiNow.hidden) aiPull(); } catch (eAi) {}
       if (Date.now() - last > 30 * 60 * 1000) { last = Date.now(); refreshData(true); }
     });
   }
