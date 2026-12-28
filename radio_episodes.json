@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T06:11:48+09:00",
- "updatedLabel": "12/29 06:11",
+ "updated": "2026-12-29T07:39:59+09:00",
+ "updatedLabel": "12/29 07:39",
  "perProgram": 8,
  "programs": [
   {
@@ -300,6 +300,16 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/I0000-2014-goodmorningpops",
    "episodes": [
     {
+     "title": "12/29(화) Opalite - Taylor Swift",
+     "guid": "gid://kbs-podcast/6b32dd9fa5802ad372f5ed70",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b32dd9fa5802ad372f5ed70.mp3",
+     "dateISO": "2026-12-29T07:07:30+09:00",
+     "dateLabel": "12/29(화) 07:07",
+     "dateShort": "12/29(화)",
+     "durationSec": 664,
+     "durationLabel": "11분 04초"
+    },
+    {
      "title": "12/28(월) Honey, There's The Door - Haley Reinhart",
      "guid": "gid://kbs-podcast/6b318bdfb8062ecd5b7ef928",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b318bdfb8062ecd5b7ef928.mp3",
@@ -368,16 +378,6 @@
      "dateShort": "12/18(금)",
      "durationSec": 730,
      "durationLabel": "12분 10초"
-    },
-    {
-     "title": "12/17(목) Leave the Door Open - Anderson .Paak and Bruno Mars",
-     "guid": "gid://kbs-podcast/6b230c4822c35d2cf90d62de",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b230c4822c35d2cf90d62de.mp3",
-     "dateISO": "2026-12-17T07:10:30+09:00",
-     "dateLabel": "12/17(목) 07:10",
-     "dateShort": "12/17(목)",
-     "durationSec": 626,
-     "durationLabel": "10분 26초"
     }
    ],
    "ok": true,
