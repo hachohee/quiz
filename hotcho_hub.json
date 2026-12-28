@@ -1,36 +1,27 @@
 {
- "updated": "2026-12-29 06:12",
+ "updated": "2026-12-29 06:38",
  "cartelwatch": {
-  "updated": "2026-12-28 06:33",
-  "collected": 27453,
-  "total_amount": 2543106749712,
+  "updated": "2026-12-29 06:36",
+  "collected": 28397,
+  "total_amount": 2678620454838,
   "period": {
    "from": "2026-08-10",
-   "to": "2027-01-27"
+   "to": "2027-01-29"
   },
-  "anomaly_count": 790,
+  "anomaly_count": 825,
   "by_type": {
-   "CONCENTRATION": 18,
-   "SPLIT": 737,
-   "YEAR_END": 10,
+   "CONCENTRATION": 17,
+   "SPLIT": 768,
+   "YEAR_END": 15,
    "NEWCOMER": 25
   },
   "recent": [
    {
     "type_label": "일감 몰아주기",
     "severity": "상",
-    "agency": "삼척시",
-    "title": "수도행정 · 우진토건주식회사 점유율 65.5%",
-    "summary": "수도행정 계약 71.6억 원 중 우진토건주식회사가 46.9억 원 (65.5%, 4건 / 모집단 125건)",
-    "amount": 4692346000,
-    "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=20230500CAB_3&ctrtChgOrd=09&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y"
-   },
-   {
-    "type_label": "일감 몰아주기",
-    "severity": "상",
     "agency": "횡성군",
-    "title": "관리담당 · (주)현대철거 점유율 78.7%",
-    "summary": "관리담당 계약 32.7억 원 중 (주)현대철거가 25.8억 원 (78.7%, 3건 / 모집단 26건)",
+    "title": "관리담당 · (주)현대철거 점유율 78.1%",
+    "summary": "관리담당 계약 33.0억 원 중 (주)현대철거가 25.8억 원 (78.1%, 3건 / 모집단 28건)",
     "amount": 2575596280,
     "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02221675&ctrtChgOrd=03&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y"
    },
@@ -40,6 +31,15 @@
     "agency": "강원외국어고등학교",
     "title": "강원외국어고등학교(기관 전체) · 우보종합건설(주) 점유율 67.0%",
     "summary": "강원외국어고등학교(기관 전체) 계약 38.1억 원 중 우보종합건설(주)가 25.5억 원 (67.0%, 3건 / 모집단 8건)",
+    "amount": 2554383000,
+    "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02056488&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y"
+   },
+   {
+    "type_label": "일감 몰아주기",
+    "severity": "상",
+    "agency": "강원외국어고등학교",
+    "title": "강원외고행정실 · 우보종합건설(주) 점유율 67.1%",
+    "summary": "강원외고행정실 계약 38.1억 원 중 우보종합건설(주)가 25.5억 원 (67.1%, 3건 / 모집단 7건)",
     "amount": 2554383000,
     "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02056488&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y"
    }
