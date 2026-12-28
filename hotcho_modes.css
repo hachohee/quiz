@@ -1373,3 +1373,57 @@ body.hc-pv-lock { overflow: hidden; }
 .hc-ai-sql { margin-top: 10px; font-size: 12px; color: #b9afe0; }
 .hc-ai-sql summary { cursor: pointer; font-weight: 700; }
 .hc-ai-sql .hc-note a { color: #c4b5fd; }
+
+/* =====================================================================
+   v132 — 🤖 AI협업: 발주 / 한마디 건별 아코디언 토글 + 삭제
+   ===================================================================== */
+.hc-ai-listhead { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 16px 2px 8px; font-size: 14px; color: #ede9fe; }
+.hc-ai-listhead .hc-tiny { font-size: 11px; color: var(--muted2, #7f74b3); font-weight: 600; }
+.hc-ai-bossline { margin-top: 12px; padding-top: 11px; border-top: 1px dashed rgba(255, 255, 255, .1); }
+.hc-ai-bossline > label { display: block; font-size: 11.5px; color: var(--muted, #a89ddb); margin: 0 2px 5px; font-weight: 600; }
+.hc-ai-bossrow { display: flex; gap: 6px; align-items: stretch; }
+.hc-ai-bossrow .hc-input { flex: 1 1 auto; min-width: 0; }
+.hc-ai-bossrow .hc-btn { flex: 0 0 auto; padding-left: 10px; padding-right: 10px; }
+
+.hc-ai-thr { background: linear-gradient(180deg, rgba(255, 255, 255, .06), rgba(255, 255, 255, .025)); border: 1px solid rgba(255, 255, 255, .1); border-radius: 16px; margin: 0 0 9px; overflow: hidden; }
+.hc-ai-thr.th-active { border-color: rgba(139, 92, 246, .5); }
+.hc-ai-thr.th-wait { border-color: rgba(251, 191, 36, .38); }
+.hc-ai-thr > summary { list-style: none; cursor: pointer; display: flex; align-items: flex-start; gap: 7px; padding: 11px 10px 11px 9px; -webkit-tap-highlight-color: transparent; }
+.hc-ai-thr > summary::-webkit-details-marker { display: none; }
+.hc-ai-thr > summary:active { background: rgba(255, 255, 255, .04); }
+.th-chev { flex: 0 0 auto; width: 14px; font-size: 12px; line-height: 20px; color: #c4b5fd; transition: transform .16s ease; }
+.hc-ai-thr[open] > summary .th-chev { transform: rotate(90deg); }
+.th-main { flex: 1 1 auto; min-width: 0; display: block; }
+.th-top { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 5px; margin-bottom: 4px; }
+.th-st { font-size: 10.5px; font-weight: 800; border-radius: 999px; padding: 1px 8px; line-height: 1.55; white-space: nowrap; }
+.th-st.wait { background: rgba(251, 191, 36, .18); color: #fcd34d; }
+.th-st.active { background: rgba(139, 92, 246, .32); color: #e9dcff; }
+.th-st.done { background: rgba(52, 211, 153, .16); color: #6ee7b7; }
+.th-st.misc { background: rgba(255, 255, 255, .08); color: #c9c0ea; }
+.th-kind { font-size: 10.5px; font-weight: 700; color: #c9c0ea; white-space: nowrap; }
+.th-ty { font-size: 10px; font-weight: 700; color: #ddd0ff; background: rgba(139, 92, 246, .22); border-radius: 999px; padding: 1px 7px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.th-at { font-size: 10.5px; color: #9f93d4; white-space: nowrap; }
+.th-cnt { margin-left: auto; font-size: 10.5px; font-weight: 700; color: #a7f3d0; white-space: nowrap; }
+.th-cnt.none { color: #9f93d4; font-weight: 600; }
+.th-txt { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 13.2px; font-weight: 700; line-height: 1.45; color: #f1ecff; letter-spacing: -.15px; word-break: keep-all; overflow-wrap: anywhere; }
+.th-del { flex: 0 0 auto; align-self: center; border: 1px solid rgba(251, 113, 133, .32); background: rgba(251, 113, 133, .08); color: #fb9aab; border-radius: 9px; padding: 6px 7px; font: inherit; font-size: 11px; font-weight: 700; line-height: 1.2; cursor: pointer; white-space: nowrap; }
+.th-del:active { transform: scale(.96); background: rgba(251, 113, 133, .18); }
+.th-body { border-top: 1px solid rgba(255, 255, 255, .08); padding: 6px 12px 13px; }
+.th-body .hc-ai-ev:first-child, .th-body .hc-ai-bubble:first-child { margin-top: 8px; }
+.th-anshead { margin: 14px 2px 2px; padding-top: 10px; border-top: 1px dashed rgba(255, 255, 255, .12); font-size: 12px; font-weight: 800; color: #ede9fe; display: flex; align-items: center; gap: 6px; }
+.th-anshead .hc-tiny { font-weight: 600; margin-left: auto; font-size: 11px; color: var(--muted2, #7f74b3); }
+.th-wait { margin: 10px 2px 2px; font-size: 12px; color: #9f93d4; line-height: 1.5; }
+.th-sub { margin: 9px 2px 2px; font-size: 12.5px; font-weight: 800; color: #c4b5fd; }
+.hc-ai-orph { background: rgba(255, 255, 255, .03); }
+
+/* 작성 칸은 조금 더 촘촘하게 — 첫 화면에 발주 토글이 빨리 보이도록 */
+.hc-ai-compose { padding: 12px 13px 11px; }
+.hc-ai-compose .hc-card-head { margin-bottom: 7px; }
+.hc-ai-compose .hc-field { margin-bottom: 7px; }
+.hc-ai-compose .hc-field > label { margin-bottom: 3px; font-size: 11px; }
+.hc-ai-compose .hc-sel { padding: 7px 10px; font-size: 12.8px; border-radius: 10px; }
+.hc-ai-compose .hc-ta { min-height: 58px; padding: 8px 10px; font-size: 13px; }
+.hc-ai-compose .hc-btn { padding: 8px 12px; font-size: 12.5px; }
+.hc-ai-compose .hc-ai-bossline { margin-top: 9px; padding-top: 9px; }
+.hc-ai-compose .hc-ai-bossrow .hc-input { padding: 8px 10px; font-size: 12.8px; }
+.hc-ai-compose .hc-note { margin-top: 6px; }

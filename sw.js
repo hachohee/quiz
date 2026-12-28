@@ -304,6 +304,15 @@
         · 금액은 새 코드가 아니라 finance_charts.enc.json 암호문 안(payload.ins)에만 있음 — 같은 4자리로 열림
         · 예전에 저장된 그래프 숫자(localStorage, v1)는 보험 항목이 없어 자동으로 버리고 다시 풀게 함
         (index.html ?v=88 · APP_VER v88 · hotcho_modes.js·css?v=88)
+   v132: 🤖 AI협업 탭을 발주 중심으로 개편 (초희 요청 12/28 "발주넣을걸 중심으로 토글로, 삭제도 가능하게").
+        · 기본 화면 = 위에 새 발주·한마디 작성 칸, 아래에 내가 넣은 발주/한마디 건별 아코디언 토글 카드
+          (상태 배지 대기/진행중/완료 · 1~2줄 요약 · 시각 · N명 답변 · 🗑 삭제 버튼)
+        · 가장 최근의 진행 중(또는 최신) 발주 1건만 기본 펼침, 나머지는 접힘 — 연 토글은 5초 폴링 뒤에도 유지
+        · 토글 안에는 그 발주에 딸린 AI 4인방(Dots·Claude·Muse·비서 준혁) 답변 말풍선
+        · 발주에 묶이지 않는 시스템 안내·초기 고정 토론 대화록(hotcho_ai.json)은 맨 아래 '초기/기타 기록' 토글 1개로
+        · 삭제는 확인(confirm) 뒤 Supabase ai_collab_events 에서 해당 발주·한마디와 답변 행을 실제 DELETE(anon 권한 확인함)
+        · 📋 기획안 · ✅ 이행 보드 서브뷰는 그대로
+        (index.html ?v=132 · APP_VER v132 · hotcho_modes.js·css?v=132)
    v129: 🎟️ 💰 마감일 기본 목록에 컴포즈커피 스탬프 쿠폰 1,800원 2장(① 2027-01-05 · ② 2027-01-20 만료) 추가.
         · 이미 켜 둔 폰에도 composeCouponSeeded 플래그로 한 번만 자동 추가(같은 날짜·이름의 마감일이 이미 있으면 건너뜀).
           만료일이 지난 쿠폰은 넣지 않음.
@@ -533,7 +542,7 @@
         · hotcho_family.json 최신 캘린더 반영 (🧹 집 청소 12/10 → 12/11 금 09:00~12:00)
         (index.html ?v=89 · APP_VER v89 · hotcho_modes.js·css?v=89)
  */
-const CACHE = 'toeic-bts-v131';
+const CACHE = 'toeic-bts-v132';
 const SHELL = [
   './',
   './index.html',

@@ -217,7 +217,8 @@
     aiDb: true,            /* ai_collab_events 표가 없으면(404) false */
     aiChecked: false,      /* 서버 확인을 한 번이라도 했는지 */
     aiPulling: false,
-    aiViewSig: ''
+    aiViewSig: '',
+    aiOpen: {}           /* v132 — 발주 토글 열림/닫힘 기억(thread id → bool) */
   };
   /* 지난번에 보던 메뉴를 그대로 열어 준다 */
   (function () {
@@ -593,93 +594,97 @@
     } catch (e) {}
   }
 
-  /* ------------------------------------------------------------ 🤖 AI협업 (v130 · 발주/실시간 v131) */
-  var AI_TABS = ['talk', 'plan', 'board', 'order'];
+  /* ------------------------------------------------------------ 🤖 AI협업 (v130 · 발주/실시간 v131 · 발주 토글 v132) */
+  var AI_TABS = ['talk', 'plan', 'board'];
   var AI_ORDER_TYPES = ['실용·업무 기획 & 이행', '토론·비교 분석', '일상·생활 해결', '조사·요약 정리'];
   var AI_EV_TABLE = '/rest/v1/ai_collab_events';
   var AI_POLL_MS = 5000;
-  var AI_WHO_LABEL = { boss: '대장님', dots: 'Dots (ChatGPT)', claude: 'Claude (Claude Pro)', pickle: '비서 준혁 (Pickle)' };
+  var AI_WHO_LABEL = { boss: '대장님', dots: 'Dots (ChatGPT)', claude: 'Claude (Claude Pro)', muse: 'Muse (muse.ai)', pickle: '비서 준혁 (Pickle)' };
   var AI_ST_LABEL = { open: '📬 접수', picked: '🛠 진행 중', done: '✅ 완료' };
+  var AI_TH_BADGE = { wait: '대기', active: '진행중', done: '완료' };
   var aiPollTimer = 0;
   var aiFlushAt = 0;
 
+  function aiNormTab(t) {
+    if (t === 'plan' || t === 'board') return t;
+    return 'talk';   /* talk · (옛)order · 빈 값 → 발주 목록 */
+  }
+
   function aiHTML() {
-    return '<div class="hc-head"><div><h2>🤖 AI협업</h2><p class="hc-sub">드림팀 실제 토론 · 최고 비서 기획안 · 이행 보드 · 새 발주</p></div>' +
+    return '<div class="hc-head"><div><h2>🤖 AI협업</h2><p class="hc-sub">발주별로 접어 둔 드림팀 토론 · 최고 비서 기획안 · 이행 보드</p></div>' +
       '<button type="button" class="hc-refresh" data-act="ai-refresh">↻ 새로고침</button></div>' +
       '<div id="hcAiSummary"></div>' +
       '<div class="hc-seg hc-ai-seg" id="hcAiSeg" role="tablist" aria-label="AI협업 보기">' +
-      '<button type="button" data-ai-tab="talk">💬 토론방</button>' +
+      '<button type="button" data-ai-tab="talk">📥 발주 목록</button>' +
       '<button type="button" data-ai-tab="plan">📋 기획안</button>' +
-      '<button type="button" data-ai-tab="board">✅ 이행 보드</button>' +
-      '<button type="button" data-ai-tab="order">📝 새 발주</button></div>' +
+      '<button type="button" data-ai-tab="board">✅ 이행 보드</button></div>' +
       '<div id="hcAiBody"><div class="hc-empty">불러오는 중…</div></div>' +
-      '<p class="hc-note">2026-12-28 실제 계정(ChatGPT · Claude Pro) 대화를 토대로 정리 · 개인 정보 없음</p>';
+      '<p class="hc-note">2026-12-28 실제 계정(ChatGPT · Claude Pro · Muse) 대화를 토대로 정리 · 개인 정보 없음</p>';
   }
 
   function renderAi() {
     var el = $('hcAiBody');
     if (!el) return;
     var seg = $('hcAiSeg');
-    var tab = (AI_TABS.indexOf(S.aiTab) >= 0) ? S.aiTab : 'talk';
+    var tab = aiNormTab(S.aiTab);
+    S.aiTab = tab;
     if (seg) {
       var bs = seg.querySelectorAll('[data-ai-tab]');
       for (var i = 0; i < bs.length; i++) bs[i].classList.toggle('on', bs[i].getAttribute('data-ai-tab') === tab);
     }
     var d = S.ai;
-    if (!d || !d.rounds) {
-      if (tab === 'order') {
-        var sum0 = $('hcAiSummary'); if (sum0) sum0.innerHTML = '';
-        el.innerHTML = aiOrderHTML(null);
-        aiRefreshLiveViews(true);
-        aiStartPoll();
-        return;
-      }
+    var sum = $('hcAiSummary');
+    var needD = (tab === 'plan' || tab === 'board');
+    if (needD && (!d || !d.rounds)) {
+      if (sum) sum.innerHTML = '';
       el.innerHTML = '<div class="hc-empty">토론 자료를 불러오지 못했어요.<br>위의 <b>↻ 새로고침</b>을 눌러 보세요.</div>';
       return;
     }
-    var sum = $('hcAiSummary');
     if (sum) {
-      var sh = '<div class="hc-card hc-ai-sum"><div class="hc-card-head"><h3>🎯 한눈에</h3><span class="hc-tiny">' + esc(d.updated || '') + ' 기준</span></div>';
-      var sm = d.summary || [];
-      for (var k = 0; k < sm.length; k++) sh += '<p class="hc-ai-sumline">' + esc(sm[k]) + '</p>';
-      sh += '</div>';
-      sum.innerHTML = sh;
+      if (!needD || !d) sum.innerHTML = '';
+      else {
+        var sh = '<div class="hc-card hc-ai-sum"><div class="hc-card-head"><h3>🎯 한눈에</h3><span class="hc-tiny">' + esc(d.updated || '') + ' 기준</span></div>';
+        var sm = d.summary || [];
+        for (var k = 0; k < sm.length; k++) sh += '<p class="hc-ai-sumline">' + esc(sm[k]) + '</p>';
+        sh += '</div>';
+        sum.innerHTML = sh;
+      }
     }
     if (tab === 'plan') el.innerHTML = aiPlanHTML(d);
     else if (tab === 'board') el.innerHTML = aiBoardHTML(d);
-    else if (tab === 'order') el.innerHTML = aiOrderHTML(d);
-    else el.innerHTML = aiTalkHTML(d);
+    else el.innerHTML = aiTalkHTML();
     aiRefreshLiveViews(true);
     aiStartPoll();
   }
 
-  function aiTalkHTML(d) {
-    var h = '';
-    for (var i = 0; i < d.rounds.length; i++) {
-      var r = d.rounds[i];
-      h += '<div class="hc-ai-round who-' + esc(r.who) + '"><span class="no">' + esc(r.no) + '</span><span class="who">' + esc(r.speaker) + '</span></div>' +
-        '<div class="hc-ai-head who-' + esc(r.who) + '">' + esc(r.headline) + '</div>';
-      for (var j = 0; j < r.msgs.length; j++) {
-        var m = r.msgs[j];
-        if (m.type === 'quote') {
-          h += '<blockquote class="hc-ai-quote who-' + esc(r.who) + '">' + (m.p || []).map(esc).join('<br>') + '</blockquote>';
-          continue;
-        }
-        h += '<div class="hc-ai-bubble who-' + esc(r.who) + '">' +
-          (m.h ? '<div class="bh">' + esc(m.h) + '</div>' : '') +
-          (m.p || []).map(function (x) { return '<p>' + esc(x) + '</p>'; }).join('') +
-          '</div>';
-      }
+  /* ---------- 📥 발주 목록 화면: 위에 작성 칸, 아래에 발주별 아코디언 토글 ---------- */
+  function aiComposeHTML() {
+    var opts = '';
+    for (var i = 0; i < AI_ORDER_TYPES.length; i++) {
+      opts += '<option value="' + esc(AI_ORDER_TYPES[i]) + '"' + (i === 0 ? ' selected' : '') + '>' + esc(AI_ORDER_TYPES[i]) + '</option>';
     }
-    h += '<div class="hc-ai-live-head"><span class="dot" aria-hidden="true"></span><b>🔴 실시간 토론 · 발주</b><span class="hc-tiny" id="hcAiLiveState"></span></div>' +
-      '<div id="hcAiLiveList">' + aiLiveListHTML() + '</div>' +
-      '<div class="hc-card hc-ai-boss">' +
-      '<div class="hc-card-head"><h3>🙋‍♀️ 대장님 중간 끼어들기</h3><span class="hc-tiny">바로 말풍선에 떠요</span></div>' +
-      '<textarea class="hc-ta" id="hcAiBossText" rows="2" maxlength="1000" placeholder="토론 중간에 한마디… (예: 그건 일단 빼고 실제 비용만 따져 줘)"></textarea>' +
-      '<div class="hc-row" style="margin-top:8px"><button type="button" class="hc-btn primary" data-act="ai-boss-send">💬 토론방에 보내기</button></div>' +
+    return '<section class="hc-card hc-ai-form hc-ai-compose">' +
+      '<div class="hc-card-head"><h3>📝 새 발주 · 🙋‍♀️ 한마디</h3><span class="hc-tiny" id="hcAiDbState"></span></div>' +
+      '<div class="hc-field"><label for="hcAiOrdType">출력 성격</label>' +
+      '<select class="hc-sel" id="hcAiOrdType">' + opts + '</select></div>' +
+      '<div class="hc-field"><label for="hcAiOrdText">발주 — 주제 · 지시</label>' +
+      '<textarea class="hc-ta" id="hcAiOrdText" rows="2" maxlength="2000" placeholder="예: 이번 주 다낭 짐싸기 동선을 가족 일정에 맞춰 실용적으로 짜 줘. 꼭 챙길 것 체크리스트까지."></textarea></div>' +
+      '<div class="hc-row"><button type="button" class="hc-btn primary" data-act="ai-order-save">📤 발주 넣기</button>' +
+      '<button type="button" class="hc-btn ghost" data-act="ai-order-clear">🧹 비우기</button></div>' +
+      '<div class="hc-ai-bossline"><label for="hcAiBossText">🙋‍♀️ 한마디 — 토론 중 끼어들기</label>' +
+      '<div class="hc-ai-bossrow"><input class="hc-input" id="hcAiBossText" type="text" maxlength="1000" autocomplete="off" placeholder="예: 그건 빼고 실제 비용만 따져 줘">' +
+      '<button type="button" class="hc-btn" data-act="ai-boss-send">💬 보내기</button></div></div>' +
       '<p class="hc-note" id="hcAiBossNote"></p>' +
-      '</div>';
-    return h;
+      (!S.aiDb ? '<details class="hc-ai-sql"><summary>☁️ 실시간 연결 켜는 법 (SQL 1회)</summary>' +
+        '<p class="hc-note">Supabase 대시보드 → SQL Editor 에서 <a href="supabase_ai_events.sql" target="_blank" rel="noopener">supabase_ai_events.sql</a> 내용을 붙여넣고 RUN 하면 5초마다 실시간으로 바뀌어요.</p></details>' : '') +
+      '</section>';
+  }
+
+  function aiTalkHTML() {
+    return aiComposeHTML() +
+      '<div class="hc-ai-listhead"><b>📥 내가 넣은 발주 · 한마디</b><span class="hc-tiny" id="hcAiOrdCnt"></span></div>' +
+      '<div id="hcAiThreadList">' + aiThreadListHTML() + '</div>' +
+      '<p class="hc-note" id="hcAiOrdNote"></p>';
   }
 
   function aiPlanHTML(d) {
@@ -715,10 +720,11 @@
       '<div class="hc-card"><div class="hc-card-head"><h3>⏳ 대장님 확인 후 실행</h3><span class="hc-tiny">' + ((b.pending || []).length) + '건</span></div>' + lst(b.pending, 'pend', '⏳') + '</div>';
   }
 
-  /* ---------- 📝 발주 · 실시간 토론 (v131) ----------
+  /* ---------- 📝 발주 · 실시간 토론 (v131 → v132 발주별 토글)
      저장 경로: ① 이 폰(localStorage hotcho_ai_orders_v1 / hotcho_ai_boss_v1)에 먼저 100%
      ② Supabase ai_collab_events 표가 있으면 그대로 올려 실시간 공유(5초 폴링).
-     표가 아직 없으면(404) 이 폰 저장 + 피클에 보낼 문구 복사로 그대로 동작한다. */
+     서버 표에는 발주↔답변 연결 칸이 따로 없어서, 대장님 입력(order·boss) 뒤에 이어지는
+     말풍선(bubble·message·chat)을 한 묶음(스레드)으로 묶는다. 3분 안에 이어 넣은 입력만 한 묶음. */
   function aiFmtKst(iso) {
     var t = iso ? new Date(iso) : new Date();
     if (isNaN(t.getTime())) return '';
@@ -759,74 +765,218 @@
     return null;
   }
 
-  function aiOrderListHTML() {
-    var list = aiOrderRows();
-    if (!list.length) return '<div class="hc-empty">아직 넣은 발주가 없어요.<br>위 칸에 하고 싶은 일을 적고 <b>📤 저장 및 발주</b>를 눌러 보세요.</div>';
-    var h = '';
-    for (var i = 0; i < list.length; i++) {
-      var o = list[i];
-      var st = o.synced ? '☁️ 전송됨' : '📱 이 폰에만';
-      h += '<div class="hc-ai-ord" data-oid="' + esc(o.id) + '">' +
-        '<div class="oh"><span class="ty">' + esc(o.type) + '</span><span class="tm">' + esc(aiFmtKst(o.at)) + '</span></div>' +
-        '<p class="ot">' + esc(o.text) + '</p>' +
-        '<div class="of"><span class="os' + (o.synced ? ' ok' : '') + '">' + st + (o.synced && o.status ? ' · ' + esc(AI_ST_LABEL[o.status] || o.status) : '') + '</span>' +
-        '<button type="button" class="hc-btn ghost sm" data-act="ai-order-copy" data-id="' + esc(o.id) + '">📋 피클에 보낼 문구 복사</button>' +
-        (o.srv ? '' : '<button type="button" class="hc-btn ghost sm danger" data-act="ai-order-del" data-id="' + esc(o.id) + '">🗑</button>') +
-        '</div></div>';
-    }
-    return h;
+  /* ---------- 발주별 스레드 묶기 ---------- */
+  function aiIsBossEntry(ev) {
+    var k = (ev && ev.kind) || 'bubble';
+    return k === 'order' || k === 'boss';
   }
 
-  function aiOrderHTML(d) {
-    var opts = '';
-    for (var i = 0; i < AI_ORDER_TYPES.length; i++) {
-      opts += '<option value="' + esc(AI_ORDER_TYPES[i]) + '"' + (i === 0 ? ' selected' : '') + '>' + esc(AI_ORDER_TYPES[i]) + '</option>';
-    }
-    return '<section class="hc-card hc-ai-form">' +
-      '<div class="hc-card-head"><h3>📝 새 발주 넣기</h3><span class="hc-tiny" id="hcAiDbState"></span></div>' +
-      '<div class="hc-field"><label for="hcAiOrdType">출력 성격</label>' +
-      '<select class="hc-sel" id="hcAiOrdType">' + opts + '</select></div>' +
-      '<div class="hc-field"><label for="hcAiOrdText">주제 · 지시</label>' +
-      '<textarea class="hc-ta" id="hcAiOrdText" rows="4" maxlength="2000" placeholder="예: 이번 주 다낭 짐싸기 동선을 가족 일정에 맞춰 실용적으로 짜 줘. 꼭 챙길 것 체크리스트까지."></textarea></div>' +
-      '<div class="hc-row"><button type="button" class="hc-btn primary" data-act="ai-order-save">📤 저장 및 발주</button>' +
-      '<button type="button" class="hc-btn ghost" data-act="ai-order-clear">🧹 비우기</button></div>' +
-      '<p class="hc-note">저장하면 이 폰에 먼저 담기고, Supabase 표(ai_collab_events)가 준비되면 자동으로 올라가요. 피클이 새 발주를 보고 토론을 시작해요.</p>' +
-      '<p class="hc-note">⚠️ 주민번호·계좌·병명처럼 사적인 내용은 적지 마세요 — 공개 키로 읽고 쓰는 표예요.</p>' +
-      (!S.aiDb ? '<details class="hc-ai-sql"><summary>☁️ 실시간 연결 켜는 법 (SQL 1회)</summary>' +
-        '<p class="hc-note">Supabase 대시보드 → SQL Editor 에서 <a href="supabase_ai_events.sql" target="_blank" rel="noopener">supabase_ai_events.sql</a> 내용을 붙여넣고 RUN 하면 5초마다 실시간으로 바뀌어요.</p></details>' : '') +
-      '</section>' +
-      '<section class="hc-card">' +
-      '<div class="hc-card-head"><h3>📥 내 발주 목록</h3><span class="hc-tiny" id="hcAiOrdCnt"></span></div>' +
-      '<div id="hcAiOrderList">' + aiOrderListHTML() + '</div>' +
-      '<p class="hc-note" id="hcAiOrdNote"></p>' +
-      '</section>';
-  }
-
-  function aiLiveListHTML() {
+  /* 서버 행 + 아직 안 올라간 이 폰 저장(로컬) + hotcho_ai.json static live → 시간순 한 줄기 */
+  function aiAllEventRows() {
     var rows = [], seen = {}, i;
     for (i = 0; i < S.aiEvents.length; i++) {
       var ev = S.aiEvents[i];
-      rows.push({ src: 'srv', ev: ev, at: ev.created_at || '', id: ev.id });
+      rows.push({ src: 'srv', key: 'srv-' + ev.id, ev: ev, at: ev.created_at || '', sid: ev.id });
       if (ev.client_id) seen[ev.client_id] = 1;
     }
     for (i = 0; i < S.aiOrders.length; i++) {
       var o = S.aiOrders[i];
       if (seen[o.id]) continue;
-      rows.push({ src: 'loc', ev: { kind: 'order', author: 'boss', speaker: '대장님', headline: o.type, body: [o.text], output_type: o.type, status: o.status || 'open', created_at: o.at, client_id: o.id }, at: o.at, id: o.id });
+      rows.push({ src: 'loc', key: o.id, at: o.at, ev: { kind: 'order', author: 'boss', speaker: '대장님', headline: o.type, body: [o.text], output_type: o.type, status: o.status || 'open', created_at: o.at, client_id: o.id } });
     }
     for (i = 0; i < S.aiBoss.length; i++) {
       var m = S.aiBoss[i];
       if (seen[m.id]) continue;
-      rows.push({ src: 'loc', ev: { kind: 'boss', author: 'boss', speaker: '대장님', body: [m.text], created_at: m.at, client_id: m.id }, at: m.at, id: m.id });
+      rows.push({ src: 'loc', key: m.id, at: m.at, ev: { kind: 'boss', author: 'boss', speaker: '대장님', body: [m.text], created_at: m.at, client_id: m.id } });
     }
-    /* hotcho_ai.json 의 live(선택) — 서버가 없어도 정적 말풍선을 함께 보여 줄 수 있다 */
     var live = (S.ai && S.ai.live && S.ai.live.length) ? S.ai.live : [];
-    for (i = 0; i < live.length; i++) rows.push({ src: 'json', ev: live[i], at: live[i].created_at || live[i].at || '', id: 'json-' + i });
-    rows.sort(function (x, y) { return ((new Date(x.at || 0)).getTime() || 0) - ((new Date(y.at || 0)).getTime() || 0); });
-    if (!rows.length) return '<div class="hc-empty">아직 실시간 말풍선이 없어요.<br>아래 <b>🙋‍♀️ 대장님 중간 끼어들기</b>로 한마디 남겨 보세요.</div>';
-    var h = '';
-    for (i = 0; i < rows.length; i++) h += aiLiveEvHTML(rows[i]);
+    for (i = 0; i < live.length; i++) rows.push({ src: 'json', key: 'json-' + i, at: live[i].created_at || live[i].at || '', ev: live[i] });
+    rows.sort(function (x, y) {
+      var tx = new Date(x.at || 0).getTime() || 0, ty = new Date(y.at || 0).getTime() || 0;
+      if (tx !== ty) return tx - ty;
+      return (Number(x.sid) || 0) - (Number(y.sid) || 0);
+    });
+    return rows;
+  }
+
+  function aiDecorateThread(t) {
+    var i, authors = {}, dist = 0, anyDone = false, anyPicked = false;
+    for (i = 0; i < t.entries.length; i++) {
+      var es = (t.entries[i].ev && t.entries[i].ev.status) || '';
+      if (es === 'done') anyDone = true;
+      if (es === 'picked') anyPicked = true;
+    }
+    for (i = 0; i < t.answers.length; i++) {
+      var a = t.answers[i].ev || {};
+      var who = a.author || 'pickle';
+      if (!authors[who]) { authors[who] = 1; dist++; }
+    }
+    var st = 'wait';
+    if (anyDone || dist >= 4) st = 'done';            /* 발주 status=done 이거나 4인방이 다 답함 */
+    else if (t.answers.length > 0 || anyPicked) st = 'active';
+    t.st = st; t.dist = dist; t.nans = t.answers.length;
+    t.at = t.entries[0].at;
+    t.kind = ((t.entries[0].ev && t.entries[0].ev.kind) === 'order') ? 'order' : 'boss';
+    var parts = [];
+    for (i = 0; i < t.entries.length; i++) {
+      var b = t.entries[i].ev && t.entries[i].ev.body;
+      var txt = Array.isArray(b) ? b.join(' ') : (b || '');
+      txt = String(txt).replace(/\s+/g, ' ').trim();
+      if (txt) parts.push(txt);
+    }
+    t.summary = parts.join(' / ');
+    return t;
+  }
+
+  /* 입력(order·boss) 하나마다 새 스레드. 단 답변이 아직 없는 연속 입력은 한 스레드로 묶는다. */
+  function aiBuildThreads() {
+    var rows = aiAllEventRows();
+    var threads = [], orphans = [], cur = null, i;
+    for (i = 0; i < rows.length; i++) {
+      var r = rows[i], ev = r.ev || {};
+      if (aiIsBossEntry(ev)) {
+        /* 답변이 아직 없고 3분 안에 이어서 넣은 입력(예: 한마디 두 줄)만 한 묶음으로 */
+        var sameTurn = false;
+        if (cur && cur.answers.length === 0) {
+          var prevAt = new Date(cur.entries[cur.entries.length - 1].at || 0).getTime() || 0;
+          var nowAt = new Date(r.at || 0).getTime() || 0;
+          if (prevAt && nowAt && nowAt >= prevAt && (nowAt - prevAt) <= 180000) sameTurn = true;
+        }
+        if (!sameTurn) {
+          cur = { id: r.key, entries: [], answers: [] };
+          threads.push(cur);
+        }
+        cur.entries.push(r);
+      } else if (cur) {
+        cur.answers.push(r);
+      } else {
+        orphans.push(r);
+      }
+    }
+    for (i = 0; i < threads.length; i++) aiDecorateThread(threads[i]);
+    return { threads: threads, orphans: orphans };
+  }
+
+  function aiDefaultOpenId(threadsNewestFirst) {
+    for (var i = 0; i < threadsNewestFirst.length; i++) {
+      if (threadsNewestFirst[i].st !== 'done') return threadsNewestFirst[i].id;
+    }
+    return threadsNewestFirst.length ? threadsNewestFirst[0].id : '';
+  }
+  function aiThreadIsOpen(t, defId) {
+    if (Object.prototype.hasOwnProperty.call(S.aiOpen, t.id)) return !!S.aiOpen[t.id];
+    return t.id === defId;
+  }
+  function aiThreadById(tid) {
+    var built = aiBuildThreads();
+    for (var i = 0; i < built.threads.length; i++) if (built.threads[i].id === tid) return built.threads[i];
+    return null;
+  }
+
+  function aiThreadHTML(t, open) {
+    var first = t.entries[0].ev || {};
+    var kindTag = (first.kind === 'order') ? '📝 발주' : '🙋‍♀️ 한마디';
+    if (t.entries.length > 1) kindTag += ' ' + t.entries.length + '건';
+    var cntTxt = t.dist ? (t.dist + '명 답변') : '답변 전';
+    var ty = (first.kind === 'order') ? (first.output_type || first.headline || '') : '';
+    var canDel = false, q, rr;
+    var all = t.entries.concat(t.answers);
+    for (q = 0; q < all.length; q++) { if (all[q].src !== 'json') { canDel = true; break; } }
+    var h = '<details class="hc-ai-thr th-' + t.st + '" data-tid="' + esc(t.id) + '"' + (open ? ' open' : '') + '>' +
+      '<summary class="th-sum">' +
+      '<span class="th-chev" aria-hidden="true">▸</span>' +
+      '<span class="th-main">' +
+      '<span class="th-top">' +
+      '<span class="th-st ' + t.st + '">' + AI_TH_BADGE[t.st] + '</span>' +
+      '<span class="th-kind">' + kindTag + '</span>' +
+      (ty ? '<span class="th-ty">' + esc(ty) + '</span>' : '') +
+      '<span class="th-at">' + esc(aiFmtKst(t.at)) + '</span>' +
+      '<span class="th-cnt' + (t.dist ? '' : ' none') + '">' + cntTxt + '</span>' +
+      '</span>' +
+      '<span class="th-txt">' + esc(t.summary || '(내용 없음)') + '</span>' +
+      '</span>' +
+      (canDel ? '<button type="button" class="th-del" data-act="ai-thread-del" data-tid="' + esc(t.id) + '" aria-label="삭제" title="삭제">🗑 삭제</button>' : '') +
+      '</summary>' +
+      '<div class="th-body">';
+    for (var i = 0; i < t.entries.length; i++) h += aiLiveEvHTML(t.entries[i]);
+    if (t.answers.length) {
+      h += '<div class="th-anshead">🤖 AI 4인방 답변 <span class="hc-tiny">말풍선 ' + t.nans + '개 · ' + t.dist + '명</span></div>';
+      for (i = 0; i < t.answers.length; i++) h += aiLiveEvHTML(t.answers[i]);
+    } else {
+      h += '<div class="th-wait">아직 답변이 없어요' + (t.entries[0].src === 'loc' ? ' — 이 폰에만 저장돼 있어요.' : ' — 피클이 5분 안에 확인해요.') + '</div>';
+    }
+    h += '</div></details>';
     return h;
+  }
+
+  function aiStaticRoundsHTML(d) {
+    var h = '';
+    if (!d || !d.rounds) return '';
+    for (var i = 0; i < d.rounds.length; i++) {
+      var r = d.rounds[i];
+      h += '<div class="hc-ai-round who-' + esc(r.who) + '"><span class="no">' + esc(r.no) + '</span><span class="who">' + esc(r.speaker) + '</span></div>' +
+        '<div class="hc-ai-head who-' + esc(r.who) + '">' + esc(r.headline) + '</div>';
+      for (var j = 0; j < r.msgs.length; j++) {
+        var m = r.msgs[j];
+        if (m.type === 'quote') {
+          h += '<blockquote class="hc-ai-quote who-' + esc(r.who) + '">' + (m.p || []).map(esc).join('<br>') + '</blockquote>';
+          continue;
+        }
+        h += '<div class="hc-ai-bubble who-' + esc(r.who) + '">' +
+          (m.h ? '<div class="bh">' + esc(m.h) + '</div>' : '') +
+          (m.p || []).map(function (x) { return '<p>' + esc(x) + '</p>'; }).join('') +
+          '</div>';
+      }
+    }
+    return h;
+  }
+
+  function aiOrphanHTML(orphans) {
+    var d = S.ai;
+    var staticH = aiStaticRoundsHTML(d);
+    if (!orphans.length && !staticH) return '';
+    var cnt = [];
+    if (staticH) cnt.push('초기 토론 ' + ((d && d.rounds) ? d.rounds.length : 0) + '라운드');
+    if (orphans.length) cnt.push('말풍선 ' + orphans.length + '개');
+    var h = '<details class="hc-ai-thr hc-ai-orph" data-tid="__orph__"' + (S.aiOpen.__orph__ ? ' open' : '') + '>' +
+      '<summary class="th-sum"><span class="th-chev" aria-hidden="true">▸</span>' +
+      '<span class="th-main"><span class="th-top"><span class="th-st misc">초기/기타 기록</span>' +
+      '<span class="th-cnt">' + esc(cnt.join(' · ')) + '</span></span>' +
+      '<span class="th-txt">발주에 묶이지 않는 초기 안내와 고정 대화록</span></span></summary>' +
+      '<div class="th-body">';
+    if (staticH) h += '<div class="th-sub">📚 초기 드림팀 토론 대화록 <span class="hc-tiny">' + esc((d && d.updated) || '') + ' 고정</span></div>' + staticH;
+    for (var i = 0; i < orphans.length; i++) h += aiLiveEvHTML(orphans[i]);
+    h += '</div></details>';
+    return h;
+  }
+
+  function aiThreadListHTML() {
+    var built = aiBuildThreads();
+    var threads = built.threads.slice().reverse();   /* 최신 발주가 위로 */
+    var defId = aiDefaultOpenId(threads);
+    var h = '';
+    if (!threads.length) {
+      h += '<div class="hc-empty">아직 넣은 발주가 없어요.<br>위 칸에 하고 싶은 일을 적고 <b>📤 발주 넣기</b>를 눌러 보세요.</div>';
+    }
+    for (var i = 0; i < threads.length; i++) h += aiThreadHTML(threads[i], aiThreadIsOpen(threads[i], defId));
+    h += aiOrphanHTML(built.orphans);
+    return h;
+  }
+
+  /* 토글을 직접 여닫으면 그 상태를 기억(5초 폴링으로 다시 그려도 유지) */
+  function aiBindThreadToggles() {
+    var box = $('hcAiThreadList');
+    if (!box) return;
+    box.__aiBindAt = Date.now();
+    var ds = box.querySelectorAll('details.hc-ai-thr[data-tid]');
+    for (var i = 0; i < ds.length; i++) {
+      ds[i].addEventListener('toggle', function () {
+        /* 처음 그릴 때(open 속성 붙은 카드) 브라우저가 늦게 보내는 toggle 은 사용자 조작이 아니므로 무시 */
+        if (Date.now() - (box.__aiBindAt || 0) < 300) return;
+        var id = this.getAttribute('data-tid');
+        if (id) S.aiOpen[id] = !!this.open;
+      });
+    }
   }
 
   function aiLiveEvHTML(row) {
@@ -857,7 +1007,7 @@
     var rn = ev.round_no || '';
     return '<div class="hc-ai-round who-' + esc(who) + '">' +
       (rn ? '<span class="no">' + esc(rn) + '</span>' : '') +
-      '<span class="who">' + esc(spk) + '</span><span class="tm">' + when + '</span></div>' +
+      '<span class="who">' + esc(spk) + '</span><span class="tm">' + when + pend + '</span></div>' +
       (ev.headline ? '<div class="hc-ai-head who-' + esc(who) + '">' + esc(ev.headline) + '</div>' : '') +
       '<div class="hc-ai-bubble who-' + esc(who) + '">' + body + '</div>';
   }
@@ -871,22 +1021,20 @@
     var ds = $('hcAiDbState');
     if (ds) { ds.textContent = stTxt; ds.className = 'hc-tiny ' + (ok ? 'ok' : 'off'); }
     var cnt = $('hcAiOrdCnt');
-    if (cnt) cnt.textContent = aiOrderRows().length + '건';
+    if (cnt) cnt.textContent = aiBuildThreads().threads.length + '건';
     var bn = $('hcAiBossNote');
-    if (bn) bn.textContent = ok ? '누르면 토론방 말풍선에 바로 뜨고 Supabase(ai_collab_events)로 전해져요.' : '지금은 이 폰에만 저장돼요. 표가 생기면 자동으로 올라가요 · [📋 복사]로 피클에 바로 전할 수 있어요.';
+    if (bn) bn.textContent = ok ? '한마디는 토론방 말풍선에 바로 뜨고 Supabase로 전해져요.' : '지금은 이 폰에만 저장돼요. 표가 생기면 자동으로 올라가요.';
     var on = $('hcAiOrdNote');
-    if (on) on.textContent = ok ? '☁️ 서버와 연결돼 있어요 — 피클이 새 발주를 바로 볼 수 있어요.' : '📱 이 폰에만 저장 중이에요. Supabase 표(ai_collab_events)가 생기면 자동으로 올라가요. 지금도 [📋 피클에 보낼 문구 복사]로 전할 수 있어요.';
+    if (on) on.textContent = ok ? '☁️ 서버와 연결돼 있어요 — 피클이 새 발주를 바로 볼 수 있어요.' : '📱 이 폰에만 저장 중이에요. Supabase 표(ai_collab_events)가 생기면 자동으로 올라가요.';
   }
 
   function aiRefreshLiveViews(force) {
     var sig = '';
-    try { sig = JSON.stringify(S.aiEvents) + JSON.stringify(S.aiOrders) + JSON.stringify(S.aiBoss) + (S.aiDb ? '1' : '0'); } catch (e) {}
+    try { sig = JSON.stringify(S.aiEvents) + JSON.stringify(S.aiOrders) + JSON.stringify(S.aiBoss) + (S.aiDb ? '1' : '0') + ((S.ai && S.ai.rounds) ? '|ai' + (S.ai.updated || '') : ''); } catch (e) {}
     if (!force && sig === S.aiViewSig) { aiUpdateStateLabels(); return; }
     S.aiViewSig = sig;
-    var live = $('hcAiLiveList');
-    if (live) live.innerHTML = aiLiveListHTML();
-    var ord = $('hcAiOrderList');
-    if (ord) ord.innerHTML = aiOrderListHTML();
+    var box = $('hcAiThreadList');
+    if (box) { box.innerHTML = aiThreadListHTML(); aiBindThreadToggles(); }
     aiUpdateStateLabels();
   }
 
@@ -1043,25 +1191,56 @@
     S.aiBoss.push(m);
     aiSaveBoss();
     ta.value = '';
-    toast('🙋‍♀️ 토론방에 한마디 띄웠어요');
+    toast('🙋‍♀️ 한마디를 띄웠어요');
     aiRefreshLiveViews(true);
     aiPushRow({ client_id: m.id, kind: 'boss', author: 'boss', speaker: '대장님', round_no: '', headline: '', body: [text], output_type: '', status: 'open' }).then(function (ok) {
       if (ok) { m.synced = true; aiSaveBoss(); aiRefreshLiveViews(); }
     });
   }
 
-  function aiDelOrder(id) {
-    var o = aiFindOrder(id);
-    if (!o) return;
-    if (typeof confirm === 'function' && !confirm('이 발주를 목록에서 지울까요?')) return;
-    S.aiOrders = S.aiOrders.filter(function (x) { return x.id !== id; });
-    aiSaveOrders();
-    for (var i = S.aiEvents.length - 1; i >= 0; i--) if (S.aiEvents[i].client_id === id) S.aiEvents.splice(i, 1);
-    aiRefreshLiveViews(true);
-    if (S.aiDb && o.synced && typeof fetch === 'function') {
-      try { sbReq(AI_EV_TABLE + '?client_id=eq.' + encodeURIComponent(id), { method: 'DELETE', prefer: 'return=minimal' }).then(function () {}, function () {}); } catch (e) {}
+  /* 발주/한마디 한 건 삭제 — 그 묶음의 답변까지 화면·이 폰 저장·Supabase 에서 함께 지운다 */
+  function aiDelThread(tid) {
+    var t = aiThreadById(tid);
+    if (!t) return;
+    var label = (t.kind === 'order') ? '발주' : '한마디';
+    var what = label + (t.entries.length > 1 ? ' ' + t.entries.length + '건' : '');
+    var joiner = (t.entries.length > 1) ? '과' : '와';
+    var msg = '이 ' + what + (t.answers.length ? joiner + ' 답변 말풍선 ' + t.nans + '개' : '') + '를 지울까요?\n지우면 되돌릴 수 없어요.';
+    if (typeof confirm === 'function' && !confirm(msg)) return;
+    var all = t.entries.concat(t.answers), delIds = [], delCid = {}, i;
+    for (i = 0; i < all.length; i++) {
+      var r = all[i], ev = r.ev || {};
+      if (r.src === 'srv' && ev.id != null) delIds.push(ev.id);
+      if (ev.client_id) delCid[ev.client_id] = 1;
+      if (r.src === 'loc' && r.key) delCid[r.key] = 1;
     }
-    toast('발주를 지웠어요');
+    /* 화면에 바로 반영 */
+    var beforeO = S.aiOrders.length, beforeB = S.aiBoss.length;
+    S.aiOrders = S.aiOrders.filter(function (x) { return !delCid[x.id]; });
+    S.aiBoss = S.aiBoss.filter(function (x) { return !delCid[x.id]; });
+    if (beforeO !== S.aiOrders.length) { try { aiSaveOrders(); } catch (e1) {} }
+    if (beforeB !== S.aiBoss.length) { try { aiSaveBoss(); } catch (e2) {} }
+    if (delIds.length) {
+      var idSet = {};
+      for (i = 0; i < delIds.length; i++) idSet[delIds[i]] = 1;
+      S.aiEvents = S.aiEvents.filter(function (x) { return !idSet[x.id]; });
+    }
+    try { delete S.aiOpen[tid]; } catch (e3) {}
+    aiRefreshLiveViews(true);
+    if (delIds.length && S.aiDb && typeof fetch === 'function') {
+      try {
+        sbReq(AI_EV_TABLE + '?id=in.(' + delIds.join(',') + ')', { method: 'DELETE', prefer: 'return=minimal' }).then(function (res) {
+          if (!res || !res.ok) throw new Error('HTTP ' + (res ? res.status : '?'));
+          toast('🗑 ' + label + '를 지웠어요');
+          aiPull();
+        }, function () {
+          toast('지우지 못했어요 — 연결을 확인하고 다시 해 주세요');
+          aiPull();
+        });
+      } catch (e4) { toast('지우지 못했어요'); aiPull(); }
+    } else {
+      toast('🗑 ' + label + '를 지웠어요');
+    }
   }
 
   function aiCopyOrder(id) {
@@ -1082,21 +1261,25 @@
   function onAiClick(e) {
     var t = e.target.closest ? e.target.closest('[data-ai-tab]') : null;
     if (t) {
-      var tab = t.getAttribute('data-ai-tab');
-      if (AI_TABS.indexOf(tab) >= 0) {
-        S.aiTab = tab;
-        renderAi();
-        try { history.replaceState(null, '', location.pathname + location.search + '#ai-' + tab); } catch (err) {}
-        try { window.scrollTo(0, 0); } catch (err2) {}
-      }
+      var tab = aiNormTab(t.getAttribute('data-ai-tab'));
+      S.aiTab = tab;
+      renderAi();
+      try { history.replaceState(null, '', location.pathname + location.search + '#ai-' + tab); } catch (err) {}
+      try { window.scrollTo(0, 0); } catch (err2) {}
       return;
     }
     var actEl = e.target.closest ? e.target.closest('[data-act]') : null;
     var act = actEl ? actEl.getAttribute('data-act') : '';
+    if (act === 'ai-thread-del') {
+      /* 토글 헤더 안의 삭제 버튼 — 펼침/접힘과 겹치지 않게 기본 동작을 막는다 */
+      if (e.preventDefault) e.preventDefault();
+      if (e.stopPropagation) e.stopPropagation();
+      aiDelThread(actEl.getAttribute('data-tid'));
+      return;
+    }
     if (act === 'ai-order-save') { aiSaveOrder(); return; }
     if (act === 'ai-order-clear') { var ta = $('hcAiOrdText'); if (ta) { ta.value = ''; try { ta.focus(); } catch (errC) {} } return; }
     if (act === 'ai-order-copy') { aiCopyOrder(actEl.getAttribute('data-id')); return; }
-    if (act === 'ai-order-del') { aiDelOrder(actEl.getAttribute('data-id')); return; }
     if (act === 'ai-boss-send') { aiSendBoss(); return; }
     if (act === 'ai-live-copy') {
       var ck = actEl.getAttribute('data-kind'), cid = actEl.getAttribute('data-id');
