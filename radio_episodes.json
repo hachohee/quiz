@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T07:37:39+09:00",
- "updatedLabel": "12/28 07:37",
+ "updated": "2026-12-29T06:11:48+09:00",
+ "updatedLabel": "12/29 06:11",
  "perProgram": 8,
  "programs": [
   {
@@ -14,6 +14,26 @@
    "desc": "매일 아침 미국·세계 핵심 뉴스 5개를 5분에",
    "rss": "https://feeds.megaphone.fm/WMHY2007701094",
    "episodes": [
+    {
+     "title": "The US Struck Cuba. Now What?",
+     "guid": "9cb53398-02b9-11f2-87ab-33ab44f936fb",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7356652315.mp3",
+     "dateISO": "2026-12-29T04:00:00+09:00",
+     "dateLabel": "12/29(화) 04:00",
+     "dateShort": "12/29(화)",
+     "durationSec": 480,
+     "durationLabel": "8분 00초"
+    },
+    {
+     "title": "Trump: U.S. Launches \"Precision Strike\" Against Cuba",
+     "guid": "07eb2100-b04e-11f0-adaa-977c5c8ef31f",
+     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY1517364931.mp3",
+     "dateISO": "2026-12-28T22:17:00+09:00",
+     "dateLabel": "12/28(월) 22:17",
+     "dateShort": "12/28(월)",
+     "durationSec": 401,
+     "durationLabel": "6분 41초"
+    },
     {
      "title": "Asia's Fast-Food Menus Are Nothing Like The US",
      "guid": "2bc18ccc-af7c-11f0-9be7-1f0e19b6ca61",
@@ -73,26 +93,6 @@
      "dateShort": "12/24(목)",
      "durationSec": 361,
      "durationLabel": "6분 01초"
-    },
-    {
-     "title": "SantaCon Conman?",
-     "guid": "07301144-b04e-11f0-adaa-9bbcdab9d36d",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY1227886118.mp3",
-     "dateISO": "2026-12-23T21:18:00+09:00",
-     "dateLabel": "12/23(수) 21:18",
-     "dateShort": "12/23(수)",
-     "durationSec": 411,
-     "durationLabel": "6분 51초"
-    },
-    {
-     "title": "How Long Will It Take to Re-Eliminate Measles?",
-     "guid": "5e23f12e-b04d-11f0-a7a7-336ec8bc93e9",
-     "mp3": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9006290427.mp3",
-     "dateISO": "2026-12-23T06:22:00+09:00",
-     "dateLabel": "12/23(수) 06:22",
-     "dateShort": "12/23(수)",
-     "durationSec": 445,
-     "durationLabel": "7분 25초"
     }
    ],
    "ok": true,
@@ -109,6 +109,26 @@
    "desc": "하루 두 번, 세계 뉴스를 깊이 있게 (보통 25~30분)",
    "rss": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
    "episodes": [
+    {
+     "title": "US attack on Cuba",
+     "guid": "urn:bbc:podcast:p0pwf3sx",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pwf3f3.mp3",
+     "dateISO": "2026-12-28T22:26:00+09:00",
+     "dateLabel": "12/28(월) 22:26",
+     "dateShort": "12/28(월)",
+     "durationSec": 1101,
+     "durationLabel": "18분 21초"
+    },
+    {
+     "title": "Trump won't sign, or veto, China AI chip bill",
+     "guid": "urn:bbc:podcast:p0pwc9wf",
+     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pwc9hc.mp3",
+     "dateISO": "2026-12-28T14:27:00+09:00",
+     "dateLabel": "12/28(월) 14:27",
+     "dateShort": "12/28(월)",
+     "durationSec": 1620,
+     "durationLabel": "27분 00초"
+    },
     {
      "title": "The Global Story: The politics of time",
      "guid": "urn:bbc:podcast:p0pvysvl",
@@ -168,26 +188,6 @@
      "dateShort": "12/25(금)",
      "durationSec": 1579,
      "durationLabel": "26분 19초"
-    },
-    {
-     "title": "Ukraine-Russia Christmas ceasefire begins",
-     "guid": "urn:bbc:podcast:p0pvxkjz",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pvxjk0.mp3",
-     "dateISO": "2026-12-24T14:43:00+09:00",
-     "dateLabel": "12/24(목) 14:43",
-     "dateShort": "12/24(목)",
-     "durationSec": 1722,
-     "durationLabel": "28분 42초"
-    },
-    {
-     "title": "Hezbollah attempts to shut down Lebanon's capital",
-     "guid": "urn:bbc:podcast:p0pvtzzg",
-     "mp3": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pvtwz5.mp3",
-     "dateISO": "2026-12-24T00:03:00+09:00",
-     "dateLabel": "12/24(목) 00:03",
-     "dateShort": "12/24(목)",
-     "durationSec": 1670,
-     "durationLabel": "27분 50초"
     }
    ],
    "ok": true,
@@ -395,6 +395,46 @@
    "rss": "https://minicast.imbc.com/PodCast/pod.aspx?code=1000674100000100000",
    "episodes": [
     {
+     "title": "12/28(월) [사회어때] 지방은 죽어도 못가! 그들은 왜? (오찬호 작가, MC장원)",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261228_11.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261228_11.mp3",
+     "dateISO": "2026-12-28T08:30:00+09:00",
+     "dateLabel": "12/28(월) 08:30",
+     "dateShort": "12/28(월)",
+     "durationSec": 1846,
+     "durationLabel": "30분 46초"
+    },
+    {
+     "title": "12/28(월) 3부 [여야어때] 한동훈-이호선 손배소 / 민주당, 대통령 각개전투 외 (곽우신 오마이뉴스 기자, 김은지 시사IN 기자)",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_3/LOOK_20261228_3.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_3/LOOK_20261228_3.mp3",
+     "dateISO": "2026-12-28T08:00:00+09:00",
+     "dateLabel": "12/28(월) 08:00",
+     "dateShort": "12/28(월)",
+     "durationSec": 1402,
+     "durationLabel": "23분 22초"
+    },
+    {
+     "title": "12/28(월) 2부 내우외환 민주당, 돌파구는? (김민석 더불어민주당 대표)",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_2/LOOK_20261228_2.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_2/LOOK_20261228_2.mp3",
+     "dateISO": "2026-12-28T07:30:00+09:00",
+     "dateLabel": "12/28(월) 07:30",
+     "dateShort": "12/28(월)",
+     "durationSec": 1346,
+     "durationLabel": "22분 26초"
+    },
+    {
+     "title": "12/28(월) 1부 [JB TIMES] 李대통령 “기득권 반발 따르기 마련”..野 “독재선언” | 공소청-교정본부, ‘구속 피의자 검사실 호송’ 이견 | 자영업자 빚 1100조원 육박 | ‘알바생 이순채 효과’ 이삭토스트 매출 71.5% 증가 | 연탄 값 천정부지 | 2024년 신규 암환자 28만명…5년 생존율 74.4% (더 막내작가)",
+     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261228_1.mp3",
+     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261228_1.mp3",
+     "dateISO": "2026-12-28T07:05:00+09:00",
+     "dateLabel": "12/28(월) 07:05",
+     "dateShort": "12/28(월)",
+     "durationSec": 1241,
+     "durationLabel": "20분 41초"
+    },
+    {
      "title": "12/27(일) 인문학으로 읽는 세계 인.문.계. | 저널리즘과 선전선동 (with MC장원)",
      "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261227.mp3",
      "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261227.mp3",
@@ -433,46 +473,6 @@
      "dateShort": "12/25(금)",
      "durationSec": 1314,
      "durationLabel": "21분 54초"
-    },
-    {
-     "title": "12/25(금) 2부 배현진 징계 무효 승소, 당 반응은? (김재원 국민의힘 최고위원) | [6분집중] 순천 거리에 루돌프가 나타났다 (유승민 작가)",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_2/LOOK_20261225_2.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_2/LOOK_20261225_2.mp3",
-     "dateISO": "2026-12-25T07:30:00+09:00",
-     "dateLabel": "12/25(금) 07:30",
-     "dateShort": "12/25(금)",
-     "durationSec": 1344,
-     "durationLabel": "22분 24초"
-    },
-    {
-     "title": "12/25(금) 1부 [JB TIMES] 한국은행 노조, 세종 이전 추진 과정 국정조사 요구 | 연세대 미래캠, 한준호 사과 요구 안건 발의 | '명태균 무상 여론조사' 윤석열, 무죄 확정 | 배현진 '국민의힘 당원권 정지' 징계 무효소송 승소 | 부모가 올린 자녀사진, 아이가 원하면 지워준다 | \"301호 엄마입니다\"… 뜻밖의 '크리스마스 선물' (더 막내작가)",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261225_1.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261225_1.mp3",
-     "dateISO": "2026-12-25T07:05:00+09:00",
-     "dateLabel": "12/25(금) 07:05",
-     "dateShort": "12/25(금)",
-     "durationSec": 1237,
-     "durationLabel": "20분 37초"
-    },
-    {
-     "title": "12/24(목) [경제어때] 27개 기관 지방 이전, 경제적 관점으로 분석해보면? (우석진,김원장)",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261224_11.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_1/LOOK_20261224_11.mp3",
-     "dateISO": "2026-12-24T08:30:00+09:00",
-     "dateLabel": "12/24(목) 08:30",
-     "dateShort": "12/24(목)",
-     "durationSec": 1758,
-     "durationLabel": "29분 18초"
-    },
-    {
-     "title": "12/24(목) 3부 금감원은 남고 우리만? 정부의 기준이 뭔가? (김영헌 예금보험공사 노조위원장) | 27개 기관 추가 이전, 준비는 되어 있나? (조상호 세종시장)",
-     "guid": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_3/LOOK_20261224_3.mp3",
-     "mp3": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/look_3/LOOK_20261224_3.mp3",
-     "dateISO": "2026-12-24T08:00:00+09:00",
-     "dateLabel": "12/24(목) 08:00",
-     "dateShort": "12/24(목)",
-     "durationSec": 1477,
-     "durationLabel": "24분 37초"
     }
    ],
    "ok": true,
@@ -489,6 +489,66 @@
    "desc": "아침 7시 30분, 뉴스 뒤 이야기",
    "rss": "https://www.omnycontent.com/d/playlist/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/b28168e2-c100-4ce4-92b3-af56000e0f7a/podcast.rss",
    "episodes": [
+    {
+     "title": "[2026/12/28] [뉴스쇼 방송 전체듣기]",
+     "guid": "d32c6f8c-51fd-4b29-a4e1-b52e002ead91",
+     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/d32c6f8c-51fd-4b29-a4e1-b52e002ead91/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
+     "dateISO": "2026-12-28T11:56:25+09:00",
+     "dateLabel": "12/28(월) 11:56",
+     "dateShort": "12/28(월)",
+     "durationSec": 7895,
+     "durationLabel": "2시간 11분"
+    },
+    {
+     "title": "[2026/12/28] 벙커 짓는 실리콘밸리 근황? 현재 AI 업계에서 벌어지고 있는 일들 | AI종말론에 겁먹은 박성태 앵커 달래기 (이원재 KAIST 문화기술대학원 교수)",
+     "guid": "6a709a74-691e-4885-a549-b52e001924d6",
+     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/6a709a74-691e-4885-a549-b52e001924d6/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
+     "dateISO": "2026-12-28T11:45:29+09:00",
+     "dateLabel": "12/28(월) 11:45",
+     "dateShort": "12/28(월)",
+     "durationSec": 3183,
+     "durationLabel": "53분 03초"
+    },
+    {
+     "title": "[2026/12/28] [뉴스 연구소 1부] “曺 탄핵 정면돌파? 김어준 논리 재생산” 김민석 메시지 꼬집은 박원석 | 박원석 윤희석 김준일 조태임",
+     "guid": "7cf4ee2a-646a-42ed-815b-b52d01840576",
+     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/7cf4ee2a-646a-42ed-815b-b52d01840576/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
+     "dateISO": "2026-12-28T10:21:00+09:00",
+     "dateLabel": "12/28(월) 10:21",
+     "dateShort": "12/28(월)",
+     "durationSec": 1737,
+     "durationLabel": "28분 57초"
+    },
+    {
+     "title": "[2026/12/28] [뉴스 연구소 3부] 한은 이전 폭풍 SNS! 김준일이 간파한 이 대통령 노림수는? | 박원석 윤희석 김준일 조태임",
+     "guid": "e512c9cc-d8ab-4cca-8e6e-b52e00006324",
+     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/e512c9cc-d8ab-4cca-8e6e-b52e00006324/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
+     "dateISO": "2026-12-28T09:50:20+09:00",
+     "dateLabel": "12/28(월) 09:50",
+     "dateShort": "12/28(월)",
+     "durationSec": 965,
+     "durationLabel": "16분 05초"
+    },
+    {
+     "title": "[2026/12/28] [뉴스 연구소 2부] “한동훈 복당하면 달라져요” 내년 봄 조기 전당대회 예고한 윤희석 | 박원석 윤희석 김준일 조태임",
+     "guid": "9859408a-74af-44aa-8da4-b52d01840578",
+     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/9859408a-74af-44aa-8da4-b52d01840578/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
+     "dateISO": "2026-12-28T09:38:17+09:00",
+     "dateLabel": "12/28(월) 09:38",
+     "dateShort": "12/28(월)",
+     "durationSec": 1277,
+     "durationLabel": "21분 17초"
+    },
+    {
+     "title": "[2026/12/28] “진짜 위험은 폭설 이후” 본격 한파 예고한 기후 전문가 | 오재호 부경대 환경대기학과 명예교수",
+     "guid": "3cbfe54c-7781-42ac-95bc-b52e00006326",
+     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/3cbfe54c-7781-42ac-95bc-b52e00006326/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
+     "dateISO": "2026-12-28T09:03:39+09:00",
+     "dateLabel": "12/28(월) 09:03",
+     "dateShort": "12/28(월)",
+     "durationSec": 637,
+     "durationLabel": "10분 37초"
+    },
     {
      "title": "[2026/12/25] [뉴스쇼 방송 전체듣기]",
      "guid": "839c3032-2e40-483f-b867-b52b0025de5e",
@@ -508,66 +568,6 @@
      "dateShort": "12/25(금)",
      "durationSec": 529,
      "durationLabel": "8분 49초"
-    },
-    {
-     "title": "[2026/12/25] [2026 뉴스쇼 연말결산 2부] 이것도 올해였어? 미•이란 전쟁부터 리센느까지 ➡️ 뉴스쇼 연말총결산🔥ㅣ김준일의 BAD 야호~★ | 김준일 박순봉 하효진",
-     "guid": "8bd5ead9-17e2-4091-beb9-b52b000e7209",
-     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/8bd5ead9-17e2-4091-beb9-b52b000e7209/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
-     "dateISO": "2026-12-25T10:49:34+09:00",
-     "dateLabel": "12/25(금) 10:49",
-     "dateShort": "12/25(금)",
-     "durationSec": 2259,
-     "durationLabel": "37분 39초"
-    },
-    {
-     "title": "[2026/12/25] [2026 뉴스쇼 연말결산 1부] 하헌기 “민주당 정말 비겁하네요” 김민석 퇴진설에 하헌기 무서운 분노! | 김준일 박순봉 하헌기 문성호",
-     "guid": "30fe27c0-0a83-4b4c-a77a-b52a0188a7ae",
-     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/30fe27c0-0a83-4b4c-a77a-b52a0188a7ae/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
-     "dateISO": "2026-12-25T10:44:56+09:00",
-     "dateLabel": "12/25(금) 10:44",
-     "dateShort": "12/25(금)",
-     "durationSec": 1994,
-     "durationLabel": "33분 14초"
-    },
-    {
-     "title": "[2026/12/25] [2026 뉴스쇼 연말결산 1부] 김준일·하헌기 격노! 26년 문제적 인물은 누구? | 김준일 박순봉 하헌기 문성호",
-     "guid": "152c14dc-eaa5-4373-859f-b52a0188a7ad",
-     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/152c14dc-eaa5-4373-859f-b52a0188a7ad/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
-     "dateISO": "2026-12-25T10:00:14+09:00",
-     "dateLabel": "12/25(금) 10:00",
-     "dateShort": "12/25(금)",
-     "durationSec": 992,
-     "durationLabel": "16분 32초"
-    },
-    {
-     "title": "[2026/12/24] [뉴스쇼 방송 전체듣기]",
-     "guid": "52ba082b-cd1b-46e1-b1be-b52a00146a2e",
-     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/52ba082b-cd1b-46e1-b1be-b52a00146a2e/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
-     "dateISO": "2026-12-24T10:22:18+09:00",
-     "dateLabel": "12/24(목) 10:22",
-     "dateShort": "12/24(목)",
-     "durationSec": 5905,
-     "durationLabel": "1시간 38분"
-    },
-    {
-     "title": "[2026/12/24] [여의도 사자후 2부] \"대학생들 참다가 폭발했어요\" 낭만꼰대 김근식의 사자후 | 김용남 김근식 박성민 김성열",
-     "guid": "f8247766-276d-43a3-a3eb-b52a0008e25f",
-     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/f8247766-276d-43a3-a3eb-b52a0008e25f/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
-     "dateISO": "2026-12-24T10:00:59+09:00",
-     "dateLabel": "12/24(목) 10:00",
-     "dateShort": "12/24(목)",
-     "durationSec": 977,
-     "durationLabel": "16분 17초"
-    },
-    {
-     "title": "[2026/12/24] [여의도 사자후 1부] \"전남대 91%? 이건 끝난거에요\" 김용남도 두려운 대학생 여론! | 김용남 김근식 박성민 김성열",
-     "guid": "c4760063-f5d6-4b21-9b06-b52a0008e265",
-     "mp3": "https://traffic.omny.fm/d/clips/53ac8cb6-b299-4f93-8280-af50012ddab0/cb1b4f42-acae-4db3-a7e0-af56000e0f71/c4760063-f5d6-4b21-9b06-b52a0008e265/audio.mp3?utm_source=Podcast&in_playlist=b28168e2-c100-4ce4-92b3-af56000e0f7a",
-     "dateISO": "2026-12-24T09:44:18+09:00",
-     "dateLabel": "12/24(목) 09:44",
-     "dateShort": "12/24(목)",
-     "durationSec": 1806,
-     "durationLabel": "30분 06초"
     }
    ],
    "ok": true,
@@ -584,6 +584,36 @@
    "desc": "돈·일·창업 이야기를 사례로 (보통 30~40분)",
    "rss": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/rss/R2018-0169-mightysuccess",
    "episodes": [
+    {
+     "title": "개미스쿨 - 롤러코스터 2026 증시 결산과 2027 새해 투자 전략",
+     "guid": "gid://kbs-podcast/6b31e42a9451d746eace095d",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b31e42a9451d746eace095d.mp3",
+     "dateISO": "2026-12-28T13:23:30+09:00",
+     "dateLabel": "12/28(월) 13:23",
+     "dateShort": "12/28(월)",
+     "durationSec": 2779,
+     "durationLabel": "46분 19초"
+    },
+    {
+     "title": "오늘의 경제 뉴스 - 하이닉스, 7세대 고대역폭메모리 HBM4E 양산 개시",
+     "guid": "gid://kbs-podcast/6b31e425bd9f148b948e40dc",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b31e425bd9f148b948e40dc.mp3",
+     "dateISO": "2026-12-28T13:23:29+09:00",
+     "dateLabel": "12/28(월) 13:23",
+     "dateShort": "12/28(월)",
+     "durationSec": 1147,
+     "durationLabel": "19분 07초"
+    },
+    {
+     "title": "12/28(월) - [개미스쿨] 롤러코스터 2026 증시 결산과 2027 새해 투자 전략",
+     "guid": "gid://kbs-podcast/6b31e41dbd9f148b948e40db",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b31e41dbd9f148b948e40db.mp3",
+     "dateISO": "2026-12-28T13:22:30+09:00",
+     "dateLabel": "12/28(월) 13:22",
+     "dateShort": "12/28(월)",
+     "durationSec": 5981,
+     "durationLabel": "1시간 39분"
+    },
     {
      "title": "12/25(금) - [뿌리 깊은 제조업] \"텀블러는 왜 스테인리스로 만들까?\" 텀블러의 모든 것",
      "guid": "gid://kbs-podcast/6b2dfc789451d746eacdda1e",
@@ -633,36 +663,6 @@
      "dateShort": "12/23(수)",
      "durationSec": 5974,
      "durationLabel": "1시간 39분"
-    },
-    {
-     "title": "원탁의 기자들K - 공공기관 지방이전 갈등… 한국은행 운명은?",
-     "guid": "gid://kbs-podcast/6b2a025922c35d2cf90dcca3",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b2a025922c35d2cf90dcca3.mp3",
-     "dateISO": "2026-12-22T13:53:30+09:00",
-     "dateLabel": "12/22(화) 13:53",
-     "dateShort": "12/22(화)",
-     "durationSec": 2063,
-     "durationLabel": "34분 23초"
-    },
-    {
-     "title": "12/22(화) - [창업 트렌드] 평범하면 못 버틴다… 2027 자영업자가 살아남을 전략",
-     "guid": "gid://kbs-podcast/6b2a0251bd9f148b948dc515",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b2a0251bd9f148b948dc515.mp3",
-     "dateISO": "2026-12-22T13:53:29+09:00",
-     "dateLabel": "12/22(화) 13:53",
-     "dateShort": "12/22(화)",
-     "durationSec": 5987,
-     "durationLabel": "1시간 39분"
-    },
-    {
-     "title": "개미스쿨 - 반등했지만 아직 바닥 아니다? 경기 둔화 국면 속 연말·연초 투자 전략",
-     "guid": "gid://kbs-podcast/6b28a9bdb8062ecd5b7e6ce0",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b28a9bdb8062ecd5b7e6ce0.mp3",
-     "dateISO": "2026-12-21T13:23:30+09:00",
-     "dateLabel": "12/21(월) 13:23",
-     "dateShort": "12/21(월)",
-     "durationSec": 2771,
-     "durationLabel": "46분 11초"
     }
    ],
    "ok": true,
@@ -680,7 +680,17 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/todayworld",
    "episodes": [
     {
-     "title": "12/25(금) - [수상한 GPS] 세계 곳곳의 베들레헴, 진짜' 베들레헴의 오늘은?",
+     "title": "12/28(월) - [글로벌 이슈] 미리 보는 세계의 2027년, 프랑스 대선부터… 중국 시진핑 4연임 전망까지",
+     "guid": "gid://kbs-podcast/6b31e1449451d746eace093d",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b31e1449451d746eace093d.mp3",
+     "dateISO": "2026-12-28T13:10:30+09:00",
+     "dateLabel": "12/28(월) 13:10",
+     "dateShort": "12/28(월)",
+     "durationSec": 2787,
+     "durationLabel": "46분 27초"
+    },
+    {
+     "title": "12/25(금) - [수상한 GPS] 세계 곳곳의 베들레헴, 진짜 베들레헴의 오늘은?",
      "guid": "gid://kbs-podcast/6b2df6e99451d746eacdda06",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b2df6e99451d746eacdda06.mp3",
      "dateISO": "2026-12-25T13:54:30+09:00",
@@ -748,16 +758,6 @@
      "dateShort": "12/17(목)",
      "durationSec": 2865,
      "durationLabel": "47분 45초"
-    },
-    {
-     "title": "12/16(수) - [글로벌 이슈 - 에너지] 남미 에너지가 뜬다… 중동의 대안 될까?",
-     "guid": "gid://kbs-podcast/6b2213f5bd9f148b948d49f7",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b2213f5bd9f148b948d49f7.mp3",
-     "dateISO": "2026-12-16T13:30:30+09:00",
-     "dateLabel": "12/16(수) 13:30",
-     "dateShort": "12/16(수)",
-     "durationSec": 2790,
-     "durationLabel": "46분 30초"
     }
    ],
    "ok": true,
