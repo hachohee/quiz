@@ -205,7 +205,9 @@
     calM: -1,
     trendKind: 'week',
     accTopic: '',
-    accQ: ''
+    accQ: '',
+    ai: null,
+    aiTab: 'talk'
   };
   /* 지난번에 보던 메뉴를 그대로 열어 준다 */
   (function () {
@@ -551,7 +553,7 @@
   }
 
   /* ------------------------------------------------------------ mode bar */
-  var MODES = ['work', 'home', 'study'];
+  var MODES = ['work', 'home', 'study', 'ai'];
 
   function setMode(mode, remember) {
     if (MODES.indexOf(mode) < 0) mode = 'study';
@@ -565,14 +567,132 @@
     var study = $('hcStudy');
     var work = $('hcWork');
     var home = $('hcHome');
+    var ai = $('hcAi');
     if (study) study.style.display = (mode === 'study') ? '' : 'none';
     if (work) work.hidden = (mode !== 'work');
     if (home) home.hidden = (mode !== 'home');
+    if (ai) ai.hidden = (mode !== 'ai');
     document.body.classList.toggle('hc-mode-alt', mode !== 'study');
     if (remember !== false) { try { localStorage.setItem(K.mode, mode); } catch (e) {} }
     try { window.scrollTo(0, 0); } catch (e) {}
     if (mode === 'work') { renderNewsBody(); renderMonitor(); renderCartel(); renderItems(); renderArticle(); renderMyArt(); renderDrafts(); if (S.workSec === 'policy') renderPolicy(); }
     if (mode === 'home') { renderEvents(); renderMemos(); renderKids(); renderShop(); renderSyncSummary(); }
+    if (mode === 'ai') { renderAi(); }
+    try {
+      if (mode !== 'ai' && location.hash && location.hash.indexOf('#ai') === 0) history.replaceState(null, '', location.pathname + location.search);
+    } catch (e) {}
+  }
+
+  /* ------------------------------------------------------------ 🤖 AI협업 (v130) */
+  var AI_TABS = ['talk', 'plan', 'board'];
+
+  function aiHTML() {
+    return '<div class="hc-head"><div><h2>🤖 AI협업</h2><p class="hc-sub">드림팀 실제 토론 · 최고 비서 기획안 · 이행 보드</p></div>' +
+      '<button type="button" class="hc-refresh" data-act="ai-refresh">↻ 새로고침</button></div>' +
+      '<div id="hcAiSummary"></div>' +
+      '<div class="hc-seg hc-ai-seg" id="hcAiSeg" role="tablist" aria-label="AI협업 보기">' +
+      '<button type="button" data-ai-tab="talk">💬 토론방</button>' +
+      '<button type="button" data-ai-tab="plan">📋 기획안</button>' +
+      '<button type="button" data-ai-tab="board">✅ 이행 보드</button></div>' +
+      '<div id="hcAiBody"><div class="hc-empty">불러오는 중…</div></div>' +
+      '<p class="hc-note">2026-12-28 실제 계정(ChatGPT · Claude Pro) 대화를 토대로 정리 · 개인 정보 없음</p>';
+  }
+
+  function renderAi() {
+    var el = $('hcAiBody');
+    if (!el) return;
+    var seg = $('hcAiSeg');
+    var tab = (AI_TABS.indexOf(S.aiTab) >= 0) ? S.aiTab : 'talk';
+    if (seg) {
+      var bs = seg.querySelectorAll('[data-ai-tab]');
+      for (var i = 0; i < bs.length; i++) bs[i].classList.toggle('on', bs[i].getAttribute('data-ai-tab') === tab);
+    }
+    var d = S.ai;
+    if (!d || !d.rounds) {
+      el.innerHTML = '<div class="hc-empty">토론 자료를 불러오지 못했어요.<br>위의 <b>↻ 새로고침</b>을 눌러 보세요.</div>';
+      return;
+    }
+    var sum = $('hcAiSummary');
+    if (sum) {
+      var sh = '<div class="hc-card hc-ai-sum"><div class="hc-card-head"><h3>🎯 한눈에</h3><span class="hc-tiny">' + esc(d.updated || '') + ' 기준</span></div>';
+      var sm = d.summary || [];
+      for (var k = 0; k < sm.length; k++) sh += '<p class="hc-ai-sumline">' + esc(sm[k]) + '</p>';
+      sh += '</div>';
+      sum.innerHTML = sh;
+    }
+    if (tab === 'plan') el.innerHTML = aiPlanHTML(d);
+    else if (tab === 'board') el.innerHTML = aiBoardHTML(d);
+    else el.innerHTML = aiTalkHTML(d);
+  }
+
+  function aiTalkHTML(d) {
+    var h = '';
+    for (var i = 0; i < d.rounds.length; i++) {
+      var r = d.rounds[i];
+      h += '<div class="hc-ai-round who-' + esc(r.who) + '"><span class="no">' + esc(r.no) + '</span><span class="who">' + esc(r.speaker) + '</span></div>' +
+        '<div class="hc-ai-head who-' + esc(r.who) + '">' + esc(r.headline) + '</div>';
+      for (var j = 0; j < r.msgs.length; j++) {
+        var m = r.msgs[j];
+        if (m.type === 'quote') {
+          h += '<blockquote class="hc-ai-quote who-' + esc(r.who) + '">' + (m.p || []).map(esc).join('<br>') + '</blockquote>';
+          continue;
+        }
+        h += '<div class="hc-ai-bubble who-' + esc(r.who) + '">' +
+          (m.h ? '<div class="bh">' + esc(m.h) + '</div>' : '') +
+          (m.p || []).map(function (x) { return '<p>' + esc(x) + '</p>'; }).join('') +
+          '</div>';
+      }
+    }
+    return h;
+  }
+
+  function aiPlanHTML(d) {
+    var h = '<p class="hc-ai-lead">일반론이 아니라 5가지 실제 병목에 1:1로 붙는 실행안이야. 적용 대상·최소 변경·성공 판정까지 있어야 실행안으로 인정.</p>';
+    for (var i = 0; i < (d.plan || []).length; i++) {
+      var p = d.plan[i];
+      h += '<section class="hc-card hc-ai-plan">' +
+        '<div class="ph"><span class="rk">' + esc(p.rank) + '</span><div class="pt"><b>' + esc(p.title) + '</b><em>' + esc(p.tag) + '</em></div></div>' +
+        '<div class="ba"><div class="b"><span>Before</span>' + esc(p.before) + '</div>' +
+        '<div class="a"><span>After</span>' + esc(p.after) + '</div></div>' +
+        '<dl><dt>적용 대상</dt><dd>' + esc(p.target) + '</dd>' +
+        '<dt>이번 주 최소 변경</dt><dd>' + esc(p.min) + '</dd>' +
+        '<dt>성공 판정</dt><dd>' + esc(p.metric) + '</dd>' +
+        '<dt>ChatGPT 안과 다른 점</dt><dd>' + esc(p.diff) + '</dd></dl></section>';
+    }
+    return h;
+  }
+
+  function aiBoardHTML(d) {
+    var b = d.board || {};
+    function lst(arr, cls, mark) {
+      var out = '';
+      for (var i = 0; i < (arr || []).length; i++) {
+        var it = arr[i];
+        out += '<div class="hc-ai-item ' + cls + '"><span class="mk" aria-hidden="true">' + mark + '</span>' +
+          '<div class="tx"><b>' + esc(it.t) + '</b><span>' + esc(it.d) + '</span>' +
+          (it.ev ? '<em>근거 · ' + esc(it.ev) + '</em>' : '') +
+          (it.why ? '<em>승인 사유 · ' + esc(it.why) + '</em>' : '') + '</div></div>';
+      }
+      return out;
+    }
+    return '<div class="hc-card"><div class="hc-card-head"><h3>✅ 오늘 이행 완료</h3><span class="hc-tiny">' + ((b.done || []).length) + '건</span></div>' + lst(b.done, 'done', '✅') + '</div>' +
+      '<div class="hc-card"><div class="hc-card-head"><h3>⏳ 대장님 확인 후 실행</h3><span class="hc-tiny">' + ((b.pending || []).length) + '건</span></div>' + lst(b.pending, 'pend', '⏳') + '</div>';
+  }
+
+  function onAiClick(e) {
+    var t = e.target.closest ? e.target.closest('[data-ai-tab]') : null;
+    if (t) {
+      var tab = t.getAttribute('data-ai-tab');
+      if (AI_TABS.indexOf(tab) >= 0) {
+        S.aiTab = tab;
+        renderAi();
+        try { history.replaceState(null, '', location.pathname + location.search + '#ai-' + tab); } catch (err) {}
+        try { window.scrollTo(0, 0); } catch (err2) {}
+      }
+      return;
+    }
+    var r = e.target.closest ? e.target.closest('[data-act="ai-refresh"]') : null;
+    if (r) refreshData(false, r);
   }
 
   /* ------------------------------------------------------------ 뉴스 */
@@ -6425,10 +6545,12 @@
       fetchJSON('hotcho_monitor.json').then(function (d) { S.mon = d; }, function () { return null; }),
       fetchJSON('hotcho_briefings.json').then(function (d) { S.brief = d; }, function () { return null; }),
       fetchJSON('my_articles.json').then(function (d) { S.myart = d; }, function () { return null; }),
-      fetchJSON('local_papers.json').then(function (d) { S.lpData = d; }, function () { return null; })
+      fetchJSON('local_papers.json').then(function (d) { S.lpData = d; }, function () { return null; }),
+      fetchJSON('hotcho_ai.json').then(function (d) { S.ai = d; }, function () { return null; })
     ]).then(function () {
         if (btn) btn.textContent = '↻ 새로고침';
       renderNews(); renderMonitor(); renderCartel(); renderEvents(); renderKids(); renderMyArt();
+      renderAi();
       if (S.workSec === 'policy') renderPolicy();
       if (!silent) {
         var ok = S.news || S.family;
@@ -6977,6 +7099,8 @@
     if (!work || !home) return;
     work.innerHTML = workHTML();
     home.innerHTML = homeHTML();
+    var aiEl = $('hcAi');
+    if (aiEl) { aiEl.innerHTML = aiHTML(); aiEl.addEventListener('click', onAiClick); }
 
     /* ⚙️ 백업 바 — 세 모드 공통, 페이지 맨 아래 한 자리 */
     var shared = $('hcShared');
@@ -7028,8 +7152,25 @@
     try {
       var q = (location.search.match(/[?&]mode=([a-z]+)/) || [])[1];
       mode = q || localStorage.getItem(K.mode) || 'study';
+      var hs = (location.hash || '').replace(/^#/, '');
+      if (hs === 'ai' || hs.indexOf('ai-') === 0) {
+        mode = 'ai';
+        var sub = hs.indexOf('ai-') === 0 ? hs.slice(3) : '';
+        if (sub === 'talk' || sub === 'plan' || sub === 'board') S.aiTab = sub;
+      }
     } catch (e) {}
     setMode(mode, false);
+    window.addEventListener('hashchange', function () {
+      try {
+        var hs = (location.hash || '').replace(/^#/, '');
+        if (hs === 'ai' || hs.indexOf('ai-') === 0) {
+          var sub = hs.indexOf('ai-') === 0 ? hs.slice(3) : '';
+          if (sub === 'talk' || sub === 'plan' || sub === 'board') S.aiTab = sub;
+          setMode('ai');
+          renderAi();
+        }
+      } catch (e) {}
+    });
 
     refreshData(true);
     /* 화면으로 돌아올 때 30분 넘게 지났으면 조용히 새로 받아 둠 */

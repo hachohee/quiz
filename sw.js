@@ -533,7 +533,7 @@
         · hotcho_family.json 최신 캘린더 반영 (🧹 집 청소 12/10 → 12/11 금 09:00~12:00)
         (index.html ?v=89 · APP_VER v89 · hotcho_modes.js·css?v=89)
  */
-const CACHE = 'toeic-bts-v129';
+const CACHE = 'toeic-bts-v130';
 const SHELL = [
   './',
   './index.html',
@@ -555,7 +555,8 @@ const SHELL = [
   './brain_games.js',
   './my_articles.json',
   './fridge_engine.js',
-  './recipes.json'
+  './recipes.json',
+  './hotcho_ai.json'
 ];
 
 self.addEventListener('install', (event) => {
