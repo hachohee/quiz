@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-30 06:08",
+ "updated": "2026-12-30 06:38",
  "cartelwatch": {
-  "updated": "2026-12-29 06:36",
-  "collected": 28397,
-  "total_amount": 2678620454838,
+  "updated": "2026-12-30 06:37",
+  "collected": 29460,
+  "total_amount": 2811783426438,
   "period": {
    "from": "2026-08-10",
    "to": "2027-01-29"
   },
-  "anomaly_count": 825,
+  "anomaly_count": 897,
   "by_type": {
-   "CONCENTRATION": 17,
-   "SPLIT": 768,
-   "YEAR_END": 15,
+   "CONCENTRATION": 22,
+   "SPLIT": 821,
+   "YEAR_END": 29,
    "NEWCOMER": 25
   },
   "recent": [
@@ -29,8 +29,8 @@
     "type_label": "일감 몰아주기",
     "severity": "상",
     "agency": "강원외국어고등학교",
-    "title": "강원외국어고등학교(기관 전체) · 우보종합건설(주) 점유율 67.0%",
-    "summary": "강원외국어고등학교(기관 전체) 계약 38.1억 원 중 우보종합건설(주)가 25.5억 원 (67.0%, 3건 / 모집단 8건)",
+    "title": "강원외국어고등학교(기관 전체) · 우보종합건설(주) 점유율 63.2%",
+    "summary": "강원외국어고등학교(기관 전체) 계약 40.4억 원 중 우보종합건설(주)가 25.5억 원 (63.2%, 3건 / 모집단 11건)",
     "amount": 2554383000,
     "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02056488&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y"
    },
@@ -38,8 +38,8 @@
     "type_label": "일감 몰아주기",
     "severity": "상",
     "agency": "강원외국어고등학교",
-    "title": "강원외고행정실 · 우보종합건설(주) 점유율 67.1%",
-    "summary": "강원외고행정실 계약 38.1억 원 중 우보종합건설(주)가 25.5억 원 (67.1%, 3건 / 모집단 7건)",
+    "title": "강원외고행정실 · 우보종합건설(주) 점유율 63.3%",
+    "summary": "강원외고행정실 계약 40.4억 원 중 우보종합건설(주)가 25.5억 원 (63.3%, 3건 / 모집단 10건)",
     "amount": 2554383000,
     "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02056488&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y"
    }
