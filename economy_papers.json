@@ -1,7 +1,174 @@
 {
- "updated": "2026-12-29 06:18",
+ "updated": "2026-12-30 06:21",
  "source": "매일경제 오늘의매경 · 한국경제 지면(plus.hankyung.com) · 각 사 경제 RSS · 지면 이미지: 매경 wimg.mk.co.kr(A1·A2) · 한경 plusimg.hankyung.com(A001·A002)를 1000px WebP 로 저장",
  "days": [
+  {
+   "date": "2026-12-30",
+   "label": "12/30(수)",
+   "papers": [
+    {
+     "id": "mk",
+     "name": "매일경제",
+     "short": "매경",
+     "url": "https://www.mk.co.kr/today-paper?date=20261230",
+     "pages": [
+      {
+       "page": 1,
+       "sec": "종합",
+       "arts": [
+        {
+         "t": "트럼프 '돈로주의' 과속 … \"쿠바, 美적국 전초기지\"",
+         "u": "https://www.mk.co.kr/news/world/12245348",
+         "d": [
+          "\"이번 공습은 1단계일 뿐\"",
+          "사실상 정권교체도 시사",
+          "루비오 주도로 협상 추진"
+         ],
+         "w": "최승진 기자"
+        },
+        {
+         "t": "[뉴스&분석] 중산층 갈증 못 푼 소득세 '찔끔 감세'",
+         "u": "https://www.mk.co.kr/news/economy/12245349",
+         "d": [
+          "정부 '월급방위대' 첫 감세안",
+          "2년마다 물가반영해 과표 조정",
+          "18년간 경제규모 2배 커졌는데",
+          "8800만원 초과 과표엔 손 못대"
+         ],
+         "w": "김명환,김상준 기자"
+        },
+        {
+         "t": "75세 이상 은행빚 30조…20대 후반 첫 추월",
+         "u": "https://www.mk.co.kr/news/economy/12245350",
+         "d": [
+          "4년 반새 대출잔액 50% 급증",
+          "고령차주 1인당 빚 1억 넘어"
+         ],
+         "w": "권선우,김예찬,박창영 기자"
+        },
+        {
+         "t": "조희대 탄핵심판 첫날 …'소추권 남용' 공방",
+         "u": "https://www.mk.co.kr/news/society/12245351",
+         "d": [
+          "헌재, 국회 탄핵사유 집중 심리"
+         ],
+         "w": "성채윤 기자"
+        }
+       ],
+       "img": "papers/2026-12-30/mk-1.webp",
+       "thumb": "papers/2026-12-30/mk-1.t.webp",
+       "iw": 1000,
+       "ih": 1371,
+       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/30/page/01_01_ORG.jpg"
+      },
+      {
+       "page": 2,
+       "sec": "종합",
+       "arts": [
+        {
+         "t": "AI가 청약홈 열고 '서초 로또' 신청 … 당첨 확인까지",
+         "u": "https://www.mk.co.kr/news/realestate/12245320",
+         "d": [
+          "최대어 반포124 청약 앞두고 … AI 비서로 청약해보니",
+          "공고문 분석하고 자격 확인",
+          "미리 입력한 인증서 번호로",
+          "전자서명 후 신청까지 성공",
+          "로그인 과정 수차례 오류도",
+          "부동산원 \"책임은 이용자 몫\""
+         ],
+         "w": "박재영 기자"
+        },
+        {
+         "t": "K푸드 넘어 K쿠킹 열풍 … 식품업계, 외국인 한식 셰프 키운다",
+         "u": "https://www.mk.co.kr/news/business/12245319",
+         "d": [
+          "본죽, 내년 한식 정규학교 열어",
+          "9개월간 요리 기초·실무 수업",
+          "정부도 수라학교 5곳 운영 추진"
+         ],
+         "w": "공준호 기자"
+        },
+        {
+         "t": "[알립니다] 하루만에 익히는 AI 활용법 … 내달 '원데이 클래스' 개설",
+         "u": "https://www.mk.co.kr/news/notice/12245318"
+        }
+       ],
+       "img": "papers/2026-12-30/mk-2.webp",
+       "thumb": "papers/2026-12-30/mk-2.t.webp",
+       "iw": 1000,
+       "ih": 1371,
+       "isrc": "https://wimg.mk.co.kr/mkde/2026/12/30/page/01_02_ORG.jpg"
+      }
+     ]
+    },
+    {
+     "id": "hk",
+     "name": "한국경제",
+     "short": "한경",
+     "url": "https://plus.hankyung.com/apps/newspaper.index?date=20261230",
+     "pages": [
+      {
+       "page": 1,
+       "sec": "종합",
+       "arts": [
+        {
+         "t": "투쟁 세대에 등돌린 생존 세대",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261230&face=A001&orgId=YJA0000003598263&gnb=no&appinfo="
+        },
+        {
+         "t": "연봉 5000만원 직장인 소득세 年 20만원 덜 낸다",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261230&face=A001&orgId=YJA0000003598234&gnb=no&appinfo="
+        },
+        {
+         "t": "막가는 트럼프 “쿠바 공습 1단계일 뿐”",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261230&face=A001&orgId=YJA0000003598265&gnb=no&appinfo="
+        },
+        {
+         "t": "‘M&A 큰손’ 된 삼성 … SK는 팔았다",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261230&face=A001&orgId=YJA0000003598274&gnb=no&appinfo="
+        },
+        {
+         "t": "다산금융상 대상 함영주 하나금융 회장",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261230&face=A001&orgId=YJA0000003597034&gnb=no&appinfo="
+        }
+       ],
+       "img": "papers/2026-12-30/hk-1.webp",
+       "thumb": "papers/2026-12-30/hk-1.t.webp",
+       "iw": 1000,
+       "ih": 1456,
+       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261230&ftype=A&sz=myun2400&face=A001"
+      },
+      {
+       "page": 2,
+       "sec": "종합",
+       "arts": [
+        {
+         "t": "“1.5억 반납해도 괜찮아” … 주택연금 해지 ‘역대 최대’",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261230&face=A002&orgId=YJA0000003598641&gnb=no&appinfo=",
+         "d": [
+          "올 1~10월 중도해지 상환액",
+          "20% 넘게 급증한 3521억원",
+          "서울 아파트 평균월세 170만원",
+          "“연금보다 임대수익이 낫다”"
+         ],
+         "s": "올해 주택연금 중도해지 상환액이 사상 최대치를 기록했다. 집값이 떨어지지 않을 것이라는 심리가 여전히 상당한 데다 월세시장이 커지면서 연금을 받지 않고 세를 놓겠다는 집주인이 늘어났기 때문이라는 분석이 나온다.",
+         "pl": "2026년 12월 30일 A2면"
+        },
+        {
+         "t": "스시자로 이어 스시다요 … 日서 한국인 대상 비만약 경쟁 ‘2라운드’",
+         "u": "https://plus.hankyung.com/apps/newsinside.view?date=20261230&face=A002&orgId=YJA0000003598206&gnb=no&appinfo="
+        }
+       ],
+       "img": "papers/2026-12-30/hk-2.webp",
+       "thumb": "papers/2026-12-30/hk-2.t.webp",
+       "iw": 1000,
+       "ih": 1456,
+       "isrc": "https://plusimg.hankyung.com/apps/image.load?date=20261230&ftype=A&sz=myun2400&face=A002"
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "label": "12/29(화)",
@@ -331,72 +498,48 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-12-27",
-   "label": "12/27(일)",
-   "papers": [
-    {
-     "id": "mk",
-     "name": "매일경제",
-     "short": "매경",
-     "url": "https://www.mk.co.kr/today-paper?date=20261227",
-     "pages": [],
-     "missing": true,
-     "stale": true
-    },
-    {
-     "id": "hk",
-     "name": "한국경제",
-     "short": "한경",
-     "url": "https://plus.hankyung.com/apps/newspaper.index?date=20261227",
-     "pages": [],
-     "missing": true,
-     "stale": true
-    }
-   ]
   }
  ],
  "live": {
   "mk": [
    {
-    "t": "iM금융지주 황병우 회장 연임",
-    "u": "https://www.mk.co.kr/news/economy/12244489",
-    "ts": "19:08"
+    "t": "과표 하위 2구간만 상한 높여…연봉 5천만원땐 年19만원 감세",
+    "u": "https://www.mk.co.kr/news/economy/12245420",
+    "ts": "19:45"
    },
    {
-    "t": "[단독] “공무원도 9천피는 못참죠”…마통 빚투 4년만에 늘었다는데",
-    "u": "https://www.mk.co.kr/news/economy/12244488",
-    "ts": "18:54"
+    "t": "가맹점주 5명만 모여도 본사와 납품가 협상가능",
+    "u": "https://www.mk.co.kr/news/economy/12245414",
+    "ts": "19:41"
    },
    {
-    "t": "[단독] “저기는 성과급 520% 준대요”…눈치싸움 시작된 ‘호실적’ 은행권",
-    "u": "https://www.mk.co.kr/news/economy/12244487",
-    "ts": "18:48"
+    "t": "해외법인 ‘징검다리’로 세금 피했나…한국오라클 1조원 조세소송",
+    "u": "https://www.mk.co.kr/news/economy/12245384",
+    "ts": "19:07"
    },
    {
-    "t": "DN솔루션즈, BNK경남은행과 협력기업 금융지원",
-    "u": "https://www.mk.co.kr/news/society/12244476",
-    "ts": "18:16"
+    "t": "스텔스 증세 막는다더니 ‘찔끔 감세’...연봉 5천만원, 연 19만원 절세",
+    "u": "https://www.mk.co.kr/news/economy/12245380",
+    "ts": "18:32"
    },
    {
-    "t": "AI비서 민원 폭주에 … 정부 '전화 끊을 권리' 추진",
-    "u": "https://www.mk.co.kr/news/economy/12244446",
-    "ts": "17:46"
+    "t": "[단독] 집은 있는데 생활비가 없는 황혼...카드 돌려막다가 수천만원 ‘빚더미’",
+    "u": "https://www.mk.co.kr/news/economy/12245364",
+    "ts": "17:53"
    },
    {
-    "t": "보험사 준비금 39조 축소 … 배당 숨통",
-    "u": "https://www.mk.co.kr/news/economy/12244445",
-    "ts": "17:46"
+    "t": "경제허리 휘청 … 중산층 소득 비중 8년래 최저",
+    "u": "https://www.mk.co.kr/news/economy/12245357",
+    "ts": "17:44"
    },
    {
-    "t": "조선업 노조 \"AI CCTV 도입 반대\"",
-    "u": "https://www.mk.co.kr/news/economy/12244439",
-    "ts": "17:45"
+    "t": "직장인 식대 비과세 한도 月20만 → 25만원",
+    "u": "https://www.mk.co.kr/news/economy/12245356",
+    "ts": "17:44"
    },
    {
-    "t": "노봉법 효과?…민노총 조합원 1년새 2만명 늘어",
-    "u": "https://www.mk.co.kr/news/economy/12244426",
+    "t": "75세 이상 은행빚 30조…20대 후반 첫 추월",
+    "u": "https://www.mk.co.kr/news/economy/12245350",
     "ts": "17:42"
    }
   ],
@@ -407,14 +550,24 @@
     "ts": "15:01"
    },
    {
+    "t": "245조 쏟아붓고도 엔저 못 막았다…美 쿠바 공격에 日 '비상'",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPTlFMdjJveVo1Sm84UzNFMzBhSU5vakRvWFlkYXpCaDJSczI5bWRKMEdWbXk5YkR1WjFkRnJEbllXWXNkSFlyTE5GRXFxTmd2dWlYbjNhdkhKZw?oc=5",
+    "ts": "09:55"
+   },
+   {
     "t": "\"1위 못 뺏겨\"…SK하이닉스, HBM 속도전",
     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56a25UOHRPbFRvWWFIb21RS0t1eTJGc0xlczdneklnVkJGVmYwd1R1SEZsaTRGaTdYME5EQlMxb2NDazBXSDdabkw3YjllY2Y4ejlfLXpYaHlzQQ?oc=5",
     "ts": "17:02"
    },
    {
-    "t": "생닭 1000원인데 치킨은 2만원? 발끈했다가…'반전이네' [정희원의 한입물가]",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KdDI3aU0xdnlJTHVsWjZjVlN6T3BjS1JmaGRabkg4OUxScHZRdW9OQ0tfZUtYZjh6bHhacVZxbVJvY2Fyc0pjM1FpTG9tc0xHT2UyVzJTQVBRQQ?oc=5",
-    "ts": "10:38"
+    "t": "[단독] \"AI칩 성능 확 높인다\"…삼전닉스 '3D 적층 메모리' 상용화 속도",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6SFNSTWJVSTVGOTJ5aGVGTDJqWmlBMVdmVkVmcG5wQjMtT2tqNmEzUWJkUkxKd2RudVdTdThQSnN6UWZrN3lVa3hZRnJSbi1MdXRWS1BGZHRjZw?oc=5",
+    "ts": "17:36"
+   },
+   {
+    "t": "\"HBM 수요 35배\" 대박 전망…삼전닉스, 내년 승부처는?",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RX21lbFoyQVlUZXRGVzVINFAxM3V2ODY4T1dYX0VpM1Q0TG9UYmF3emozRElQeE01U0sxQnJLUEZ6NTlTM2R3dVlIeFNrTFNxQTlNdm5IOFMtZw?oc=5",
+    "ts": "11:18"
    },
    {
     "t": "민주당 의회 장악 엿새 앞두고…쿠바 전격 공습한 트럼프",
@@ -422,28 +575,18 @@
     "ts": "16:49"
    },
    {
-    "t": "\"석유도 없다\"는 쿠바까지 겨눈 트럼프…그 뒤엔 中 있었다",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hRXp2MmlnNDQwWlFCR3lReTEtX2x3TW03Nm1JZllzUmtfWGtsbG9vWHh5Tkh6RFY2TThrMWZENlEwd1VfbUdCdWxVNUxIcUppT2NZck5qNzdSQQ?oc=5",
-    "ts": "06:00"
+    "t": "\"쌀 때 사두자\" 너도나도 모으더니…115조원 뭉칫돈 쌓였다 [분석+]",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oTWVrb3RCR2hUaEFOVlgxaHlRNXY5SVhkZ2R1M3J2ejJBTTd6QmJUUUFrZnNEcEZicE9Ub3piNTZtclJNN0F1ZlZZY0xVSFlqa2FhOU45eENJdw?oc=5",
+    "ts": "06:58"
    },
    {
-    "t": "낮엔 사장님, 밤엔 '자기야'…직원 3명에 \"5000만원 물어내\" 왜? [사장님 고충백서]",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VQUpIR3hQaVNleWRBTU53c3JqLXQ2UGtjcG9ta21VQWJXOFEzMktfa1BDRmtPZ1FXVWNha1J5SEd2bHdHQ00zY29iX19mRExNWWFUVnFJQllIQQ?oc=5",
-    "ts": "07:00"
-   },
-   {
-    "t": "'드디어 1억 넘겼는데…' 고연봉 직장인 '화들짝' 놀란 이유",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YbHVxV3N6V2dBN1diZHh1dG1QVDRpQUtJb2tQTDFpU1A1NkJkQUVTN2Z6RkZBYzh4LUVPbng3LTFPUVNpSF9HTEVIYVNxbTRPcEcwMHJUNUhNQQ?oc=5",
-    "ts": "16:59"
-   },
-   {
-    "t": "한국에 핵잠 허락하더니…1년 새 드러난 미국의 진짜 속내 [이상은의 워싱턴나우]",
-    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tM3BMQVdUTmFzcDRCcko5WHdNN2IwVkFOei1OX1B6RHBaUEx6bjBpZEE0UHB1YlljNjZPb3JFQklfanlMYjk5UWJrS1B4UWJoVWdYN2l3RDd2Zw?oc=5",
-    "ts": "04:47"
+    "t": "마이크론도 손잡았다…사상 초유 '2조 잭팟' 터진 한국 회사",
+    "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtalNDczdRWFd5ZXNlNUpZQlZ6bG0zeTNCMnlpTjBwVDRfSUJwNUcyNERvSHBaa05WcU9YNHM2LW9ZYmV2bkVmR052MEZ5NVRKT0MwN044SHlSdw?oc=5",
+    "ts": "17:38"
    }
   ],
   "hk_src": "구글뉴스 경유",
-  "updated": "06:19",
+  "updated": "06:21",
   "links": {
    "mk_live": "https://www.mk.co.kr/news/economy/",
    "hk_live": "https://www.hankyung.com/economy",
