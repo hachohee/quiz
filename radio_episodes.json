@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T06:08:10+09:00",
- "updatedLabel": "12/30 06:08",
+ "updated": "2026-12-30T07:39:39+09:00",
+ "updatedLabel": "12/30 07:39",
  "perProgram": 8,
  "programs": [
   {
@@ -300,6 +300,16 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/I0000-2014-goodmorningpops",
    "episodes": [
     {
+     "title": "12/30(수) Grow as We Go - Ben Platt (feat. Sara Bareilles)",
+     "guid": "gid://kbs-podcast/6b342e6d9170d750be80c0b8",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b342e6d9170d750be80c0b8.mp3",
+     "dateISO": "2026-12-30T07:04:30+09:00",
+     "dateLabel": "12/30(수) 07:04",
+     "dateShort": "12/30(수)",
+     "durationSec": 609,
+     "durationLabel": "10분 09초"
+    },
+    {
      "title": "12/29(화) Opalite - Taylor Swift",
      "guid": "gid://kbs-podcast/6b32dd9fa5802ad372f5ed70",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b32dd9fa5802ad372f5ed70.mp3",
@@ -368,16 +378,6 @@
      "dateShort": "12/21(월)",
      "durationSec": 609,
      "durationLabel": "10분 09초"
-    },
-    {
-     "title": "12/18(금) Just The Way You Are - Billy Joel",
-     "guid": "gid://kbs-podcast/6b245cd29451d746eacd41d6",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b245cd29451d746eacd41d6.mp3",
-     "dateISO": "2026-12-18T07:06:30+09:00",
-     "dateLabel": "12/18(금) 07:06",
-     "dateShort": "12/18(금)",
-     "durationSec": 730,
-     "durationLabel": "12분 10초"
     }
    ],
    "ok": true,
