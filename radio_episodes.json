@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T06:10:47+09:00",
- "updatedLabel": "12/31 06:10",
+ "updated": "2026-12-31T07:37:59+09:00",
+ "updatedLabel": "12/31 07:37",
  "perProgram": 8,
  "programs": [
   {
@@ -300,6 +300,16 @@
    "rss": "https://api.kbs.co.kr/mediafactory/v1/podcast/rss/I0000-2014-goodmorningpops",
    "episodes": [
     {
+     "title": "12/31(목) Lover Girl - Laufey",
+     "guid": "gid://kbs-podcast/6b357f099170d750be80d64b",
+     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b357f099170d750be80d64b.mp3",
+     "dateISO": "2026-12-31T07:00:30+09:00",
+     "dateLabel": "12/31(목) 07:00",
+     "dateShort": "12/31(목)",
+     "durationSec": 675,
+     "durationLabel": "11분 15초"
+    },
+    {
      "title": "12/30(수) Grow as We Go - Ben Platt (feat. Sara Bareilles)",
      "guid": "gid://kbs-podcast/6b342e6d9170d750be80c0b8",
      "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b342e6d9170d750be80c0b8.mp3",
@@ -368,16 +378,6 @@
      "dateShort": "12/22(화)",
      "durationSec": 691,
      "durationLabel": "11분 31초"
-    },
-    {
-     "title": "12/21(월) Last Train to London - Electric Light Orchestra",
-     "guid": "gid://kbs-podcast/6b28523b22c35d2cf90dabfc",
-     "mp3": "https://static.api.kbs.co.kr/mediafactory/v1/podcast/play/6b28523b22c35d2cf90dabfc.mp3",
-     "dateISO": "2026-12-21T07:10:30+09:00",
-     "dateLabel": "12/21(월) 07:10",
-     "dateShort": "12/21(월)",
-     "durationSec": 609,
-     "durationLabel": "10분 09초"
     }
    ],
    "ok": true,
