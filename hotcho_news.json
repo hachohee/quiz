@@ -1,87 +1,91 @@
 {
- "updated": "2026-12-31 07:10",
+ "updated": "2027-01-01 06:58",
  "daily_brief": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "context": [
-   "🌏 세계 — 미국의 쿠바 공습 이후 쿠바가 유엔 안보리 긴급회의를 요청했고 러시아·중국은 '신식민주의'라며 미국을 규탄했습니다. 워싱턴포스트 여론조사에서는 미국인 58%가 공습에 반대했고, 민주당은 1월 5일 전쟁권한 결의안 표결을 예고했습니다. 김정은은 트럼프 대통령과의 '좋은 관계'를 언급하며 핵보유국 대화를 요구했지만 미국은 완전한 비핵화 원칙을 재확인했습니다. 중동에서는 후티가 사우디 리야드 발전소·자잔항 등을 공격했고, 뉴욕증시는 사흘 연속 하락(다우 -0.98%)했으며 국제유가는 미국 원유 재고 급증으로 3% 안팎 급락했습니다.",
-   "🇰🇷 국내·정치 — 조희대 대법원장 탄핵심판 첫 변론준비기일 이후 전국 100개 대학에서 탄핵 규탄 학생총회가 열렸고 경상국립대에는 4,675명이 모였습니다. 이재명 대통령은 SNS에서 \"양극화 완화가 핵심 과제\"라고 강조했고, 초대 검찰총장 후보에 이정현 공소청 차장검사가 지명됐습니다. 코레일은 2018년 강릉선 KTX 탈선 과징금 6억원 취소소송 2심에서 패소했고, 서울 마포의 혼성 사우나는 구청 시정 요구로 혼성 운영을 중단했습니다. 2027년 1월 1일부터는 모두의카드 시차시간 인센티브가 새벽 4시부터로 확대되고 청소년 환급률도 30%로 오릅니다.",
-   "⛰️ 강원 — 강원도는 국무회의에서 확정된 '5극3특' 전략으로 춘천·원주·강릉·속초·태백 5대 생활권 60분 교통망과 AI·청정산업 거점을 추진해 2032년 GRDP 110조원·생활인구 669만 명을 목표로 합니다. 강원도민일보는 2026년 10대 뉴스로 6·3 지선 도정 교체, 원주 혁신도시 공공기관 18곳 이전, 동해 AI 데이터센터와 교통망 확충을 꼽았습니다. 강릉아산병원 상급종합병원 탈락 뒤 우상호 지사는 기존 지원액 유지와 차기 평가지표 개선을 약속받았고 도시군의회의장협의회는 추가 지정을 촉구했습니다. 동해안 민간 석탄발전 4사는 손실 보전 기준 법제화를 요구했고, 새해 첫날 대관령 아침 기온은 영하 18도까지 떨어지겠습니다."
+   "🌏 세계 — 트럼프 미국 대통령과 푸틴 러시아 대통령이 12월 30일 40분간 통화하고 이달 중 아랍에미리트 아부다비에서 우크라이나 종전협상 재개에 합의했습니다. 러시아와 우크라이나는 12월 31일 0시 1분부터 48시간 휴전에 들어가 포로 350명씩을 교환했지만, 휴전 첫날에도 러시아의 하르키우 공격으로 어린이 1명이 숨졌습니다. 미국의 이란 재공격 검토 보도에 국제유가가 급등(WTI 5.91%↑·80.87달러)했고 뉴욕증시는 나흘 연속 하락했습니다. 김정은 위원장은 쿠바 디아스카넬 대통령에게 쿠바 혁명 68주년 축전을 보냈고, 마크롱 프랑스 대통령은 마지막 신년사에서 5월 대선 투표를 호소했습니다.",
+   "🇰🇷 국내·정치 — 이재명 대통령이 1일 신년사에서 \"격차를 키우는 K자형 성장을 극복하고 K-성장의 시대로 대전환하겠다\"며 양극화 완화, 기득권 장벽을 허무는 개혁, 공공기관 지방 이전에 속도를 내겠다고 밝혔습니다. 조희대 대법원장 탄핵심판은 1월 12일 2차 변론준비기일을 앞두고 헌재와 대법원이 엇갈린 입장을 보였고, 대학생들은 1월 8일 2차 총궐기를 예고했습니다. 서울경찰청은 빗썸의 '코인 불법대여' 서비스를 미등록 대부업 혐의로 수사 중이며, 국회는 지방세기본법·지방세법 개정안을 가결해 담배소비세분 지방교육세를 소방분 지역자원시설세와 지방주거복지세로 전환합니다.",
+   "⛰️ 강원 — 새해 첫날 0시 36분께 춘천 후평동 아파트 복도에서 충전 중이던 전동휠체어에서 불이 나 주민 4명이 연기를 마셔 병원으로 옮겨지고 29명이 대피했습니다. 삼척 하장면에서는 일가족 3명이 일산화탄소 중독 의심으로 중상을 입었고, 양양 현남면 야산에서는 새벽 산불이 나 1시간 10여분 만에 주불이 잡혔습니다. 아침 기온은 대관령 -16도·춘천 -11.1도까지 떨어졌고, 강릉 첫 일출은 오전 7시 40분입니다. 강원도는 2차 공공기관 18곳 이전을 앞두고 유치 추진단을 확대하고, 강원교육청은 '학교 온도 3도 낮추기' 사업을 추진합니다."
   ],
-  "summary": "오늘(12/31)은 목요일이자 2026년의 마지막 날로, 유엔 안보리의 쿠바 긴급회의와 러·중의 미국 비판, 미국 내 공습 반대 여론(58%)이 국제 정세의 초점입니다. 국내에서는 대법원장 탄핵 규탄 학생총회가 100개 대학으로 번졌고 이 대통령이 양극화 완화를 핵심 과제로 강조했으며, 정부는 새해부터 달라지는 제도(모두의카드 확대·혼인지원금 100만원·아이맞이지원금 최대 2,000만원·구직촉진수당 월 65만원)를 잇달아 공개했습니다. 강원에서는 '5대 생활권 60분 교통망' 전략과 2026 강원 10대 뉴스, 강릉아산 상급종합병원 탈락 후속 대응, 동해안 석탄발전 4사의 탈석탄 손실 보전 요구, 새해 첫날 영하 18도 한파 예보가 눈에 띕니다."
+  "questions": [
+   "강원 지역 소상공인·중소기업은 2027년 최저임금 1만700원·국민연금 보험료율 10% 인상을 어떻게 체감할까 — 부담 규모와 대응 실태를 취재해 볼까?",
+   "새해 첫날 잇따른 강원 사고 — 춘천 아파트 전동휠체어 화재, 삼척 일산화탄소 중독, 양양 산불의 공통점은 무엇이고 예방 대책은 제대로 작동했을까?"
+  ],
+  "summary": "오늘(1/1)은 신정 연휴인 금요일로, 트럼프-푸틴 통화로 러시아·우크라이나 종전협상이 이달 아부다비에서 재개될 예정인 가운데 48시간 휴전 첫날 하르키우 공격이 이어졌습니다. 이재명 대통령은 신년사에서 양극화 완화와 기득권 개혁을 강조했고, 대법원장 탄핵심판은 1월 12일 2차 변론준비기일을 앞두고 대학가의 1월 8일 2차 총궐기 예고와 함께 긴장이 이어지고 있습니다. 강원에서는 새해 첫날 춘천 아파트 화재와 삼척 일산화탄소 중독, 양양 산불이 잇달았고, 대관령 -16도의 한파 속에서도 강릉 해돋이(오전 7시 40분)가 열렸습니다."
  },
  "categories": {
   "world": {
    "label": "세계",
    "items": [
     {
-     "title": "다시 불붙은 예멘 내전…후티 \"사우디 공격에 28명 숨져\"",
-     "source": "연합뉴스TV",
-     "when": "12/30 05:41",
-     "ts": "2026-12-30T05:41+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90enpHZDlKWnhjaTNSaUQyZjJqYWs2M2cwY2VUbTVLUFVBWTl2UXhiVWVxNDhhODJmZTdmV2cwcEYxcXZuT2daa1lnb0JxSGQ4MnhXaWxIMGlvRkRKOUJtU181VDBmd2M?oc=5"
-    },
-    {
-     "title": "러시아·우크라이나, 포로 1천400명 교환 예정",
-     "source": "VOA 한국어 홈페이지",
-     "when": "12/30 05:30",
-     "ts": "2026-12-30T05:30+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lSlFIc2NFVmlFcDlvNG9ZS2dKWGNIeFhtVTdPb1dYdmRfaEs2dFprNDlLQnppTzhZbjFmMkNXTXNaRDJwall0ZG4wWmJpVTNM0gFTQVVfeXFMT3F0a0szMldrZExLZG90ZU8zem9YWWZYZVk3VmdjVGxBekp0Nm9rRXdOaHk0MVVwZDI4RWU0dlJXZlJTYXVKZ0I3bkRkelpJcEVfSVk?oc=5"
-    },
-    {
-     "title": "밴스, 이스라엘 안보보좌관과 회동…트럼프, 이란 군사작전 재개 검토",
-     "source": "뉴스핌",
-     "when": "12/30 04:42",
-     "ts": "2026-12-30T04:42+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03RExoUDhnODZVS0ZQcVRrUHZIMkdvbGw3MFlPNnhtWHVwdjBHZ3NRUjRYemxnaERLSHBWdGFXYi0waUtnU0VlQUJPcXBqN3hxX0UwaUlVQ2FlV2ZY?oc=5"
-    },
-    {
-     "title": "트럼프 ‘대만은 中의 일부’ 취지 잇단 발언에 라이칭더 “대만해협 평화, 세계 안보와 직결”",
-     "source": "동아일보",
-     "when": "12/30 04:30",
-     "ts": "2026-12-30T04:30+09:00",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43SUVIWXRJeTE1VnZXMVJKUjk1eWxzN2lfTWtyRlQtTWdZYkJ1d1VhTm5aTkdQNTYxR3RZNEZuNG1oeGpXLWpId0VRMTFmMmZIM1VGSkZ4U1pQY1pIblJfenVNVmxFRC1JT0lEOHJtdEVEaGfSAWZBVV95cUxNeU5IeEV5TE1wcDhfVXZsY1RKNjI1eFVFbXk1NXFwNFVtUVgxd3BDbkxZV3psd3kwMzBQQV9KX2JIWVVwOWtGWkhSTjAxTXhSTUxfNVhORi1hTTNROTcwdXdRa01lYkE?oc=5"
-    },
-    {
-     "title": "세르비아 폭발 조사에 러 참여?…총리 지명자 \"가능성 배제 안해\"",
-     "source": "연합뉴스",
-     "when": "12/30 01:52",
-     "ts": "2026-12-30T01:52+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92OVY1eXVTb2Y5TWpDRGdzcnFJVTZFRWI5LVlLdXRUVnZvS2ZMMmhlSjdXdk5IYUZNYmYzZkg0elY5cmR6aFlvMG5NTmVMd0Z3WkZFVERTYmpxeknSAWBBVV95cUxNbjJ4ZVNVNkRWTWdFTERySzNNZ01BNXVHcXV1eHRxdVlsb1oxeU93RUFZWmp6Z2xmYkdWSkNkMU5fSnNfZ2FqWE9Rd3c2SmN6UW1FLUdKQkwzUXQ3NUhOR3Q?oc=5"
-    },
-    {
-     "title": "말뿐인 중·러, 거침없는 트럼프...한반도 파장은?",
+     "title": "새해 맞는 미국...\"민생 안정·평화\" 소망 속 트럼프 정책 가속",
      "source": "YTN",
-     "when": "12/30 01:11",
-     "ts": "2026-12-30T01:11+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Lb1ByQXg1S0VxUGFrdGRNLW94bzVmUWtXYjZVTmhtNnNGQlB1MVFQaDB5NUt3dFo1aXpXdWhvMnlNZzlnWHZTNmZ0d3VBRG5HSHE1WFBEcmhVa0NmclE?oc=5"
+     "when": "01/01 04:02",
+     "ts": "2027-01-01T04:02+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuckUtZk5HdmFyclBZamtVYmNJMzh4YmRBQXBscS00cEFsTE92SGx5VEc2aE4xT2tyMnozR2JJaWxSVFV1ZVktQ3QtRE96ZWwyYUgwT1RCV2QyVWN0SUE?oc=5"
     },
     {
-     "title": "호르무즈 해협·페르시아만 ‘유조선 4척’ 잇단 피격…미군, 이란 해상 드론 타격",
+     "title": "우크라이나·러시아 ‘포로 교환’…새해 맞아 이틀간 ‘휴전’",
      "source": "VOA 한국어 홈페이지",
-     "when": "12/30 01:10",
-     "ts": "2026-12-30T01:10+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PZnRIMFNaLXdNWWVXdlREWjNmQWxTSVRzb2RWWGlTUXMtZDByMnV3dHYyd1VHWWk1U0J4T0tzeFNLSmp2ZjhndUVNYUNLQmtMQXdNd1dfbnJsb0nSAV5BVV95cUxOWGU1MHJHTUZqOHJHOW5WYTNPeFZ5MXN2SUxKVndGYkg1QmZqS2pzTjk4OXgzVjVRRDVERE5FUWZPZWRiMEx0aklfZG1FOFNVTGJrUUN4anNxUlVrOGhR?oc=5"
+     "when": "01/01 02:48",
+     "ts": "2027-01-01T02:48+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KUXh1LTRoUU5SeDdhYnlkNTlXaE9HWk5SRDh2Q1FfNkpXTTlrUUY0cE1OYl9OckNxdnRTblpMRDI5ZHo2bFJrbk0zcHJNZVM5TEVVME9IWnlXMzA3cDBZTEZ5SEU4bW5x0gFrQVVfeXFMUEdMV1Uzc29KWDlGZFlpSlA1Q3Q3OVU1S2FMSUlOLS1IMXdHTFBTOG9ubEhrc0k1aWJMa2JpU2ZvZ1Q3emQ4UEt4WWZuZk9uUGlKOUY1OFNIa1pmRU9tc1E2SmZWM1pmdkd4STA?oc=5"
     },
     {
-     "title": "푸틴, 핀란드엔 영공침범 인정·폴란드엔 부정…\"서방 갈라치기\"",
+     "title": "헝가리서 9살 로마족 소녀 피살…이웃 50대 남성 총에 숨져",
+     "source": "연합뉴스TV",
+     "when": "01/01 02:04",
+     "ts": "2027-01-01T02:04+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4N2xKZ256c29ZN3N1QnZaQVVDQlhTQk1tLXRsV2dGZ2tYWmJ5dE5rcFN1MUozRUVfX3NBTmFmcGdJMnEzMlJuTnY4MGx5d0hGWjFoMkI4dTFYQ296V0dtYURxVXlFQ3c?oc=5"
+    },
+    {
+     "title": "美 “中, 산둥반도에 두번째 전략핵잠 기지 구축”",
+     "source": "동아일보",
+     "when": "01/01 01:40",
+     "ts": "2027-01-01T01:40+09:00",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IZkZOOTM1ZmE3UVppc050ZnJlaklMS1hELW5KNEhVbEQxUENIdUs3VEo5OG9RUW9vNUszQVh3LUlZWFpIRzBvSzMzTjJEUHZmUi1DWVZNYlRGVEREV1J2Mi1iSXRZWmVSQ0djdHlxNDJiY1HSAWZBVV95cUxQR05PS0k1RlRSYlJqbms2YndQV2d5M0ZwTjlSamhTNTBuMlk5eFA3WFlRcGE4aW5UVkYtVkZlZ2xKTk0tUVp2ZXk0MGtzOWN0X1ZMTXd0OFB3UW92VXBocTFpem1ERGc?oc=5"
+    },
+    {
+     "title": "김정은, 푸틴에 새해 축전 “러에 모든 지원 제공”",
+     "source": "동아일보",
+     "when": "01/01 01:40",
+     "ts": "2027-01-01T01:40+09:00",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DX0dkVktubTNNdlBkRlN2blAtUnF0YlpTdnhySzluVDh0dFI5SlpMbVpscXRPWHJ0RUlZZFhkY24yMjlsVUJNbmJOY3U2UmhCV0dKWGtPb3N4RkR6VmQxU3BFNkU5T1F1enJLLU16bWowTGFjYnJr0gFmQVVfeXFMUFEwSDREWk96Nl9qV3pPVTl3YTVGWWhjYkh5bFlfalRKX2ZfdXNMSjd3d2t4U05KcGJTTUVad25YMlJNQzN1OG12X0MzbE5kTWZ4MW9nZ1ZEVk5zeDBNNEZXN2x3RHhn?oc=5"
+    },
+    {
+     "title": "사우디 주도 연합군 \"후티 반군, 홍해 남부에 기뢰 부설 시작\"",
      "source": "연합뉴스",
-     "when": "12/30 00:48",
-     "ts": "2026-12-30T00:48+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aeEFjZ2xMRnFWdFp6TlVTZVJuSGN1M3lMUTF1UDJFWGpYVFFpOWRTUVhRZjBHQXI4aFdXYlFvcGQ0ZGlXcjd6bXppb0dvNWE0WWVmUGpvVTJVbkXSAWBBVV95cUxNUi12RTVrVWNud2tuRmN0UmRJYTItcm1KQzVnMGNRVlgyU3FZVEJUOXRtN1NXYTV2Rk5peERDNlB2dzlrYzd2aXZQd2lLYzZTdDBGMk1VVkNJVmxZZlhuSFo?oc=5"
+     "when": "12/31 23:54",
+     "ts": "2026-12-31T23:54+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iN09KQmQ3V2poSmJkYkstTjdUbzFyVGdURVczRlVqNTVhRkU5eFJEOGtEVktERjQ1VkdRZjNOdkdXS29JdDA3YnIzQlNfLTMzMkxnekxOWGhMdmfSAWBBVV95cUxQb200cDQxTmJ1ZVNQUWw1WWQwLWthZDRiaU1ISDYwVWlsSm5aWmcwZ0xaRG1zb01fZnhmdGxuQWo5b3NVQm9mR0Z6d3YzelVpQXpCbnZSYWd4RFQzZXYySzY?oc=5"
     },
     {
-     "title": "조선일보 선정 2026년 국제 10대 뉴스",
-     "source": "조선일보",
-     "when": "12/30 00:45",
-     "ts": "2026-12-30T00:45+09:00",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlJkQXJtZjhsbHZzZWV4U0g1VVJOTmY3ZS1fdmJtVmpYVWpoSnFyWFhuT05EWDBlNDZyOHMyZmxOR3JUbTdjd1NBQmcySGw4U2RsbnlRVjhKNUt1V3hEVVVnU3lpMzBYRENsM2xyNkJUYWhnZnlHdjR2MmFLb3Z1SjhyaXRjenBWUENTekNRcnY3YlpTNDRkU0pmbW5BUQ?oc=5"
+     "title": "[사설]불확실한 세계, 양극단의 정치",
+     "source": "동아일보",
+     "when": "12/31 23:30",
+     "ts": "2026-12-31T23:30+09:00",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PUHZuZEZzQ1dhd25fWERqcENCZ0xvcERqSERCRnNoUHJQZ1A5bDktM3F1MXdJR1kzVFNWWC1ncVFQLUtuaXFCUVhpN1VoTXNBVlJSUEVXNTNvVEU4bTB1V3hEVTlPVFRjWVZXZEplSXNUVzZGVUHSAWZBVV95cUxNak9yQmkwTnVER2ZsRGduT3BPUUgyVjh0Y2N2RXBuNHo4VkI2RWNfZ2dpM0pzS2NFZkJRVXZoem9JT1B2RUJTOXctbWgzLXZGMUJ5RHJYTTJpeXlQZmhrTVJhWkJCWmc?oc=5"
     },
     {
-     "title": "사슴 개체수 증가에 日 골머리…구급차 충돌 이송 지연 되기도",
-     "source": "한국경제",
-     "when": "12/29 23:29",
-     "ts": "2026-12-29T23:29+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xb3Y5TUZ6Z3dnUm1zS3JPbEVhSVdKME1ndXkyWmY0djhHdjhXQldwelk4cmxBRjNHSHJqb0ZJcGxvcjF1SWlmRjhjd1YtaFNvZVJHMk90SW96UQ?oc=5"
+     "title": "푸틴, 새해 휴전 중 신년사서 \"함께라면 우리는 승리할 것\"",
+     "source": "연합뉴스",
+     "when": "12/31 23:01",
+     "ts": "2026-12-31T23:01+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RLUN2VEpNX21LZWtRcHAwTzBEWTV2WjNwb2J2QUNRY2VXSDcyUWJpSHp2bmdGaHYwTVEyUW5FYW03d3N0NGxGSUpuRklsYkRBbUY1dnhwZE9yQ1XSAWBBVV95cUxNNk9Mc0dPVW1TUUNJLTZZUk1Geng3LUpYTG9QNkpPQ282TzVlNDRkTHVuaUttVlM0ek1IQks3Wmg4OVg5Y0pabTRYaXpIZjJNYzdzZ3czQUVCQnhnREl1TWg?oc=5"
+    },
+    {
+     "title": "지중해의 경고…‘불타는 숲, 메말라가는 땅’",
+     "source": "KBS 뉴스",
+     "when": "12/31 21:43",
+     "ts": "2026-12-31T21:43+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XT09UYldzR3p6SmNvSUlWR214U2l1b0RHSmNMVnkwNWljdDhzYWF4emlETzNldnAxbmFKLWp3eFd2dTRnUWh5ZHRacnZneWNZZlBuUng3UFNJQ3U0YnJialRINm1Hdw?oc=5"
+    },
+    {
+     "title": "미, 동맹 무기 ‘대만 이전’ 간소화…한국 공급 의무는 없어",
+     "source": "한겨레",
+     "when": "12/31 21:10",
+     "ts": "2026-12-31T21:10+09:00",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pcEZ0aDhuOXo0eUFudkVfWDVOR2ZhX0V4eEN4U2VNanhpRXFsRjJQM1lwUGNGX3BfclZ6Rl9fUDVXNkNBUEtKUTlLX1BqZnkzS1FlbmhwUEJlYTBmRTdQQjZMZTFqSlZwRWYtNjN1OA?oc=5"
     }
    ]
   },
@@ -89,74 +93,74 @@
    "label": "전국",
    "items": [
     {
-     "title": "탄핵심판 1회초 ‘소추권 남용’ vs ‘사법권 일탈’…‘대법관 격려금’ 공방에 고성",
-     "source": "한겨레",
-     "when": "12/30 00:44",
-     "ts": "2026-12-30T00:44+09:00",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oVTZMclkwM0c3d1J5N0lLVzdESDZicGtfV3FFOEpaOGFiRlJGc1YtdTlIN2xldnRQTDVhZzBMcE5XUzVVZjhFNE5ET29jeFFBaExZYzhrRDN4UXJ5TmVpT0h1X0dxQU1CYTJnVlllYUxaZw?oc=5"
+     "title": "임종식 경상북도교육감, 신년사",
+     "source": "데일리대구경북뉴스",
+     "when": "01/01 03:29",
+     "ts": "2027-01-01T03:29+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBOXlyNG1Tc1BYeG5SRVVkN2poaWpzWG9EWkRfdFlvZkFEdHpUMHN0T25obDE0ampGeEoybVZCTGNZYVNSODlXejhLaDltRk8zR2NyQ0RCUElNejY1cl91d1lJVjJXQQ?oc=5"
     },
     {
-     "title": "국민 58% 북한에 비우호적…역대 최고",
-     "source": "한겨레",
-     "when": "12/29 23:12",
-     "ts": "2026-12-29T23:12+09:00",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE03RlE3TzNJMjBacURydDVZTExjVHNjdk8xcmdZYmx5aTVrLUgwUllXRVBUMkNKMnd2YlpxSFotVkpFQS1wMkg3R1pTNENkYXJFTEhnd3hFUE9hNWVNTnk5VEJwZFhoOFAxZzlaS3NVbEhNUQ?oc=5"
+     "title": "더불어민주당 경북도당위원장 오중기 신년사",
+     "source": "데일리대구경북뉴스",
+     "when": "01/01 02:21",
+     "ts": "2027-01-01T02:21+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43cFJIV1VGMWkyMXM3R3FOQmJ5ZU5qT0llbVhBNE5uQWM3MU5DQzZyeUszQ1pvc3RmTmVfN1pmSzNNSm1lS3c3WjMxeHdDYlJBVDROYjdZS2V3VlNFWjBnMkh0OFNOQQ?oc=5"
     },
     {
-     "title": "정청래, 김민석 징계 기각에 “더 큰 부메랑으로 돌아올 것” 반발",
-     "source": "한겨레",
-     "when": "12/29 23:11",
-     "ts": "2026-12-29T23:11+09:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nazlKc3U1LW9hSVRVd21WN0NhUHl4Vnhfb01odWd0REc4c3pYN0VBNEZneWdlTFVyMnIyeEViQk5lVHBzQS1pTFJGNktNM0Y5bWFIMGdxR3lROFRCRFU4NDJmNHp5N3lfOGdWRzVWakxCUERM?oc=5"
-    },
-    {
-     "title": "1시간 내 2408명 ‘허들’에도… 인하대, 25분 만에 정족수 채워",
+     "title": "\"3,2,1 새해 소원 이루리!\" 영하 15도 뚫고 광화문에 1만명",
      "source": "조선일보",
-     "when": "12/29 21:35",
-     "ts": "2026-12-29T21:35+09:00",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNzJHLXF1MzRaMFM3N2k1ZFVfVGlYMnAtOGZ1YjRVR3VESXZpeVMzLUZiX0hqbEZjWFhmUlFuZDFEU3pmZmlBRkV3LUVhNUJfQm1tSGRvaDA1WW1GVzhEQVp1Z29GQ0VEazdQWDItamRxczE4NjNhZVlLdWxTMndKTmM1T3p5Zw?oc=5"
+     "when": "01/01 00:24",
+     "ts": "2027-01-01T00:24+09:00",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2FoSERFNmZrVzBzdlhyenlYb0hjNzZfS2FPdWV2bUNBN3h6VHcxb2hpZ01yUHlkRkxQZXZMc0xBeGJSQXpBNm9PRzdBWnl3WEdjNTBDY3hQRElZWmJGd3gzOTByYlEtQUdOUXdoeURxUTlPbXl2OWZLT19WeTl1QUx3bElxWURXamZDQUx3SFM?oc=5"
     },
     {
-     "title": "한때 645명 모였지만… 연세대 미래캠퍼스 학생총회 29시간 만에 무산",
-     "source": "조선일보",
-     "when": "12/29 21:28",
-     "ts": "2026-12-29T21:28+09:00",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeTltTC16b3d6LUc0OExTZmFaVXp2NUJUSEp1ZEdJeDZvald6c19Va1kyWEVubS1nOW9IdFBOZlA1SFNXeXdQanJxYkhwWXJ3RzVaaDVWMHA3SWpjQjY2dERPcXJCYUxrY2ljNUJidVVLQklUSjdESkp5N0NLRFhvQng4cUhNdw?oc=5"
+     "title": "하사 1호봉 월평균 보수 300만 원 넘긴다…동원훈련비도 13만 원",
+     "source": "대한민국 정책브리핑",
+     "when": "01/01 00:02",
+     "ts": "2027-01-01T00:02+09:00",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ3pOZm51WmNpSklCYmpXVGlRalFJUllyeWlZZEd1ZVVya2pKRmVHbnFmS3ZrbkxVay0xMTVMTDV2OENrWjh1NmpacllnX09GblZCTFJ3WDJ5RFhGZXc1cU9hNXNGd2tTSWxHT0VaR2pNM3FCZkdBdk5Ka0VqWkRDZXNwanp4RVFFY3V5Tw?oc=5"
     },
     {
-     "title": "식당 여주인 흉기 협박하고 폭행한 50대 남성…구속영장은 기각",
-     "source": "연합뉴스",
-     "when": "12/29 21:00",
-     "ts": "2026-12-29T21:00+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40N3IxeU1USmVUeUVJWk1sOTFlNkVnVzdMaXB4WGhFTTFZV0lscW9DaW0wSFpGZktJUDB0TUlvVEM1S05meHNxSHU1Z3BwdTZZbzAwYkRFbUZXTXfSAWBBVV95cUxNcmlEcGlVWXd0M01EcmFkbmNVMlhHSkZJM0VjQ2pDV2xiNlliWVowYTNOajFpT3NOU2FHQUJKVld1NUVwODN5VG00VS1YX2hVX3hEZGpGeGlnVHhkeUZFQXQ?oc=5"
-    },
-    {
-     "title": "산은 노조, 부산 이전 막으려고 \"김민석 3만원\" 후원 독려했다",
-     "source": "조선일보",
-     "when": "12/29 20:55",
-     "ts": "2026-12-29T20:55+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObDBFaklTWTQ0aFZydWtVQWQwcUtaMzJRdzQ4QUhzaHk4eElMMHA3MXBYa1lHSDhPS2lpNnBONU1HQkhhSjZwZFcycTJrQWtOeHd3ZmZGWlJsSGNpWlZMSk5DU2VJVm5aODdyWGFSblZLckVFUkh4RV8wckRBdGZhdzBvQmUwaEM0aTlB?oc=5"
-    },
-    {
-     "title": "주호영 \"비대위 길 열어달라\" 장동혁 \"흔들리지 않는다\"",
-     "source": "조선일보",
-     "when": "12/29 20:43",
-     "ts": "2026-12-29T20:43+09:00",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV2Z1ZnlUTU11cFZtbEdhS2ZJdTVZcW1oYnQwcEVDWlhTellGNkY1X1VELVBIUnFJX0N6UGR5a3BoOXFENF80T3NNcFpkZThjVW9ObGY1dkJhWlRiLTZCblBOeWdiYmhGWTNDckRxblBCRTV3Y3NwMTVVelduZWktVzVEVnBuZw?oc=5"
-    },
-    {
-     "title": "외교부 “캄보디아에 구금 공무원 신원 보증…불구속 재판 요청”",
+     "title": "‘캄보디아 구금’ 경주시 공무원 등 한국인 2명, 18일 만에 석방",
      "source": "한겨레",
-     "when": "12/29 20:11",
-     "ts": "2026-12-29T20:11+09:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xZl83T2tXd0d6VlNVWmYzT0lWNVgtbUVKdmNiSlRObjJuVklCTXhOUUg2cVNuZEk2ZGFMMkdqUmRCdVBib2lRWXN3Z1NJcXpndkpLc1poeTlIS1BRWnZjSUxxVmI0RGM0cklMNkJqZElUVW9M?oc=5"
+     "when": "12/31 22:11",
+     "ts": "2026-12-31T22:11+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11bTR0NG4tYjg2UTRnWE5Zem5fSWxpOXQyektxaTBTZk91VlF6OFhjdmhGQ2JSY3B3QWdqeUhYU1pySk9YZDhpVE9uQVJWU1hITkZ0bjV4WDl3RnRCZGJoMXJVcXM?oc=5"
     },
     {
-     "title": "[날씨] 수요일 출근길 영하 11도 강추위…밤부터 제주 눈·비",
-     "source": "연합뉴스",
-     "when": "12/29 20:00",
-     "ts": "2026-12-29T20:00+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15UTBkd1Z0Q1o5MWJ6WnQ2bjRlQlBJa1J5RTI1UzhVcUxCeE1GMHphYzN1dzRwOW1KQXRpR0k4cnVMd2wwaVlNbWpKTjM0YVFtUjBtbER1QlNwRWPSAWBBVV95cUxPSTFRUWRxRTk0WmtyWWlZckE1T2NIeHJJcnlPVzdLMDNPa2UwakZNMEFxcXRtT2V6MHNuNXNnZDlmZDJsZjIwYkxlWjd2YzJnX2ZlZHJrUEVuSzJ6WmlIeks?oc=5"
+     "title": "국민의힘 \"밤 8시 필리버스터 중단‥지방세·지방세기본법 처리\"",
+     "source": "MBC 뉴스",
+     "when": "12/31 19:21",
+     "ts": "2026-12-31T19:21+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lUDVZU1NxY3lOQl9PTnlTeDFjTnk3eTl3US03bkRhd2dCTTJ2Ym9wX1NlbUZpQUJJMllSZGJVNGlNTVU1Y2taZDg1TjRNR2R4ck81THQwYjRGWFFHM3A2UFE4VjMzajI0b0ZvVFZZSU5jM1NGWUZ5QXNB0gF6QVVfeXFMUDVEYzVvaGF0SmFnNllMdUtnRnc5NnRTUGluUG9sZV9YS2cwMDc2dEx1ckJKdUc2aUttWm1ZLUxPTkdFTXJVekhRNUJ3R3ctRWVJWFlZTHBKRDRNLVJDMEFoS2QtWXVrSUtkM2tsU213WVA0TWZmeFRvV1E?oc=5"
+    },
+    {
+     "title": "2027년 새해…전남광주 바뀌는 것은?",
+     "source": "KBS 뉴스",
+     "when": "12/31 18:58",
+     "ts": "2026-12-31T18:58+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MVTVCZE4wSHItSWw4YmtHbHQzUUViSlpLRFNZVmgtZF8yMjhrSWljMDdZeDdseVVjUVM5OFZWVlZtUUhoNE5YVlU0SU9TbWVGMURCbFRTd1RBM19ONnpIRi1RSS1Ddw?oc=5"
+    },
+    {
+     "title": "경찰 ‘한국은행 보복 이전설’ 주장한 유튜버 내사 착수",
+     "source": "KBS 뉴스",
+     "when": "12/31 18:51",
+     "ts": "2026-12-31T18:51+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PNzdaaS1fWlR5VlhsTkJmNjNEMFNqaTNuZXRocFR2VTYxaHRSRkJJOEcwUHk0SkNHUmRCRm5rRjFMUXdUOU43eDBDaFF6Zlg1OFJwQm8xRnc0aUE?oc=5"
+    },
+    {
+     "title": "특검, ‘서강대교 회군’ 조성현 대령 ‘내란 혐의’ 징역 7년 구형",
+     "source": "한겨레",
+     "when": "12/31 18:42",
+     "ts": "2026-12-31T18:42+09:00",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ISERUbXlMRHRTTFNNbGMwQkp5cUE0ZHN2a3d3bzJhdk40bDkxOG9JUGJGQjg4WkMyVHVOZDdHeGM2dUtGaFV3MFZqaHRTS2VmNEc5VnFoZFJweXoyVmRkOTNldUZKZjcyZ0JFWWlZYkt0Zw?oc=5"
+    },
+    {
+     "title": "끝장승부 예고한 張·韓…고개 드는 분당설",
+     "source": "한국경제",
+     "when": "12/31 17:30",
+     "ts": "2026-12-31T17:30+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83TU5kOENReXZpTE4zVjBvZS1yZ1psaUhzZ05pTjNObUNNbVJvR01yblpSanlLV3VPUi1sUjhPZy1JMnNwQUJpYVA3eGpWNUJONjNPSjZ5WEtWQQ?oc=5"
     }
    ]
   },
@@ -164,74 +168,74 @@
    "label": "강원",
    "items": [
     {
-     "title": "[인터뷰] 31년 만에 바뀐 강릉시정…김중남 \"친구 같은 시장 되고 싶다\"",
+     "title": "[생중계] 2027 정미년 ‘고성 송지호 바다하늘길’ 해맞이",
+     "source": "강원도민일보",
+     "when": "01/01 04:55",
+     "ts": "2027-01-01T04:55+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81TzB2M3VXWmYteHZDLXJCVTFpZU9lbk10VkdpQzkxVXdtTkJYNjBRbXNBTTJ2TGdNVHpJck5SWGxuM1Y4MUJZU1ZGaTl6Wi1EWU93bjNWc0FhbnpWUXU5UU5FLUdVcXkt?oc=5"
+    },
+    {
+     "title": "[포토] 원주 2027년 새해 타종 행사…시청 앞 둥지 튼 ‘치악의 종’",
+     "source": "쿠키뉴스",
+     "when": "01/01 01:40",
+     "ts": "2027-01-01T01:40+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPakkxdUtIQWVDcElsTTcyNFplUGRDWWMyVkw4VTBiQWM0Z0NIZWZUeTgxTGVfU1hoS2Z5Wmc3Q3VPWU5INFhyZEhaT3MzQy1Za0lfVHN0b1dCbTFpU0JPNGFvVQ?oc=5"
+    },
+    {
+     "title": "\"올해는 더 잘되자\"…원주 치악종각서 울린 2027년 새해 희망",
+     "source": "이뉴스투데이",
+     "when": "01/01 01:33",
+     "ts": "2027-01-01T01:33+09:00",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iQWwxd3dpQzRNYjRKRDlneWZyaU9LbFhwVnBaRnZhRFhxQ2lOQkZNTVlaYlo3TkUyU2kwc09CUUxIUzJ1RnZpTFcxUTVSaXJrR3dBczF1XzBXLWFmU21aMHBSUTVqM05jN1VINTRyVUM?oc=5"
+    },
+    {
+     "title": "[포토뉴스]정미년(丁未年) 맞이하는 춘천시민들",
+     "source": "강원일보",
+     "when": "01/01 01:29",
+     "ts": "2027-01-01T01:29+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CbXhhWFVUTXVSNzZKQzE3SVcyYjR4MElocFdLNUZEM09ub1Uxa0lPN2FNSUlXYzdoc2pYRk9fdkhfUmVxTXdIY19sRG5XZ2ZvbHJfTnhpNVZaUVk?oc=5"
+    },
+    {
+     "title": "[포토뉴스]정미년(丁未年) 알리는 춘천시 타종행사",
+     "source": "강원일보",
+     "when": "01/01 01:27",
+     "ts": "2027-01-01T01:27+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hSVdkYllzWHhpRC0tV0dOc3dQZlozTWkwVGlLVU80bUtabExQc1dUdVRTRVVzV1hiQlFSX2NpZWs0UWtGN0h4X2tuOV9LcVhxS3JYQkpsUm02Wjg?oc=5"
+    },
+    {
+     "title": "[신년사] 구자열 원주시장 \"지난해는 듣는 시간, 올해는 답하는 시간으로\"",
      "source": "뉴스1",
-     "when": "12/30 06:00",
-     "ts": "2026-12-30T06:00+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jZnk2RUdNdVRPWDg0OUtVN2VhaG15aU12TDB3S2NoMW5zb2FDcC1PTzVlM3V4ZVhta0VwNG1ROW1ESE9Vc1k1T2lQYXpPUldUaS1wTw?oc=5"
+     "when": "01/01 00:00",
+     "ts": "2027-01-01T00:00+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zaXZuMDh5ZFZOcF95bUdlSUFSdGdOT0tER2VzRkd6NklFUFFnX1Z1TnJsS0c4dThzWnpWeEx6VUozWEtMN0FjOC05MDBXUXB1OWZPUA?oc=5"
     },
     {
-     "title": "강원 첫 ‘바로30버스’ 내년 3월 원주서 달린다",
-     "source": "강원일보",
-     "when": "12/30 00:05",
-     "ts": "2026-12-30T00:05+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12LWRqOE9PenppbGswMlRQZk5ibzFGLUJPS0JzU1M3aWdMaTlTeDJncHAxdXR4eENVNG1SN1B2Y2N3RTBFd3JpSkhJdGJQOEZIcXVhSlZFbWtSZW8?oc=5"
+     "title": "[신년사] 육동한 춘천시장 \"민선 9기 약속, 시민 일상에서 하나씩 실현\"",
+     "source": "뉴스1",
+     "when": "01/01 00:00",
+     "ts": "2027-01-01T00:00+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zZ1ctUnNGRVdQYjNIVEdNLWR0d3paN1ZXQjktVVF6YUJkQXJvYXhtWkJaREZXT2pjQ3o0dm4tR3dGWmE3d0pfY25jZjJ4WkQzSVZVRw?oc=5"
     },
     {
-     "title": "세계적 실내 악단 이 무지치 강릉에 온다",
-     "source": "강원일보",
-     "when": "12/30 00:05",
-     "ts": "2026-12-30T00:05+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lOWhrbUt1d0JaUjBEZTdUWGN1Szl2UmFJQjhTTUVKbS1GZnNBckRhZnAyUk8yTGF0MkNQTHBnMFdVeU1aZndENldtSFJVdjBSbkxZLTV1V0lUZGs?oc=5"
+     "title": "원주청년축제 성료…기획부터 운영까지 청년이 주도",
+     "source": "매일경제 마켓",
+     "when": "12/31 23:38",
+     "ts": "2026-12-31T23:38+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hT2k4dklnOWJRaGpOb3pHTnFtZUtObEd6eDhETmJXSGVaRFE1eV9ZenVMMzNRYlZXeFNmZHA1UVp0SVVLWTZldVVhdWlRcEZUVWc?oc=5"
     },
     {
-     "title": "원주지방환경청, 환경정책 발전 유공자 18명 표창",
-     "source": "강원일보",
-     "when": "12/30 00:05",
-     "ts": "2026-12-30T00:05+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tYlhnVTBqc1BoSG1lbWtjOUVuRnNfWHZCeWJ2aGN1SlQzc1VLTW45bGlXdm00aXdnbjZ1UzdUc2dzT3BiWk5pNFA2R2UxbGVzekZKby1ORFBrSUE?oc=5"
+     "title": "[뉴스9 강릉 클로징]",
+     "source": "KBS 뉴스",
+     "when": "12/31 22:02",
+     "ts": "2026-12-31T22:02+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9leS1HN2UxYXVWeUJ6b0RpM0p1ckhEQkhrWXJlOVJodlh3eGVaNDdOTndiZjlsX3h6dU9vSFJvWHUxXzFZTU5mYUlKYmFjbWt1VkhoS1ozWU5WZnc?oc=5"
     },
     {
-     "title": "원주 혁신도시 미리내야행 6,000명 방문… 매출 3,000만원",
-     "source": "강원일보",
-     "when": "12/30 00:05",
-     "ts": "2026-12-30T00:05+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zM1lIZUFNRlZCMlM0ZW9tQTlLX21EXzF2NmlPNXRxV0R5am1WOU9yS040dzZZdFJpREZGOWdDZzdxYU9pb1I0eU50MThWQXhzd3N4bW5salJhazg?oc=5"
-    },
-    {
-     "title": "수도권은 소집 대기, 강원도는 인력 부족⋯사회복무요원 감소에 복지시설 타격 우려",
-     "source": "강원일보",
-     "when": "12/30 00:05",
-     "ts": "2026-12-30T00:05+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lNHhMaG5mMGhxdnRYRWpJRHZhUVU0SzVXUnB4X3J6bGx3NGRNTUdkVVV2RFFVZHUzd0R5NGJsemdCcHBtejZFTE5wd0NKWmMzS1NTOWhLdXhtOUk?oc=5"
-    },
-    {
-     "title": "2026 홈커밍 춘천",
-     "source": "강원도민일보",
-     "when": "12/30 00:02",
-     "ts": "2026-12-30T00:02+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLemhrRE0wV1lGWkpSeWtGQ1czdEpXbXVIWHpaZW9GcnkwelpURWc0Tk9TOVlsdzF5a1JJMHhocmxmNVE0T04wY3k4RDh2MWNYNXFrY083S0s1YUVYN0JiMmoxcXhrMFU?oc=5"
-    },
-    {
-     "title": "강원도민일보 선정 2026 '10대 뉴스'",
-     "source": "강원도민일보",
-     "when": "12/30 00:02",
-     "ts": "2026-12-30T00:02+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HTFFyY3llZ0ZoSml6OEliOGdrVHRYeW9mRWRURzAyZ0RoUGJ4SnhHM1BObTB5RzRtcGdQT2dONTJwOVRaUXZJU2hiM3Jnd2FkM09qWkRCTnNnNF9OX29HcHRFM210U3c?oc=5"
-    },
-    {
-     "title": "이상열 국민건강보험공단 원주횡성지사장",
-     "source": "강원도민일보",
-     "when": "12/30 00:02",
-     "ts": "2026-12-30T00:02+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBodnA5ZDNNRFNsbmlFeVVaaG42YkxQdklBcjROVHhMd3FxdDZnYjBVTHV1NFZlRFljbDd6em0yNk8xaXNxZ2RnYnpSTzAwWFR1dTVoZTVMVW54TFZkNzBIb19zcUlsMmc?oc=5"
-    },
-    {
-     "title": "춘천 원도심 1856억원 ‘리본시티’ 승부수",
-     "source": "강원도민일보",
-     "when": "12/30 00:02",
-     "ts": "2026-12-30T00:02+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yeVVtWlVhai1aU3hIc0xueEhRSkNnM0xfQzNSbHNQWkZZMzhHcUpGdy0zYUVkSGNGQWFfU00zdmZlZ2RYVVkyZGhETjJONk5hMXNSbXV0d0ZFcXJSR2tVOGszeTNINVU?oc=5"
+     "title": "강릉 모 농협 요양원 횡령 피해액 2억 6천여만 원대 > 뉴스데스크",
+     "source": "MBC 강원영동",
+     "when": "12/31 20:30",
+     "ts": "2026-12-31T20:30+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLM0tlU3BGdWp2UWhCZzdyTzgwLVBPSG50VUd1SGhDLXhYbHJIWDJ3M09Idmo5b2RPQ2F4a0w0MlUxQjYtNWRBSDM4RQ?oc=5"
     }
    ]
   }
