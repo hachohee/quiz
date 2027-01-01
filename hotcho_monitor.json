@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 06:10",
+ "updated": "2027-01-02 06:15",
  "window_days": 10,
  "keywords": [
   "교육",
@@ -116,21 +116,63 @@
    "key": "donga",
    "label": "동아일보",
    "kind": "nation",
-   "ok": true,
-   "count": 25,
-   "note": ""
+   "ok": false,
+   "count": 75,
+   "note": "The read operation timed out"
   }
  ],
  "counts": {
-  "nation": 75,
+  "nation": 78,
   "gangwon": 25,
   "press": 40,
   "mods": 10,
   "law": 20,
   "local": 16
  },
- "total": 186,
+ "total": 189,
  "items": [
+  {
+   "id": "2cd5ec3689ca",
+   "kind": "nation",
+   "source": "연합뉴스",
+   "title": "울산 앞바다에 풍랑주의보 해제",
+   "url": "https://www.yna.co.kr/view/AKR20270102005800527",
+   "date": "2027-01-02",
+   "org": "연합뉴스",
+   "field": "",
+   "status": "",
+   "summary": "(울산=연합뉴스) 기상청은 울산앞바다에 발령했던 풍랑주의보를 2일 오전 7시를 기해 해제한다고 밝혔다.",
+   "tags": [],
+   "time": "06:08"
+  },
+  {
+   "id": "438648e501d4",
+   "kind": "nation",
+   "source": "연합뉴스",
+   "title": "[부동산캘린더] 새해 첫주 디에이치 반포124 등 전국 2천83가구 청약",
+   "url": "https://www.yna.co.kr/view/AKR20261230162100003",
+   "date": "2027-01-02",
+   "org": "연합뉴스",
+   "field": "",
+   "status": "",
+   "summary": "(세종=연합뉴스) 오진송 기자 = 새해 첫 주 서울 서초구 반포동 '디에이치 반포124'를 포함해 전국에서 2천여가구가 공급된다.",
+   "tags": [],
+   "time": "06:05"
+  },
+  {
+   "id": "4dca63e4f640",
+   "kind": "nation",
+   "source": "연합뉴스",
+   "title": "비정규직 비중 상승 원인 달랐다…고령화·청년 정규직 감소",
+   "url": "https://www.yna.co.kr/view/AKR20270101054200530",
+   "date": "2027-01-02",
+   "org": "연합뉴스",
+   "field": "",
+   "status": "",
+   "summary": "(서울=연합뉴스) 한혜원 기자 = 국내 임금근로자의 비정규직 비중이 높아진 것은 상당 부분 고령층 근로자가 늘어난 데 따른 것이라는 분석 결과가...",
+   "tags": [],
+   "time": "06:05"
+  },
   {
    "id": "7ed4c1027c8f",
    "kind": "nation",

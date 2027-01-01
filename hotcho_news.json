@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 06:09",
+ "updated": "2027-01-02 06:14",
  "daily_brief": {
   "date": "2027-01-01",
   "context": [
@@ -18,6 +18,13 @@
    "label": "세계",
    "items": [
     {
+     "title": "美정보당국 “쿠바, 드론 전력 강화…중국에 기술·부품 의존”",
+     "source": "동아일보",
+     "when": "01/02 03:45",
+     "ts": "2027-01-02T03:45+09:00",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xcXRmUHVybFAwZVYxUUMtM3MyeWVIZ25lX2FsTWVFUmNqdlY0MDJadUoyS3JNa2lQTUM2RFdBWndheEV4QW1ZRm5HOGpucVVNQnoxTzVoZEhNUVpMRUltNEZVSjhORUp4TFBKRGMyeGtNM3fSAWZBVV95cUxNbjZHZGdrYU1uM0V4Yk1Ub001OGtfSEhnak1BbVp1ZVJlRFJTUUpIUzVSWnpWMlhicEc5eVZpYjI4RkhJTHZkT3hoaVZ4b3lOZG5oWkhjbVRwdndrQW9MeDgtUExrT2c?oc=5"
+    },
+    {
      "title": "쿠바, 폭격 당한 드론 제조시설 첫 공개…\"순전히 방어용\"",
      "source": "연합뉴스TV",
      "when": "01/02 03:36",
@@ -30,13 +37,6 @@
      "when": "01/02 03:27",
      "ts": "2027-01-02T03:27+09:00",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91MlhvMml3ZE5vZlJPZkxLZUxOZ1NLZ0l2VXNSa05NbG5yMG1PZkdOWkNNaE1yd2txNFl4SjFBdkg0SnVVRDVncjFTLW1CUFluVk00SHVWaHU3aE3SAWBBVV95cUxNa2Y2V29sQXpULUtxUGpkeFRRcllhQkY4c3RkTkJPOWRHM01Ja0lOUk9LanNUTFpLTTBZd1dQTXpqbGhCckxtajhkQkstam5sd3BxMThUOGxwRS0xcUZyTmY?oc=5"
-    },
-    {
-     "title": "미 정보당국 \"쿠바, 중국 지원 받아 군사용 드론 개발\"",
-     "source": "연합뉴스TV",
-     "when": "01/02 02:39",
-     "ts": "2027-01-02T02:39+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzaUE1cF92bFRDeU5wNFpBbHV3UXR3cFdfemZ0V3J5dlNpOWY0eFU0Zl9LOGtIU0JhUmQ2UFY0RWtXOTNQQ09Qa1lRQUNpY2c1TEhZb0dJZF8zSDJ4NC1rZlo2QnhnOGc?oc=5"
     },
     {
      "title": "트럼프, 집권 3년 차 새해 메시지…\"압도적 초강대국 지위 확고히, 질주할 준비 됐다\"",
@@ -168,6 +168,20 @@
    "label": "강원",
    "items": [
     {
+     "title": "北김정은 기록영화서도 '강릉 침투사건'·'조국통일' 내용 삭제",
+     "source": "연합뉴스",
+     "when": "01/02 06:01",
+     "ts": "2027-01-02T06:01+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9udW1MdHBKNktEd3JCX2xCUUVyZHhrV3JyTjZycXRaQUlBcmpJVTk5THRnUVBXYUtSdEpnQjZ5V2dIb0QyV3BybmpzaFNwbTN6LUVyczZ4QWxwcHfSAWBBVV95cUxPeHFDbHloLUxjRzIzbmp1elYzSmZyN2Z3RDhrQUFQcEctNlJ3U1dLOWlCVXd3eWpSYzBMX2Y5akJkc0YtQ1pWdjhYUnV4SFZDU1puU1Q2ZzBjS3M4a3BZb3Y?oc=5"
+    },
+    {
+     "title": "김민석 거취 흔들 '3대 뇌관'…조희대 탄핵·강릉 재보선·친청계 반발",
+     "source": "뉴스1",
+     "when": "01/02 06:00",
+     "ts": "2027-01-02T06:00+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSc3BwSld2WjB3Y3FnOWlQQ1lrblFQQXgwUjBZT1lQMVNPRFVRaWVQQkVOeThuOWotZ0lJd25TdHFrLWxkNDRibFFKZmJhaXFndE04YnVVLXRQdw?oc=5"
+    },
+    {
      "title": "“시장 2층에 이런 골목이?” 원주 미로예술시장 산책",
      "source": "비건뉴스",
      "when": "01/02 01:41",
@@ -222,20 +236,6 @@
      "when": "01/01 22:16",
      "ts": "2027-01-01T22:16+09:00",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MeU5reUx5S3NlQ2UwOGtVTmxic2FDR3Z4QWloNE1MNmI1OFdOUVJ3REJQLUpXVlhINGRuQUhFS01zTnZCYzlMTXpRaGU4T01ZVlJKME5lanhPdUk?oc=5"
-    },
-    {
-     "title": "강원도교육청, 2027년 추진 10대 핵심 정책 발표 > 뉴스데스크",
-     "source": "MBC 강원영동",
-     "when": "01/01 20:30",
-     "ts": "2027-01-01T20:30+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwaFE1dGdmNTVzV0tvdFRQVzZQUkxrb0QtZGV5Z05DTHMzeTNEVVVaUGFYUXpjZV9vWUVfRmliOHg0SXIxcXM4Vk5VZw?oc=5"
-    },
-    {
-     "title": "원주 철도사업 2건 국가계획 '최종 반영'… GTX-D 연결·원주~춘천 단선전철",
-     "source": "국제뉴스",
-     "when": "01/01 20:18",
-     "ts": "2027-01-01T20:18+09:00",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pNkVrakkwSjlqMzlyRzVhbkJWTFBqRUZmcjFNZmx4UF91Vl9ESWk3blVLODdTWERjcHU2WVlLZmFYYmpfTUpBaDcwV2toWklFVDZTWVdxakVmcXZhN1BTN0gxZGxpSUFTV3NzM0Rn?oc=5"
     }
    ]
   }
