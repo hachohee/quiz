@@ -75,6 +75,11 @@ function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch 
 var FIXED_TODAY = '2026-12-06';
 function kstToday() { return FIXED_TODAY; }
 function pad(n) { return (n < 10 ? '0' : '') + n; }
+function dayAdd(iso, n) {
+  var p = String(iso).split('-');
+  var d = new Date(Date.UTC(+p[0], (+p[1]) - 1, (+p[2]) + n));
+  return d.getUTCFullYear() + '-' + pad(d.getUTCMonth() + 1) + '-' + pad(d.getUTCDate());
+}
 function dayLabel(iso) {
   var p = String(iso || '').split('-');
   var dt = new Date(Date.UTC(+p[0], (+p[1] || 1) - 1, +p[2] || 1));

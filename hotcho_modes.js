@@ -274,7 +274,9 @@
     /* 🌿 21일 소마토·아로마 케어 일지 — 시작일·날짜별 체크·한 줄 메모 (같은 이 폰 저장)
        v105: 시작일 기본값은 '2026-12-12(토) 준비기 1일차'(12/12 확정 일정 — 준비기 12/12~13 · 클렌즈 12/14~1/3).
        v83에서 '처음 연 날'로 박힌 값(12/6~12/7), v84 기본값(12/10), v87 기본값(12/11)은 그날 안에 옮기고,
-       ⚙️에서 직접 고른 값(startBy='user')은 건드리지 않는다. */
+       ⚙️에서 직접 고른 값(startBy='user')은 건드리지 않는다.
+       v139: 2027-01-02 밤 확정된 시즌2(장보기·준비 2/20 · 클렌즈 2/22~3/14 · 재도입 3/15~3/18)가 생겨,
+             기본값은 날짜에 따라 시즌 창을 따라간다(1/7까지 시즌1 12/12 → 1/8부터 시즌2 2/22). 저장된 시작일 값은 그대로 둔다. */
     if (!c.care || typeof c.care !== 'object') c.care = {};
     if (!c.care.start) { c.care.start = '2026-12-12'; c.care.startBy = 'default'; }
     else if (!c.care.startBy) {
@@ -5824,7 +5826,14 @@
       '<div class="hc-card-head"><h3>🥗 클린 하루일정표</h3><span class="hc-tiny">21일 클렌즈기 기준</span></div>' +
       '<p class="hc-cl2-lead">아침 액상 → 점심 고형식 → 저녁 액상, 저녁을 마치면 <b>12시간 공복</b>. 21일 동안 같은 리듬으로 소화기를 쉬게 해요.</p>' +
       '<div class="hc-cl2-now" id="hcClNow"></div>' +
+      '<p class="hc-cl2-seastxt" id="hcClSeason"></p>' +
       '<div class="hc-cl2-rule"><span>아침 <b>액상</b></span><span>점심 <b>고형식</b></span><span>저녁 <b>액상</b></span></div>' +
+      '</section>';
+
+    /* ①-2 🗓 시즌 일정 — 시즌2(장보기·준비 2/20 · 클렌즈 2/22~3/14 · 재도입 3/15~3/18)가 메인, 시즌1은 이력으로 */
+    h += '<section class="hc-card hc-cl2-szcard">' +
+      '<div class="hc-card-head"><h3>🗓 클린 시즌 일정</h3><span class="hc-tiny" id="hcClSeasonBadge">' + esc(clpSeasonNow(kstToday()).txt) + '</span></div>' +
+      '<div id="hcClSeasonList">' + clpSeasonHTML() + '</div>' +
       '</section>';
 
     /* ② 하루 타임테이블 */
@@ -5880,7 +5889,7 @@
         '<div class="b"><b>' + esc(it.s) + ' <em>' + esc(it.d) + '</em></b><p>' + esc(it.p) + '</p></div></div>';
     }
     h += '</div>' +
-      '<p class="hc-note">21일이 끝나면 재도입기 4일 — 쉬었던 음식을 <b>하루에 하나씩</b> 다시 먹어 보고 몸의 반응을 살펴요 (1/8 다낭 출국 전에 마무리)</p>' +
+      '<p class="hc-note">21일이 끝나면 재도입기 4일 — 쉬었던 음식을 <b>하루에 하나씩</b> 다시 먹어 보고 몸의 반응을 살펴요 (시즌2는 3/15(월)~3/18(목) · 3/18 완주)</p>' +
       '</section>';
 
     /* ⑥ 허용 vs 21일 제외 식품 */
@@ -5928,6 +5937,13 @@
       sub = '예시 시각 ' + CL_TIMELINE[idx].t + ' · ' + (idx === 3 ? '접시는 채소부터, 단백질은 한 가지' : '내 리듬에 맞춰 편하게');
     }
     el.innerHTML = '<b>' + esc(txt) + '</b><span>' + esc(sub) + '</span>';
+    /* 🗓 시즌 줄·일정 카드도 오늘 날짜 기준으로 다시 (v139) */
+    var sn = clpSeasonNow(kstToday()), se = $('hcClSeason');
+    if (se) se.textContent = '🗓 ' + sn.txt;
+    var sb = $('hcClSeasonBadge');
+    if (sb) sb.textContent = sn.txt;
+    var sl = $('hcClSeasonList');
+    if (sl) sl.innerHTML = clpSeasonHTML();
     var tl = $('hcClTl');
     if (tl) {
       var steps = tl.querySelectorAll('[data-step]');
@@ -6064,9 +6080,25 @@
     var t2 = Date.UTC(+q[0] || 1970, (+q[1] || 1) - 1, +q[2] || 1);
     return Math.round((t2 - t1) / 86400000);
   }
+  /* 🗓 케어 일지의 21일 창 — 시즌1 12/12(토)~1/1(금) · 시즌2 2/22(월)~3/14(일) (v139)
+     ⚙️에서 직접 고른 시작일(startBy='user')은 그대로 쓰고, 기본값은 날짜에 따라 시즌 창을 따라간다.
+     1/7까지는 시즌1, 1/8부터는 시즌2 창 — 시즌1에 체크한 기록(care.days[날짜])은 지우지 않고 그대로 보관. */
+  var CARE_S1_START = '2026-12-12', CARE_S2_START = '2027-02-22';
+  function careWindow() {
+    var c = careStore();
+    if (c.startBy === 'user') return { n: 0, start: c.start, end: dayAdd(c.start, CARE_SPAN - 1) };
+    if (kstToday() <= '2027-01-07') return { n: 1, start: CARE_S1_START, end: dayAdd(CARE_S1_START, CARE_SPAN - 1) };
+    return { n: 2, start: CARE_S2_START, end: dayAdd(CARE_S2_START, CARE_SPAN - 1) };
+  }
   /* 시작일 = 1일차 */
-  function careDayNo() { return careDiff(careStore().start, kstToday()) + 1; }
-  function careDayIso(n) { return dayAdd(careStore().start, n - 1); }
+  function careDayNo() { return careDiff(careWindow().start, kstToday()) + 1; }
+  function careDayIso(n) { return dayAdd(careWindow().start, n - 1); }
+  /* 그 시즌 창에서 10개를 다 채운 날 수 (시즌1 이력 표시용) */
+  function careDoneIn(startIso) {
+    var n = 0;
+    for (var i = 0; i < CARE_SPAN; i++) if (careCount(dayAdd(startIso, i)) >= CARE_TOTAL) n++;
+    return n;
+  }
   function careRec(date) {
     var c = careStore(), r = c.days[date];
     if (!r || typeof r !== 'object') r = { c: {}, memo: '' };
@@ -6095,7 +6127,7 @@
   /* 오늘 몇 개 했는지에 따른 한 줄 — 성취 압박 대신 몸 쪽으로 */
   function careMsg(n, no) {
     if (no > CARE_SPAN) return '21일을 다 채웠어. 기록은 그대로 두고, 다시 하고 싶으면 시작일만 바꿔.';
-    if (no < 1) return dayLabel(careStore().start) + '부터 1일차야 — 그전까지는 미온수부터 가볍게, 오늘은 아래 식단 보고 몸만 데워 둬.';
+    if (no < 1) return dayLabel(careWindow().start) + '부터 1일차야 — 그전까지는 미온수부터 가볍게, 오늘은 아래 식단 보고 몸만 데워 둬.';
     if (n >= CARE_TOTAL) return '오늘 10개 다 채웠어. 이 정도면 충분해 — 더 잘하려고 애쓰지 않아도 돼.';
     if (n >= 7) return '거의 다 왔어. 남은 칸은 몸이 편한 만큼만.';
     if (n >= 4) return '절반을 넘었어. 지금 몸이 어떤지 한 줄만 남겨 봐.';
@@ -6106,17 +6138,26 @@
   /* ------------------------------------------------------------ 🍽️ 오늘의 추천 식단 */
   /* 원천: work/clean_diet_21days/guide_and_recipes.md (PART 1 허용·제외 식품 / PART 2 점심 고형식 39레시피)
      + scheduled-actions/🥗-일요일-밤-클린-장보기-리스트/notes.md (확정 메뉴).
-     리듬(2026-12-12 확정): 12/7~9 워밍업(고형식 3끼) → 12/10 쿠우쿠우 예외(점심만 자유식)
+     리듬 시즌1(2026-12-12 확정 · 기록 보존): 12/7~9 워밍업(고형식 3끼) → 12/10 쿠우쿠우 예외(점심만 자유식)
      → 12/12~13 준비기 2일(고형식 3끼) → 12/14~1/3 클렌즈 21일(아침·저녁 액상 · 점심 고형식)
      → 1/4~7 재도입기 4일(하루 한 가지 테스트) → 1/8 다낭 출국.
+     리듬 시즌2(2027-01-02 밤 확정): 2/20(토) 장보기·준비일 → 2/22(월)~3/14(일) 클렌즈 21일
+     → 3/15(월)~3/18(목) 재도입 4일 → 3/18(목) 완주.
      12/15(화)만 저녁 약속이 있어 점심 액상 · 저녁 고형식으로 순서를 바꿔 안내합니다.
      저장: hotcho_clean_v1 · care.days[날짜].meal(끼니 체크) · care.days[날짜].off(다른 메뉴로 돌린 횟수) */
-  var CLP_START = '2026-12-12';           /* 준비기 1일차 */
-  var CLP_CLEANSE_FROM = '2026-12-14';    /* 클렌즈 1일차 */
-  var CLP_CLEANSE_TO = '2027-01-03';      /* 클렌즈 21일차 */
+  var CLP_START = '2026-12-12';           /* 시즌1 준비기 1일차 */
+  var CLP_CLEANSE_FROM = '2026-12-14';    /* 시즌1 클렌즈 1일차 */
+  var CLP_CLEANSE_TO = '2027-01-03';      /* 시즌1 클렌즈 21일차 */
   var CLP_REINTRO_FROM = '2027-01-04';
   var CLP_REINTRO_TO = '2027-01-07';
   var CLP_PARTY = '2026-12-15';           /* 저녁 약속 — 이 날만 점심 액상 · 저녁 고형식 */
+
+  /* 🗓 시즌2 일정 (2027-01-02 밤 초희 확정) — 장보기·준비 2/20(토) · 클렌즈 21일 2/22(월)~3/14(일) · 재도입 4일 3/15(월)~3/18(목) 완주 */
+  var CLP_S2_PREP = '2027-02-20';          /* 시즌2 장보기·준비일 */
+  var CLP_S2_CLEANSE_FROM = '2027-02-22';  /* 시즌2 클렌즈 1일차 */
+  var CLP_S2_CLEANSE_TO = '2027-03-14';    /* 시즌2 클렌즈 21일차 */
+  var CLP_S2_REINTRO_FROM = '2027-03-15';
+  var CLP_S2_REINTRO_TO = '2027-03-18';    /* 시즌2 완주일 */
 
   function CLM(k, t, d) { return { k: k, t: t, d: d }; }   /* k: liq 액상 / sol 고형식 */
 
@@ -6324,7 +6365,7 @@
         ? CLM('sol', '저녁 약속 — 구이 · 채소 위주로 고르기', '술과 밀가루 · 단 양념은 빼고, 고기는 닭 · 오리 · 생선 구이로 골라요. 돼지 · 소고기 구이는 클린 기간엔 쉬고, 채소 · 쌈 위주로. 밥은 조금만, 마무리는 물이나 무가당 탄산수')
         : CLP_SOUP[pick % CLP_SOUP.length];
       return {
-        key: 'cleanse', label: '클렌즈 ' + no + '일차 (21일 중)',
+        key: 'cleanse', label: '시즌1 클렌즈 ' + no + '일차 (21일 중)',
         lead: party
           ? '오늘만 순서를 바꿔요 — 점심 액상 · 저녁 고형식(약속). 저녁은 12시간 공복 계산에 넣어 두세요.'
           : '아침 · 저녁은 액상 한 잔, 점심은 고형식 한 접시(채소 80%). 저녁을 마치면 12시간 공복.',
@@ -6332,21 +6373,103 @@
         alt: (off && (pick % CLP_LUNCH.length) !== ((no - 1) % CLP_LUNCH.length)) ? '점심 ' + (((pick % CLP_LUNCH.length)) + 1) + '번 레시피로 돌렸어요' : '', party: party
       };
     }
-    /* ⓔ 재도입기 (1/4 ~ 1/7) — 하루 한 가지 테스트 */
+    /* ⓔ 재도입기 시즌1 (1/4 ~ 1/7) — 하루 한 가지 테스트 (시즌1 기록 그대로) */
     i = clpIdx(CLP_REINTRO, iso);
     if (i >= 0) {
       d = CLP_REINTRO[i];
       return {
-        key: 'reintro', label: '재도입 ' + (i + 1) + '일차 · 오늘의 테스트: ' + d.test,
+        key: 'reintro', label: '시즌1 재도입 ' + (i + 1) + '일차 · 오늘의 테스트: ' + d.test,
         lead: '쉬었던 재료를 하루에 하나씩만 — 속 쓰림 · 팽만 · 피부 · 수면을 저녁에 한 줄로 남겨요.',
         meals: d.meals, swap: false, pos: i + 1, tot: CLP_REINTRO.length, alt: ''
       };
     }
-    /* ⓕ 그 밖 — 시작 전이거나 재도입까지 끝난 날 */
-    if (iso > CLP_REINTRO_TO) {
-      return { key: 'done', label: '클린 여정 마침', lead: '준비 2일 · 클렌즈 21일 · 재도입까지 다 지났어. 기록은 그대로 두고 몸에 맞는 재료로 골라 먹으면 돼.', meals: null, swap: false, alt: '' };
+    /* ⓕ 시즌1과 시즌2 사이 (1/8 ~ 2/19) — 시즌1 완료, 시즌2 준비 전 (2027-01-02 밤 확정 일정) */
+    if (iso > CLP_REINTRO_TO && iso < CLP_S2_PREP) {
+      return {
+        key: 'pre2', label: '시즌2 준비 전 · 2/22(월) 1일차',
+        lead: '시즌1은 1/7(목) 재도입까지 마쳤어. 시즌2는 2/20(토) 장보기·준비 → 2/22(월) 1일차 → 3/14(일) 21일차 → 3/15(월)~3/18(목) 재도입 4일.',
+        meals: null, swap: false, alt: ''
+      };
+    }
+    /* ⓖ 시즌2 장보기·준비일 (2/20 토) — 하루 세 끼 고형식, 이틀 뒤 1일차 */
+    if (iso === CLP_S2_PREP) {
+      return {
+        key: 'prep2', label: '시즌2 장보기 · 준비일',
+        lead: '오늘 장 보고 몸을 데워요 — 하루 세 끼 고형식, 모레(2/22 월)부터 21일 클렌즈 1일차(아침 액상) 시작.',
+        meals: CLP_PREP[1].meals, swap: false, alt: ''
+      };
+    }
+    /* ⓗ 시즌2 클렌즈 21일 (2/22 ~ 3/14) — 아침 액상 · 점심 고형식 · 저녁 액상 */
+    if (iso >= CLP_S2_CLEANSE_FROM && iso <= CLP_S2_CLEANSE_TO) {
+      no = careDiff(CLP_S2_CLEANSE_FROM, iso) + 1;
+      pick = (no - 1 + off);
+      return {
+        key: 'cleanse2', label: '시즌2 클렌즈 ' + no + '일차 (21일 중)',
+        lead: '아침 · 저녁은 액상 한 잔, 점심은 고형식 한 접시(채소 80%). 저녁을 마치면 12시간 공복.',
+        meals: { am: CLP_SMOOTHIE[pick % CLP_SMOOTHIE.length], noon: CLP_LUNCH[pick % CLP_LUNCH.length], pm: CLP_SOUP[pick % CLP_SOUP.length] },
+        swap: true, pos: ((pick % CLP_LUNCH.length) + 1), tot: CLP_LUNCH.length,
+        posLabel: '점심 레시피 ' + ((pick % CLP_LUNCH.length) + 1) + '/21',
+        alt: (off && (pick % CLP_LUNCH.length) !== ((no - 1) % CLP_LUNCH.length)) ? '점심 ' + ((pick % CLP_LUNCH.length) + 1) + '번 레시피로 돌렸어요' : ''
+      };
+    }
+    /* ⓘ 시즌2 재도입 4일 (3/15 ~ 3/18) — 하루 한 가지 테스트 */
+    if (iso >= CLP_S2_REINTRO_FROM && iso <= CLP_S2_REINTRO_TO) {
+      i = careDiff(CLP_S2_REINTRO_FROM, iso);
+      d = CLP_REINTRO[i];
+      return {
+        key: 'reintro2', label: '시즌2 재도입 ' + (i + 1) + '일차 · 오늘의 테스트: ' + d.test,
+        lead: '쉬었던 재료를 하루에 하나씩만 — 속 쓰림 · 팽만 · 피부 · 수면을 저녁에 한 줄로 남겨요.',
+        meals: (i === CLP_REINTRO.length - 1)
+          ? { am: d.meals.am, noon: d.meals.noon, pm: CLM('liq', '야채 스프', '재도입 마지막 날 — 내일부터는 몸에 맞는 재료로 골라 먹어요') }
+          : d.meals,
+        swap: false, pos: i + 1, tot: CLP_REINTRO.length, alt: ''
+      };
+    }
+    /* ⓙ 시즌2까지 다 지난 날 */
+    if (iso > CLP_S2_REINTRO_TO) {
+      return { key: 'done2', label: '시즌2 클린 여정 마침', lead: '시즌2도 장보기·준비일 · 클렌즈 21일 · 재도입 4일을 다 지났어. 기록은 그대로 두고 몸에 맞는 재료로 골라 먹으면 돼.', meals: null, swap: false, alt: '' };
     }
     return { key: 'pre', label: '시작 전', lead: '12/12(토) 준비기 1일차부터 시작 — 그전까지는 가볍게.', meals: CLP_WARMUP[0].meals, swap: false, alt: '' };
+  }
+
+  /* ------------------------------------------------------------ 🗓 시즌 일정 (시즌2가 메인 · 시즌1은 이력으로 보관) */
+  /* 날짜별로 지금이 어느 시즌의 어느 구간인지 한 줄 */
+  function clpSeasonNow(iso) {
+    if (iso < CLP_START) return { code: 'pre1', txt: '시즌1 준비 전' };
+    if (iso < CLP_CLEANSE_FROM) return { code: 's1prep', txt: '시즌1 준비기' };
+    if (iso <= CLP_CLEANSE_TO) return { code: 's1cleanse', txt: '시즌1 클렌즈 ' + (careDiff(CLP_CLEANSE_FROM, iso) + 1) + '일차' };
+    if (iso <= CLP_REINTRO_TO) return { code: 's1reintro', txt: '시즌1 재도입 ' + (careDiff(CLP_REINTRO_FROM, iso) + 1) + '일차' };
+    if (iso < CLP_S2_PREP) return { code: 's2wait', txt: '시즌2 D-' + careDiff(iso, CLP_S2_CLEANSE_FROM) + ' · 2/22(월) 1일차' };
+    if (iso === CLP_S2_PREP) return { code: 's2prep', txt: '시즌2 장보기·준비일 · 모레 1일차' };
+    if (iso <= CLP_S2_CLEANSE_TO) return { code: 's2cleanse', txt: '시즌2 클렌즈 ' + (careDiff(CLP_S2_CLEANSE_FROM, iso) + 1) + '일차 (21일 중)' };
+    if (iso <= CLP_S2_REINTRO_TO) return { code: 's2reintro', txt: '시즌2 재도입 ' + (careDiff(CLP_S2_REINTRO_FROM, iso) + 1) + '일차 · 3/18(목) 완주' };
+    return { code: 's2done', txt: '시즌2 완주 🎉' };
+  }
+  /* 시즌 일정 카드 — 시즌2(예정/진행/완료) + 시즌1 이력 */
+  function clpSeasonHTML() {
+    var today = kstToday(), h = '';
+    var s2 = [
+      { e: '🛒', t: '장보기 · 준비일', from: CLP_S2_PREP, to: CLP_S2_PREP, d: '1일차 전날 — 가볍게 장 보고 몸을 데워요' },
+      { e: '🌿', t: '21일 클렌즈', from: CLP_S2_CLEANSE_FROM, to: CLP_S2_CLEANSE_TO, d: '아침·저녁 액상 · 점심 고형식 · 12시간 공복' },
+      { e: '🍚', t: '재도입 4일', from: CLP_S2_REINTRO_FROM, to: CLP_S2_REINTRO_TO, d: '하루에 하나씩 — 달걀 · 유제품 · 귀리 · 카페인' },
+      { e: '🎉', t: '시즌2 완주', from: CLP_S2_REINTRO_TO, to: CLP_S2_REINTRO_TO, d: '재도입 4일차까지 다 지나면 완주' }
+    ];
+    h += '<div class="hc-cl2-sz-h"><b>🥗 시즌2</b><em>' + esc(clpSeasonNow(today).txt) + '</em></div>';
+    for (var i = 0; i < s2.length; i++) {
+      var it = s2[i], st = (today > it.to) ? 'done' : (today >= it.from ? 'today' : 'next');
+      var iso = it.from === it.to ? it.from : (it.from + ' ~ ' + it.to);
+      var dl = dayLabel(it.from) + (it.to !== it.from ? ' ~ ' + dayLabel(it.to) : '');
+      h += '<div class="hc-cl2-sz-row ' + st + '" data-iso="' + esc(iso) + '">' +
+        '<span class="e">' + it.e + '</span>' +
+        '<div class="b"><b>' + esc(it.t) + '</b><span>' + esc(dl) + ' <i>' + esc(iso) + '</i></span><p>' + esc(it.d) + '</p></div>' +
+        '<span class="st">' + (st === 'done' ? '완료' : (st === 'today' ? '오늘' : '예정')) + '</span></div>';
+    }
+    h += '<div class="hc-cl2-sz-h s1"><b>📦 시즌1 이력</b><em>기록 보관 중</em></div>' +
+      '<div class="hc-cl2-sz-row done" data-iso="2026-12-14 ~ 2027-01-03"><span class="e">📦</span><div class="b"><b>시즌1 클렌즈 21일 · 재도입 4일</b>' +
+      '<span>' + esc(dayLabel(CLP_CLEANSE_FROM)) + ' ~ ' + esc(dayLabel(CLP_CLEANSE_TO)) + ' 클렌즈 · ' + esc(dayLabel(CLP_REINTRO_FROM)) + ' ~ ' + esc(dayLabel(CLP_REINTRO_TO)) + ' 재도입 <i>2026-12-14 ~ 2027-01-03 · 2027-01-04 ~ 2027-01-07</i></span>' +
+      '<p>못 채운 날이 있어도 체크·메모는 그대로 — 지우지 않아요</p></div><span class="st">이력</span></div>' +
+      '<p class="hc-note">시즌2는 2월 20일(토) 장보기·준비일 → 2월 22일(월) 1일차 → 3월 14일(일) 21일차 → 3월 15일(월)~18일(목) 재도입 4일.</p>';
+    return h;
   }
 
   function clpRowHTML(k, it, on) {
@@ -6381,7 +6504,11 @@
       '<div class="hc-card-head"><h3>🍽️ 오늘의 추천 식단</h3><span class="hc-tiny" id="hcMealCnt">' + n + '/3</span></div>' +
       '<p class="hc-meal-top"><b>' + esc(p.label) + '</b><span>' + esc(dayLabel(iso)) + (iso === kstToday() ? ' · 오늘' : '') + '</span></p>' +
       '<p class="hc-meal-lead">' + esc(p.lead) + '</p>';
-    if (!p.meals) { h += '</section>'; return h; }
+    if (!p.meals) {
+      /* 시즌 사이·시즌2 뒤에는 식단 대신 시즌 일정을 바로 보여줘요 */
+      if (p.key === 'pre2' || p.key === 'done2') h += '<div class="hc-cl2-szwrap">' + clpSeasonHTML() + '</div>';
+      h += '</section>'; return h;
+    }
     for (k = 0; k < ks.length; k++) h += clpRowHTML(ks[k], p.meals[ks[k]], !!rec.meal[ks[k]]);
     h += '<div class="hc-meal-foot">' +
       (p.swap ? '<button type="button" class="hc-btn ghost sm" data-act="meal-swap">🔄 다른 메뉴</button>' : '') +
@@ -6454,7 +6581,7 @@
   }
 
   function careHTML() {
-    var st = careStore();
+    var st = careWindow();   /* v139: 시즌 창(시즌1 12/12 · 시즌2 2/22) 또는 ⚙️에서 고른 시작일 */
     var h = '';
 
     /* ⓪ 🍽️ 오늘의 추천 식단 — 앱을 열자마자 오늘 뭘 먹는지 (2026-12-07 초희 요청) */
@@ -6465,6 +6592,7 @@
       '<div class="hc-card-head"><h3>🌿 21일 소마토·아로마 케어 일지</h3><span class="hc-tiny" id="hcCareCnt">0/' + CARE_TOTAL + '</span></div>' +
       '<div class="hc-care-top"><div class="hc-care-day" id="hcCareDay">Day <b>1</b> / ' + CARE_SPAN + '</div>' +
       '<div class="hc-care-sub" id="hcCareSub">' + esc(dayLabel(st.start)) + ' 시작</div></div>' +
+      '<p class="hc-care-season" id="hcCareSeason"></p>' +
       '<div class="hc-cl2-prog"><i id="hcCareBar" style="width:0%"></i></div>' +
       '<div class="hc-care-grid" id="hcCareGrid"></div>' +
       '<div class="hc-care-legend"><span class="lg ok">🌿 다 채운 날</span><span class="lg part">일부</span><span class="lg today">오늘</span><span class="lg">남은 날</span></div>' +
@@ -6515,10 +6643,10 @@
   }
 
   function careHistHTML() {
-    var c = careStore(), today = kstToday(), h = '', n = 0;
-    for (var i = careDiff(c.start, today); i >= 0 && n < 7; i--) {
-      if (i >= CARE_SPAN) continue;
-      var iso = dayAdd(c.start, i), rec = careRec(iso);
+    /* v139: 시작일·시즌 창과 상관없이 최근 7일(날짜 기준)에 남긴 한 줄 — 시즌1에 남긴 메모도 그대로 보여요 */
+    var today = kstToday(), h = '', n = 0;
+    for (var k = 0; k < 7 && n < 7; k++) {
+      var iso = dayAdd(today, -k), rec = careRec(iso);
       if (!rec.memo) continue;
       n++;
       h += '<div class="hc-care-hrow"><span class="d">' + esc(dayLabel(iso)) + '</span>' +
@@ -6528,19 +6656,31 @@
     return n ? h : '<p class="hc-note">아직 남긴 한 줄이 없어요 — 오늘부터 한 줄씩 쌓아 보세요</p>';
   }
 
+  /* 🗓 케어 일지 시즌 한 줄 — 시즌2가 메인, 시즌1은 이력으로 보관 */
+  function careSeasonLine(win, today) {
+    var s1 = careDoneIn(CARE_S1_START);
+    if (win.n === 2) {
+      if (today > win.end) return '🥗 시즌2 케어 21일 완주 🎉 · 시즌1 기록 ' + s1 + '일 보관 중';
+      return '🥗 시즌2 · ' + dayLabel(win.start) + '~' + dayLabel(win.end) + ' · 시즌1 기록 ' + s1 + '일 보관 중';
+    }
+    if (win.n === 1) return '🥗 시즌1 · ' + dayLabel(win.start) + '~' + dayLabel(win.end) + ' · 시즌2는 ' + dayLabel(CARE_S2_START) + ' 시작';
+    return '⚙️ 내가 고른 시작일 · ' + dayLabel(win.start) + '~' + dayLabel(win.end);
+  }
+
   function renderCare() {
-    var today = kstToday(), rec = careRec(today), n = careCount(today), no = careDayNo();
+    var today = kstToday(), rec = careRec(today), n = careCount(today), no = careDayNo(), win = careWindow();
     var grid = $('hcCareGrid');
     if (grid) grid.innerHTML = careGridHTML();
     renderMeal();
     var day = $('hcCareDay');
     if (day) {
       day.innerHTML = no < 1
-        ? '<b>' + esc(dayLabel(careStore().start)) + '</b> 시작 · D-' + (1 - no)
+        ? '<b>' + esc(dayLabel(win.start)) + '</b> 시작 · D-' + (1 - no)
         : (no > CARE_SPAN ? 'Day <b>' + CARE_SPAN + '</b> / ' + CARE_SPAN + ' · 완주 🎉'
           : 'Day <b>' + no + '</b> / ' + CARE_SPAN);
     }
     careText('hcCareSub', dayLabel(today) + ' · 다 채운 날 ' + careCompleteDays() + '일');
+    careText('hcCareSeason', careSeasonLine(win, today));
     var bar = $('hcCareBar');
     if (bar) bar.style.width = Math.round(n / CARE_TOTAL * 100) + '%';
     careText('hcCareCnt', n + '/' + CARE_TOTAL);
@@ -6561,7 +6701,7 @@
     var hist = $('hcCareHist');
     if (hist) hist.innerHTML = careHistHTML();
     var st = $('hcCareStart');
-    if (st && st !== act) st.value = careStore().start;
+    if (st && st !== act) st.value = win.start;
   }
 
   function careToggle(key, on) {

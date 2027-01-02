@@ -116,7 +116,7 @@ function renderCleanNow() {} function renderCleanFast() {} function renderCleanC
 ctx = quickjs.Context()
 ctx.eval(STUB)
 ctx.eval(block)
-for eid in ["hcCareGrid", "hcCareDay", "hcCareSub", "hcCareBar", "hcCareCnt", "hcCareMsg",
+for eid in ["hcCareGrid", "hcCareDay", "hcCareSub", "hcCareSeason", "hcCareBar", "hcCareCnt", "hcCareMsg",
             "hcCareAroma", "hcCareBody", "hcCareRoutine", "hcCareAromaCnt", "hcCareBodyCnt",
             "hcCareRoutineCnt", "hcCareMemo", "hcCareMemoAt", "hcCareHist", "hcCareStart",
             "hcMealWrap", "hcMealCnt", "hcMealNext",
@@ -247,6 +247,33 @@ check(" future" in js("EL.hcCareGrid.innerHTML") and " today" not in js("EL.hcCa
       "시작 전엔 오늘 칸이 없고 21칸 모두 남은 날")
 js("S.clean.care = __keep; FIXED_TODAY = '2026-12-07'; renderCare()")
 
+print("[6-2] 케어 일지 시즌2 창 (2/22~3/14) · 시즌1 기록 보관")
+js("var __keep2 = S.clean.care; S.clean.care = { days: {} }")
+js("S.clean.care.days['2026-12-20'] = { c: {}, memo: '' };")
+for k in ["aroma_am", "aroma_noon", "aroma_night", "bridge", "catcow", "bp", "breath", "r_warm", "r_water", "r_foot"]:
+    js("S.clean.care.days['2026-12-20'].c['%s'] = true" % k)
+js("FIXED_TODAY = '2027-01-08'; renderCare()")
+check(js("careWindow().n") == 2, "1/8부터 케어 일지는 시즌2 창")
+check(js("careDayIso(1)") == "2027-02-22" and js("careDayIso(21)") == "2027-03-14", "시즌2 창 1일차 2/22 · 21일차 3/14")
+check(js("careDayNo()") == -44, "1/8은 시즌2 시작 45일 전(D-45)")
+check("2/22" in js("EL.hcCareDay.innerHTML") and "D-45" in js("EL.hcCareDay.innerHTML"), "머리에 2/22 시작 · D-45")
+check("시즌2" in js("EL.hcCareSeason.textContent") and "시즌1 기록 1일 보관" in js("EL.hcCareSeason.textContent"),
+      "시즌 줄: 시즌2 창 · 시즌1 기록 1일 보관")
+check(" future" in js("EL.hcCareGrid.innerHTML") and " today" not in js("EL.hcCareGrid.innerHTML"),
+      "시즌2 시작 전에는 21칸 모두 남은 날")
+check(js("careCount('2026-12-20')") == 10, "시즌1 기록은 그대로 남아 있음")
+js("FIXED_TODAY = '2027-02-22'; renderCare()")
+check(js("careDayNo()") == 1 and "<b>1</b>" in js("EL.hcCareDay.innerHTML"), "2/22은 시즌2 Day 1")
+check(" today" in js("EL.hcCareGrid.innerHTML"), "2/22에는 첫 칸이 오늘")
+js("FIXED_TODAY = '2027-03-14'; renderCare()")
+check(js("careDayNo()") == 21, "3/14은 시즌2 Day 21")
+js("FIXED_TODAY = '2027-03-15'; renderCare()")
+check("완주" in js("EL.hcCareDay.innerHTML"), "3/15부터는 시즌2 완주 표시")
+check("시즌2 케어 21일 완주" in js("EL.hcCareSeason.textContent"), "시즌2 완주 한 줄")
+js("FIXED_TODAY = '2027-01-07'; renderCare()")
+check(js("careWindow().n") == 1 and js("careDayIso(1)") == "2026-12-12", "1/7까지는 시즌1 창 그대로")
+js("S.clean.care = __keep2; FIXED_TODAY = '2026-12-07'; renderCare()")
+
 print("[7] 오늘의 추천 식단 (아침 · 점심 · 저녁)")
 check(js("CLP_START") == "2026-12-12", "프로그램 기준일 12/12 (준비기 1일차)")
 check(js("CLP_PREP.length") == 2, "준비기는 2일")
@@ -290,7 +317,38 @@ js("careMealToggle('am', false)")
 h = js("mealHTML('2027-01-07')")
 check("재도입 4일차" in h and "카페인" in h, "1/7 재도입 4일차 · 카페인(마지막)")
 h = js("mealHTML('2027-01-08')")
-check("클린 여정 마침" in h and "data-meal-chk=" not in h, "1/8 이후는 여정 마침 카드")
+check("시즌2 준비 전" in h and "2/22" in h and "data-meal-chk=" not in h,
+      "1/8~2/19은 시즌2 준비 전 카드(2/22 1일차 안내 + 일정)")
+check("2027-02-22" in h and "2027-03-14" in h and "2027-03-18" in h, "준비 전 카드에 시즌2 날짜")
+check("시즌1 이력" in h and "2026-12-14" in h, "시즌1 이력 표시")
+h = js("mealHTML('2027-02-20')")
+check("시즌2 장보기 · 준비일" in h and "data-meal-chk=" in h, "2/20(토) 시즌2 장보기·준비일")
+h = js("mealHTML('2027-02-22')")
+check("시즌2 클렌즈 1일차" in h, "2/22(월) 시즌2 클렌즈 1일차")
+h = js("mealHTML('2027-03-14')")
+check("시즌2 클렌즈 21일차" in h and "data-meal-chk=" in h, "3/14(일) 시즌2 클렌즈 21일차")
+h = js("mealHTML('2027-03-15')")
+check("시즌2 재도입 1일차" in h and "달걀" in h, "3/15(월) 시즌2 재도입 1일차 · 달걀")
+h = js("mealHTML('2027-03-18')")
+check("시즌2 재도입 4일차" in h and "카페인" in h and "출국" not in h, "3/18(목) 시즌2 재도입 4일차 · 카페인")
+h = js("mealHTML('2027-03-19')")
+check("시즌2 클린 여정 마침" in h and "data-meal-chk=" not in h, "3/19 이후는 시즌2 마침 카드")
+check(js("CLP_S2_PREP") == "2027-02-20" and js("CLP_S2_CLEANSE_FROM") == "2027-02-22"
+      and js("CLP_S2_CLEANSE_TO") == "2027-03-14" and js("CLP_S2_REINTRO_TO") == "2027-03-18",
+      "시즌2 날짜 상수: 2/20 · 2/22~3/14 · 3/15~3/18")
+check(js("careDiff(CLP_S2_CLEANSE_FROM, CLP_S2_CLEANSE_TO)") == 20, "시즌2 클렌즈 21일")
+check(js("careDiff(CLP_S2_REINTRO_FROM, CLP_S2_REINTRO_TO)") == 3, "시즌2 재도입 4일")
+sch = js("clpSeasonHTML()")
+for word in ["2027-02-20", "2027-02-22", "2027-03-14", "2027-03-15", "2027-03-18",
+             "장보기 · 준비일", "21일 클렌즈", "재도입 4일", "시즌2 완주", "시즌1 이력"]:
+    check(word in sch, "시즌 일정 카드: " + word)
+js("FIXED_TODAY = '2027-01-08'")
+sch = js("clpSeasonHTML()")
+check("시즌2 D-45" in sch, "1/8에는 시즌2 D-45")
+js("FIXED_TODAY = '2027-02-22'")
+sch = js("clpSeasonHTML()")
+check("시즌2 클렌즈 1일차 (21일 중)" in sch and "hc-cl2-sz-row today" in sch, "2/22에는 클렌즈 1일차가 오늘")
+js("FIXED_TODAY = '2026-12-07'")
 
 # 클린 기간(12/07~1/03) 메뉴에는 제외 식품이 한 번도 안 나온다
 alltext = js("""(function () {

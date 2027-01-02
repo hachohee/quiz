@@ -832,6 +832,28 @@ body.radio-on.radio-open #hcShared { padding-bottom: calc(var(--rph, 206px) + 16
 .hc-cl2-rest { margin-top: 6px; font-size: 11.5px; font-weight: 700; color: #fcd34d; }
 .hc-cl2-rest.done { color: #6ee7b7; }
 
+/* 🗓 시즌 일정 (v139 — 시즌2: 2/20 준비 · 2/22~3/14 클렌즈 · 3/15~3/18 재도입 · 시즌1은 이력) */
+.hc-cl2-seastxt { margin: 8px 0 0; font-size: 11.4px; font-weight: 700; color: #c4b5fd; line-height: 1.45; word-break: keep-all; }
+.hc-cl2-szcard { border-color: rgba(110, 231, 183, .22); }
+.hc-cl2-szwrap { margin-top: 8px; }
+.hc-cl2-sz-h { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin: 2px 0 6px; }
+.hc-cl2-sz-h.s1 { margin-top: 12px; padding-top: 10px; border-top: 1px dashed rgba(255, 255, 255, .14); }
+.hc-cl2-sz-h b { font-size: 12.4px; font-weight: 800; color: #f4efff; letter-spacing: -.2px; }
+.hc-cl2-sz-h em { font-style: normal; font-size: 10.6px; font-weight: 800; color: #6ee7b7; }
+.hc-cl2-sz-row { display: flex; align-items: flex-start; gap: 8px; padding: 8px 9px; margin-top: 6px; border-radius: 12px; background: rgba(255, 255, 255, .04); border: 1px solid rgba(255, 255, 255, .07); }
+.hc-cl2-sz-row .e { flex: 0 0 auto; font-size: 15px; line-height: 1.2; }
+.hc-cl2-sz-row .b { flex: 1 1 auto; min-width: 0; }
+.hc-cl2-sz-row .b b { display: block; font-size: 12.2px; font-weight: 800; color: #f4efff; letter-spacing: -.2px; }
+.hc-cl2-sz-row .b span { display: block; margin-top: 1px; font-size: 11px; font-weight: 700; color: #c4b5fd; line-height: 1.45; word-break: keep-all; }
+.hc-cl2-sz-row .b span i { font-style: normal; font-weight: 600; font-size: 10px; color: #8f84bb; font-variant-numeric: tabular-nums; }
+.hc-cl2-sz-row .b p { margin: 2px 0 0; font-size: 10.8px; line-height: 1.45; color: #b9afe0; word-break: keep-all; }
+.hc-cl2-sz-row .st { flex: 0 0 auto; align-self: center; font-size: 9.8px; font-weight: 800; padding: 2px 6px; border-radius: 999px; background: rgba(255, 255, 255, .07); color: #a79dcb; }
+.hc-cl2-sz-row.today { background: linear-gradient(135deg, rgba(52, 211, 153, .16), rgba(139, 92, 246, .12)); border-color: rgba(110, 231, 183, .36); }
+.hc-cl2-sz-row.today .st { background: rgba(52, 211, 153, .24); color: #6ee7b7; }
+.hc-cl2-sz-row.next .st { background: rgba(167, 139, 250, .2); color: #c4b5fd; }
+.hc-cl2-sz-row.done { opacity: .82; }
+.hc-cl2-sz-row.done .st { background: rgba(255, 255, 255, .07); color: #8f84bb; }
+
 /* 로드맵 */
 .hc-cl2-road { display: flex; flex-direction: column; gap: 7px; }
 .hc-cl2-rd {
@@ -881,6 +903,7 @@ body.radio-on.radio-open #hcShared { padding-bottom: calc(var(--rph, 206px) + 16
 .hc-care-day { font-size: 13px; font-weight: 700; color: #ddd6fe; font-variant-numeric: tabular-nums; }
 .hc-care-day b { font-size: 20px; color: #6ee7b7; letter-spacing: -.4px; }
 .hc-care-sub { font-size: 10.8px; color: #b9afe0; text-align: right; line-height: 1.4; }
+.hc-care-season { margin: 6px 0 0; font-size: 10.8px; font-weight: 700; color: #c4b5fd; line-height: 1.45; word-break: keep-all; }
 
 .hc-care-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin-top: 10px; }
 .hc-care-st {
